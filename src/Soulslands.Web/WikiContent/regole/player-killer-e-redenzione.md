@@ -23,7 +23,7 @@ visibility: Pubblica
 
 ## 📜 Panoramica
 
-Soulslands è un mondo aperto al PvP con [full loot](/wiki/full-loot): chiunque può attaccare chiunque, fuori dalle zone protette. Chi uccide giocatori innocenti però paga un prezzo: accumula **uccisioni**, e superata una soglia il suo nome diventa **rosso**. Un rosso è un fuorilegge: le guardie lo uccidono, i guaritori lo rifiutano, e tutti possono dargli la caccia.
+Soulslands è un mondo aperto al PvP con [full loot](/wiki/full-loot): chiunque può attaccare chiunque, fuori dalle zone protette (finché guardie e notorietà non ci sono, anche dentro, senza conseguenze: **deciso da Aruto, 28/11/2026**, vedi [Guardie cittadine](/wiki/guardie-cittadine)). Chi uccide giocatori innocenti però paga un prezzo: accumula **uccisioni**, e superata una soglia il suo nome diventa **rosso**. Un rosso è un fuorilegge: le guardie lo uccidono, i guaritori lo rifiutano, e tutti possono dargli la caccia.
 
 Esiste però una via d'uscita unica di Cursed Souls: i [Chierici](/wiki/classe-chierico) possono **purificare l'anima** di un rosso e riportarlo grigio o blu, in base alla sua fama e alle sue uccisioni.
 

@@ -7,6 +7,8 @@ visibility: Pubblica
 # 🛡️ Guardie cittadine
 *Dentro le mura, la legge. Fuori, la sopravvivenza*
 
+> ⚠️ **Stato del lavoro.** Guardie e notorietà arrivano più avanti. **Deciso da Aruto (28/11/2026):** finché non ci sono, gli attacchi tra giocatori dentro una zona di guardia sono **permessi e senza conseguenze**, come nelle terre selvagge.
+
 ---
 
 ## 📜 Panoramica

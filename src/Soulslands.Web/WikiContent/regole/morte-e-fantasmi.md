@@ -85,7 +85,7 @@ Passato il minuto minimo puoi **tornare in vita da solo** (**deciso da Aruto, 17
 
 - Il minuto conta solo mentre sei collegato e il mondo non è in pausa: da solo, con il menu di pausa aperto, il conto si ferma.
 
-Più avanti arriveranno anche questi tre modi, che ti fanno tornare in vita dove sei. Se il ritorno allo spawn resterà anche dopo è ancora da decidere.
+Più avanti arriveranno anche questi tre modi, che ti fanno tornare in vita dove sei. **Il ritorno allo spawn resta anche dopo** (**deciso da Aruto, 28/11/2026**): passato il minuto puoi sempre tornare allo spawn, così non resti mai bloccato, e santuari, guaritori e chierici sono un'alternativa più rapida.
 
 | Metodo | Dove | Requisiti | Note |
 |--------|------|-----------|------|

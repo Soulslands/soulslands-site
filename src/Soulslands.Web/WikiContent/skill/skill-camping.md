@@ -30,6 +30,8 @@ visibility: Pubblica
 
 In Soulslands il personaggio **resta nel mondo** anche quando esci (vedi [Persistenza del mondo](/wiki/persistenza-del-mondo)): un buon accampamento è la differenza tra ritrovarsi vivi e ritrovarsi senza zaino. Il fuoco da campo è un blocco luminoso che tiene lontane alcune creature notturne e permette di cucinare; più è alta la skill, più rapidamente l'accampamento diventa sicuro.
 
+**Deciso da Aruto (28/11/2026):** per cucinare il fuoco da campo ha bisogno di combustibile (legna o carbone), e il fuoco può propagarsi ai blocchi infiammabili vicini, come legno ed erba (vedi [Cooking](/wiki/skill-cooking)).
+
 ## 📈 Come sale
 
 Camping sale **usandola**, fino a un massimo di **100.0**. Ogni **uso utile** conta verso il prossimo 0.1, senza alcun tiro: servono 1 + t²/18.000 usi, con t il tuo valore in decimi (1 uso a 0.0, 14 a 50.0, 56 a 99.9), circa 19.000 usi in tutto e circa **40 ore** di azione per arrivare a 100.0; un uso conta al massimo una volta ogni 7,5 secondi. Le azioni troppo facili per il tuo livello non insegnano nulla. La skill deve essere impostata su **Su** (freccia in alto); se hai raggiunto il cap totale, perché salga deve scenderne un'altra impostata su **Giù**. Regole generali nella [panoramica delle skill](/wiki/skill).
