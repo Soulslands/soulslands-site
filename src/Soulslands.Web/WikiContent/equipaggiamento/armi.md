@@ -140,6 +140,8 @@ Il costo non viene mai rifiutato: se la stamina non basta il colpo parte lo stes
 | **Una mano** | Puoi usare uno [scudo](/wiki/scudi) o tenere libera la mano per bere pozioni e lanciare incantesimi | Danno medio più basso |
 | **Due mani** | Danno più alto, molte mosse speciali potenti | Niente scudo; Parrying funziona con penalità; per bere una pozione devi riporre l'arma |
 
+**Deciso da Aruto (28/11/2026):** in sopravvivenza prendi in mano un'arma, un attrezzo o uno scudo scegliendolo sulla barra rapida: passa dallo zaino alla mano, come in Minecraft, e quello che avevi in mano torna nello zaino. Il paperdoll funziona ancora. Gli incantesimi non vanno sulla barra rapida (vedi [Modalità di gioco](/wiki/modalita-di-gioco)).
+
 > ⚠️ Per lanciare un incantesimo serve almeno una mano libera, oppure un'arma da mago (bacchetta, bastone). Vedi [Sistema di casting](/wiki/sistema-di-casting).
 
 ---

@@ -23,6 +23,7 @@ In Soulslands **tutto vive sul server**. Il personaggio, il suo inventario, la b
 |------|-----------|------|
 | **Personaggio** (stat, skill, karma, fama, modalità di gioco) | Server | Esiste solo in questo mondo |
 | **Modalità del mondo** (creativa o sopravvivenza) | Server | Scelta alla creazione, non cambia mai ([Modalità di gioco](/wiki/modalita-di-gioco)) |
+| **Segno "con comandi"** | Server | Un mondo sopravvivenza in cui il proprietario ha usato i comandi che aiutano a giocare resta segnato per sempre e non conta per i record hardcore né per le classifiche (**deciso da Aruto, 29/11/2026**; arriva con un prossimo aggiornamento, vedi [Comandi da solo](/wiki/modalita-di-gioco#comandi-da-solo)) |
 | **Inventario e equipaggiamento** | Sul personaggio, nel mondo | Se muori resta nel corpo ([Morte e fantasmi](/wiki/morte-e-fantasmi)) |
 | **Banca** | Server, accessibile da ogni banchiere | Una per personaggio, non per account. Sempre al sicuro, anche se muori |
 | **Case e costruzioni** | Blocchi nel mondo | Visibili e raggiungibili da tutti; protette secondo le regole di [costruzione](/wiki/sistema-costruzioni) e di [territorio](/wiki/pietra-territorio-gilda) |

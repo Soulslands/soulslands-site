@@ -13,7 +13,7 @@ visibility: Pubblica
 
 Ogni mondo di Soulslands nasce **creativo** o **sopravvivenza** e resta così per sempre. Ogni personaggio, dentro il mondo, ha la sua modalità: creativa o sopravvivenza.
 
-> ⚠️ **Stato del lavoro.** Questa pagina descrive le regole decise per le prime versioni giocabili del gioco. In sopravvivenza ci sono già vita, fame, sete e stamina, il fiato sott'acqua, i danni (cadute, lava, magma, annegamento, gas ed esplosioni), la morte con il corpo e il fantasma, la difficoltà e i mondi hardcore; si mangia, si beve e si riempie la borraccia (vedi [Fame, sete e aria](/wiki/fame-sete-e-aria), [Morte e fantasmi](/wiki/morte-e-fantasmi) e [Gas](/wiki/gas)). Da solo la schermata "Create world" offre la sopravvivenza con difficoltà, hardcore e regole del mondo, e il menu di pausa ferma il mondo. Attrezzi, abilità e combattimento arrivano più avanti.
+> ⚠️ **Stato del lavoro.** Questa pagina descrive le regole decise per le prime versioni giocabili del gioco. In sopravvivenza ci sono già vita, fame, sete e stamina, il fiato sott'acqua, i danni (cadute, lava, magma, annegamento, gas ed esplosioni), la morte con il corpo e il fantasma, la difficoltà e i mondi hardcore; si mangia, si beve e si riempie la borraccia (vedi [Fame, sete e aria](/wiki/fame-sete-e-aria), [Morte e fantasmi](/wiki/morte-e-fantasmi) e [Gas](/wiki/gas)). Da solo la schermata "Create world" offre la sopravvivenza con difficoltà, hardcore e regole del mondo, e il menu di pausa ferma il mondo. I comandi da solo ("Consenti comandi", `give`, `time`, `gamemode`) sono decisi e arrivano con un prossimo aggiornamento (vedi [Comandi da solo](#comandi-da-solo)). Attrezzi, abilità e combattimento arrivano più avanti.
 
 **Deciso da Aruto (25/10/2026):** il volo è permesso in creativa; la tavolozza creativa contiene ogni blocco, illimitato e gratis; rompere è istantaneo in creativa; in creativa niente danni e niente fame; F5 cambia visuale come in Minecraft; il mondo si salva da solo e con un pulsante, e si salva anche quando esci. Fonte tecnica: [ADR-0025](https://github.com/Soulslands/soulslands-game/blob/main/docs/adr/0025-creative-exploration-rules.md).
 
@@ -23,10 +23,10 @@ Ogni mondo di Soulslands nasce **creativo** o **sopravvivenza** e resta così pe
 
 | Cosa | Regola |
 |------|--------|
-| **Modalità del mondo** | Si sceglie quando il mondo viene creato e **non cambia mai** |
+| **Modalità del mondo** | Si sceglie quando il mondo viene creato e **non cambia mai**: il comando `gamemode` cambia la modalità di un personaggio, mai quella del mondo |
 | **Modalità del personaggio** | Parte uguale a quella del mondo e viene salvata con il personaggio |
 | **Mondo creativo** | I giocatori autorizzati possono passare da creativa a sopravvivenza e ritorno, come in Minecraft |
-| **Mondo sopravvivenza** | Nessuno può passare alla creativa, mai |
+| **Mondo sopravvivenza** | Il menu non fa passare alla creativa nessuno; solo il comando `gamemode` cambia la modalità di un personaggio, e il mondo resta segnato "con comandi" (vedi [Comandi da solo](#comandi-da-solo)) |
 | **Mondi nuovi** | Nascono sopravvivenza: da solo la schermata di creazione la propone già selezionata, e un server dedicato crea mondi sopravvivenza a meno che chi lo ospita scelga la creativa nelle impostazioni (`[world] new_world_mode`) |
 | **Mondo hardcore** | È sempre un mondo sopravvivenza e si gioca sempre in difficoltà difficile, qualunque difficoltà sia impostata |
 | **Mondi creati prima di questa regola** | Si aprono come creativi |
@@ -42,13 +42,13 @@ La schermata **Create world** offre, oltre a nome, personaggio e seme:
 | **Modalità** (`Mode`) | **Sopravvivenza**, già selezionata | Oppure creativa |
 | **Difficoltà** (`Difficulty`) | Normale | Pacifica, facile, normale o difficile: cosa cambia è in [Fame, sete e aria](/wiki/fame-sete-e-aria#difficolta-e-regole-del-mondo) |
 | **Hardcore** | Spento | Una vita sola, sempre in difficile: alla morte si resta spettatori per sempre (vedi [Morte e fantasmi](/wiki/morte-e-fantasmi)). Solo per i mondi sopravvivenza |
-| **Altre opzioni** (`More world options...`) | | Le regole del mondo: **tieni l'inventario alla morte** (spenta), **fame e sete** (accesa), **rigenerazione naturale** (accesa) e **il proprietario può rinominare i personaggi** (spenta) |
+| **Altre opzioni** (`More world options...`) | | Le regole del mondo: **tieni l'inventario alla morte** (spenta), **fame e sete** (accesa), **rigenerazione naturale** (accesa) e **il proprietario può rinominare i personaggi** (spenta). Con un prossimo aggiornamento anche **Consenti comandi** (accesa in creativa, spenta in sopravvivenza e hardcore; vedi [Comandi da solo](#comandi-da-solo)) |
 
 Le scelte finiscono nel file `server.toml` del mondo, che il gioco rilegge a ogni avvio: la difficoltà e le regole si possono cambiare più tardi in quel file, la modalità e l'hardcore no. Se il file ha un valore che il gioco non conosce, o non si legge, il mondo resta chiuso e il gioco dice quale file correggere (e, per un errore di scrittura, la riga): non lo riapre mai da solo con valori diversi da quelli che hai scelto. Se invece cancelli il file di un mondo già giocato, il mondo si riapre con la difficoltà e le regole di partenza. Su un server dedicato le stesse scelte sono nelle impostazioni del server, e un server senza mondo ne crea uno sopravvivenza in difficoltà normale.
 
 ### Chi può cambiare modalità
 
-Si cambia modalità **solo in un mondo creativo**. In un mondo sopravvivenza nessuno passa alla creativa, nemmeno da solo nel tuo mondo.
+Dal menu di pausa si cambia modalità **solo in un mondo creativo**. In un mondo sopravvivenza il menu non lo permette a nessuno, nemmeno da solo nel tuo mondo: resta il comando `gamemode`, che però segna il mondo (vedi sotto).
 
 | Dove giochi | Chi cambia modalità (mondo creativo) e salva con il pulsante |
 |-------------|---------------------------------------------|
@@ -57,9 +57,26 @@ Si cambia modalità **solo in un mondo creativo**. In un mondo sopravvivenza nes
 
 Chi non ha il permesso non vede il comando nel menu. Se prova lo stesso (client modificato), il server rifiuta con un avviso. Passando da creativa a sopravvivenza il volo finisce e il personaggio cade; nel verso opposto il volo diventa possibile.
 
-Da solo **non sei un admin**: il proprietario del mondo non ha comandi da amministratore (teletrasporto e simili). Rinominare i personaggi è una regola del mondo, spenta se non la accendi quando crei il mondo (vedi [Persistenza del mondo](/wiki/persistenza-del-mondo)).
+### Comandi da solo
 
-**Deciso da Aruto (24/11/2026):** un mondo sopravvivenza aperto in LAN dà a chi lo ospita solo tre comandi sugli ospiti: espellerli (`kick`), bandirli (`ban`) e togliere il bando (`unban`). Niente creativa e niente comandi che aiutino a giocare. Aprire un mondo in LAN arriverà con un aggiornamento successivo.
+**Deciso da Aruto (29/11/2026):** da solo i comandi da amministratore si accendono con una regola del mondo scelta quando lo crei, **Consenti comandi** (`Allow commands`, tra le "Altre opzioni"), come i trucchi di Minecraft: **accesa di partenza in un mondo creativo, spenta di partenza in un mondo sopravvivenza** (e hardcore). Con la regola accesa tu, il proprietario del mondo che gioca al computer, puoi scrivere in chat i comandi da amministratore; chi entra nel tuo mondo dalla LAN mai. Arriva con un prossimo aggiornamento: oggi da solo non hai comandi da amministratore.
+
+| Comando | Cosa fa |
+|---------|---------|
+| `tp` | Porta un giocatore in un punto o da un altro giocatore |
+| `give <nome> <oggetto> [quantità]` | Mette una pila nuova di quell'oggetto nello zaino del giocatore (1 se non scrivi la quantità). Se lo zaino non ha posto, il comando non fa niente: non nasce nulla e nulla cade a terra |
+| `gamemode <survival o creative> [nome]` | Cambia la modalità del giocatore, o la tua se non scrivi un nome, come in Minecraft. Cambia la modalità del personaggio, **mai quella del mondo**, e funziona anche in un mondo sopravvivenza |
+| `time set <dawn, day, dusk o night>` | Porta l'ora del mondo all'inizio dell'alba, del giorno, del tramonto o della notte. Arriva dopo il ciclo del giorno e della notte |
+| `announce`, `save`, `list`, `stop`, `help`, `unban` | Un avviso a tutti, salvare subito, l'elenco dei giocatori, chiudere il mondo salvando, l'elenco dei comandi, togliere un bando |
+
+- **Rinominare** un personaggio resta una regola del mondo a parte, spenta se non la accendi quando crei il mondo (vedi [Persistenza del mondo](/wiki/persistenza-del-mondo)): "Consenti comandi" non la accende.
+- **Espellere e bandire** (`kick`, `ban`) valgono solo sugli ospiti di un mondo aperto in LAN, mai sul tuo personaggio.
+- **Un fantasma non cambia modalità**: `gamemode` non riporta in vita nessuno, e in un mondo hardcore la morte resta definitiva.
+- **Mondi creati prima di questa regola**: un mondo creativo ha i comandi, uno sopravvivenza no. Puoi cambiare la regola più tardi nel file `server.toml` del mondo, come le altre.
+
+**Il segno "con comandi".** Un mondo sopravvivenza, anche hardcore, in cui hai usato `tp`, `give`, `gamemode` o `time set` resta segnato per sempre come mondo **"con comandi"**: non conta per i record hardcore né per le classifiche, quando ci saranno (**deciso da Aruto, 29/11/2026**). Per il resto si gioca come prima: un mondo hardcore segnato resta hardcore. Il gioco te lo dice una volta in chat, la prima volta. I dettagli sono una **decisione del PM per delega di Aruto (29/11/2026)**: il segno si scrive appena il comando è accettato, anche se poi non riesce (per esempio con lo zaino pieno); i comandi dati dalla console di un server o dagli admin di un server dedicato non segnano il mondo; per ora l'elenco dei mondi non mostra il segno.
+
+**Deciso da Aruto (24/11/2026):** un mondo sopravvivenza aperto in LAN dà a chi lo ospita solo tre comandi sugli ospiti: espellerli (`kick`), bandirli (`ban`) e togliere il bando (`unban`). Niente creativa e niente comandi che aiutino a giocare. Con "Consenti comandi" accesa (dal 29/11/2026) chi ospita ha i comandi per sé e per il mondo, ma sugli ospiti restano solo quei tre: `tp`, `give` e `gamemode` non agiscono mai su un ospite. Aprire un mondo in LAN arriverà con un aggiornamento successivo.
 
 ---
 
@@ -88,7 +105,7 @@ Raggio d'azione e linea di vista valgono in entrambe: **5 blocchi** per scavare 
 
 - **Aprire lo zaino.** Il tasto `E` (inventario) lo apre in sopravvivenza; in creativa apre la tavolozza **e** lo zaino affiancati. Premuto di nuovo chiude (in creativa chiude entrambi), come `Esc`. Passando alla sopravvivenza la tavolozza si chiude e lo zaino resta aperto. In sopravvivenza il gioco tiene lo zaino sempre aperto dietro le quinte, perché la barra rapida conta quello che c'è dentro: `E`, `Esc` e il tasto destro sulla finestra lo mostrano e lo nascondono soltanto.
 - **Senza griglia.** Come in Ultima Online, lo zaino non ha caselle: ogni oggetto sta dove lo posi, anche sopra altri. Il gioco tiene sempre **l'intera icona dentro l'area** del contenitore (vale per ogni contenitore), così nessun oggetto sporge dal bordo dell'apertura disegnata.
-- **In creativa** trascini un blocco dalla tavolozza nello zaino nel punto che vuoi (con Maiusc prendi una pila intera; lasciato su una pila uguale si somma) o nella barra rapida; trascini un oggetto dallo zaino alla tavolozza per eliminarlo.
+- **In creativa** trascini un blocco dalla tavolozza nello zaino nel punto che vuoi (con Maiusc prendi una pila intera; lasciato su una pila uguale si somma) o nella barra rapida, oppure fai **doppio clic** sulla voce e va nello zaino aperto (**deciso da Aruto, 28/11/2026**); trascini un oggetto dallo zaino alla tavolozza per eliminarlo.
 - **In sopravvivenza** apri lo zaino, lo riordini e **sposti gli oggetti tra uno zaino e un contenitore aperto, nei due versi**. Prendere oggetti dalla tavolozza resta solo della creativa.
 - **Barili e casse.** Insieme ai forzieri, anche **barili** e **casse** sono contenitori che si piazzano nel mondo: si aprono col tasto destro come il forziere (stessa portata di 3 blocchi), tengono fino a **125 oggetti** e **400 pietre** di peso (dal pacchetto dati del gioco), e il contenuto si salva con il blocco. Chi li apre vede una finestra con la sua apertura disegnata, rotonda per il barile e rettangolare per la cassa.
 - **Aprire una cassa.** Il **tasto destro** su un blocco contenitore lo apre prima di usare o posare qualsiasi cosa, con la visuale in prima persona e con le altre. Per **piazzare** un blocco accanto a una cassa invece di aprirla, tieni premuto **Maiusc** mentre fai clic destro. Gli oggetti stanno dove li lasci dentro la cassa, come nello zaino. Ne puoi tenere aperti al massimo **16** (valore nostro) e la cassa si chiude da sola se ti allontani oltre 3 blocchi.
@@ -129,6 +146,8 @@ Fonte tecnica: ADR-0039, emendamento dell'08/11/2026; per le pile [ADR-0040](htt
 - **Il tasto d'uso** (tasto destro), nell'ordine: usa il blocco mirato se si apre o si accende (una cassa, una porta, una lampada), a meno che tu non tenga premuto Maiusc; altrimenti, con la casella scelta, **piazza** il blocco di quel tipo spendendone uno dallo zaino, **mangia** un cibo, **riempie** la borraccia mirando l'acqua dolce o **beve** un sorso. Con una casella vuota, o che non ha niente da fare, mirando l'acqua dolce bevi dalle mani (vedi [Fame, sete e aria](/wiki/fame-sete-e-aria)).
 - **Gli slot rapidi** usano il loro tipo con il loro tasto, senza cambiare la casella scelta della barra rapida.
 - **In creativa** la barra rapida tiene i blocchi del catalogo, senza numero, e gli slot rapidi restano vuoti.
+
+**Deciso da Aruto (28/11/2026): la mano.** Quando arriveranno armi, attrezzi e scudi, in sopravvivenza scegliere sulla barra rapida un'arma, un attrezzo o uno scudo lo prende dallo zaino e te lo mette in mano, come in Minecraft; quello che avevi in mano torna nello zaino. Il paperdoll funziona ancora. **Gli incantesimi non vanno sulla barra rapida.**
 
 ---
 
@@ -213,7 +232,7 @@ L'albero è nel file `creative/tree.toml` del pacchetto base del gioco e questa 
 
 - **Cerca.** Il campo in alto cerca mentre scrivi (scrivere dove capita apre il campo da solo). Trova una voce se il testo è contenuto nel suo nome nella tua lingua, nel suo id (`soulslands:oak_planks`) o nel nome di una sua variante; maiuscole e accenti non contano. I risultati sono senza intestazioni, nell'ordine del catalogo.
 - **Blocchi.** Trascini una casella su una casella della barra rapida, oppure premi un numero `1`-`9` con il mouse sopra la casella: quel posto prende il blocco (la variante scelta, se c'è il selettore sotto la griglia). Poi il tasto destro lo piazza. Il tasto centrale continua a copiare il blocco che stai mirando.
-- **Oggetti.** Le voci che sono oggetti senza un blocco (gemme, minerali grezzi, semi, reagenti...) non vanno sulla barra rapida, che in creativa tiene solo blocchi: la loro descrizione lo dice. Puoi però trascinare **qualsiasi voce, blocchi e oggetti**, nello zaino o in una cassa aperti, nel punto in cui la lasci (con Maiusc una pila intera, come nelle regole sopra). Un oggetto trascinato dallo zaino o da una cassa sul catalogo viene eliminato.
+- **Oggetti.** Le voci che sono oggetti senza un blocco (gemme, minerali grezzi, semi, reagenti...) non vanno sulla barra rapida, che in creativa tiene solo blocchi: la loro descrizione lo dice. Puoi però trascinare **qualsiasi voce, blocchi e oggetti**, nello zaino o in una cassa aperti, nel punto in cui la lasci (con Maiusc una pila intera, come nelle regole sopra), oppure fare **doppio clic** sulla voce: va nello zaino, che deve essere aperto, e con Maiusc premuto prendi una pila intera (**deciso da Aruto, 28/11/2026**). Un blocco che non è un oggetto lo dice: va messo sulla barra rapida. Un oggetto trascinato dallo zaino o da una cassa sul catalogo viene eliminato.
 - **Blocchi gratis.** Tutto è illimitato e gratuito, come per il resto della creativa.
 
 ---
@@ -277,7 +296,7 @@ F5 fa girare tre visuali, una dopo l'altra, come in Minecraft:
 | **Terza persona** | La camera sta 4 blocchi dietro agli occhi e si avvicina se c'è un muro, per non entrarci; si mira come in prima persona |
 | **Isometrica** | Ruotabile, con i tasti relativi alla telecamera; non è la visuale di partenza |
 
-La quarta visuale di Minecraft (di fronte) non c'è. Finché non esistono i personaggi veri, in terza persona e in isometrica il corpo è una scatola segnaposto della misura del personaggio. Il gioco non dipende mai dalla visuale scelta.
+La quarta visuale di Minecraft (di fronte) non c'è. Finché non esistono i personaggi veri, in terza persona e in isometrica il corpo è una scatola segnaposto della misura del personaggio. **Deciso da Aruto (28/11/2026):** con i sistemi di Ultima Online, corpi, creature, armi, armature e scudi possono usare modelli 3D semplici segnaposto, così le regole, l'intelligenza delle creature e le città non aspettano la grafica definitiva; i modelli veri li sostituiranno più avanti. Il gioco non dipende mai dalla visuale scelta.
 
 ---
 
@@ -287,7 +306,7 @@ La quarta visuale di Minecraft (di fronte) non c'è. Finché non esistono i pers
 R: No. I personaggi vivono nel loro mondo ([Persistenza del mondo](/wiki/persistenza-del-mondo)).
 
 **D: Nel mio mondo creativo passo a sopravvivenza e poi torno creativo?**
-R: Sì, ma solo in un mondo creativo: da solo sempre, su un server solo se sei admin. In un mondo sopravvivenza nessuno può passare alla creativa.
+R: Sì, ma dal menu solo in un mondo creativo: da solo sempre, su un server solo se sei admin. In un mondo sopravvivenza il menu non lo permette a nessuno; il comando `gamemode` sì, a chi ha i comandi, e il mondo resta segnato "con comandi".
 
 ---
 

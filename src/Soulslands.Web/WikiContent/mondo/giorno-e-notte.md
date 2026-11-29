@@ -29,6 +29,8 @@ visibility: Pubblica
 
 ## 📜 Panoramica
 
+> ⚠️ **Stato del lavoro.** Il ciclo del giorno e della notte non è ancora nel gioco. **Deciso da Aruto (29/11/2026):** il ciclo del giorno e della notte, un cielo con sole, luna, stelle e nuvole semplici e la durata del giorno scelta quando si crea il mondo arrivano insieme ai sistemi di Ultima Online; con loro arriva la **luce colorata**: ogni fonte di luce ha il suo colore (il fuoco arancione, le lanterne magiche blu...) e i colori si mescolano. Le ombre vere arrivano più tardi, con la grafica definitiva.
+
 Come in Minecraft, il mondo di Soulslands ha un ciclo di giorno e notte: il sole sorge, attraversa il cielo e tramonta, poi tocca alla luna. Il cielo però è **uno solo per tutti**: ogni giocatore del server vede la stessa ora, la stessa luce e la stessa fase della luna nello stesso istante, ovunque si trovi.
 
 Un giorno completo dura **2 ore reali**, con 80 minuti di luce e 40 di buio. È la durata del giorno di Ultima Online, dove un'ora di gioco passava in 5 minuti reali, ed è sei volte quella di Minecraft. Chi ospita un server può accorciarla o allungarla (vedi [Durata del giorno sul server](#durata-del-giorno-sul-server)).
@@ -262,7 +264,7 @@ In Minecraft, quando tutti i giocatori di un mondo dormono, la notte passa in un
 
 ## ⚙️ Durata del giorno sul server
 
-La durata del giorno è un'**impostazione del server**: chi ospita un mondo può sceglierla tra **20 minuti**, come in Minecraft, e **4 ore**. Le proporzioni restano sempre le stesse: un dodicesimo di alba, metà di giorno, un dodicesimo di tramonto e un terzo di notte.
+La durata del giorno è un'**impostazione del mondo**, scelta quando lo si crea (**deciso da Aruto, 29/11/2026**): chi ospita un mondo può sceglierla tra **20 minuti**, come in Minecraft, e **4 ore**. Le proporzioni restano sempre le stesse: un dodicesimo di alba, metà di giorno, un dodicesimo di tramonto e un terzo di notte.
 
 | Durata del giorno | Alba | Giorno | Tramonto | Notte | 1 ora di gioco | Ciclo della luna |
 |-------------------|------|--------|----------|-------|----------------|------------------|
