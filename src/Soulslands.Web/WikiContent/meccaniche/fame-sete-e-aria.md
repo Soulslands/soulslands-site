@@ -122,6 +122,7 @@ Per ora si mangiano i cibi vegetali crudi. Mangiare è **istantaneo**: un'unità
 - **Bere dall'acqua dolce.** Con le mani libere (una casella vuota della barra rapida, o una che non ha niente da fare) mira l'acqua di un fiume, di un lago o di una sorgente entro 5 blocchi e premi il tasto d'uso: ogni sorso dà **4 punti di sete**. L'acqua non si consuma.
 - **L'acqua di mare non si beve.** Il mare, le spiagge e le mangrovie hanno un blocco a parte, l'acqua di mare (`sea_water`), salata: provando a berla il gioco risponde "You cannot drink that." (vedi [Oceani](/wiki/oceani) e [Laghi e fiumi](/wiki/laghi-e-fiumi)).
 - **La borraccia** (`waterskin`) tiene **4 sorsi**, e ogni sorso dà la sete dell'acqua dolce (4 punti). Con la borraccia sulla barra rapida, il tasto d'uso mirando l'acqua dolce la **riempie**; senza mirare l'acqua **bevi** un sorso. Da piena a vuota resta nello zaino: si svuota, non si consuma.
+- **Quanti sorsi restano.** Sull'icona della borraccia una **barra blu** mostra quanto è piena; una borraccia vuota ha la barra senza parte blu, una piena non ha barra. Fermando il puntatore sulla borraccia, la sua descrizione dice i sorsi esatti, per esempio `Drinks: 3 / 4`. Sulla barra rapida e sugli slot rapidi la casella della borraccia mostra la barra e i sorsi della borraccia che il tasto userebbe per bere (vedi [Descrizione degli oggetti](/wiki/descrizione-oggetti)).
 - **Ogni personaggio nuovo** di un mondo sopravvivenza riceve una **borraccia vuota** nello zaino.
 - Se la sete è già a 20 il gioco rifiuta: "You are not thirsty.". Una borraccia vuota risponde "There is nothing left to drink in it.".
 
@@ -180,3 +181,4 @@ R: Perché servono meno punti di fatica per togliere un punto di sete (2,4 contr
 - [Gas](/wiki/gas) — i gas che tolgono l'aria e quelli che esplodono
 - [Oceani](/wiki/oceani) — nuotare e respirare
 - [Modalità di gioco](/wiki/modalita-di-gioco) — creativa, sopravvivenza, difficoltà
+- [Descrizione degli oggetti](/wiki/descrizione-oggetti) — la descrizione e la barra della borraccia
