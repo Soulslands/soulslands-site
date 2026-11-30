@@ -179,11 +179,13 @@ I tetti si fanno con le **scale** e le **lastre** del materiale scelto. Questi m
 
 Anche le scale e le lastre di legno e di pietra vanno bene per i tetti.
 
+Un tetto di scale e lastre fa ombra ma lascia la stanza in penombra; solo un tetto di blocchi pieni la lascia al buio (vedi [Tetti e ombra](/wiki/giorno-e-notte#tetti-e-ombra)).
+
 ---
 
 ## 🪟 Vetro e stoffa
 
-Il vetro si fonde dalla sabbia alla fornace con [Tinkering](/wiki/skill-tinkering). Il **pannello** è una lastra sottile in verticale che si unisce ai vicini, come in Minecraft.
+Il vetro si fonde dalla sabbia alla fornace con [Tinkering](/wiki/skill-tinkering). Il **pannello** è una lastra sottile in verticale che si unisce ai vicini, come in Minecraft. Il vetro chiaro e i suoi pannelli lasciano passare la luce com'è, il vetro colorato la tinge del suo colore (vedi [Luce attraverso i materiali](/wiki/giorno-e-notte#luce-attraverso-i-materiali)).
 
 **Deciso da Aruto (26/10/2026):** il vetro rotto lascia **schegge di vetro** (`glass_shard`) invece di tornare com'era: ogni blocco di vetro e ogni pannello, chiari, ambrati, scuri o colorati. Un blocco ne dà da **1 a 3**, un pannello da **0 a 1** (una scheggia una volta su due; le quantità sono un dettaglio del PM). Le schegge serviranno come risorsa per i mestieri futuri (fase F7).
 
@@ -253,6 +255,8 @@ Porte, botole, staccionate e cancelletti di legno sono nella tabella del [legno]
 | `fireplace` | Camino | 13 | Mining | Di pietra, scalda e cucina come un fuoco; case e locande |
 | `mana_crystal_lamp` | Lampada di cristallo | 13 | Tinkering | Un frammento di `mana_crystal` in una gabbia d'argento: luce azzurra senza fuoco, che non si spegne mai |
 | `lighthouse_beacon` | Lanterna del faro | 15 | Tinkering | Visibile da lontanissimo, brucia olio; si spegne nei fari abbandonati |
+
+Ogni luce ha il suo colore, e i colori si mescolano: vedi [I colori della luce](/wiki/giorno-e-notte#i-colori-della-luce).
 
 > 🌑 Nelle [Lande d'Ombra](/wiki/bioma-lande-d-ombra) la terra e la pietra d'ombra assorbono la luce: tutte le luci illuminano meno. La lampada di cristallo resiste meglio.
 

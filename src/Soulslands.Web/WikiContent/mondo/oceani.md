@@ -68,7 +68,7 @@ Ogni bioma ha una **variante profonda** (prefisso `deep_`) con la stessa tempera
 
 ### 🌿 Vegetazione e creature
 
-Sott'acqua la luce cala man mano che si scende. Le acque basse sono illuminate di giorno, mentre i fondali del mare aperto e delle acque profonde restano al buio anche a mezzogiorno: laggiù le creature ostili compaiono a ogni ora, come nelle grotte (vedi [Spawn delle creature](/wiki/spawn-creature)). In superficie e nelle acque basse, invece, giorno e notte contano come sulla terraferma (vedi [Giorno e notte](/wiki/giorno-e-notte)).
+Sott'acqua la luce cala e si fa blu-verde man mano che si scende (vedi [Luce attraverso i materiali](/wiki/giorno-e-notte#luce-attraverso-i-materiali)). Le acque basse sono illuminate di giorno, mentre i fondali del mare aperto e delle acque profonde restano al buio anche a mezzogiorno: laggiù le creature ostili compaiono a ogni ora, come nelle grotte (vedi [Spawn delle creature](/wiki/spawn-creature)). In superficie e nelle acque basse, invece, giorno e notte contano come sulla terraferma (vedi [Giorno e notte](/wiki/giorno-e-notte)).
 
 | Bioma | Cosa cresce | ☀️ Di giorno | 🌑 Di notte |
 |-------|-------------|--------------|-------------|

@@ -57,6 +57,7 @@ Il tempo del mondo si misura con un orologio di **24 ore di gioco**. Con il gior
 - L'ora è la stessa in tutto il mondo: non esistono fusi orari.
 - Un **orologio** costruito con [Tinkering](/wiki/skill-tinkering) mostra l'ora di gioco e la fase della luna. Senza orologio basta alzare gli occhi: la posizione del sole o della luna dice più o meno che ore sono.
 - L'ora è salvata insieme al mondo: dopo un riavvio del server il sole riparte esattamente da dove si era fermato.
+- Un mondo nuovo comincia alle **06:00 del primo giorno**, con la luce del mattino.
 
 ---
 
@@ -77,7 +78,7 @@ Il giorno ha quattro fasi. Le ore sono quelle dell'orologio di gioco, mentre i m
 
 ## 💡 Luce del sole e della luna
 
-La luce si misura come in Minecraft, da **0** (buio totale) a **15** (pieno sole), e perde un livello per ogni blocco di distanza dalla sua fonte. Ogni blocco riceve due luci: quella del **cielo**, che arriva dall'alto e cambia con l'ora, e quella dei **blocchi luminosi** come torce e lava. Conta la più forte delle due. Le creature ostili compaiono solo dove la luce è **7 o meno** (vedi [Spawn delle creature](/wiki/spawn-creature)).
+La luce si misura come in Minecraft, da **0** (buio totale) a **15** (pieno sole), e perde almeno un livello per ogni blocco di distanza dalla sua fonte. Ogni blocco riceve due luci: quella del **cielo**, che arriva dall'alto e cambia con l'ora, e quella dei **blocchi luminosi** come torce e lava. Conta la più forte delle due, e la luce che vedi è la stessa che conta per le regole. Le creature ostili compaiono solo dove la luce è **7 o meno** (vedi [Spawn delle creature](/wiki/spawn-creature)).
 
 | Momento | Ora di gioco | Luce del cielo |
 |---------|--------------|----------------|
@@ -87,6 +88,10 @@ La luce si misura come in Minecraft, da **0** (buio totale) a **15** (pieno sole
 | Il sole tramonta | 19:00 | 7: gli spawn ostili all'aperto ricominciano |
 
 Durante l'alba e il tramonto la luce sale o scende un livello alla volta, tra il valore della notte e 15. Anche la notte più chiara, quella di luna piena, resta buia per i mostri: con luce 4 compaiono come in una grotta.
+
+**Deciso da Aruto (29/11/2026):** la luce dei blocchi è **colorata**. Ogni fonte ha il suo colore (vedi [I colori della luce](#i-colori-della-luce)) e dove due luci si incontrano i colori si mescolano: accanto a un fuoco la luce è arancione, vicino a una lampada di cristallo azzurra, tra i due un po' dell'uno e un po' dell'altro. La luce cambia piano piano da un blocco all'altro, senza gradini.
+
+Le nuvole che passano nel cielo sono solo da guardare e non cambiano la luce: a cambiarla sono il meteo e i biomi della tabella qui sotto.
 
 ### Meteo e biomi
 
@@ -103,20 +108,59 @@ Durante l'alba e il tramonto la luce sale o scende un livello alla volta, tra il
 
 ### Le fonti di luce
 
-| Fonte | Luce | Note |
-|-------|------|------|
-| Sole a mezzogiorno | 15 | Solo dove si vede il cielo |
-| Lava, fuoco da campo, lanterna | 15 | |
-| Torcia | 14 | Illumina un raggio di circa 7 blocchi |
-| Cristallo di mana (`mana_crystal`) | 10 | Ferma gli spawn solo a un paio di blocchi di distanza |
-| Fungo luminoso (`glow_mushroom`) | 7 | Fa vedere, ma non ferma gli spawn |
-| Foglie di argentofoglia (`silverleaf_leaves`) | 6 | Tengono in penombra la [foresta incantata](/wiki/bioma-foresta-incantata) di notte (vedi [Alberi](/wiki/alberi)) |
-| Luna piena | 4 | Non ferma gli spawn |
-| Luna nuova | 0 | Buio totale |
+| Fonte | Luce | Colore | Note |
+|-------|------|--------|------|
+| Sole a mezzogiorno | 15 | Quello del cielo, che cambia con l'ora | Solo dove si vede il cielo |
+| Lava, fuoco da campo | 15 | Arancione fuoco | |
+| Lanterna | 15 | Bianco caldo | |
+| Torcia | 14 | Arancione fuoco | Illumina un raggio di circa 7 blocchi |
+| Cristallo di mana (`mana_crystal`) | 10 | Blu mana | Ferma gli spawn solo a un paio di blocchi di distanza |
+| Fungo luminoso (`glow_mushroom`) | 7 | Verde grotta | Fa vedere, ma non ferma gli spawn |
+| Foglie di argentofoglia (`silverleaf_leaves`) | 6 | Argento-blu | Tengono in penombra la [foresta incantata](/wiki/bioma-foresta-incantata) di notte (vedi [Alberi](/wiki/alberi)) |
+| Luna piena | 4 | Quello del cielo; rosso nelle notti di [luna rossa](#la-luna-rossa) | Non ferma gli spawn |
+| Luna nuova | 0 | | Buio totale |
 
 Le luci di tutti i blocchi sono elencate in [Blocchi](/wiki/blocchi).
 
 > 💡 Una torcia ogni 12 blocchi lungo una galleria la tiene tutta a luce 8 o più, e lì non compare nessun mostro.
+
+### 🎨 I colori della luce
+
+**Deciso da Aruto (29/11/2026):** ogni fonte di luce del gioco base appartiene a una di queste famiglie di colori. La luce scritta per una fonte è quella del suo colore più forte; gli altri colori ne hanno un po' meno, ed è così che la torcia fa luce arancione. Il colore è un dato del pacchetto di dati, che un altro pacchetto può cambiare.
+
+| Colore | Codice | Fonti |
+|--------|--------|-------|
+| Arancione fuoco | `#ffa040` | Torcia, torcia a muro, fuoco da campo, camino, braciere, lava, roccia magmatica (`magma_block`), fiore di brace (`ember_bloom`), tronco d'albero carbonizzato (`charred_tree_log`) |
+| Bianco caldo | `#ffe0a0` | Lanterna, lampione, lampadario, candelabro, candela |
+| Bianco | `#ffffff` | Lanterna del faro (`lighthouse_beacon`) |
+| Blu mana | `#60a0ff` | Cristallo di mana, lampada di cristallo (`mana_crystal_lamp`) |
+| Azzurro pallido | `#a0d8ff` | Cristallo di ghiaccio (`ice_crystal`) |
+| Verde grotta | `#80ff90` | Fungo luminoso, lichene luminoso (`glow_lichen`), liane delle grotte (`cave_vines`) |
+| Argento-blu | `#c0d8ff` | Foglie di argentofoglia, petalo di luna (`moonpetal`), erba incantata (`enchanted_grass`) |
+| Rosa | `#ffb0e0` | Campanella fatata (`fairy_bell`), anemone luminoso (`sea_anemone`) |
+| Oro | `#ffd870` | Foglie del germoglio dell'Albero del Mondo (`world_tree_shoot_leaves`), tronco di cuoredilegno (`heartwood_log`) |
+
+### 🌊 Luce attraverso i materiali
+
+**Deciso da Aruto (29/11/2026):** alcuni materiali lasciano passare la luce ma ne cambiano il colore, perché tolgono più di un colore che di un altro:
+
+- **Acqua**: toglie più rosso che blu. Sott'acqua la luce si fa blu-verde e, più si scende, più è buia.
+- **Foglie**: sotto gli alberi c'è un'ombra verdastra, e le chiome più fitte fanno più buio.
+- **Vetro colorato**: tinge del suo colore la luce che lo attraversa, così una vetrata colora la luce che entra in una stanza.
+- **Ghiaccio**: lascia passare un po' di luce, sempre più azzurra man mano che è più spesso.
+
+Il vetro chiaro invece lascia passare la luce com'è. Quanto toglie ogni materiale è un dato del pacchetto di dati e può cambiare con il bilanciamento.
+
+### 🏠 Tetti e ombra
+
+Un blocco che ferma la luce o la filtra copre il cielo: sotto di lui la luce del cielo cala. Quanto è buio sotto un tetto dipende da che cosa è fatto:
+
+| Tetto | Sotto il tetto |
+|-------|----------------|
+| Blocchi pieni (pietra, assi, mattoni...) | Una stanza buia: serve una luce |
+| Lastre o scale | Ombra e una stanza in penombra, mai buia |
+| Foglie, acqua, ghiaccio | Ombra colorata, come sopra |
+| Botole, staccionate, vetro chiaro e i suoi pannelli | Nessuna ombra: la luce del sole passa |
 
 ---
 
@@ -139,7 +183,7 @@ La luna ha **8 fasi** e passa alla successiva ogni giorno a mezzogiorno, quando 
 
 ### 🔴 La luna rossa
 
-In circa una luna piena su otto la luna sorge **rossa**: in media succede una volta ogni 64 giorni di gioco, cioè ogni 5 giorni reali e poco più. Al tramonto tutti i giocatori ricevono un avviso, e fino all'alba il mondo cambia:
+In circa una luna piena su otto la luna sorge **rossa**: in media succede una volta ogni 64 giorni di gioco, cioè con il giorno predefinito ogni 5 giorni reali e poco più. **Deciso da Aruto (29/11/2026):** la luna rossa non è tirata a sorte ma segue un **calendario fisso per ogni mondo**, ricavato dal suo seme: le notti rosse sono le stesse per tutti i giocatori e dopo ogni riavvio, e cambiano da un mondo all'altro. La prima notte di un mondo nuovo, che è di luna piena, è sempre una notte normale: la prima luna rossa può arrivare alla nona notte. Al tramonto tutti i giocatori ricevono un avviso, e fino all'alba il mondo cambia:
 
 - la luce della luna resta 4, ma si tinge di rosso;
 - gli [elementali di sangue](/wiki/mostro-elementale-di-sangue) sono più numerosi nelle [Lande d'Ombra](/wiki/bioma-lande-d-ombra), nelle cripte profonde e vicino agli altari sacrificali;
@@ -235,7 +279,7 @@ In Soulslands ciò che il personaggio non vede è mostrato in grigio. Di notte l
 
 I raggi sono indicativi e possono cambiare con il bilanciamento.
 
-- **Luci portatili**: una torcia o una lanterna in mano illumina intorno a te mentre cammini, ma ti fa notare da lontano. Chi vede al buio ti scorge molto prima che tu possa vedere lui.
+- **Luci portatili**: una torcia o una lanterna in mano illumina intorno a te mentre cammini, con il colore della sua luce, ma ti fa notare da lontano. Chi vede al buio ti scorge molto prima che tu possa vedere lui. È luce per vedere e basta: non conta per nessuna regola, e gli spawn e le piante contano solo la luce dei blocchi piazzati.
 - **Magia e pozioni**: l'incantesimo Nightsight di [Magery](/wiki/skill-magery) e la pozione di Visione notturna di [Alchemy](/wiki/skill-alchemy) danno a chiunque, per un po' di tempo, la vista notturna. La pozione si prepara con ingredienti come l'occhio di [gazer](/wiki/mostro-gazer), l'ala di [mongbat](/wiki/mostro-mongbat), i baffi di [gatto](/wiki/animale-gatto) o l'occhio di [ragno gigante](/wiki/mostro-ragno-gigante); con l'occhio di [gatto infernale](/wiki/mostro-gatto-infernale) dura il doppio.
 - **Vedere non è illuminare**: per gli spawn conta la luce dei blocchi, non i tuoi occhi. Anche chi vede al buio deve piazzare torce per tenere lontani i mostri (vedi [Razze](/wiki/razze)).
 
@@ -264,7 +308,7 @@ In Minecraft, quando tutti i giocatori di un mondo dormono, la notte passa in un
 
 ## ⚙️ Durata del giorno sul server
 
-La durata del giorno è un'**impostazione del mondo**, scelta quando lo si crea (**deciso da Aruto, 29/11/2026**): chi ospita un mondo può sceglierla tra **20 minuti**, come in Minecraft, e **4 ore**. Le proporzioni restano sempre le stesse: un dodicesimo di alba, metà di giorno, un dodicesimo di tramonto e un terzo di notte.
+La durata del giorno è un'**impostazione del mondo**, scelta quando lo si crea (**deciso da Aruto, 29/11/2026**): nella schermata **Create world** un cursore va da **20 minuti**, come in Minecraft, a **4 ore**, a passi di 10 minuti, con **2 ore** già selezionate. Vale anche per un mondo da solo. Le proporzioni restano sempre le stesse: un dodicesimo di alba, metà di giorno, un dodicesimo di tramonto e un terzo di notte.
 
 | Durata del giorno | Alba | Giorno | Tramonto | Notte | 1 ora di gioco | Ciclo della luna |
 |-------------------|------|--------|----------|-------|----------------|------------------|
@@ -273,8 +317,8 @@ La durata del giorno è un'**impostazione del mondo**, scelta quando lo si crea 
 | **2 ore (predefinita)** | 10 min | 60 min | 10 min | 40 min | 5 min | 16 ore |
 | 4 ore (massimo) | 20 min | 2 ore | 20 min | 1 ora 20 min | 10 min | 32 ore |
 
-- Si imposta nel file di configurazione del server, `server.toml`, ad esempio con `day_length_minutes = 120` nella sezione `[world]` (il nome della chiave non è ancora definitivo).
-- Si può cambiare anche su un mondo già avviato: l'ora resta la stessa e cambia solo la velocità con cui passa.
+- Resta un'impostazione del server: il cursore la scrive nel file di configurazione del mondo, `server.toml`, come chiave `day_length_minutes` della sezione `[world]`, ad esempio `day_length_minutes = 120`. Il valore è in minuti, da 20 a 240 a passi di 10, gli stessi del cursore: con un valore diverso il mondo non si avvia.
+- Il file si rilegge a ogni avvio, quindi la durata si può cambiare anche su un mondo già avviato: l'ora resta la stessa e cambia solo la velocità con cui passa.
 - Il server conta il tempo in tick, 20 al secondo: con il giorno predefinito un'ora di gioco vale 6.000 tick e un giorno intero 144.000.
 - Tutto ciò che si misura in **giorni di gioco** segue la durata scelta: le fasi della luna, la crescita delle piante, il latte e la lana che gli animali domati danno una volta al giorno di gioco. I tempi in **minuti reali** invece non cambiano: il minuto da fantasma e il decadimento dei corpi ([Morte e fantasmi](/wiki/morte-e-fantasmi)), il logout, il ritorno dei boss e la durata delle stagioni.
 
@@ -320,6 +364,12 @@ R: No. Il sole ferisce soltanto i non-morti e le creature d'ombra, mai i persona
 
 **D: Il mio server può avere giorni più corti?**
 R: Sì, da 20 minuti fino a 4 ore. Vedi [Durata del giorno sul server](#durata-del-giorno-sul-server).
+
+**D: Una torcia in mano tiene lontani i mostri?**
+R: No. La luce che porti in mano serve a vedere: gli spawn e le piante contano solo la luce dei blocchi piazzati. Dove vuoi tenere lontani i mostri pianta torce o lanterne.
+
+**D: Le nuvole fanno buio?**
+R: No, le nuvole sono solo da guardare. La luce cambia con l'ora, la luna, il meteo e ciò che hai sopra la testa.
 
 **D: Come faccio a sapere che ore sono?**
 R: Guarda il sole o la luna, oppure costruisci un orologio con [Tinkering](/wiki/skill-tinkering): mostra l'ora di gioco e la fase della luna.
