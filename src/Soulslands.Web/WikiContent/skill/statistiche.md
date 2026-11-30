@@ -37,7 +37,7 @@ I bonus da equipaggiamento, incantesimi e pozioni si **sommano** oltre il cap de
 
 > ⚠️ **Stato del lavoro.** Le statistiche e le formule qui sopra arrivano più avanti. Nei mondi sopravvivenza di oggi ogni personaggio ha **100 punti vita e 100 di stamina**, uguali per tutti (**deciso da Aruto, 17/11/2026**); quando arriveranno le statistiche, vita e stamina massime seguiranno queste formule. Fame, sete, aria e come si rigenerano vita e stamina oggi sono in [Fame, sete e aria](/wiki/fame-sete-e-aria).
 
-💠 **Scudo di energia.** Oltre a vita, stamina e mana il personaggio può avere uno [scudo di energia](/wiki/energy-shield): una riserva di punti che si consuma prima della vita e si ricarica da sola (**deciso da Aruto, 27/10/2026**). Non viene dalle stat: lo danno equipaggiamento e magia, con punti fissi. Valori e regole sono ancora una proposta, in attesa dell'approvazione di Aruto.
+💠 **Scudo di energia.** Oltre a vita, stamina e mana il personaggio può avere uno [scudo di energia](/wiki/energy-shield): una riserva di punti che si consuma prima della vita e si ricarica da sola (**deciso da Aruto, 27/10/2026**). Non viene dalle stat: lo danno equipaggiamento e magia, con punti fissi. Valori e regole sono **decisi da Aruto (30/11/2026)**; nel gioco lo scudo non c'è ancora e l'anello dell'HUD resta vuoto finché non viene costruito.
 
 ---
 
@@ -73,7 +73,7 @@ I bonus da equipaggiamento, incantesimi e pozioni si **sommano** oltre il cap de
 | ❤️ **HP** | Lentamente, nel tempo | Cibo e sazietà, [Healing](/wiki/skill-healing), [Spirit Speak](/wiki/skill-spirit-speak), pozioni, set di armatura con rigenerazione HP, passiva *Blood Feast* del [Vampiro](/wiki/razza-vampiro) | Fame, sete, veleno, sanguinamento |
 | ⚡ **Stamina** | Più in fretta da fermi o camminando | [Focus](/wiki/skill-focus), cibo, pozioni di ristoro, set con rigenerazione stamina | Correre, saltare, nuotare, combattere, peso eccessivo |
 | 🔷 **Mana** | Nel tempo, meglio da fermi | [Meditation](/wiki/skill-meditation), [Focus](/wiki/skill-focus), INT alta, passiva *Elven Meditation* dell'[Elfo](/wiki/razza-elfo), set con rigenerazione mana | Armature pesanti (bloccano la meditazione), combattere |
-| 💠 **Scudo di energia** | Da solo, dopo qualche secondo senza danni ([Scudo di energia](/wiki/energy-shield)) | Niente: attesa e velocità sono fisse (proposta) | Ogni danno fa ripartire l'attesa |
+| 💠 **Scudo di energia** | Da solo, dopo qualche secondo senza danni ([Scudo di energia](/wiki/energy-shield)) | Niente: attesa e velocità sono fisse | Ogni danno fa ripartire l'attesa |
 
 > 💡 Un personaggio affamato o assetato rigenera male: porta sempre del cibo (vedi [Cooking](/wiki/skill-cooking)). Le pozioni sono istantanee ma accumulano [tossicità](/wiki/tossicita-pozioni).
 
