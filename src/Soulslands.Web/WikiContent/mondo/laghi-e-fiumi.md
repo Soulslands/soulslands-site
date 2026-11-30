@@ -185,7 +185,7 @@ Ogni liquido esiste in due forme: il **blocco sorgente**, che resta dov'è, e il
 | **Velocità** | Veloce | Lenta |
 | **Cadute** | Scende in verticale fino al primo blocco solido, poi si allarga | Lo stesso, più lentamente |
 | **Nuove sorgenti** | Un flusso tra due sorgenti diventa a sua volta sorgente: una pozza 2×2 non si esaurisce mai | Mai |
-| **Luce** | Cala man mano che si scende sott'acqua | Livello 15: illumina tutto intorno |
+| **Luce** | Cala e si fa blu-verde man mano che si scende sott'acqua | Livello 15: illumina tutto intorno |
 | **Effetti** | Spegne il fuoco e chi brucia, trascina gli oggetti (non i corpi dei morti), spegne le torce e sradica le piante che travolge | Toglie 10 punti vita al secondo a chi la tocca; incendia legno, foglie ed erba vicini; distrugge gli oggetti che ci cadono dentro, e chi ci muore perde tutto senza lasciare un corpo |
 
 ### Acqua e lava che si incontrano
