@@ -38,6 +38,12 @@ Il resto del combattimento è affidato all'abilità di chi gioca: [Sistema di ca
 
 **Deciso da Aruto (27/10/2026):** il cuoio dei mostri serve solo per le armature. Ogni pezzo dà un piccolo bonus fisso legato alla leggenda del mostro, un set completo della stessa pelle un bonus di set appena più grande, mai tale da aprire un divario reale. Non ci sono bonus al danno delle armi. Vedi [Cuoio](/wiki/cuoio).
 
+## 💎 Rarità degli oggetti
+
+**Deciso da Aruto (29/11/2026):** la rarità di un oggetto ha **cinque gradi** (comune, non comune, raro, epico, leggendario) e **colora solo il nome** dell'oggetto nella sua descrizione: non cambia nessun numero, né danno, né durabilità, né bottino, né prezzo. Il grado si decide per **tipo di oggetto**; un oggetto fabbricato prende il grado più alto tra quello del suo tipo e quello del suo materiale. Non è la rarità del bottino della tabella sopra, che resta un elenco fisso per creatura.
+
+Oggi i gradi non sono ancora nei dati del gioco, quindi ogni nome ha lo stesso colore; i nomi prenderanno i loro colori quando gli oggetti avranno i loro gradi. Vedi [Descrizione degli oggetti](/wiki/descrizione-oggetti).
+
 ## ✍️ Nota di stile per chi scrive la wiki
 
 Regole per riscrivere le pagine con valori ereditati.
@@ -58,3 +64,4 @@ Regole per riscrivere le pagine con valori ereditati.
 - [Sistema di casting](/wiki/sistema-di-casting) — incantesimi con bersaglio
 - [Qualità eccezionale](/wiki/qualita-eccezionale) — perché non esiste
 - [Cuoio](/wiki/cuoio) — pelli dei mostri e armature
+- [Descrizione degli oggetti](/wiki/descrizione-oggetti) — la rarità colora solo il nome

@@ -145,6 +145,7 @@ Fonte tecnica: ADR-0039, emendamento dell'08/11/2026; per le pile [ADR-0040](htt
 - **Il numero.** Ogni casella mostra quanti oggetti di quel tipo ci sono nello zaino, anche 1 e 0 (oltre 999 scrive `999+`). A 0 la casella diventa grigia.
 - **Il tasto d'uso** (tasto destro), nell'ordine: usa il blocco mirato se si apre o si accende (una cassa, una porta, una lampada), a meno che tu non tenga premuto Maiusc; altrimenti, con la casella scelta, **piazza** il blocco di quel tipo spendendone uno dallo zaino, **mangia** un cibo, **riempie** la borraccia mirando l'acqua dolce o **beve** un sorso. Con una casella vuota, o che non ha niente da fare, mirando l'acqua dolce bevi dalle mani (vedi [Fame, sete e aria](/wiki/fame-sete-e-aria)).
 - **Gli slot rapidi** usano il loro tipo con il loro tasto, senza cambiare la casella scelta della barra rapida.
+- **La descrizione di una casella.** Fermando il puntatore su una casella della barra rapida o di uno slot rapido compare la sua descrizione: il nome del tipo e il peso di un pezzo; per una borraccia anche i sorsi della borraccia che il tasto userebbe per bere. **Deciso da Aruto (29/11/2026):** la casella di una borraccia mostra anche la **barra blu** di quella stessa borraccia (la prima dello zaino con sorsi rimasti, altrimenti la prima), mentre il numero resta quello delle borracce che hai. Vedi [Descrizione degli oggetti](/wiki/descrizione-oggetti).
 - **In creativa** la barra rapida tiene i blocchi del catalogo, senza numero, e gli slot rapidi restano vuoti.
 
 **Deciso da Aruto (28/11/2026): la mano.** Quando arriveranno armi, attrezzi e scudi, in sopravvivenza scegliere sulla barra rapida un'arma, un attrezzo o uno scudo lo prende dallo zaino e te lo mette in mano, come in Minecraft; quello che avevi in mano torna nello zaino. Il paperdoll funziona ancora. **Gli incantesimi non vanno sulla barra rapida.**
@@ -317,3 +318,4 @@ R: Sì, ma dal menu solo in un mondo creativo: da solo sempre, su un server solo
 - [Regolamento](/wiki/regolamento) — le regole del server
 - [Blocchi da costruzione](/wiki/blocchi-costruzione) — forzieri, casse e barili come contenitori
 - [Il Mondo](/wiki/mondo) — come è fatto il mondo
+- [Descrizione degli oggetti](/wiki/descrizione-oggetti) — la descrizione degli oggetti e le barre sulle icone
