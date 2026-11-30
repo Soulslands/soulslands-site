@@ -15,7 +15,9 @@ visibility: Pubblica
 
 **Deciso da Aruto (27/10/2026):** il personaggio può avere uno **scudo di energia**, una riserva di punti che si consuma **prima della vita** e **si ricarica da sola**, come l'Energy Shield di Path of Exile. Sull'HUD lo scudo è l'**anello attorno al globo del mana**, già riservato.
 
-> ⚠️ **Proposta, in attesa dell'approvazione di Aruto.** Tutto il resto di questa pagina (cosa assorbe lo scudo, chi lo dà, come si ricarica, i valori) è una **proposta del team** (stima nostra), da approvare prima che il gioco lo costruisca. Oggi nel gioco lo scudo non c'è: l'anello dell'HUD resta vuoto e mostra `0/0`.
+**Deciso da Aruto (30/11/2026):** le regole e i valori di questa pagina: cosa assorbe lo scudo, come si ricarica, chi lo dà, il tetto di 50 punti, nessuna skill, e un colpo fisico preso tutto dallo scudo interrompe comunque un incantesimo.
+
+> ⚠️ **Stato del lavoro.** Lo scudo non è ancora nel gioco: finché non viene costruito, l'anello dell'HUD resta vuoto e mostra `0/0`.
 
 Lo scudo segue le [Regole deterministiche](/wiki/regole-deterministiche):
 
@@ -40,7 +42,7 @@ Un colpo preso tutto dallo scudo resta un colpo: un colpo fisico interrompe comu
 
 ## 🔄 La ricarica
 
-| Regola | Valore proposto |
+| Regola | Valore |
 |--------|-----------------|
 | ⏳ **Attesa** | La ricarica parte **4 secondi** dopo l'ultima volta che hai perso punti di scudo o di vita, per qualunque causa |
 | ⚡ **Velocità** | **5 punti al secondo** (1 punto ogni 0,2 secondi), fino al massimo |
@@ -56,7 +58,7 @@ Un colpo preso tutto dallo scudo resta un colpo: un colpo fisico interrompe comu
 
 Senza fonti il massimo dello scudo è **0**. Ogni fonte aggiunge un numero fisso di punti al massimo; la somma non supera **50 punti**.
 
-| Fonte | Punti al massimo (proposta) | Note |
+| Fonte | Punti al massimo | Note |
 |-------|-----------------------------|------|
 | 👘 **Veste** da mago ([Vestiti](/wiki/vestiti)) | +10 | L'abito di chi usa la magia |
 | 💍 **Gioielli**: anello, bracciale, collana, orecchini ([Gioielli](/wiki/gioielli)) | +5 ciascuno | Con tutti e quattro, +20 |
@@ -104,13 +106,13 @@ Lo scudo è di nuovo pieno 10 secondi dopo l'ultimo colpo. Se l'orco lo colpisce
 ## ❓ FAQ
 
 **D: Perché lo scudo non para la caduta o la lava?**
-R: È una protezione contro gli attacchi. Se parasse anche i danni dell'ambiente, uno scudo grande renderebbe innocue lava, cadute e fame (proposta: Aruto può sceglierlo diversamente).
+R: È una protezione contro gli attacchi. Se parasse anche i danni dell'ambiente, uno scudo grande renderebbe innocue lava, cadute e fame.
 
 **D: Conviene più lo scudo o l'armatura?**
 R: Fanno cose diverse. L'armatura toglie punti fissi da **ogni** colpo e non finisce mai; lo scudo assorbe un totale di punti e poi va ricaricato, ma torna pieno da solo in pochi secondi lontano dal combattimento.
 
 **D: Posso ricaricarlo bevendo una pozione?**
-R: Per ora no: la proposta è solo la ricarica da sola e *Reactive Armor*. Una pozione dello scudo si può aggiungere più avanti con lo stesso bonus fisso.
+R: Per ora no: lo scudo torna solo con la ricarica e con *Reactive Armor*. Una pozione dello scudo si può aggiungere più avanti con lo stesso bonus fisso.
 
 ---
 
