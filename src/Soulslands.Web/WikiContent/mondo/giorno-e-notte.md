@@ -16,6 +16,7 @@ visibility: Pubblica
 - [Le fasi del giorno](#le-fasi-del-giorno)
 - [Luce del sole e della luna](#luce-del-sole-e-della-luna)
 - [Le fasi della luna](#le-fasi-della-luna)
+- [Le nuvole](#le-nuvole)
 - [Cosa cambia tra giorno e notte](#cosa-cambia-tra-giorno-e-notte)
 - [Creature del giorno e della notte](#creature-del-giorno-e-della-notte)
 - [Vedere al buio](#vedere-al-buio)
@@ -29,9 +30,9 @@ visibility: Pubblica
 
 ## 📜 Panoramica
 
-> ⚠️ **Stato del lavoro.** Il ciclo del giorno e della notte non è ancora nel gioco. **Deciso da Aruto (29/11/2026):** il ciclo del giorno e della notte, un cielo con sole, luna, stelle e nuvole semplici e la durata del giorno scelta quando si crea il mondo arrivano insieme ai sistemi di Ultima Online; con loro arriva la **luce colorata**: ogni fonte di luce ha il suo colore (il fuoco arancione, le lanterne magiche blu...) e i colori si mescolano. Le ombre vere arrivano più tardi, con la grafica definitiva.
+> ⚠️ **Stato del lavoro.** Nel gioco ci sono già il ciclo del giorno e della notte, il cielo con sole, luna e stelle, le [nuvole](#le-nuvole) con la loro ombra, la **luce colorata** (ogni fonte di luce ha il suo colore, il fuoco arancione, le lanterne magiche blu..., e i colori si mescolano), la durata del giorno scelta quando si crea il mondo e il comando `time set`. Arrivano più avanti le regole che leggono l'ora e la luce (gli spawn, i non-morti al sole, gli effetti della luna sulle creature, le piante), il meteo, le stagioni, il letto e la luce in mano. Le ombre vere del sole arrivano con la grafica definitiva.
 
-Come in Minecraft, il mondo di Soulslands ha un ciclo di giorno e notte: il sole sorge, attraversa il cielo e tramonta, poi tocca alla luna. Il cielo però è **uno solo per tutti**: ogni giocatore del server vede la stessa ora, la stessa luce e la stessa fase della luna nello stesso istante, ovunque si trovi.
+Come in Minecraft, il mondo di Soulslands ha un ciclo di giorno e notte: il sole sorge, attraversa il cielo e tramonta, poi tocca alla luna. Il cielo però è **uno solo per tutti**: ogni giocatore del server vede la stessa ora, la stessa luce, la stessa fase della luna e le stesse nuvole nello stesso istante, ovunque si trovi.
 
 Un giorno completo dura **2 ore reali**, con 80 minuti di luce e 40 di buio. È la durata del giorno di Ultima Online, dove un'ora di gioco passava in 5 minuti reali, ed è sei volte quella di Minecraft. Chi ospita un server può accorciarla o allungarla (vedi [Durata del giorno sul server](#durata-del-giorno-sul-server)).
 
@@ -91,7 +92,7 @@ Durante l'alba e il tramonto la luce sale o scende un livello alla volta, tra il
 
 **Deciso da Aruto (29/11/2026):** la luce dei blocchi è **colorata**. Ogni fonte ha il suo colore (vedi [I colori della luce](#i-colori-della-luce)) e dove due luci si incontrano i colori si mescolano: accanto a un fuoco la luce è arancione, vicino a una lampada di cristallo azzurra, tra i due un po' dell'uno e un po' dell'altro. La luce cambia piano piano da un blocco all'altro, senza gradini.
 
-Le nuvole che passano nel cielo sono solo da guardare e non cambiano la luce: a cambiarla sono il meteo e i biomi della tabella qui sotto.
+Le nuvole che passano nel cielo fanno un'ombra leggera, ma solo da vedere: non cambiano la luce che conta per le regole (vedi [Le nuvole](#le-nuvole)). A cambiarla sono il meteo e i biomi della tabella qui sotto.
 
 ### Meteo e biomi
 
@@ -101,7 +102,7 @@ Le nuvole che passano nel cielo sono solo da guardare e non cambiano la luce: a 
 | 🌧️ Pioggia | 12 | Più buio, ma ancora nessuno spawn ostile |
 | ⛈️ Temporale | 7 | Spawn ostili ridotti anche di giorno, come al crepuscolo |
 | 🌫️ Nebbia fitta | 7 | Come il temporale, e in più il campo visivo si accorcia |
-| 🌲 [Foresta profonda](/wiki/bioma-foresta-profonda) | 15 sopra le chiome, molto meno al suolo | Sotto gli alberi i mostri compaiono anche a mezzogiorno |
+| 🌲 [Foresta profonda](/wiki/bioma-foresta-profonda) | 15 sopra le chiome; al suolo, a mezzogiorno, da 9 a 13 (misurato da noi) | Più ombra che all'aperto, ma di giorno i mostri compaiono solo dove il suolo è davvero buio, a luce 7 o meno, come ovunque |
 | 💀 [Terre dei Morti](/wiki/bioma-terre-dei-morti) | 7, perché il sole è sempre velato | I non-morti escono anche di giorno, solo un po' meno numerosi |
 | 🌑 [Lande d'Ombra](/wiki/bioma-lande-d-ombra) | Non conta | Crepuscolo perenne: solo torce e incantesimi fermano gli spawn |
 | ✨ [Foresta incantata](/wiki/bioma-foresta-incantata) | 15, e di notte foglie e fiori luminosi tengono il suolo in penombra | Spawn ostili ridotti anche di notte |
@@ -189,6 +190,38 @@ In circa una luna piena su otto la luna sorge **rossa**: in media succede una vo
 - gli [elementali di sangue](/wiki/mostro-elementale-di-sangue) sono più numerosi nelle [Lande d'Ombra](/wiki/bioma-lande-d-ombra), nelle cripte profonde e vicino agli altari sacrificali;
 - le **varianti rare**, cioè le creature più forti con un nome proprio (vedi [Spawn delle creature](/wiki/spawn-creature)), compaiono più spesso;
 - valgono anche tutti gli effetti della luna piena.
+
+---
+
+## ☁️ Le nuvole
+
+**Deciso da Aruto (02/12/2026):** nel cielo passano **nuvole in 3D**, fatte a blocchi come quelle di Minecraft: ogni nuvola è un insieme di blocchi piatti larghi 8 × 8 blocchi. Hanno forme irregolari, mai quadrati o rettangoli, si uniscono e si sciolgono mentre il vento le sposta, e il cielo non si ripete mai. In media poco più di metà del cielo è sereno, ma ci sono tratti di alcune ore quasi senza nuvole e tratti in cui il cielo è quasi tutto coperto.
+
+- **Uguali per tutti.** Le nuvole nascono dal **seme del cielo** del mondo e dall'ora (vedi sotto): ogni giocatore vede le stesse nuvole nello stesso punto e nello stesso istante, e ogni mondo ha il suo cielo.
+- **Non in isometrica.** La visuale isometrica guarda il mondo dall'alto, sopra le nuvole, e lì le nuvole non si disegnano.
+- **Non sono blocchi.** Non si toccano, non si salvano e non sono meteo: la pioggia, quando arriverà, sarà un'altra cosa.
+
+### Ombra delle nuvole
+
+**Deciso da Aruto (02/12/2026):** le nuvole fanno sul terreno un'**ombra morbida**, come nella realtà. L'ombra segue la luce: di giorno cade dalla parte opposta al sole, di notte dalla parte opposta alla luna, e si sposta con le nuvole. I bordi sono sfumati e dove una nuvola è sottile l'ombra è più leggera.
+
+| Sotto una nuvola spessa, all'aperto | Quanto è più scuro |
+|-------------------------------------|--------------------|
+| Mezzogiorno | Circa il 35% |
+| Sole basso, verso il tramonto | Circa il 15% |
+| Notte di luna piena | Circa l'8% |
+| Luna nuova | Niente |
+
+I valori sono misurati da noi sotto una nuvola spessa. L'ombra non è mai nera, e tocca solo la luce del cielo aperto: la luce di torce e lanterne, le grotte e le stanze sotto un tetto non cambiano. È soltanto un aspetto: la luce che conta per gli spawn, le piante e ogni altra regola resta la stessa con o senza nuvole.
+
+### Il seme del cielo
+
+**Deciso da Aruto (02/12/2026):** le nuvole di un mondo vengono da un suo seme apposta, il **seme del cielo**, separato dal seme del mondo che decide il terreno.
+
+- **Quando crei il mondo.** Nella schermata **Create world** c'è il campo **Seme del cielo** (`Sky seed`) con il pulsante **Genera** (`Generate`). Lasciato vuoto, il gioco ne sceglie uno a caso; puoi anche scriverci un testo, come per il seme del mondo, oppure premere Genera per vedere subito un seme nuovo e annotarlo. Su un server dedicato è la chiave `sky_seed` della sezione `[world]` di `server.toml`.
+- **Condividere un cielo.** L'elenco dei mondi mostra il seme del cielo di ogni mondo nella forma `0x` seguita da 16 cifre esadecimali (ad esempio `0x1f3a9c00d2e4b765`). Un seme scritto proprio così si usa com'è: chi lo copia in un mondo nuovo ottiene lo stesso cielo. Qualunque altro testo diventa un seme diverso.
+- **Resta con il mondo.** Il seme del cielo si sceglie una volta sola e non cambia: una copia del mondo tiene il suo cielo. Un mondo creato prima dei semi del cielo ne riceve uno a caso la prima volta che si apre.
+- **Il seme del mondo resta segreto.** Il server non lo manda mai a nessuno, perché chi lo conosce sa dove sono minerali, grotte e strutture. Il seme del cielo invece arriva a ogni giocatore che entra, che quindi può provare a indovinare il testo da cui è nato. Per questo il seme del cielo è separato da quello del mondo e non dovrebbe mai essere lo stesso testo: se scrivi lo stesso testo nei due campi, la schermata ti avvisa che chi entra può scoprire il seme del mondo (e un server dedicato lo scrive nel suo registro quando crea il mondo). È solo un avviso: il mondo si crea lo stesso, ma conviene scegliere due testi diversi e difficili da indovinare.
 
 ---
 
@@ -369,7 +402,10 @@ R: Sì, da 20 minuti fino a 4 ore. Vedi [Durata del giorno sul server](#durata-d
 R: No. La luce che porti in mano serve a vedere: gli spawn e le piante contano solo la luce dei blocchi piazzati. Dove vuoi tenere lontani i mostri pianta torce o lanterne.
 
 **D: Le nuvole fanno buio?**
-R: No, le nuvole sono solo da guardare. La luce cambia con l'ora, la luna, il meteo e ciò che hai sopra la testa.
+R: Sotto una nuvola spessa il terreno all'aperto si vede un po' più scuro, al massimo circa il 35% a mezzogiorno, ma è solo un aspetto: la luce che conta per gli spawn e le piante non cambia. La cambiano l'ora, la luna, il meteo e ciò che hai sopra la testa (vedi [Ombra delle nuvole](#ombra-delle-nuvole)).
+
+**D: Posso avere le stesse nuvole di un amico?**
+R: Sì. Fatti dare il seme del cielo del suo mondo, quello che l'elenco dei mondi mostra come `0x` e 16 cifre, e scrivilo nel campo Seme del cielo quando crei il tuo (vedi [Il seme del cielo](#il-seme-del-cielo)).
 
 **D: Come faccio a sapere che ore sono?**
 R: Guarda il sole o la luna, oppure costruisci un orologio con [Tinkering](/wiki/skill-tinkering): mostra l'ora di gioco e la fase della luna.
