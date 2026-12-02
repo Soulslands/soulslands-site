@@ -87,7 +87,7 @@ La luce è la regola più importante, come in Minecraft.
 | 🌑 Luna nuova | Come la notte, più la possibilità di spawn rari (vedi sotto) | Invariato |
 | 🌫️ Nebbia o temporale | Spawn ostili come al crepuscolo anche di giorno | Invariato |
 
-Nelle foreste profonde e sotto le chiome fitte il suolo resta buio anche di giorno, quindi i mostri compaiono comunque.
+Di giorno i mostri compaiono solo dove il suolo è davvero buio, a luce 7 o meno: per esempio in una grotta o sotto un tetto. Le chiome degli alberi, anche quelle fitte della [foresta profonda](/wiki/bioma-foresta-profonda), fanno ombra ma non abbastanza: lì a mezzogiorno il suolo ha luce da 9 a 13 (misurato da noi; **deciso da Aruto, 02/12/2026:** la foresta profonda resta così, solo più in ombra).
 
 ---
 

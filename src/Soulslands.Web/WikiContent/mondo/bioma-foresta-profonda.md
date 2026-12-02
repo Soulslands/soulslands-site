@@ -5,19 +5,19 @@ category: Mondo / Biomi
 visibility: Pubblica
 ---
 # 🌲 Foresta profonda
-*Dove la luce del sole non arriva mai al suolo*
+*Alberi secolari, chiome fitte e un sottobosco in ombra*
 
 ---
 
 ## 📜 Panoramica
 
-La foresta profonda è una distesa di alberi secolari, ispirata ai boschi di Yew e alle foreste che circondavano le fortezze degli orchi. Le chiome sono così fitte che anche di giorno il suolo resta in penombra: per questo le creature ostili compaiono **anche di giorno**. Qui si trovano gli alberi di Yew e, nel cuore del bosco, i rari Heartwood.
+La foresta profonda è una distesa di alberi secolari, ispirata ai boschi di Yew e alle foreste che circondavano le fortezze degli orchi. Le chiome sono fitte e il suolo è in ombra, ma di giorno resta abbastanza chiaro: a mezzogiorno la luce al suolo va da 9 a 13 (misurato da noi). Le creature ostili compaiono di giorno solo dove il suolo è davvero buio, a luce 7 o meno, come in ogni altro bioma (**deciso da Aruto, 02/12/2026**). Qui si trovano gli alberi di Yew e, nel cuore del bosco, i rari Heartwood.
 
 | Caratteristica | Valore |
 |----------------|--------|
 | **Clima** | Mite e umido, nebbie al mattino |
 | **Pericolo** | ⭐⭐⭐ |
-| **Luce al suolo** | Bassa anche di giorno |
+| **Luce al suolo** | Ombreggiata: da 9 a 13 a mezzogiorno (misurato da noi) |
 | **Strutture** | Fortezze orchesche, accampamenti di banditi, cerchi di pietre |
 
 ---
@@ -26,7 +26,7 @@ La foresta profonda è una distesa di alberi secolari, ispirata ai boschi di Yew
 
 | Blocco | Note |
 |--------|------|
-| Terriccio di bosco `forest_soil`, muschio `moss_block`, tappeto di muschio `moss_carpet`, foglie cadute `leaf_litter` | Superficie, sempre in penombra |
+| Terriccio di bosco `forest_soil`, muschio `moss_block`, tappeto di muschio `moss_carpet`, foglie cadute `leaf_litter` | Superficie, all'ombra delle chiome |
 | Terra con radici `rooted_dirt`, radici della quercia antica (`ancient_oak_log`) | Le radici giganti affiorano ad arco e scendono sottoterra; si tagliano come legno |
 | Felce `fern`, felce gigante `large_fern_bottom` e `large_fern_top`, giacinto dei boschi `bluebell` | Sottobosco |
 | Funghi `brown_mushroom`, `red_mushroom`, `glow_mushroom`, fungo a mensola `shelf_fungus` | Nelle zone più buie e sui tronchi |
@@ -76,7 +76,7 @@ Le specie sono descritte in [Alberi](/wiki/alberi), i legni in [Legni](/wiki/leg
 
 ## ⚠️ Pericoli
 
-- La penombra fa sì che i mostri compaiano anche a mezzogiorno.
+- L'ombra delle chiome non basta a far comparire i mostri di giorno: servono punti davvero bui, a luce 7 o meno. Di notte, come ovunque, gli spawn ostili raddoppiano.
 - Le fortezze orchesche hanno sentinelle che chiamano rinforzi.
 - I Reaper sono indistinguibili dagli alberi finché non attaccano.
 
