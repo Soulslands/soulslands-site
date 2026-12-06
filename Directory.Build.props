@@ -1,0 +1,9 @@
+<Project>
+  <PropertyGroup>
+    <!-- Linux distribution SDKs (CachyOS/Arch dotnet-sdk 10.0.1xx) can ship without the ASP.NET Core 10 targeting
+         pack and its prune data: the build then stops with NETSDK1226. With this set, restore fetches
+         Microsoft.AspNetCore.App.Ref from NuGet and skips package pruning; SDKs from Microsoft (CI, Cloudflare) have
+         the data, so nothing changes there. -->
+    <AllowMissingPrunePackageData>true</AllowMissingPrunePackageData>
+  </PropertyGroup>
+</Project>
