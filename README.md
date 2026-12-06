@@ -8,7 +8,7 @@ Stack: ASP.NET Core su .NET 10 e Razor Pages, usati solo per generare le pagine;
 
 ## Avvio in locale
 
-Serve il .NET 10 SDK.
+Serve un .NET 10 SDK, 10.0.100 o più recente: `global.json` chiede 10.0.100 con `rollForward: latestFeature`, quindi va bene ogni SDK 10.0 (anche la banda 1xx dei pacchetti Linux) e mai un SDK 11.
 
 ```bash
 cd src/Soulslands.Web
@@ -109,7 +109,7 @@ Workers applica `_headers` e `_redirects` della cartella `dist/` come Pages; `/M
 
 Il sito non ha accesso, menu Admin, elenco dei server, editor della wiki né cookie (sono stati tolti con W-22). La bacheca della home arriva dallo studio nel browser (`https://account.mahoroba.studio/api/games/soulslands/announcements`) e resta nascosta se è vuota o lo studio non risponde; la scelta dei caratteri è un pulsante nel piè di pagina, salvato in `localStorage`.
 
-Lo script si ferma con un errore, nominando il file, se una pagina di `WikiContent/` non dice esattamente `visibility: Pubblica` (un post del devlog può anche non dirlo; ogni altro valore, una chiave scritta in altro modo come `visibilità` o una riga `visibility: staff` bloccano la build), se in `dist/` c'è il nome di una pagina staff, un pezzo del sito dinamico (accesso, Admin, server) o `document.cookie`, o se un link interno di una pagina non ha un file in `dist/`. Se .NET manca (l'immagine di build di Cloudflare non lo ha) installa l'SDK indicato in `global.json` con la copia di `scripts/dotnet-install.sh` (Microsoft, licenza MIT) in `~/.dotnet`. L'export porta con sé l'ICU (i dati della lingua italiana: ordine della wiki, numeri) su Linux x64, quindi non dipende dalla `libicu` della macchina; se mancasse comunque si ferma con "ICU non disponibile" invece di scrivere pagine sbagliate.
+Lo script si ferma con un errore, nominando il file, se una pagina di `WikiContent/` non dice esattamente `visibility: Pubblica` (un post del devlog può anche non dirlo; ogni altro valore, una chiave scritta in altro modo come `visibilità` o una riga `visibility: staff` bloccano la build), se in `dist/` c'è il nome di una pagina staff, un pezzo del sito dinamico (accesso, Admin, server) o `document.cookie`, o se un link interno di una pagina non ha un file in `dist/`. Se .NET manca (l'immagine di build di Cloudflare non lo ha) installa l'SDK 10.0 più recente (il canale di `global.json`) con la copia di `scripts/dotnet-install.sh` (Microsoft, licenza MIT) in `~/.dotnet`. L'export porta con sé l'ICU (i dati della lingua italiana: ordine della wiki, numeri) su Linux x64, quindi non dipende dalla `libicu` della macchina; se mancasse comunque si ferma con "ICU non disponibile" invece di scrivere pagine sbagliate.
 
 In locale:
 
