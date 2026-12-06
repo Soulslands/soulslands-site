@@ -4,8 +4,8 @@
 # wiki search index for Cloudflare (Workers static assets, wrangler.jsonc). Fails, naming the file, on a staff page in WikiContent/,
 # a same-origin link without a file in dist/, a staff name or a server-only part in dist/.
 #
-# Runs where .NET is missing (Cloudflare's build image): it then installs the SDK pinned in
-# global.json with the vendored scripts/dotnet-install.sh (Microsoft, MIT) into $DOTNET_INSTALL_DIR
+# Runs where .NET is missing (Cloudflare's build image): it then installs the newest SDK of the
+# global.json channel (10.0) with the vendored scripts/dotnet-install.sh (Microsoft, MIT) into $DOTNET_INSTALL_DIR
 # (default ~/.dotnet). Needs bash and curl. ICU: the exporter carries its own on Linux x64
 # (app-local ICU, Soulslands.StaticExport.csproj); without a system libicu the SDK itself runs in
 # invariant mode, and the export stops with "ICU non disponibile" if Italian culture data are missing.
@@ -51,8 +51,11 @@ fi
 if ! command -v dotnet >/dev/null 2>&1 || ! dotnet --version >/dev/null 2>&1; then
     install_dir="${DOTNET_INSTALL_DIR:-$HOME/.dotnet}"
     if ! "$install_dir/dotnet" --version >/dev/null 2>&1; then
-        echo "build-static: installo il .NET SDK di global.json in $install_dir"
-        bash "$root/scripts/dotnet-install.sh" --jsonfile "$root/global.json" --install-dir "$install_dir" --no-path
+        # global.json names the lowest SDK (10.0.100, rollForward latestFeature, so any 10.0 SDK from 10.0.100
+        # up builds); --jsonfile would install exactly that old one, so take the newest SDK of its channel.
+        channel=$(sed -n 's/.*"version": *"\([0-9]*\.[0-9]*\)\..*/\1/p' "$root/global.json")
+        echo "build-static: installo il .NET SDK $channel più recente in $install_dir"
+        bash "$root/scripts/dotnet-install.sh" --channel "${channel:?global.json senza version}" --install-dir "$install_dir" --no-path
     fi
     export DOTNET_ROOT="$install_dir"
     export PATH="$install_dir:$PATH"
