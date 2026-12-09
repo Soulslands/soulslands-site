@@ -14,13 +14,21 @@
     <link rel="stylesheet" href="~/css/theme.css" asp-append-version="true" />
     <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
     <link rel="alternate" type="application/atom+xml" title="Devlog di Soulslands" href="~/devlog/feed.xml" />
+    @* The game emblem (ADR-0059 section 9). The .ico holds the small crop at 16 and 32 px (the
+       whole emblem at 48) and comes last with its sizes, so browsers pick it for the tab. Plain
+       paths, not ~/ (which fingerprints the name): browsers and feed readers ask /favicon.ico and
+       /apple-touch-icon.png by name. *@
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/img/icon-192.png" />
+    <link rel="icon" type="image/png" sizes="512x512" href="/img/icon-512.png" />
+    <link rel="icon" type="image/x-icon" sizes="16x16 32x32 48x48" href="/favicon.ico" />
 </head>
 <body>
     <canvas id="embers" aria-hidden="true"></canvas>
     <header class="sticky-top">
         <nav class="navbar navbar-expand-md site-nav">
             <div class="container">
-                <a class="navbar-brand brand" asp-area="" asp-page="/Index">Soulslands</a>
+                <a class="navbar-brand brand" asp-area="" asp-page="/Index"><img class="brand-emblem" src="/img/emblem-20.png" srcset="/img/emblem-40.png 2x" width="20" height="20" alt="" />Soulslands</a>
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target=".navbar-collapse" aria-controls="navbarSupportedContent"
                         aria-expanded="false" aria-label="Apri menu">
                     <span class="navbar-toggler-icon"></span>

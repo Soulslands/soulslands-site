@@ -10,14 +10,24 @@ public static partial class Links
 
     public sealed record Link(string Raw, string Path, string? Query);
 
-    // Every href and src of an HTML page, resolved against the address the page is served at
-    // (a page in <path>/index.html is served at <path>/). Fragments, other sites and data:,
-    // mailto:, tel:, javascript: links are left out.
+    // Every href, src and srcset candidate of an HTML page, resolved against the address the page
+    // is served at (a page in <path>/index.html is served at <path>/). Fragments, other sites and
+    // data:, mailto:, tel:, javascript: links are left out.
     public static IEnumerable<Link> FromHtml(string html, string pageUrl) =>
         HtmlAttribute().Matches(html)
-            .Select(m => WebUtility.HtmlDecode(m.Groups["v"].Success ? m.Groups["v"].Value : m.Groups["u"].Value))
+            .SelectMany(m =>
+            {
+                var value = WebUtility.HtmlDecode(m.Groups["v"].Success ? m.Groups["v"].Value : m.Groups["u"].Value);
+                return m.Groups["a"].Value.Equals("srcset", StringComparison.OrdinalIgnoreCase) ? SrcsetUrls(value) : [value];
+            })
             .Select(raw => Resolve(raw, pageUrl))
             .OfType<Link>();
+
+    // The URLs of a srcset ("a.png 1x, b.png 2x"): each comma-separated candidate's first word.
+    // The site's own srcsets name plain files, so a URL with a comma in it is not handled.
+    private static IEnumerable<string> SrcsetUrls(string srcset) =>
+        srcset.Split(',', StringSplitOptions.TrimEntries | StringSplitOptions.RemoveEmptyEntries)
+            .Select(candidate => candidate.Split((char[]?)null, 2, StringSplitOptions.RemoveEmptyEntries)[0]);
 
     // The url(...) references of a stylesheet, resolved against the stylesheet's own address.
     public static IEnumerable<Link> FromCss(string css, string cssUrl) =>
@@ -49,7 +59,7 @@ public static partial class Links
         return new Link(raw, target.AbsolutePath, query);
     }
 
-    [GeneratedRegex(@"\s(?:href|src)\s*=\s*(?:""(?<v>[^""]*)""|'(?<v>[^']*)'|(?<u>[^\s""'>]+))", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant)]
+    [GeneratedRegex(@"\s(?<a>href|srcset|src)\s*=\s*(?:""(?<v>[^""]*)""|'(?<v>[^']*)'|(?<u>[^\s""'>]+))", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant)]
     private static partial Regex HtmlAttribute();
 
     [GeneratedRegex(@"url\(\s*[""']?(?<v>[^""')]+)[""']?\s*\)", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant)]
