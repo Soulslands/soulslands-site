@@ -135,6 +135,68 @@ public class StaticExportTests(StaticExportFixture export) : IClassFixture<Stati
         Assert.Matches(@"<script src=""/js/announcements[^""]*\.js""", home);
     }
 
+    // ADR-0059 section 9: every page links the game emblem's icon set, the header shows its small
+    // crop with a 2x file in srcset, and the export carries each of them byte for byte.
+    [Fact]
+    public void LayoutLinksTheEmblemAndTheExportCarriesIt()
+    {
+        Assert.True(export.ExitCode == 0, export.Errors);
+        var home = Read("index.html");
+        var icons = Regex.Matches(home, @"<link rel=""(?:icon|apple-touch-icon)""[^>]*>").Select(m => m.Value).ToList();
+        Assert.Equal(
+        [
+            """<link rel="apple-touch-icon" href="/apple-touch-icon.png" />""",
+            """<link rel="icon" type="image/png" sizes="192x192" href="/img/icon-192.png" />""",
+            """<link rel="icon" type="image/png" sizes="512x512" href="/img/icon-512.png" />""",
+            """<link rel="icon" type="image/x-icon" sizes="16x16 32x32 48x48" href="/favicon.ico" />""",
+        ], icons);
+        Assert.Contains(
+            """<a class="navbar-brand brand" href="/"><img class="brand-emblem" src="/img/emblem-20.png" srcset="/img/emblem-40.png 2x" width="20" height="20" alt="" />Soulslands</a>""",
+            home);
+        foreach (var file in HtmlFiles())
+        {
+            var html = File.ReadAllText(file);
+            Assert.True(icons.All(html.Contains), $"{file}: icon links");
+            Assert.Contains("srcset=\"/img/emblem-40.png 2x\"", html);
+        }
+
+        // Each file in dist is the one in wwwroot, and each PNG has the pixel size its link names.
+        var webRoot = Path.Combine(RepositoryRoot(), "src", "Soulslands.Web", "wwwroot");
+        foreach (var (file, size) in new[]
+                 {
+                     ("apple-touch-icon.png", 180), ("img/icon-192.png", 192), ("img/icon-512.png", 512),
+                     ("img/emblem-20.png", 20), ("img/emblem-40.png", 40), ("favicon.ico", 0),
+                 })
+        {
+            var exported = Path.Combine(export.Dist, file);
+            Assert.True(File.Exists(exported), $"{file} is not in the export");
+            var bytes = File.ReadAllBytes(exported);
+            Assert.Equal(File.ReadAllBytes(Path.Combine(webRoot, file)), bytes);
+            if (size > 0)
+            {
+                Assert.Equal(new byte[] { 0x89, (byte)'P', (byte)'N', (byte)'G' }, bytes[..4]);
+                Assert.Equal((size, size), (BigEndian(bytes, 16), BigEndian(bytes, 20)));
+            }
+        }
+
+        // favicon.ico: a 6-byte header, then one 16-byte row per entry whose first byte is the width.
+        var ico = File.ReadAllBytes(Path.Combine(export.Dist, "favicon.ico"));
+        Assert.Equal(new byte[] { 0, 0, 1, 0 }, ico[..4]);
+        var count = ico[4] | ico[5] << 8;
+        Assert.Equal([16, 32, 48], Enumerable.Range(0, count).Select(i => (int)ico[6 + 16 * i]));
+
+        static int BigEndian(byte[] b, int at) => b[at] << 24 | b[at + 1] << 16 | b[at + 2] << 8 | b[at + 3];
+    }
+
+    // The crawler follows srcset too, so a 2x image reaches dist/ (and a missing one fails Verify).
+    [Fact]
+    public void LinksFollowEverySrcsetCandidate()
+    {
+        var links = Links.FromHtml(
+            """<img src="/img/a.png" srcset="/img/a-2x.png 2x,  ../b.png 3x , https://altro.example/c.png 4x">""", "/wiki/pagina/");
+        Assert.Equal(["/img/a.png", "/img/a-2x.png", "/wiki/b.png"], links.Select(l => l.Path));
+    }
+
     [Fact]
     public void RedirectsFileMatchesMovedPages()
     {

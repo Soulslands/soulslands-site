@@ -84,6 +84,14 @@ main h1 {
   text-shadow: 0 0 12px var(--ss-gold-glow), 0 0 26px rgba(var(--ss-orange-rgb), .45);
 }
 
+/* The game emblem beside the name: the small crop of ADR-0059, drawn at its own pixel size. */
+.brand-emblem {
+  width: 20px;
+  height: 20px;
+  margin-right: .5rem;
+  vertical-align: -.1em;
+}
+
 .btn-primary {
   --bs-btn-color: var(--ss-on-primary);
   --bs-btn-bg: var(--ss-orange);
