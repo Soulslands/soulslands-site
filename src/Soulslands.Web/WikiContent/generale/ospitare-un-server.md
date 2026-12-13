@@ -12,7 +12,7 @@ visibility: Pubblica
 
 Ogni versione del gioco installata dal [launcher](/wiki/installare-il-launcher) contiene, accanto al gioco, il **server dedicato** (`dedicated-server`): il programma che tiene acceso un mondo online. Non esiste un server ufficiale: i mondi online li ospitano i giocatori. Questa pagina spiega come avviarlo con un doppio clic dal computer su cui giochi.
 
-> ⚠️ **Stato del lavoro.** La finestra del server descritta qui arriva con la prima versione del gioco che richiede il **launcher 0.2.0**. Le versioni del gioco uscite fino alla 0.1.2 non hanno la finestra: un doppio clic su quel server lo avvia senza niente sullo schermo, quindi avviale da un terminale. La versione per Windows arriva più avanti; dove questa pagina parla di Windows descrive come funzionerà.
+> ⚠️ **Stato del lavoro.** La finestra del server descritta qui arriva con la prima versione del gioco che richiede il **launcher 0.2.0**. Le versioni del gioco uscite fino alla 0.1.2 non hanno la finestra: un doppio clic su quel server lo avvia senza niente sullo schermo, quindi avviale da un terminale. Il server per Windows, con la sua finestra, c'è dalla versione 0.1.4 del gioco.
 
 **Deciso da Aruto (08/12/2026):** il server avviato senza terminale (con un doppio clic) apre una finestra con il log, l'indirizzo per entrare, i giocatori online e un pulsante **Stop** che salva ed esce; avviato da un terminale si comporta come sempre. Il server della finestra è aperto agli amici: il suo primo `server.toml` ascolta su tutte le reti IPv4 del computer (`0.0.0.0`), in modalità online, e la finestra mostra sempre chi può raggiungerlo.
 
@@ -26,16 +26,30 @@ Il launcher installa ogni versione del gioco una volta sola, nella cartella `ver
 |---|---|
 | Linux | `~/.local/share/soulslands-launcher/versions/<versione>/x86_64-unknown-linux-gnu/` |
 | macOS | `~/Library/Application Support/Soulslands Launcher/Data/versions/<versione>/aarch64-apple-darwin/` |
+| Windows | `%LOCALAPPDATA%\Soulslands\versions\<versione>\x86_64-pc-windows-msvc\` |
 
 - `<versione>` è la versione del gioco che usa la tua istanza: la cartella con quel nome in `versions/`. Se al primo avvio hai scelto un'altra cartella dati, la cartella `versions/` è lì dentro.
-- Nella cartella ci sono `client` (il gioco), `dedicated-server` (il server), `server-window` (la sua finestra) e `content/` (i dati del gioco, che il server legge da solo).
-- Su macOS la cartella `Libreria` della home è nascosta nel Finder: menu **Vai > Vai alla cartella** (Maiuscole+Cmd+G) e incolla il percorso.
-- Il server che si scarica a parte dalla pagina Download (l'archivio per Linux) non ha la finestra: serve a chi lo avvia da terminale, come servizio o in Docker. Con un doppio clic parte senza finestra, nella sua cartella, e si ferma come un programma in background (vedi [Fermare il server](#fermare-il-server)).
+- Nella cartella ci sono `client` (il gioco), `dedicated-server` (il server), `server-window` (la sua finestra) e `content/` (i dati del gioco, che il server legge da solo). Su Windows i tre programmi sono `client.exe`, `dedicated-server.exe` e `server-window.exe`.
+- Su macOS la cartella `Libreria` della home è nascosta nel Finder: menu **Vai > Vai alla cartella** (Maiuscole+Cmd+G) e incolla il percorso. Su Windows la cartella `AppData` è nascosta in Esplora file: incolla il percorso, con `%LOCALAPPDATA%` all'inizio, nella barra dell'indirizzo.
+
+### 📦 Il server scaricato a parte
+
+Il server si scarica anche da solo, gratis, dalla pagina Download. Gli archivi per PC hanno la finestra; dalla versione 0.1.4 del gioco:
+
+| Sistema | Archivio | Cosa contiene |
+|---|---|---|
+| Windows | `soulslands-server-<versione>-x86_64-pc-windows-msvc.zip` | `dedicated-server.exe`, `server-window.exe` e `content/` |
+| Linux (PC a 64 bit) | `soulslands-server-<versione>-x86_64-unknown-linux-gnu.tar.gz` | `dedicated-server`, `server-window` e `content/` |
+| Linux aarch64 (per esempio Raspberry Pi) | `soulslands-server-<versione>-aarch64-unknown-linux-gnu.tar.gz` | `dedicated-server` e `content/`, senza finestra |
+
+- Estrai l'archivio in una cartella a tua scelta: un doppio clic su `dedicated-server` (su Windows `dedicated-server.exe`) apre la finestra, come per il server di una versione installata dal launcher, e il server tiene i suoi file in quella cartella.
+- Il server per aarch64 non ha la finestra: serve a chi lo avvia da terminale o come servizio. Con un doppio clic parte senza finestra, nella sua cartella, e si ferma come un programma in background (vedi [Fermare il server](#fermare-il-server)). Anche l'immagine Docker non ha la finestra.
 
 ## 🖱️ Avviarlo con un doppio clic
 
-- **Doppio clic su `dedicated-server`**: si apre la finestra **Soulslands Server**, che avvia il server e lo tiene sotto controllo. Su Linux il file manager può chiedere prima se eseguire il programma: scegli di eseguirlo.
-- **Da un terminale** (`./dedicated-server`) la finestra non si apre: il server scrive il log nel terminale, come sempre, e si ferma con Ctrl+C o con il comando `stop`.
+- **Doppio clic su `dedicated-server`** (su Windows `dedicated-server.exe`): si apre la finestra **Soulslands Server**, che avvia il server e lo tiene sotto controllo. Su Linux il file manager può chiedere prima se eseguire il programma: scegli di eseguirlo.
+- **Windows**: i programmi del gioco non hanno ancora la firma del codice. Se Windows mostra l'avviso **Windows ha protetto il PC** su un server scaricato a parte, procedi come per il launcher: **Ulteriori informazioni**, poi **Esegui comunque** (vedi [Installare il launcher](/wiki/installare-il-launcher#windows)).
+- **Da un terminale** (`./dedicated-server`, su Windows `.\dedicated-server.exe`) la finestra non si apre: il server scrive il log nel terminale, come sempre, e si ferma con Ctrl+C o con il comando `stop`.
 
 ### 🍎 macOS e il Terminale
 
@@ -197,6 +211,6 @@ In alternativa imposta la variabile d'ambiente **`SOULSLANDS_NOGUI`** con un val
 
 ## 🔗 Vedi anche
 
-- [Installare il launcher](/wiki/installare-il-launcher) — come scaricarlo e dove tiene i suoi file
+- [Installare il launcher](/wiki/installare-il-launcher) — come scaricarlo su Linux, macOS e Windows e dove tiene i suoi file
 - [Modalità di gioco](/wiki/modalita-di-gioco) — sopravvivenza, creativa, difficoltà e comandi degli admin
 - [Persistenza del mondo](/wiki/persistenza-del-mondo) — cosa viene salvato e quando
