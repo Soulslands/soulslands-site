@@ -6,11 +6,11 @@ visibility: Pubblica
 ---
 # 🧰 Installare il launcher
 
-*Come scaricare il Soulslands Launcher, aprirlo la prima volta su Linux e su macOS e dove tiene i suoi file.*
+*Come scaricare il Soulslands Launcher, aprirlo la prima volta su Linux, su macOS e su Windows e dove tiene i suoi file.*
 
 ---
 
-Il **Soulslands Launcher** è il programma che installa il gioco e lo tiene aggiornato. Da lì scegli la versione, crei le istanze (ognuna con le sue impostazioni e i suoi mondi), giochi in locale o entri nei server online. Questa pagina spiega i primi passi su **Linux** e su **macOS**, i due sistemi della prima versione pubblicata; Windows arriva più avanti.
+Il **Soulslands Launcher** è il programma che installa il gioco e lo tiene aggiornato. Da lì scegli la versione, crei le istanze (ognuna con le sue impostazioni e i suoi mondi), giochi in locale o entri nei server online. Questa pagina spiega i primi passi su **Linux**, su **macOS** e su **Windows**. Il launcher per Windows c'è dalla versione 0.1.4 del gioco.
 
 ## 🔑 Chi può scaricarlo
 
@@ -59,6 +59,19 @@ Il comando toglie dall'app il segno di "scaricato da Internet" che il browser me
 
 Il launcher tiene l'accesso al tuo account Mahoroba nel **Portachiavi** di macOS. Dopo ogni aggiornamento del launcher, macOS lo vede come un'app nuova e chiede di nuovo il permesso di leggere quella voce: scegli **Consenti sempre** (*Always Allow*). Succede una volta per ogni nuova versione del launcher, non a ogni avvio.
 
+## 🪟 Windows
+
+Su Windows il launcher è un unico programma, senza installazione: `soulslands-launcher-<versione>-x86_64-pc-windows-msvc.exe`, per PC a 64 bit (x86_64).
+
+- **Non ha ancora la firma del codice.** La firma (in inglese *code signing*) è un certificato che dice a Windows chi ha pubblicato il programma; il launcher non ce l'ha ancora. Per questo, la prima volta che lo apri, Windows può bloccarlo con un avviso. Come su macOS, la sicurezza dei file del gioco non cambia: il launcher controlla ogni file che scarica con le firme digitali del gioco.
+
+### 📦 Aprirlo la prima volta
+
+1. Scarica il file `.exe` dalla pagina Download e mettilo in una cartella a tua scelta.
+2. Avvialo con un doppio clic.
+3. Se compare la finestra **Windows ha protetto il PC** (Microsoft Defender SmartScreen; in inglese *Windows protected your PC*), fai clic su **Ulteriori informazioni** (*More info*), poi su **Esegui comunque** (*Run anyway*).
+4. Da quel momento il launcher si apre come gli altri programmi.
+
 ## 📁 Dove tiene i suoi file
 
 Al primo avvio il launcher propone una **cartella dati**, dove mette le versioni del gioco installate e le istanze, e ti lascia sceglierne un'altra. La cartella scelta deve essere vuota o contenere già i dati del launcher. Puoi cambiarla più tardi da **Settings > Folders**: i vecchi dati restano dove sono, e la nuova cartella vale dal riavvio successivo.
@@ -67,10 +80,12 @@ Al primo avvio il launcher propone una **cartella dati**, dove mette le versioni
 |---|---|---|
 | Linux | `~/.local/share/soulslands-launcher` (oppure `$XDG_DATA_HOME/soulslands-launcher`, se la variabile è impostata) | `~/.config/soulslands-launcher` (oppure `$XDG_CONFIG_HOME/soulslands-launcher`) |
 | macOS | `~/Library/Application Support/Soulslands Launcher/Data` | `~/Library/Application Support/Soulslands Launcher` |
+| Windows | `%LOCALAPPDATA%\Soulslands` (di solito `C:\Users\<nome>\AppData\Local\Soulslands`) | `%APPDATA%\Soulslands Launcher` (di solito `C:\Users\<nome>\AppData\Roaming\Soulslands Launcher`) |
 
+- **Su Windows il percorso della cartella dati è lungo al massimo 60 caratteri**, perché i file del gioco installati dentro restino nel limite di lunghezza dei percorsi di Windows. La cartella proposta ci sta con un nome utente fino a circa 20 caratteri. Se la cartella è troppo lunga il launcher la rifiuta con il messaggio `The game folder's path is too long`: scegline una con un percorso più corto, per esempio `C:\Soulslands`.
 - Nella cartella dati, `versions/` contiene le versioni del gioco installate, condivise da tutte le istanze (con il server di ogni versione, vedi [Ospitare un server](/wiki/ospitare-un-server)), e `instances/<istanza>/game/` la cartella di gioco di ogni istanza: impostazioni, mondi in singolo, log, screenshot e pacchetti di risorse.
-- La configurazione (il file `launcher.json`, con la cartella dati scelta) sta sempre fuori dalla cartella dati. L'accesso all'account non è scritto in nessuna delle due cartelle: sta nel portachiavi del sistema (il Portachiavi su macOS).
-- La cartella `soulslands` (Linux) o `Soulslands` (macOS) senza la parola "launcher" appartiene al gioco avviato da solo, senza launcher: se contiene solo i file del gioco, il launcher non la propone come cartella dati.
+- La configurazione (il file `launcher.json`, con la cartella dati scelta) sta sempre fuori dalla cartella dati. L'accesso all'account non è scritto in nessuna delle due cartelle: sta nel portachiavi del sistema (il Portachiavi su macOS, **Gestione credenziali** su Windows).
+- La cartella `soulslands` (Linux) o `Soulslands` (macOS) senza la parola "launcher" appartiene al gioco avviato da solo, senza launcher: se contiene solo i file del gioco, il launcher non la propone come cartella dati. Su Windows il gioco avviato da solo usa `%APPDATA%\Soulslands` (in `AppData\Roaming`), una cartella diversa da quella dati del launcher (in `AppData\Local`), anche se hanno lo stesso nome.
 - Se usavi già il launcher in una delle cartelle precedenti, `~/.local/share/soulslands` su Linux o `~/Library/Application Support/Soulslands` su macOS, il launcher la ritrova da solo e continua a usarla: non sposta e non copia niente.
 
 ## 🔗 Vedi anche
