@@ -21,7 +21,7 @@ Il **Soulslands Launcher** è il programma che installa il gioco e lo tiene aggi
 
 ## 🐧 Linux
 
-Su Linux il launcher è un unico file **AppImage**, cioè un programma che si avvia senza installazione: `soulslands-launcher-<versione>-x86_64.AppImage`, per PC a 64 bit (x86_64).
+Su Linux il launcher è un unico file **AppImage**, cioè un programma che si avvia senza installazione: `soulslands-launcher-<versione>-x86_64.AppImage`, per PC a 64 bit (x86_64). All'inizio del file c'è il runtime AppImage, un piccolo programma open source separato che apre il file e avvia il launcher: le sue note di licenza sono dentro il file stesso.
 
 1. Scarica il file dalla pagina Download e mettilo dove preferisci (per esempio in una cartella `Applicazioni` nella tua home).
 2. Rendilo eseguibile. Dal file manager: tasto destro, **Proprietà**, poi la voce che permette di eseguire il file come programma. Dal terminale:
@@ -34,15 +34,15 @@ Su Linux il launcher è un unico file **AppImage**, cioè un programma che si av
 
 ## 🍎 macOS
 
-Su macOS il launcher è l'app **Soulslands Launcher**, in un'immagine disco: `soulslands-launcher-<versione>-aarch64-apple-darwin.dmg` (fino alla versione 0.1.0 era uno zip).
+Su macOS il launcher è l'app **Soulslands Launcher**, in un'immagine disco: `soulslands-launcher-<versione>-aarch64-apple-darwin.dmg`. Solo la prima uscita del gioco, la 0.1.0, dava il launcher in uno zip; dalla 0.1.1 è sempre un `.dmg`.
 
 - **Solo Mac con Apple Silicon** (chip M1 e successivi). I Mac con processore Intel non sono supportati.
 - **Non è autenticato da Apple.** L'autenticazione (in inglese *notarization*) richiede un account Apple Developer a pagamento, che lo studio per ora non ha. Per questo la prima apertura va sbloccata a mano, una volta sola. La sicurezza dei file del gioco non cambia: il launcher controlla ogni file che scarica con le firme digitali del gioco, come su Linux.
 
 ### 📦 Installare e aprire la prima volta
 
-1. Scarica il file `.dmg` dalla pagina Download e aprilo con un doppio clic: si apre una finestra con l'app **Soulslands Launcher** e un collegamento alla cartella **Applicazioni**.
-2. Trascina l'app sul collegamento **Applicazioni**, poi espelli l'immagine disco.
+1. Scarica il file `.dmg` dalla pagina Download e aprilo con un doppio clic: si apre una finestra con l'app **Soulslands Launcher** e un collegamento chiamato **Applications**, che porta alla cartella Applicazioni del Mac.
+2. Trascina l'app sul collegamento **Applications**, poi espelli l'immagine disco (nel Finder, il pulsante di espulsione accanto a **Soulslands Launcher** nella barra laterale).
 3. Fai doppio clic sull'app. macOS si rifiuta di aprirla, perché l'app non è autenticata: chiudi l'avviso.
 4. Apri **Impostazioni di Sistema**, poi **Privacy e sicurezza**. Nella sezione **Sicurezza** fai clic su **Apri comunque** (in inglese *System Settings*, *Privacy & Security*, *Open Anyway*). Il pulsante resta visibile per circa un'ora dopo il tentativo di apertura, e macOS chiede la password con cui accedi al Mac ([guida di Apple](https://support.apple.com/it-it/guide/mac-help/mh40616/mac)).
 5. Da quel momento l'app si apre come tutte le altre.

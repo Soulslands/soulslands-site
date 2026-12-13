@@ -94,6 +94,21 @@ Per continuare a giocare quel mondo con la versione nuova, a server fermo copia 
 
 È lo stesso gesto con cui in Minecraft si sposta il mondo accanto al server più nuovo.
 
+### ⬆️ Aggiornare un mondo di una versione più vecchia
+
+Nelle versioni del gioco uscite dopo la 0.1.4, il server guarda con quale versione è stato giocato il mondo l'ultima volta, prima di scriverci qualsiasi cosa. Se la versione nuova salva i mondi in un formato più nuovo, il primo avvio con il mondo copiato si ferma senza cambiare niente, con un messaggio in inglese che comincia con `cannot start the world <cartella>: it was last played with game version` e chiede di avviare il server **una volta** con l'opzione `--upgrade-world`. Succede anche con ogni mondo giocato fino alla 0.1.4, che non porta ancora la sua versione. Con il doppio clic la finestra mostra il messaggio nel log.
+
+Il doppio clic non passa opzioni: quell'avvio si fa da un terminale, nella cartella del server (su Windows, `.\dedicated-server.exe --upgrade-world`):
+
+```sh
+./dedicated-server --upgrade-world
+```
+
+- Prima di aggiornare, il server copia il mondo in `backups/world/`, accanto alla cartella `world/` (in generale `backups/<nome della cartella del mondo>/`), e tiene le 3 copie più recenti. Se sul disco non c'è posto per la copia, l'aggiornamento si rifiuta e il mondo resta com'era.
+- L'opzione vale solo per quell'avvio e non si scrive in `server.toml`. Dopo, il mondo aggiornato si apre come sempre, anche con il doppio clic: puoi fermare il server nel terminale (`stop` o Ctrl+C) e riavviarlo con la finestra.
+- Se l'aggiornamento si interrompe (un crash, il PC spento), l'avvio seguente lo riprende da solo, senza l'opzione.
+- Al contrario, un server più vecchio della versione che ha giocato il mondo per ultima si rifiuta di aprirlo e non cambia niente (`newer than this server's`): aggiorna il server, oppure rimetti al posto di `world/` una copia fatta prima.
+
 ### 🛡️ Il launcher tiene i file del tuo server
 
 Il launcher non cancella mai i file di un server ospitato dentro `versions/`:
