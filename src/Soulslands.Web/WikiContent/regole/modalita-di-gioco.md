@@ -13,7 +13,7 @@ visibility: Pubblica
 
 Ogni mondo di Soulslands nasce **creativo** o **sopravvivenza** e resta così per sempre. Ogni personaggio, dentro il mondo, ha la sua modalità: creativa o sopravvivenza.
 
-> ⚠️ **Stato del lavoro.** Questa pagina descrive le regole decise per le prime versioni giocabili del gioco. In sopravvivenza ci sono già vita, fame, sete e stamina, il fiato sott'acqua, i danni (cadute, lava, magma, annegamento, gas ed esplosioni), la morte con il corpo e il fantasma, la difficoltà e i mondi hardcore; si mangia, si beve e si riempie la borraccia (vedi [Fame, sete e aria](/wiki/fame-sete-e-aria), [Morte e fantasmi](/wiki/morte-e-fantasmi) e [Gas](/wiki/gas)). Da solo la schermata "Create world" offre la sopravvivenza con difficoltà, hardcore e regole del mondo, la durata del giorno e il seme del cielo, e il menu di pausa ferma il mondo. Ci sono anche i comandi da solo ("Consenti comandi", `give`, `time`, `gamemode`; vedi [Comandi da solo](#comandi-da-solo)). Attrezzi, abilità e combattimento arrivano più avanti.
+> ⚠️ **Stato del lavoro.** Questa pagina descrive le regole decise per le prime versioni giocabili del gioco. In sopravvivenza ci sono già vita, fame, sete e stamina, il fiato sott'acqua, i danni (cadute, lava, magma, annegamento, gas ed esplosioni), la morte con il corpo e il fantasma, la difficoltà e i mondi hardcore; si mangia, si beve e si riempie la borraccia (vedi [Fame, sete e aria](/wiki/fame-sete-e-aria), [Morte e fantasmi](/wiki/morte-e-fantasmi) e [Gas](/wiki/gas)). Da solo la schermata "Create world" offre la sopravvivenza con difficoltà, hardcore e regole del mondo, la durata del giorno e il seme del cielo, e il menu di pausa ferma il mondo. Ci sono anche i comandi da solo ("Consenti comandi", `give`, `time`, `gamemode`; vedi [Comandi da solo](#comandi-da-solo)). Attrezzi, abilità e combattimento arrivano più avanti. La chat con il tasto `/`, `/help` per tutti, i suggerimenti dei comandi e gli operatori dei server dedicati arrivano con la prima versione del gioco dopo la 0.1.4 (vedi [La chat e i comandi](#la-chat-e-i-comandi)).
 
 **Deciso da Aruto (25/10/2026):** il volo è permesso in creativa; la tavolozza creativa contiene ogni blocco, illimitato e gratis; rompere è istantaneo in creativa; in creativa niente danni e niente fame; F5 cambia visuale come in Minecraft; il mondo si salva da solo e con un pulsante, e si salva anche quando esci. Fonte tecnica: [ADR-0025](https://github.com/Soulslands/soulslands-game/blob/main/docs/adr/0025-creative-exploration-rules.md).
 
@@ -56,9 +56,9 @@ Dal menu di pausa si cambia modalità **solo in un mondo creativo**. In un mondo
 | Dove giochi | Chi cambia modalità (mondo creativo) e salva con il pulsante |
 |-------------|---------------------------------------------|
 | **Da solo** (mondo locale) | Tu, sempre. In un mondo sopravvivenza resta solo il pulsante Salva |
-| **Server dedicato** | **Solo gli admin** del server, indicati dall'host nelle impostazioni (`[admin] accounts`). Non esiste un'impostazione per lasciar cambiare a tutti |
+| **Server dedicato** | **Solo gli operatori** del server, che chi lo ospita nomina dalla console del server con `op <nome>` (vedi [Gli operatori](/wiki/ospitare-un-server#gli-operatori)). Non esiste un'impostazione per lasciar cambiare a tutti. Fino alla versione 0.1.4 del gioco erano gli admin scritti a mano nelle impostazioni del server |
 
-Chi non ha il permesso non vede il comando nel menu. Se prova lo stesso (client modificato), il server rifiuta con un avviso. Passando da creativa a sopravvivenza il volo finisce e il personaggio cade; nel verso opposto il volo diventa possibile.
+Chi non ha il permesso non vede il comando nel menu. Se prova lo stesso (client modificato), il server rifiuta con un avviso. Su un server dedicato il menu si decide quando entri: chi diventa operatore vede il comando dall'accesso successivo, mentre a chi smette di esserlo il server rifiuta subito il cambio e il salvataggio, anche se il pulsante resta fino a quando esce. Passando da creativa a sopravvivenza il volo finisce e il personaggio cade; nel verso opposto il volo diventa possibile.
 
 ### Comandi da solo
 
@@ -70,14 +70,16 @@ Chi non ha il permesso non vede il comando nel menu. Se prova lo stesso (client 
 | `give <nome> <oggetto> [quantità]` | Mette una pila nuova di quell'oggetto nello zaino del giocatore (1 se non scrivi la quantità). Se lo zaino non ha posto, il comando non fa niente: non nasce nulla e nulla cade a terra |
 | `gamemode <survival o creative> [nome]` | Cambia la modalità del giocatore, o la tua se non scrivi un nome, come in Minecraft. Cambia la modalità del personaggio, **mai quella del mondo**, e funziona anche in un mondo sopravvivenza |
 | `time set <dawn, day, dusk o night>` | Porta l'ora del mondo all'inizio dell'alba, del giorno, del tramonto o della notte, sempre in avanti: il giorno e la luna non tornano mai indietro |
-| `announce`, `save`, `list`, `stop`, `help`, `unban` | Un avviso a tutti, salvare subito, l'elenco dei giocatori, chiudere il mondo salvando, l'elenco dei comandi, togliere un bando |
+| `announce`, `save`, `list`, `stop`, `unban` | Un avviso a tutti, salvare subito, l'elenco dei giocatori, chiudere il mondo salvando, togliere un bando |
+
+- **`/help`** fino alla versione 0.1.4 è uno dei comandi da amministratore. Dalla versione successiva lo può scrivere chiunque, anche con "Consenti comandi" spenta, e mostra solo i comandi che chi lo scrive può dare (vedi [La chat e i comandi](#la-chat-e-i-comandi)).
 
 - **Rinominare** un personaggio resta una regola del mondo a parte, spenta se non la accendi quando crei il mondo (vedi [Persistenza del mondo](/wiki/persistenza-del-mondo)): "Consenti comandi" non la accende.
 - **Espellere e bandire** (`kick`, `ban`) valgono solo sugli ospiti di un mondo aperto in LAN, mai sul tuo personaggio.
 - **Un fantasma non cambia modalità**: `gamemode` non riporta in vita nessuno, e in un mondo hardcore la morte resta definitiva.
 - **Mondi creati prima di questa regola**: un mondo creativo ha i comandi, uno sopravvivenza no. Puoi cambiare la regola più tardi nel file `server.toml` del mondo, come le altre.
 
-**Il segno "con comandi".** Un mondo sopravvivenza, anche hardcore, in cui hai usato `tp`, `give`, `gamemode` o `time set` resta segnato per sempre come mondo **"con comandi"**: non conta per i record hardcore né per le classifiche, quando ci saranno (**deciso da Aruto, 29/11/2026**). Per il resto si gioca come prima: un mondo hardcore segnato resta hardcore. Il gioco te lo dice una volta in chat, la prima volta. I dettagli sono una **decisione del PM per delega di Aruto (29/11/2026)**: il segno si scrive appena il comando è accettato, anche se poi non riesce (per esempio con lo zaino pieno); i comandi dati dalla console di un server o dagli admin di un server dedicato non segnano il mondo; per ora l'elenco dei mondi non mostra il segno.
+**Il segno "con comandi".** Un mondo sopravvivenza, anche hardcore, in cui hai usato `tp`, `give`, `gamemode` o `time set` resta segnato per sempre come mondo **"con comandi"**: non conta per i record hardcore né per le classifiche, quando ci saranno (**deciso da Aruto, 29/11/2026**). Per il resto si gioca come prima: un mondo hardcore segnato resta hardcore. Il gioco te lo dice una volta in chat, la prima volta. I dettagli sono una **decisione del PM per delega di Aruto (29/11/2026)**: il segno si scrive appena il comando è accettato, anche se poi non riesce (per esempio con lo zaino pieno); i comandi dati dalla console di un server o dagli operatori di un server dedicato non segnano il mondo; per ora l'elenco dei mondi non mostra il segno.
 
 **Deciso da Aruto (24/11/2026):** un mondo sopravvivenza aperto in LAN dà a chi lo ospita solo tre comandi sugli ospiti: espellerli (`kick`), bandirli (`ban`) e togliere il bando (`unban`). Niente creativa e niente comandi che aiutino a giocare. Con "Consenti comandi" accesa (dal 29/11/2026) chi ospita ha i comandi per sé e per il mondo, ma sugli ospiti restano solo quei tre: `tp`, `give` e `gamemode` non agiscono mai su un ospite. Aprire un mondo in LAN arriverà con un aggiornamento successivo.
 
@@ -241,6 +243,57 @@ L'albero è nel file `creative/tree.toml` del pacchetto base del gioco e questa 
 
 ---
 
+## ⌨️ La chat e i comandi
+
+> ⚠️ **Stato del lavoro.** Questa sezione descrive la chat della prima versione del gioco **dopo la 0.1.4**. Nella 0.1.4 ci sono già i tre canali con `/l`, `/w` e `/y`; il tasto `/`, la riga di aiuto, `/help` per tutti e i suggerimenti con Tab arrivano con la versione successiva.
+
+**Deciso da Aruto (10/12/2026):** i comandi in chat funzionano come in Minecraft: un tasto `/` che apre la chat, `/help` per tutti che mostra solo i comandi che puoi dare, una riga che insegna i canali e i suggerimenti per completare i comandi e i loro argomenti (nomi, oggetti, modalità), presi dall'elenco che il server manda a ogni giocatore. Fonte tecnica: [ADR-0061](https://github.com/Soulslands/soulslands-game/blob/main/docs/adr/0061-operators-and-chat-commands.md), sezioni 4-7.
+
+### I canali
+
+La chat si apre con il tasto **T**. Si parla su tre canali, tutti di vicinanza: per ora non c'è un canale per tutto il server.
+
+| Canale | Come si sceglie | Chi lo sente |
+|--------|-----------------|--------------|
+| **Locale** (`[Local]`) | È quello di partenza; `/l` ci torna | I giocatori intorno a te |
+| **Sussurro** (`[Whisper]`) | `/w` | Solo chi ti sta proprio accanto |
+| **Urlo** (`[Yell]`) | `/y` | I giocatori anche lontani |
+
+- Scrivi il prefisso all'inizio della riga vuota, seguito da uno spazio (`/w `): la riga passa a quel canale, e il canale **resta** per le righe dopo finché non ne scegli un altro.
+- Con la riga vuota la chat mostra in grigio un aiuto, che non viene mai inviato: `Enter speaks nearby, /w whispers, /y yells, /l back to local, /help lists the commands` (al posto di `Enter` c'è il tasto che invia).
+- Le distanze a cui si sente ogni canale sono nelle regole del gioco e nelle impostazioni del server, non in questa pagina.
+
+### Il tasto `/`
+
+Il tasto **`/`** apre la chat con `/` già scritto, sul canale che stai usando. Conta il carattere, non il tasto: su una tastiera italiana è **Maiusc+7**. Quando apre la chat non fa nient'altro (Maiusc+7 non sceglie lo slot 7 della barra rapida). Si cambia in **Controls**, alla voce `Chat command`, con un altro carattere o un pulsante del mouse.
+
+### `/help`
+
+Chiunque può scrivere **`/help`**, anche senza nessun comando: un giocatore qualsiasi su un server, un ospite, tu da solo con "Consenti comandi" spenta.
+
+1. Prima il gioco aggiunge tre righe sui canali `/l`, `/w` e `/y` e su chi li sente.
+2. Poi arriva la risposta del server: `Commands you can give:` e una riga per ogni comando che **tu** puoi dare, con come si scrive (per esempio `/tp <name> <x> <y> <z>`, una riga per forma). Chi non ha comandi vede solo `/help`.
+
+Le risposte ai comandi che non vanno:
+
+| Cosa scrivi | Cosa risponde il server |
+|-------------|-------------------------|
+| Un comando che non puoi dare | `Only the server's admins can use commands.` |
+| Un comando che non esiste | `There is no such command. Type /help for the list.` |
+| `/op` o `/deop` | `Only the server's console can give that command.` (gli operatori li nomina solo la console del server, vedi [Gli operatori](/wiki/ospitare-un-server#gli-operatori)) |
+
+### Suggerimenti e Tab
+
+Quando la riga comincia con `/`, sopra la chat compaiono **fino a 8 suggerimenti** per la parola che stai scrivendo e, in grigio, **come si scrive** il comando (le forme che vanno ancora bene con quello che hai scritto).
+
+- **`/` da solo** propone prima `/l`, `/w`, `/y` e `/help`, poi i comandi che puoi dare.
+- **Tab** mette il primo suggerimento al posto della parola; ogni altro Tab passa al successivo (dopo l'ultimo si torna al primo), **Maiusc+Tab** torna indietro. Qualsiasi altro tasto chiude il giro.
+- **Gli argomenti.** Si suggeriscono le parole fisse (`survival` e `creative`, `set`, `dawn`, `day`, `dusk` e `night`), gli oggetti (con o senza `soulslands:`: `oak_p` propone `soulslands:oak_planks`; maiuscole e minuscole non contano) e i nomi dei giocatori. Per i numeri e i testi liberi non c'è nessun suggerimento.
+- **I nomi dei giocatori** li ricevono solo quelli che possono già vedere chi è online con `/list` (un operatore, il proprietario del mondo con "Consenti comandi" accesa) e chi ospita un mondo aperto in LAN, per espellere o bandire gli ospiti. Gli altri giocatori non ricevono nessun nome.
+- **I suggerimenti aiutano e basta.** Invio manda sempre la riga come l'hai scritta, e il server controlla ogni comando. L'elenco dei comandi da suggerire lo manda il server, e cambia subito quando diventi operatore o smetti di esserlo.
+
+---
+
 ## 💬 Parole sopra la testa
 
 **Deciso da Aruto (03/11/2026):** quello che si dice sui canali Locale, Sussurro e Urlo si vede anche **sopra la testa di chi parla**, oltre che nel registro della chat.
@@ -284,7 +337,7 @@ Il mondo si salva in tre modi (dettagli in [Persistenza del mondo](/wiki/persist
 
 Il personaggio salva posizione, sguardo, modalità e se sta volando, e in sopravvivenza anche vita, stamina, fame, sete e se stava cadendo; al rientro ritrovi tutto com'era.
 
-**La pausa.** Da solo il menu di pausa **ferma il mondo** e mostra "Game paused": fame, sete, aria, danni, il minuto del fantasma, il tempo dei corpi e degli oggetti a terra si fermano tutti. Il salvataggio funziona anche in pausa. Su un server il menu di pausa non ferma niente, nemmeno per gli admin.
+**La pausa.** Da solo il menu di pausa **ferma il mondo** e mostra "Game paused": fame, sete, aria, danni, il minuto del fantasma, il tempo dei corpi e degli oggetti a terra si fermano tutti. Il salvataggio funziona anche in pausa. Su un server il menu di pausa non ferma niente, nemmeno per gli operatori.
 
 ---
 
@@ -310,7 +363,7 @@ La quarta visuale di Minecraft (di fronte) non c'è. Finché non esistono i pers
 R: No. I personaggi vivono nel loro mondo ([Persistenza del mondo](/wiki/persistenza-del-mondo)).
 
 **D: Nel mio mondo creativo passo a sopravvivenza e poi torno creativo?**
-R: Sì, ma dal menu solo in un mondo creativo: da solo sempre, su un server solo se sei admin. In un mondo sopravvivenza il menu non lo permette a nessuno; il comando `gamemode` sì, a chi ha i comandi, e il mondo resta segnato "con comandi".
+R: Sì, ma dal menu solo in un mondo creativo: da solo sempre, su un server solo se sei un operatore. In un mondo sopravvivenza il menu non lo permette a nessuno; il comando `gamemode` sì, a chi ha i comandi, e il mondo resta segnato "con comandi".
 
 ---
 
@@ -322,3 +375,4 @@ R: Sì, ma dal menu solo in un mondo creativo: da solo sempre, su un server solo
 - [Blocchi da costruzione](/wiki/blocchi-costruzione) — forzieri, casse e barili come contenitori
 - [Il Mondo](/wiki/mondo) — come è fatto il mondo
 - [Descrizione degli oggetti](/wiki/descrizione-oggetti) — la descrizione degli oggetti e le barre sulle icone
+- [Ospitare un server](/wiki/ospitare-un-server) — il server dedicato, la sua console e gli operatori

@@ -73,7 +73,7 @@ La finestra è in inglese, come il launcher. Dall'alto in basso:
 | **Who can join** | chi può entrare (vedi [Chi altro può entrare](#chi-altro-puo-entrare)) e l'indirizzo da dare agli amici, con **Copy** |
 | **Players online** | quanti giocatori sono online e i loro nomi |
 | **Log** | le ultime 10.000 righe del log del server, selezionabili |
-| **Campo dei comandi** | una riga va al server come se la scrivessi nella sua console: `list`, `kick <nome>`, `ban <nome>`, `save`, `announce <testo>`, `help` per l'elenco |
+| **Campo dei comandi** | una riga va al server come se la scrivessi nella sua console: `list`, `kick <nome>`, `ban <nome>`, `save`, `announce <testo>`, `op <nome>` e `deop <nome>` (sotto, [Gli operatori](#gli-operatori)), `help` per l'elenco |
 | **Stop** | salva il mondo e ferma il server |
 
 Quando la cartella del server è una versione installata dal launcher, una riga in più lo ricorda: una versione nuova ha la sua cartella e lì parte un mondo nuovo (sotto, [Una versione nuova, un mondo nuovo](#una-versione-nuova-un-mondo-nuovo)).
@@ -87,6 +87,7 @@ Con il doppio clic il server tiene tutto nella **cartella del server**, cioè la
 | `server.toml` | le impostazioni del server, che puoi modificare con un editor di testo a server fermo |
 | `server-key.pem` | la chiave del server, con cui il gioco dei tuoi amici riconosce questo server |
 | `bans.toml` | gli account banditi |
+| `ops.toml` | gli operatori; nasce al primo `op` (sotto, [Gli operatori](#gli-operatori)) |
 | `world/` | il mondo |
 | `logs/` | i log del server |
 | `mods/` e `packs/` | le mod e i pacchetti del server, se li usi |
@@ -170,6 +171,22 @@ show_players = false
 
 Le righe esistono già nel file: cambia solo il valore. La finestra mostra il risultato al riavvio.
 
+## 🛡️ Gli operatori
+
+> ⚠️ **Stato del lavoro.** Gli operatori arrivano con la prima versione del gioco **dopo la 0.1.4**. Fino alla 0.1.4 gli admin di un server si scrivono a mano nella sezione `[admin]` di `server.toml`.
+
+**Deciso da Aruto (10/12/2026):** come in Minecraft, la console del server dà ogni comando in ogni mondo, anche sopravvivenza e hardcore; in chat danno i comandi da amministratore solo gli **operatori**, che la console nomina con `op` e toglie con `deop`, in una lista accanto a `server.toml`. Fonte tecnica: [ADR-0061](https://github.com/Soulslands/soulslands-game/blob/main/docs/adr/0061-operators-and-chat-commands.md), sezioni 1-3.
+
+Un operatore scrive in chat, con `/` davanti, i comandi da amministratore (`/kick`, `/ban`, `/tp`, `/give`, `/gamemode`, `/time set`, `/save` e gli altri: `/help` gli mostra l'elenco) e dal menu di pausa salva il mondo e, in un mondo creativo, cambia modalità. I suoi comandi non segnano il mondo "con comandi" (vedi [Modalità di gioco](/wiki/modalita-di-gioco#comandi-da-solo)).
+
+- **Nominare e togliere.** Scrivi `op <nome>` nel campo dei comandi della finestra del server, o nel terminale se l'hai avviato da lì; `deop <nome>` toglie il titolo. Lo fa **solo la console**: in chat `/op` e `/deop` sono rifiutati, così un operatore non può nominarne altri né togliere il titolo a un altro.
+- **Il nome è quello di adesso.** `<nome>` è il nome che il personaggio del giocatore ha **ora** in questo mondo, online o no; il giocatore deve avere già un personaggio qui. Il server tiene l'**account**, non il nome: se il personaggio cambia nome, l'account resta operatore. Al posto del nome puoi scrivere l'id dell'account che sta in `ops.toml` (per esempio `deop 0f8fad5b-d9cb-469f-a165-70867728950e`): il server lo chiede quando un nome non basta a capire chi intendi.
+- **Vale subito.** Il giocatore legge in chat `You are now an operator of this server: type / and a command.` e da quel momento può dare i comandi; i pulsanti del menu di pausa li vede dall'accesso successivo. `deop` toglie i comandi subito (in chat `You are no longer an operator of this server.`).
+- **Il file `ops.toml`** sta accanto a `server.toml` e lo scrive il server a ogni `op` e `deop`; manca finché non nomini il primo operatore. Se vuoi modificarlo a mano, **ferma prima il server**: il server legge il file solo all'avvio, e un file che non riesce a leggere ferma l'avvio con un messaggio che lo nomina. Gli operatori sono al massimo 1.024.
+- **Chi può esserlo.** Un giocatore che entra nel server con il suo account dello studio.
+- **Da solo non ci sono operatori.** Un mondo per giocatore singolo, anche aperto in LAN, ignora `ops.toml`: lì i comandi del proprietario vengono dalla regola "Consenti comandi" del mondo, e un ospite non è mai operatore.
+- **La sezione `[admin]` non c'è più.** Un `server.toml` che la contiene ancora non parte: il server dice di cancellarla e di nominare ogni operatore con `op <nome>` dalla console. Chi era admin va nominato di nuovo.
+
 ## ⏹️ Fermare il server
 
 - **Stop**, la chiusura della finestra e Alt+F4 salvano il mondo e fermano il server. La finestra mostra `Saving the world` finché il salvataggio finisce, poi si chiude da sola. Se il server si ferma per un errore, la finestra resta aperta sul log con il motivo e un pulsante **Close**.
@@ -212,5 +229,5 @@ In alternativa imposta la variabile d'ambiente **`SOULSLANDS_NOGUI`** con un val
 ## 🔗 Vedi anche
 
 - [Installare il launcher](/wiki/installare-il-launcher) — come scaricarlo su Linux, macOS e Windows e dove tiene i suoi file
-- [Modalità di gioco](/wiki/modalita-di-gioco) — sopravvivenza, creativa, difficoltà e comandi degli admin
+- [Modalità di gioco](/wiki/modalita-di-gioco) — sopravvivenza, creativa, difficoltà, la chat, `/help` e i comandi
 - [Persistenza del mondo](/wiki/persistenza-del-mondo) — cosa viene salvato e quando
