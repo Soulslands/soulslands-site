@@ -83,10 +83,34 @@ Al primo avvio il launcher propone una **cartella dati**, dove mette le versioni
 | Windows | `%LOCALAPPDATA%\Soulslands` (di solito `C:\Users\<nome>\AppData\Local\Soulslands`) | `%APPDATA%\Soulslands Launcher` (di solito `C:\Users\<nome>\AppData\Roaming\Soulslands Launcher`) |
 
 - **Su Windows il percorso della cartella dati è lungo al massimo 60 caratteri**, perché i file del gioco installati dentro restino nel limite di lunghezza dei percorsi di Windows. La cartella proposta ci sta con un nome utente fino a circa 20 caratteri. Se la cartella è troppo lunga il launcher la rifiuta con il messaggio `The game folder's path is too long`: scegline una con un percorso più corto, per esempio `C:\Soulslands`.
-- Nella cartella dati, `versions/` contiene le versioni del gioco installate, condivise da tutte le istanze (con il server di ogni versione, vedi [Ospitare un server](/wiki/ospitare-un-server)), e `instances/<istanza>/game/` la cartella di gioco di ogni istanza: impostazioni, mondi in singolo, log, screenshot e pacchetti di risorse.
+- Nella cartella dati, `versions/` contiene le versioni del gioco installate, condivise da tutte le istanze (con il server di ogni versione, vedi [Ospitare un server](/wiki/ospitare-un-server)), e `instances/<istanza>/game/` la cartella di gioco di ogni istanza: impostazioni, mondi in singolo, log, screenshot, pacchetti di risorse (`resourcepacks/`) e mod (`mods/`, e `mods-disabled/` per quelle spente; vedi [Pacchetti di risorse e mod](#pacchetti-di-risorse-e-mod)).
 - La configurazione (il file `launcher.json`, con la cartella dati scelta) sta sempre fuori dalla cartella dati. L'accesso all'account non è scritto in nessuna delle due cartelle: sta nel portachiavi del sistema (il Portachiavi su macOS, **Gestione credenziali** su Windows).
 - La cartella `soulslands` (Linux) o `Soulslands` (macOS) senza la parola "launcher" appartiene al gioco avviato da solo, senza launcher: se contiene solo i file del gioco, il launcher non la propone come cartella dati. Su Windows il gioco avviato da solo usa `%APPDATA%\Soulslands` (in `AppData\Roaming`), una cartella diversa da quella dati del launcher (in `AppData\Local`), anche se hanno lo stesso nome.
 - Se usavi già il launcher in una delle cartelle precedenti, `~/.local/share/soulslands` su Linux o `~/Library/Application Support/Soulslands` su macOS, il launcher la ritrova da solo e continua a usarla: non sposta e non copia niente.
+
+## 🧩 Pacchetti di risorse e mod
+
+> ⚠️ **Stato del lavoro.** La sezione **Resource packs** c'è dal launcher 0.2.0, uscito con il gioco 0.1.4. La sezione **Mods** (launcher 0.2.1), le domande dei mondi sulle mod e la schermata per modificare un mondo arrivano con la prossima versione del gioco.
+
+Ogni istanza ha i suoi **pacchetti di risorse** (texture, suoni e testi che cambiano l'aspetto del gioco) e le sue **mod** (che aggiungono blocchi, oggetti e regole). Si gestiscono dal launcher: scegli l'istanza, premi **Edit** e apri la sezione **Resource packs** o **Mods**.
+
+### 🛠️ Nel launcher
+
+- **Le modifiche valgono subito.** Ogni pulsante di queste due sezioni cambia i file all'istante: **Save** e **Cancel** della finestra non le annullano.
+- **Solo a gioco chiuso.** Mentre l'istanza è avviata i pulsanti sono spenti: chiudi il gioco, poi cambia pacchetti e mod. L'elenco e **Open folder**, che apre la cartella `resourcepacks/` o `mods/` dell'istanza, funzionano anche a gioco aperto.
+- **Aggiungere.** Un pacchetto con **Add folder**: solo cartelle, uno zip va prima estratto. Una mod con **Add .zip** o **Add folder**. Puoi anche trascinare la cartella o il file sulla sezione. Il launcher legge prima il pacchetto o la mod: se non è utilizzabile lo rifiuta e dice perché, senza copiare niente. Un pacchetto aggiunto parte spento; una mod aggiunta è subito a disposizione dei mondi. Se la mod ha lo stesso namespace (il prefisso dei suoi id, come `miamod:`) di una che c'è già, il launcher chiede: **Replace** mette la nuova e cancella la vecchia, **Cancel** non cambia niente.
+- **Pacchetti: accendere e ordinare.** **Enable** accende un pacchetto e lo mette in cima, **Disable** lo spegne, le frecce lo spostano: un pacchetto più in alto vince su quelli sotto. Si accendono al massimo 64 pacchetti. È la stessa lista che cambi dalle opzioni del gioco.
+- **Mod: spegnere e riaccendere.** **Disable** sposta la mod da `mods/` a `mods-disabled/`, **Enable** la rimette in `mods/`. Il gioco legge solo `mods/`: una mod spenta non è offerta a nessun mondo. `mods/` tiene al massimo 256 voci, e **Enable** rifiuta una mod con lo stesso namespace di una già accesa.
+- **Togliere.** **Remove** chiede conferma e cancella i file del pacchetto o della mod: non finiscono nel cestino e non si recuperano.
+
+### 🌍 Le mod e i mondi
+
+**Deciso da Aruto (08/12/2026):** le mod accese nell'istanza sono il limite di ogni suo mondo in singolo. Un mondo usa solo mod accese nell'istanza, e può lasciarne fuori alcune.
+
+- **Creare un mondo.** **Create world** spunta tutte le mod utilizzabili di `mods/`: togli la spunta a quelle che il mondo non deve usare, e il mondo non chiederà più di loro.
+- **Una mod nuova.** Se accendi o aggiungi una mod dopo aver creato un mondo, all'apertura successiva il gioco chiede *There is a new mod: … Add it to this world?*. **Yes** la aggiunge al mondo, **No** apre il mondo senza e chiede di nuovo la volta dopo, **Never for this world** non chiede più.
+- **Una mod spenta o tolta.** Un mondo che la usava lo dice a ogni apertura, nella finestra **Missing mods**: **Open anyway** lo apre senza, e i blocchi e gli oggetti della mod restano fermi nel mondo finché la mod non torna; **Cancel** non lo apre. Quando riaccendi la mod, il mondo la riprende com'era.
+- **Modificare un mondo.** Nell'elenco **Single player** scegli il mondo e premi **Edit**: vedi le mod del mondo e quelle dell'istanza. Spunta una mod per aggiungerla, anche una a cui avevi risposto **Never for this world**, poi premi **Save and play**. Una mod "Never" che non è accesa nell'istanza va prima accesa dal launcher. Togliere da un mondo una mod che usa già non si può ancora. **Edit** c'è solo per un mondo già aperto almeno una volta e salvato con il formato dei dati di questa versione del gioco: un mondo di una versione più vecchia va prima aperto con **Play**.
 
 ## 🔗 Vedi anche
 
