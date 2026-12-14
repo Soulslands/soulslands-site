@@ -131,7 +131,7 @@ Il launcher non cancella mai i file di un server ospitato dentro `versions/`:
 - quando ripara una versione, li sposta da parte e poi li rimette al loro posto;
 - quando svuota le versioni installate (o, più avanti, quando ne rimuove una), prima li sposta in `hosted-servers/<versione>-<numero>/` nella sua cartella dati, e poi ti avvisa una volta sola con un messaggio che nomina la cartella e il pulsante **Open folder**;
 - se in quel momento il server di quella cartella è acceso, rifiuta e ti chiede di fermarlo prima;
-- la **pulizia completa** nelle impostazioni del launcher (in arrivo) cancella i server ospitati solo se spunti la loro voce, **Hosted servers**, che parte non spuntata.
+- il **reset pulito** nelle impostazioni del launcher (con la prossima versione del gioco, vedi [Il reset pulito](/wiki/installare-il-launcher#il-reset-pulito)) cancella i server ospitati solo se spunti la loro voce, **Hosted servers**, che parte non spuntata.
 
 ### 🧹 Togli i launcher 0.1.x
 
