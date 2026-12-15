@@ -6,7 +6,7 @@ visibility: Pubblica
 ---
 # 🧰 Installare il launcher
 
-*Come scaricare il Soulslands Launcher, aprirlo la prima volta su Linux, su macOS e su Windows e dove tiene i suoi file.*
+*Come scaricare il Soulslands Launcher, aprirlo la prima volta su Linux, su macOS e su Windows, dove tiene i suoi file, come ripartire da zero e come controllare la connessione.*
 
 ---
 
@@ -74,7 +74,7 @@ Su Windows il launcher è un unico programma, senza installazione: `soulslands-l
 
 ## 📁 Dove tiene i suoi file
 
-Al primo avvio il launcher propone una **cartella dati**, dove mette le versioni del gioco installate e le istanze, e ti lascia sceglierne un'altra. La cartella scelta deve essere vuota o contenere già i dati del launcher. Puoi cambiarla più tardi da **Settings > Folders**: i vecchi dati restano dove sono, e la nuova cartella vale dal riavvio successivo.
+Al primo avvio il launcher propone una **cartella dati**, dove mette le versioni del gioco installate e le istanze, e ti lascia sceglierne un'altra. La cartella scelta deve essere vuota o contenere già i dati del launcher. Puoi cambiarla più tardi da **Settings > Folders and network**: i vecchi dati restano dove sono, e la nuova cartella vale dal riavvio successivo.
 
 | Sistema | Cartella dati (proposta al primo avvio) | Configurazione del launcher |
 |---|---|---|
@@ -111,6 +111,106 @@ Ogni istanza ha i suoi **pacchetti di risorse** (texture, suoni e testi che camb
 - **Una mod nuova.** Se accendi o aggiungi una mod dopo aver creato un mondo, all'apertura successiva il gioco chiede *There is a new mod: … Add it to this world?*. **Yes** la aggiunge al mondo, **No** apre il mondo senza e chiede di nuovo la volta dopo, **Never for this world** non chiede più.
 - **Una mod spenta o tolta.** Un mondo che la usava lo dice a ogni apertura, nella finestra **Missing mods**: **Open anyway** lo apre senza, e i blocchi e gli oggetti della mod restano fermi nel mondo finché la mod non torna; **Cancel** non lo apre. Quando riaccendi la mod, il mondo la riprende com'era.
 - **Modificare un mondo.** Nell'elenco **Single player** scegli il mondo e premi **Edit**: vedi le mod del mondo e quelle dell'istanza. Spunta una mod per aggiungerla, anche una a cui avevi risposto **Never for this world**, poi premi **Save and play**. Una mod "Never" che non è accesa nell'istanza va prima accesa dal launcher. Togliere da un mondo una mod che usa già non si può ancora. **Edit** c'è solo per un mondo già aperto almeno una volta e salvato con il formato dei dati di questa versione del gioco: un mondo di una versione più vecchia va prima aperto con **Play**.
+
+## 🧽 Il reset pulito
+
+> ⚠️ **Stato del lavoro.** Il reset pulito e il [controllo della connessione](#controllo-della-connessione) arrivano con la prossima versione del gioco: il launcher 0.2.0, uscito con il gioco 0.1.4, non li ha ancora.
+
+Il **reset pulito** cancella quello che il launcher ha creato su questo computer, così il suo avvio seguente è come il primo, tranne quello che scegli di tenere. Si apre da **Settings > Folders and network**, con il pulsante **Clean reset…**. Non è una disinstallazione: il programma del launcher (il file AppImage su Linux, l'app su macOS, il file `.exe` su Windows) resta dov'è, e lo togli tu se vuoi.
+
+### ☑️ Cosa scegli di cancellare
+
+Il launcher chiede sempre prima: il pulsante apre la finestra **Clean reset**, con una casella per ogni categoria. Mondi e server partono **non spuntati**, tutto il resto spuntato.
+
+| Casella | All'apertura | Cosa cancella |
+|---|---|---|
+| **Worlds** | non spuntata | I mondi in singolo di ogni istanza, e quelli delle istanze che avevi già cancellato |
+| **Hosted servers** | non spuntata | I file dei server che hai ospitato da una versione installata: mondi, impostazioni e log (vedi [Ospitare un server](/wiki/ospitare-un-server)). Se la lasci vuota ma spunti **Installed game versions**, questi file passano prima nella cartella `hosted-servers/` della cartella dati e restano lì |
+| **Saved servers** | non spuntata | La lista dei server di ogni istanza e le chiavi dei server che il gioco conosce già |
+| **Instances** | spuntata | Il resto di ogni istanza: impostazioni, screenshot, log, pacchetti di risorse e mod |
+| **Installed game versions** | spuntata | Le versioni del gioco scaricate e quello che il launcher tiene per controllarne gli aggiornamenti |
+| **Accounts** | spuntata | Fa uscire ogni account dallo studio, toglie gli accessi salvati nel portachiavi del sistema e cancella la lista degli account |
+| **Launcher settings** | spuntata | La configurazione del launcher, il tema e la dimensione del testo, le impostazioni di partenza delle istanze e le note delle versioni salvate; su macOS anche le preferenze e lo stato della finestra che macOS tiene per l'app |
+
+- **Vedi tutto prima di confermare.** Sotto ogni casella spuntata la finestra mostra le cartelle che cancellerà e le cose che contano: le istanze con i nomi dei loro mondi, gli account (quelli dello studio vengono prima fatti uscire dallo studio), le versioni installate con la loro dimensione in MB e i server ospitati. La lista cambia mentre spunti o togli le caselle. In fondo, **Left as it is** dice cosa resta e perché.
+- **Cancel** è il pulsante già scelto, e Esc vale come **Cancel**. Con nessuna casella spuntata il pulsante che cancella è spento.
+- **Delete and close the launcher** cancella per sempre: i file non vanno nel cestino e non si recuperano. Alla fine la finestra **Clean reset done** elenca cosa ha cancellato (**Deleted**) e cosa ha tenuto (**Kept**), e **Close the launcher** chiude il launcher. Lo riapri tu quando vuoi.
+
+### 💾 Se tieni qualcosa
+
+- Un'istanza di cui tieni i mondi o la lista dei server resta con la sua cartella e con quello che hai tenuto, anche con **Instances** spuntata; il resto se ne va. Con **Accounts** spuntata non è più legata a nessun account.
+- Se la cartella dati tiene qualcosa, al prossimo avvio il launcher la riapre con quello che hai tenuto, anche con **Launcher settings** spuntata: la finestra del risultato lo dice con *At its next start the launcher opens … again, with what you kept.*
+- Per il resto il prossimo avvio è un primo avvio: nessun account, nessuna versione installata, impostazioni di partenza.
+
+### 🛡️ Cosa non tocca mai
+
+- **La cartella del gioco avviato da solo**, con i suoi mondi e le sue impostazioni (vedi [Dove tiene i suoi file](#dove-tiene-i-suoi-file)). Se il launcher usava quella stessa cartella come cartella dati (le cartelle precedenti, su Linux e su macOS), il reset toglie solo i file del launcher e lascia la cartella e i file del gioco.
+- **Le cartelle di altri programmi**, come quelle di Prism Launcher, MultiMC o ATLauncher, e la tua cartella home: una cartella che non contiene niente di questo launcher resta com'è, e la finestra la elenca.
+- Dentro `instances/`, **tutto ciò che non è un'istanza di questo launcher**.
+- **Una cartella dati che usavi prima** di cambiarla da **Settings**: il launcher non tiene l'elenco delle cartelle vecchie, quindi la lascia dov'è.
+- **Mondi e file fuori dalle cartelle del launcher.** E non cancella mai passando da un collegamento (un link a un'altra cartella).
+
+### 🔑 Gli account
+
+Prima di togliere un accesso dal portachiavi, il launcher fa uscire quell'account dallo studio, come **Sign out**. Su macOS il Portachiavi può chiedere ancora una volta il permesso.
+
+- **Studio non raggiungibile.** L'accesso viene tolto lo stesso da questo computer, ma resta valido sullo studio finché non scade: il risultato lo dice per ogni account.
+- **Portachiavi bloccato o richiesta rifiutata.** Se il launcher non riesce a togliere un accesso dal portachiavi, si ferma lì e non cancella nient'altro: rispondi alla richiesta del portachiavi o sbloccalo, poi rifai il reset.
+- **Portachiavi che non si apre.** Se in quella sessione il launcher non è riuscito ad aprire il portachiavi del sistema, gli accessi salvati lì da una sessione precedente restano e valgono sullo studio finché non scadono: puoi toglierli con il gestore delle password del tuo sistema.
+
+### ⛔ Quando rifiuta
+
+In questi casi il reset non parte e **non cancella niente**; la finestra dice cosa fare:
+
+- una versione del gioco si sta scaricando o installando, o un gioco si sta avviando o è aperto: aspetta o chiudi il gioco;
+- un'istanza è aperta: chiudi il gioco;
+- un altro Soulslands Launcher usa la stessa cartella: chiudilo;
+- un server che ospiti è acceso da una delle cartelle: fermalo prima;
+- una cartella del piano è un collegamento a un altro posto, o non è il file o la cartella che il launcher ha creato lì;
+- qualcosa è cambiato da quando la lista è comparsa (un'istanza, un mondo o una cartella in più o in meno): controlla la lista nuova e conferma di nuovo.
+
+Se il reset si ferma a metà (per esempio un file che non si può cancellare), la finestra si chiama **Clean reset stopped** e nomina quello che non ha potuto cancellare e perché. Riavvia il launcher e rifai il reset: finisce il lavoro.
+
+## 📡 Controllo della connessione
+
+Se il launcher non riesce ad accedere, a scaricare il gioco o a mostrare le novità, apri **Settings > Connection check** e premi **Check now**. Il launcher chiede a ogni indirizzo che usa se risponde, tutti insieme, e mostra una riga per indirizzo. Mentre controlla il pulsante è spento e compare **Checking…**.
+
+Il controllo **non manda nessun accesso** (né account né password), non ti fa entrare o uscire dall'account e **non cambia niente** su questo computer.
+
+| Riga | Cosa controlla |
+|---|---|
+| **Account and news** | Il servizio dello studio per il launcher: accesso, novità, profilo e skin. Dice anche se lo studio ha messo in pausa il launcher per manutenzione |
+| **Game versions** | La lista delle versioni del gioco nello store e le sue firme |
+| **Game downloads** | I file del gioco nello store |
+| **Download page** | La pagina dello studio che l'avviso di aggiornamento del launcher apre nel browser |
+| **Account recovery page** | La pagina che apre **Forgot your username?** nella schermata di accesso |
+
+Ogni riga mostra lo stato, l'indirizzo completo e una frase in inglese che spiega cosa succede. Gli stati sono tre:
+
+- **Reachable**: l'indirizzo risponde come deve;
+- **Offline**: nessun nome si trova, il computer sembra senza rete. In cima compare *No address could be found. This computer seems to be offline: check its network connection.*;
+- **Failing**: l'indirizzo non risponde, o risponde male; la frase dice perché.
+
+### 🩺 Cosa fare
+
+| La frase dice (in inglese) | Cosa vuol dire | Cosa fare |
+|---|---|---|
+| *The name of this server cannot be found* | Il nome dell'indirizzo non si trova (DNS): l'indirizzo è sbagliato, o il servizio dei nomi della tua rete non risponde | Controlla la rete del computer, poi riprova |
+| *The server refused the connection* | All'indirizzo non risponde niente | Riprova più tardi; se continua, avvisa lo studio |
+| *The server did not answer in time* o *The connection broke before the server answered* | La rete o il server sono lenti, o la connessione si è interrotta | Premi di nuovo **Check now** |
+| *The proxy set on this computer refused the connection* | Il proxy del computer non lascia passare | Controlla le impostazioni del proxy, o chiedi a chi gestisce la rete |
+| *A web page answered instead of the studio's game API* | Risponde un'altra pagina: un proxy, la pagina di accesso di una rete (Wi-Fi di un albergo, di una scuola) o un altro sito | Accedi alla rete dal browser, poi riprova |
+| *The server's security certificate …* | Il collegamento sicuro non va: certificato scaduto, per un altro indirizzo, revocato o di un'autorità che il computer non conosce | Il launcher non si collega e non offre modi per aggirarlo. Se la frase parla di data e ora, controlla l'orologio del computer; se nomina un proxy o un programma di sicurezza (un antivirus che controlla le connessioni), controlla quello; altrimenti riprova più tardi |
+| *The server is paused for maintenance* | Lo studio ha messo in pausa il launcher | Riprova più tardi |
+| *… is busy and asked to wait* | Il server risponde ma chiede di aspettare | La riga resta **Reachable** e il pulsante torna da solo dopo l'attesa: *you can check again in … s* |
+| *… in a newer format. Update the launcher.* | Lo store usa un formato più nuovo di questo launcher | Aggiorna il launcher dalla [pagina Download](https://account.mahoroba.studio/download/soulslands) |
+| *… dates do not match this computer's clock* o *… dated after this computer's clock* | L'orologio del computer è sbagliato | Controlla data e ora del computer |
+| *… expired*, *… older than the one this launcher already has*, *… names a file this server does not have* | Lo store mostra una copia vecchia o non ancora completa | Niente da fare sul tuo computer: riprova più tardi |
+| *… not valid for this launcher*, *… not signed by this launcher's root keys*, *… refused by the launcher's checks* | Le firme dello store non tornano con quelle che il launcher conosce | Aggiorna il launcher; se continua, avvisa lo studio |
+| *Tell the studio.* | Le chiavi di firma dello store non vanno d'accordo con quelle che il launcher ha già accettato | Avvisa lo studio |
+| *Restart the launcher.* | Una parte del launcher non è partita, o le chiavi salvate sul computer sono di un altro launcher | Chiudi e riapri il launcher |
+| *This address is not one the launcher can use* o *Something answers at this address, but not the studio's game API* | Un indirizzo nella configurazione del launcher non è giusto | Controlla il file `launcher.json` (vedi [Dove tiene i suoi file](#dove-tiene-i-suoi-file)): di solito non serve scriverci indirizzi, il launcher ha già i suoi |
+| *The server gave an unexpected answer (HTTP …)* | Il server ha risposto con un errore | Riprova più tardi; se continua, avvisa lo studio |
 
 ## 🔗 Vedi anche
 
