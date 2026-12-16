@@ -67,8 +67,27 @@ jobs:
       - run: scripts/build-static.sh
       - name: No server parts, no cookies in dist
         run: |
+          # Server parts show in the layout, never in a page's text: a wiki page may say "Accedi alla rete"
+          # or "Esci". Like StaticExporter.LayoutAndAttributes and RuntimeMarkers
+          # (src/Soulslands.StaticExport/StaticExporter.cs), each page is read without the text of its
+          # <main> (header, nav, footer, scripts) plus every attribute value of the page (links, forms).
+          python3 - dist <<'EOF'
+          import pathlib, re, sys
+          markers = ["Accedi", "Esci", "/Account/", "/Admin/", "/Server", "/wiki/modifica", "/cronologia", "Preferenze", "__Host-Soulslands"]
+          main = re.compile(r"<main\b[^>]*>.*?</main>", re.S | re.I)
+          attribute = re.compile(r"""\s[\w:.-]+\s*=\s*("[^"]*"|'[^']*')""")
+          pages = sorted(pathlib.Path(sys.argv[1]).rglob("*.html"))
+          found = []
+          for page in pages:
+              html = page.read_text(encoding="utf-8")
+              layout = main.sub("<main></main>", html) + "\n" + "\n".join(m.group(1) for m in attribute.finditer(html))
+              found += [f"{page}: {marker}" for marker in markers if marker in layout]
+          if found:
+              print(*found, sep="\n")
+          print(f"{len(pages)} pages, {len(found)} server parts in the layout")
+          sys.exit(1 if found or not pages else 0)
+          EOF
           # "! grep" would not stop a step under bash -e, hence the if.
-          if grep -rl "Accedi\|Esci\|/Account/\|/Admin/\|/Server\|/wiki/modifica\|/cronologia\|Preferenze\|__Host-Soulslands" dist --include=*.html; then exit 1; fi
           if grep -rl "document.cookie" dist; then exit 1; fi
           test -f dist/index.html && test -f dist/404.html && test -f dist/_redirects && test -f dist/_headers
       - run: dotnet build tests/Soulslands.Web.E2E

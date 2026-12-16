@@ -10,7 +10,7 @@ using Soulslands.Web.Services.Benchmarks;
 namespace Soulslands.Web.Tests;
 
 // Fixtures are the ADR-0002 examples (tests/Soulslands.Web.Tests/Fixtures/Benchmark/README.md);
-// tests never read or write src/Soulslands.Web/WikiContent/benchmark/.
+// tests never write src/Soulslands.Web/WikiContent/benchmark/, and only CommittedBenchmarkTests reads it.
 internal static class BenchmarkFixtures
 {
     public static readonly string Root = Path.Combine(AppContext.BaseDirectory, "Fixtures", "Benchmark");
@@ -474,6 +474,30 @@ public class BenchmarkRulesTests
         Assert.Equal("Durata del tick", BenchmarkFormat.MetricLabel("tick.ms"));
         Assert.Equal("Tick, fase simulation", BenchmarkFormat.MetricLabel("tick.phase.simulation.ms"));
         Assert.Equal("disk.iops", BenchmarkFormat.MetricLabel("disk.iops"));
+    }
+}
+
+// The result files the site publishes (WikiContent/benchmark/, copied from the game's runs).
+public class CommittedBenchmarkTests
+{
+    private static readonly string ResultsFolder =
+        Path.GetFullPath(Path.Combine(AppContext.BaseDirectory, "../../../../../src/Soulslands.Web/WikiContent/benchmark"));
+
+    // An id without a label shows as it is on the Italian page (BenchmarkFormat.MetricLabel).
+    [Fact]
+    public void EveryMetricOfTheCommittedResultsHasAnItalianLabel()
+    {
+        var logger = new ListLogger();
+        var files = BenchmarkLoader.Load(ResultsFolder, logger);
+
+        Assert.Empty(logger.Warnings);
+        Assert.NotEmpty(files);
+        var unlabelled = files
+            .SelectMany(f => f.Result.Metrics!.Select(m => (File: f.Milestone + "/" + f.FileName, Metric: m.Name!)))
+            .Where(m => BenchmarkFormat.MetricLabel(m.Metric) == m.Metric)
+            .Select(m => $"{m.File}: {m.Metric}")
+            .ToList();
+        Assert.True(unlabelled.Count == 0, "No Italian label in BenchmarkFormat: " + string.Join(", ", unlabelled));
     }
 }
 
