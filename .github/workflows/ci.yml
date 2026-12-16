@@ -82,7 +82,8 @@ jobs:
               html = page.read_text(encoding="utf-8")
               layout = main.sub("<main></main>", html) + "\n" + "\n".join(m.group(1) for m in attribute.finditer(html))
               found += [f"{page}: {marker}" for marker in markers if marker in layout]
-          print(*found, sep="\n")
+          if found:
+              print(*found, sep="\n")
           print(f"{len(pages)} pages, {len(found)} server parts in the layout")
           sys.exit(1 if found or not pages else 0)
           EOF

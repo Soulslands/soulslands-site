@@ -495,8 +495,9 @@ public class CommittedBenchmarkTests
         var unlabelled = files
             .SelectMany(f => f.Result.Metrics!.Select(m => (File: f.Milestone + "/" + f.FileName, Metric: m.Name!)))
             .Where(m => BenchmarkFormat.MetricLabel(m.Metric) == m.Metric)
-            .Select(m => $"{m.File}: {m.Metric}");
-        Assert.Empty(unlabelled);
+            .Select(m => $"{m.File}: {m.Metric}")
+            .ToList();
+        Assert.True(unlabelled.Count == 0, "No Italian label in BenchmarkFormat: " + string.Join(", ", unlabelled));
     }
 }
 
