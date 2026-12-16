@@ -1,0 +1,34 @@
+[
+ {
+  "run": 1,
+  "time": "2026-12-15T19:23:46+01:00",
+  "load1_before": 5.02,
+  "load1_at_healthy": 7.57,
+  "note": "another session's dotnet build and this run's nightly fuzz ran at the same time",
+  "pregen_s": 14.02,
+  "healthy_after_run_s": 16.0,
+  "memory_peak_bytes": 370311168,
+  "stop_s": 0.3,
+  "exit_code": 0,
+  "oom_killed": false,
+  "files": 253,
+  "region_files": 243,
+  "volume_kib": 258256
+ },
+ {
+  "run": 2,
+  "time": "2026-12-15T20:26:57+01:00",
+  "load1_before": 0.53,
+  "load1_at_healthy": 2.48,
+  "note": "quiet: both machine-wide CPU slots free before and after",
+  "pregen_s": 13.43,
+  "healthy_after_run_s": 15.7,
+  "memory_peak_bytes": 373387264,
+  "stop_s": 0.3,
+  "exit_code": 0,
+  "oom_killed": false,
+  "files": 253,
+  "region_files": 243,
+  "volume_kib": 256408
+ }
+]

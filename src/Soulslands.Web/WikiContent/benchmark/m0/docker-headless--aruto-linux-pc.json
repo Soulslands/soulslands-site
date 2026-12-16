@@ -1,0 +1,123 @@
+{
+  "format_version": 1,
+  "kind": "docker-headless",
+  "milestone": "m0",
+  "commit": "ec01851ccc73e95edabde4663944feb043363262",
+  "dirty": false,
+  "date": "2026-12-15T20:26:57+01:00",
+  "producer": {
+    "name": "tester (M0-25): game/scripts/docker-image.sh, docker run/inspect/stop",
+    "version": "1"
+  },
+  "hardware": {
+    "machine": "aruto-linux-pc",
+    "model": "Custom desktop",
+    "cpu": "Intel(R) Core(TM) i9-9900K CPU @ 3.60GHz",
+    "cores": 16,
+    "ram_mib": 64205,
+    "arch": "x86_64",
+    "virtualization": "physical",
+    "os": {
+      "family": "linux",
+      "name": "CachyOS Linux",
+      "version": "rolling",
+      "kernel": "7.3.8-1-cachyos"
+    }
+  },
+  "soulslands": {
+    "game_version": "0.0.0",
+    "slworld_tag": "v0.3.1",
+    "rustc": "rustc 1.99.1 (58cf8f9c3 2026-10-13)",
+    "profile": "release",
+    "settings": {
+      "image": "soulslands/dedicated-server:ec01851c",
+      "image_id": "sha256:c86b7bd0a8dd5ea7c9c389db36928281866b868835789bb91f8f969331b1538e",
+      "image_bytes": 171592653,
+      "volume": "a new, empty named volume on /data (0 entries before the start)",
+      "pregen_radius_blocks": 1024,
+      "pregen_chunks": 50700,
+      "pregen_threads": 14,
+      "server_toml": "the server's own default, written on the first start (online mode)",
+      "ports": "none published",
+      "load1_before": 0.53,
+      "load1_at_healthy": 2.48
+    }
+  },
+  "scenario": {
+    "id": "docker-headless",
+    "seed": 0,
+    "duration_s": 20.7,
+    "warmup_s": 0,
+    "script": "game/docker/Dockerfile",
+    "parameters": {
+      "container": "m0-25-tester",
+      "healthcheck": "game/docker/healthcheck.sh (UDP port bound and heartbeat fresh)",
+      "steps": "game/scripts/docker-image.sh; docker run -d -v <new volume>:/data <image>; poll docker inspect .State.Health.Status every second; docker stop; list the volume with alpine"
+    }
+  },
+  "metrics": [
+    {
+      "name": "container.pregen_s",
+      "unit": "s",
+      "better": "lower",
+      "compare": "value",
+      "value": 13.43
+    },
+    {
+      "name": "container.healthy_after_run_s",
+      "unit": "s",
+      "better": "lower",
+      "compare": "value",
+      "value": 15.7
+    },
+    {
+      "name": "container.memory_peak_mib",
+      "unit": "mib",
+      "better": "lower",
+      "compare": "value",
+      "value": 356.1
+    },
+    {
+      "name": "container.stop_s",
+      "unit": "s",
+      "better": "lower",
+      "compare": "value",
+      "value": 0.3
+    },
+    {
+      "name": "container.exit_code",
+      "unit": "count",
+      "better": "lower",
+      "compare": "value",
+      "value": 0
+    },
+    {
+      "name": "world.files",
+      "unit": "count",
+      "better": "higher",
+      "compare": "value",
+      "value": 253
+    },
+    {
+      "name": "world.region_files",
+      "unit": "count",
+      "better": "higher",
+      "compare": "value",
+      "value": 243
+    },
+    {
+      "name": "world.volume_kib",
+      "unit": "kib",
+      "better": "lower",
+      "compare": "value",
+      "value": 256408
+    }
+  ],
+  "notes": "M0-25 exit check: the container started on an empty volume pregenerated 50,700 chunks (\"pregeneration done generated=50700 already_present=0 seconds=13.43\"), opened its port (\"ready: listening ... address=0.0.0.0:24800 mode=Online\"), turned healthy in docker inspect (two failing checks before the port opened, then exit 0), stopped on docker stop with SIGTERM (\"shutting down, saving the world\", \"world saved\", exit code 0, not OOM-killed) and left world/level.toml, meta.slm, 2 journal files and 243 region files on the volume. healthy_after_run_s counts from `docker run` to the first poll that saw healthy (1 s poll). memory_peak_mib is the container cgroup's memory.peak read before the stop. Run 1 (loaded) is in raw/.",
+  "raw": [
+    {
+      "path": "raw/docker-headless--aruto-linux-pc.runs.json",
+      "description": "both runs of 2026-12-15: times, load, memory, files"
+    }
+  ]
+}
