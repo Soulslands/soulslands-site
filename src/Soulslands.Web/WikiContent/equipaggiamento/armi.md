@@ -116,7 +116,7 @@ Ogni colpo costa stamina in base alla velocità dell'arma. Il costo è pieno a s
 |----------|---------------------------------|
 | 50+ | 2 |
 | 30-49 | 3 |
-| Sotto 30, armi a due mani | 5 |
+| Sotto 30, o arma a due mani | 5 |
 | Mani nude | 1 |
 
 Il costo non viene mai rifiutato: se la stamina non basta il colpo parte lo stesso e la differenza diventa un debito di stamina che ti rallenta. Esempio: a stamina 100 e costo 3, chi ha skill 0.0 colpisce 33 volte prima di riposare, chi ha 100.0 (costo 2) ne colpisce 50.
