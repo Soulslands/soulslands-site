@@ -64,7 +64,7 @@ Una skill a 100.0 conta come **120.0**: il bonus è un **+20.0 fisso** (non una 
 
 ### Usare la skill
 Ogni **uso utile** di una skill conta verso il prossimo 0.1, senza alcun tiro:
-1. La skill deve essere su **Su**.
+1. L'uso conta con qualsiasi freccia, ma la skill sale solo se è su **Su**. Su **Giù** o **Bloccata** resta ferma e gli usi si accumulano fino a quelli che servono per il prossimo 0.1: quando la rimetti su **Su**, il primo uso utile la fa salire di 0.1, non di più. Le statistiche si allenano in ogni caso (vedi sotto).
 2. L'uso è utile se produce qualcosa (un blocco raccolto, un oggetto fabbricato, un incantesimo completato, una creatura domata), se colpisce un bersaglio vivo che non è un tuo animale o un compagno di party, o se è una sfida contro un altro giocatore.
 3. Le azioni troppo facili per il tuo livello non insegnano nulla: ogni azione ha un livello fino al quale insegna.
 4. Un uso conta al massimo una volta ogni **7,5 secondi** per skill.
@@ -87,7 +87,7 @@ La tabella dice quali azioni valgono ancora quando la tua skill è a quel livell
 Alcuni NPC dei feudi insegnano le basi di una skill: parla con l'insegnante giusto (ad esempio un mago per Magery), paga in oro e la skill sale subito fino a un livello di base.
 
 ### Crescita delle statistiche
-Ogni uso utile di una skill aggiunge **75 punti di progresso** alla stat primaria e **25** alla secondaria; una stat sale di 1 quando raggiunge 2000 punti (la primaria ogni 27 usi), sempre entro i cap della tua razza. Tutti i dettagli in [Statistiche](/wiki/statistiche).
+Ogni uso utile di una skill, anche su **Giù** o **Bloccata**, aggiunge **75 punti di progresso** alla stat primaria e **25** alla secondaria; una stat sale di 1 quando raggiunge 2000 punti (la primaria ogni 27 usi), sempre entro i cap della tua razza. Tutti i dettagli in [Statistiche](/wiki/statistiche).
 
 ---
 

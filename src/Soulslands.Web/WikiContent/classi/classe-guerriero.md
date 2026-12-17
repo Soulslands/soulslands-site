@@ -92,7 +92,7 @@ Magic Resist è essenziale. Senza magia tua sei vulnerabile ai caster: Magic Res
 - Usa le **pozioni di cura** insieme alle bende: le pozioni sono istantanee e si sommano
 - Da **Orco**, tieni addosso almeno +10 STR dall'equipaggiamento per attivare Brute Force: i maghi non potranno più paralizzarti
 - Da **Gargoyle**, Stone Skin si attiva sotto il 40% di HP: non farti prendere dal panico, è lì che diventi più duro da abbattere
-- **Parrying** funziona solo con lo scudo equipaggiato: non dimenticarlo quando cambi equipaggiamento
+- **Parrying** funziona con lo scudo equipaggiato o con un'arma a due mani, che para con il suo valore di blocco (1 punto, molto meno di uno scudo): non dimenticarlo quando cambi equipaggiamento
 - Contro i caster **chiudi la distanza** il più velocemente possibile: in mischia sono vulnerabili
 
 ## ❓ FAQ

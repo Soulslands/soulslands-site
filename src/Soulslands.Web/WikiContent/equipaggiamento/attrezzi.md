@@ -18,6 +18,7 @@ Gli attrezzi seguono le regole di Ultima Online:
 
 - Ogni attrezzo è legato a una **skill**: usarlo fa salire quella skill.
 - Ogni attrezzo ha un numero di **usi** (durabilità). A 0 si rompe.
+- Ogni attrezzo ha un **peso**, in pietre come le armi. Piccone, accetta, coltello da scuoiare, mannaia e martello da fabbro sono anche [armi](/wiki/armi) e pesano quanto dicono le loro pagine; gli altri pesi e gli usi degli attrezzi da artigiano sono proposte, da confermare. Nelle tabelle un trattino indica un valore non ancora fissato.
 - Gli attrezzi da artigiano si costruiscono quasi tutti con [Tinkering](/wiki/skill-tinkering): l'inventore è il fornitore di tutti gli altri artigiani.
 
 > 💡 Rompere un blocco con l'attrezzo sbagliato (o a mani nude, se il blocco ha un attrezzo associato) è possibile ma richiede **3 volte** il tempo normale. Pietra, minerali e gli altri blocchi che senza l'attrezzo giusto non lasciano nulla, a mani nude o con l'attrezzo sbagliato non rendono niente.
@@ -28,18 +29,18 @@ Gli attrezzi seguono le regole di Ultima Online:
 
 Questi attrezzi agiscono direttamente sui blocchi del mondo.
 
-| Attrezzo | Nome UO | Skill | Cosa fa nel mondo a voxel | Usi | Chi lo crea |
-|----------|---------|-------|---------------------------|-----|-------------|
-| **Piccone** | Pickaxe | [Mining](/wiki/skill-mining) | Rompe blocchi di pietra, roccia e **minerale**. Dai blocchi di minerale ottieni minerale grezzo, in quantità fissa. Qualsiasi [minerale](/wiki/minerali) si scava da skill 0.0: la skill e il materiale del piccone decidono solo quanto ci metti | 50 | Tinkering |
-| **Pala** | Shovel | [Mining](/wiki/skill-mining) | Scava rapidamente terra, sabbia, ghiaia, argilla e neve.  La ghiaia dà ghiaia: la selce si ottiene con una ricetta (3 ghiaia fanno 1 selce, proposta) | 50 | Tinkering |
-| **Accetta** | Hatchet | [Lumberjacking](/wiki/skill-lumberjacking) | Abbatte gli alberi: colpendo il tronco alla base, l'albero crolla e lascia **tronchi**. Taglia anche blocchi di legno lavorato. Il tipo di [legno](/wiki/legni) dipende dall'albero e dal bioma | 50 | Tinkering |
-| **Ascia** (qualsiasi) | Axe | [Lumberjacking](/wiki/skill-lumberjacking) | Come l'accetta, più lenta ma è anche un'arma migliore. Vedi [Asce](/wiki/armi-asce) | — | Blacksmithy |
-| **Canna da pesca** | Fishing Pole | [Fishing](/wiki/skill-fishing) | Si lancia in un blocco d'acqua: pesci, scarpe vecchie, bottiglie con messaggi e, in alto mare, creature marine. Vedi [Oceani](/wiki/oceani) | 50 | Carpentry |
-| **Coltello da scuoiare** | Skinning Knife | — | Scuoia e smembra i cadaveri per ricavarne cuoio, carne, piume e scaglie. Vedi [Scuoiare e smembrare](/wiki/scuoiare-e-smembrare) e [Attrezzi per le creature](#attrezzi-per-le-creature) | 50 | Tinkering |
-| **Mannaia / Coltello da macellaio** | Cleaver / Butcher Knife | — | Come il coltello da scuoiare, con più carne e meno cuoio | 50 | Tinkering |
-| **Forbici** | Scissors | [Tailoring](/wiki/skill-tailoring) | Tagliano il cuoio grezzo in pezzi lavorabili, tosano le pecore e recuperano stoffa dai vestiti vecchi | 50 | Tinkering |
-| **Zappa** *(nuovo)* | — | — | Ara i blocchi di terra per coltivare cotone, lino, grano e ortaggi | 50 | Tinkering |
-| **Secchio** *(nuovo)* | — | — | Raccoglie e versa un blocco d'acqua o di lava; serve anche per mungere | 100 | Tinkering |
+| Attrezzo | Nome UO | Skill | Cosa fa nel mondo a voxel | Usi | Peso | Chi lo crea |
+|----------|---------|-------|---------------------------|-----|-----|-------------|
+| **Piccone** | Pickaxe | [Mining](/wiki/skill-mining) | Rompe blocchi di pietra, roccia e **minerale**. Dai blocchi di minerale ottieni minerale grezzo, in quantità fissa. Qualsiasi [minerale](/wiki/minerali) si scava da skill 0.0: la skill e il materiale del piccone decidono solo quanto ci metti | 50 | 11 | Tinkering |
+| **Pala** | Shovel | [Mining](/wiki/skill-mining) | Scava rapidamente terra, sabbia, ghiaia, argilla e neve.  La ghiaia dà ghiaia: la selce si ottiene con una ricetta (3 ghiaia fanno 1 selce, proposta) | 50 | 5 | Tinkering |
+| **Accetta** | Hatchet | [Lumberjacking](/wiki/skill-lumberjacking) | Abbatte gli alberi: colpendo il tronco alla base, l'albero crolla e lascia **tronchi**. Taglia anche blocchi di legno lavorato. Il tipo di [legno](/wiki/legni) dipende dall'albero e dal bioma | 50 | 4 | Tinkering |
+| **Ascia** (qualsiasi) | Axe | [Lumberjacking](/wiki/skill-lumberjacking) | Come l'accetta, più lenta ma è anche un'arma migliore. Vedi [Asce](/wiki/armi-asce) | — | 4-12 | Blacksmithy |
+| **Canna da pesca** | Fishing Pole | [Fishing](/wiki/skill-fishing) | Si lancia in un blocco d'acqua: pesci, scarpe vecchie, bottiglie con messaggi e, in alto mare, creature marine. Vedi [Oceani](/wiki/oceani) | 50 | — | Carpentry |
+| **Coltello da scuoiare** | Skinning Knife | — | Scuoia e smembra i cadaveri per ricavarne cuoio, carne, piume e scaglie. Vedi [Scuoiare e smembrare](/wiki/scuoiare-e-smembrare) e [Attrezzi per le creature](#attrezzi-per-le-creature) | 50 | 1 | Tinkering |
+| **Mannaia / Coltello da macellaio** | Cleaver / Butcher Knife | — | Come il coltello da scuoiare, con più carne e meno cuoio | 50 | 2 | Tinkering |
+| **Forbici** | Scissors | [Tailoring](/wiki/skill-tailoring) | Tagliano il cuoio grezzo in pezzi lavorabili, tosano le pecore e recuperano stoffa dai vestiti vecchi | 50 | 1 | Tinkering |
+| **Zappa** *(nuovo)* | — | — | Ara i blocchi di terra per coltivare cotone, lino, grano e ortaggi | 50 | — | Tinkering |
+| **Secchio** *(nuovo)* | — | — | Raccoglie e versa un blocco d'acqua o di lava; serve anche per mungere | 100 | 2 | Tinkering |
 
 ### Velocità di scavo
 
@@ -85,16 +86,16 @@ Il tempo di scavo è il tempo base del blocco (tabella sopra) per i **colpi** de
 
 Ogni creatura dà materiali diversi a seconda dello **strumento** che usi: con il solo coltello da una capra ottieni pelle e carne, ma per le corna serve la mannaia e per il latte il secchio. Alcune risorse si raccolgono **da vive**, senza uccidere l'animale, e si rinnovano nel tempo. L'elenco completo, creatura per creatura, è in [Materiali delle creature](/wiki/materiali-creature).
 
-| Attrezzo | ID oggetto | Da viva | Da morta | Usi | Chi lo crea |
-|----------|------------|---------|----------|-----|-------------|
-| **Coltello da scuoiare** | `tool_skinning_knife` | — | Pelli, carne, piume, scaglie, seta, ghiandole e organi morbidi | 50 | Tinkering |
-| **Mannaia** | `tool_cleaver` | — | Ossa, corna, zanne, denti, artigli, zoccoli, carapaci | 50 | Tinkering |
-| **Forbici** | `tool_scissors` | Tosano lana, pelo e crine (pecore, lama, cavalli) | — | 50 | Tinkering |
-| **Secchio** *(nuovo)* | `tool_bucket` | Munge il latte (mucche, capre, pecore) | Raccoglie melma e liquidi in grande quantità | 100 | Tinkering |
-| **Fiala vuota** | `empty_vial` | Munge il veleno da serpenti e ragni domati o immobilizzati | Sangue, veleno, icore, ectoplasma | 1 (si riempie) | Si compra dagli alchimisti |
-| **Sacchetto per reagenti** *(nuovo)* | `tool_reagent_pouch` | — | Polveri e ceneri (polvere spettrale, polvere di lich, cenere di demone, essenze degli elementali): senza il sacchetto svaniscono | 30 | Tailoring |
-| **Piccone** | `tool_pickaxe` | — | Minerale, cristalli e pietra dai corpi di elementali e gargoyle | 50 | Tinkering |
-| **A mani nude** | — | Uova, piume cadute, letame | Oggetti già staccati | — | — |
+| Attrezzo | ID oggetto | Da viva | Da morta | Usi | Peso | Chi lo crea |
+|----------|------------|---------|----------|-----|-----|-------------|
+| **Coltello da scuoiare** | `tool_skinning_knife` | — | Pelli, carne, piume, scaglie, seta, ghiandole e organi morbidi | 50 | 1 | Tinkering |
+| **Mannaia** | `tool_cleaver` | — | Ossa, corna, zanne, denti, artigli, zoccoli, carapaci | 50 | 2 | Tinkering |
+| **Forbici** | `tool_scissors` | Tosano lana, pelo e crine (pecore, lama, cavalli) | — | 50 | 1 | Tinkering |
+| **Secchio** *(nuovo)* | `tool_bucket` | Munge il latte (mucche, capre, pecore) | Raccoglie melma e liquidi in grande quantità | 100 | 2 | Tinkering |
+| **Fiala vuota** | `tool_empty_vial` | Munge il veleno da serpenti e ragni domati o immobilizzati | Sangue, veleno, icore, ectoplasma | 1 (si riempie) | 0,1 | Si compra dagli alchimisti |
+| **Sacchetto per reagenti** *(nuovo)* | `tool_reagent_pouch` | — | Polveri e ceneri (polvere spettrale, polvere di lich, cenere di demone, essenze degli elementali): senza il sacchetto svaniscono | 30 | 1 | Tailoring |
+| **Piccone** | `tool_pickaxe` | — | Minerale, cristalli e pietra dai corpi di elementali e gargoyle | 50 | 11 | Tinkering |
+| **A mani nude** | — | Uova, piume cadute, letame | Oggetti già staccati | — | — | — |
 
 > 💡 [Animal Lore](/wiki/skill-animal-lore) ti dice se un animale è pronto per essere munto o tosato; ogni creatura dà sempre la stessa quantità di materiali, con qualsiasi skill.
 
@@ -104,23 +105,23 @@ Ogni creatura dà materiali diversi a seconda dello **strumento** che usi: con i
 
 Questi strumenti aprono il **menu di crafting** della loro skill. Molti richiedono anche un **blocco stazione** vicino (forgia, incudine, telaio...).
 
-| Attrezzo | Nome UO | Skill | Cosa crea | Stazione necessaria | Chi lo crea |
-|----------|---------|-------|-----------|--------------------|-------------|
-| **Martello da fabbro** | Smith's Hammer | [Blacksmithy](/wiki/skill-blacksmithy) | Armi e armature in metallo, scudi, ripara il metallo | Forgia + incudine entro 2 blocchi | Tinkering |
-| **Mazza da forgia** | Sledge Hammer | [Blacksmithy](/wiki/skill-blacksmithy) | Come il martello da fabbro, più usi | Forgia + incudine | Tinkering |
-| **Tenaglie** | Tongs | [Blacksmithy](/wiki/skill-blacksmithy) | Come il martello da fabbro; ripara senza consumare durabilità extra | Forgia + incudine | Tinkering |
-| **Kit da sarto** | Sewing Kit | [Tailoring](/wiki/skill-tailoring) | Vestiti, armature di cuoio, borchiate e d'osso, borse | — | Tinkering |
-| **Attrezzi da inventore** | Tinker's Tools | [Tinkering](/wiki/skill-tinkering) | Attrezzi, gioielli, serrature, trappole, congegni | — | Tinkering |
-| **Sega** | Saw / Dovetail Saw | [Carpentry](/wiki/skill-carpentry) | Mobili, bastoni, scudi di legno, casse, blocchi di legno lavorato | Banco da lavoro *(nuovo)* | Tinkering |
-| **Pialla** | Smoothing Plane / Jointing Plane | [Carpentry](/wiki/skill-carpentry) | Come la sega (strumento alternativo) | Banco da lavoro | Tinkering |
-| **Martello da carpentiere** *(nuovo)* | — | [Carpentry](/wiki/skill-carpentry) | Piazza e ruota blocchi da costruzione nelle case. Vedi [Sistema costruzioni](/wiki/sistema-costruzioni) | — | Tinkering |
-| **Attrezzi da arcaio** | Fletcher's Tools | [Bowcraft/Fletching](/wiki/skill-bowcraft-fletching) | Archi, balestre, aste di freccia, frecce e dardi | — | Tinkering |
-| **Mortaio e pestello** | Mortar and Pestle | [Alchemy](/wiki/skill-alchemy) | Pozioni, usando reagenti e bottiglie vuote. Vedi [Tossicità delle pozioni](/wiki/tossicita-pozioni) | — | Tinkering |
-| **Padella / Mattarello / Setaccio** | Skillet / Rolling Pin / Flour Sifter | [Cooking](/wiki/skill-cooking) | Cibo e bevande | Fuoco o forno | Tinkering |
-| **Penna da scriba** | Scribe's Pen | [Inscription](/wiki/skill-inscription) | Pergamene magiche e libri | — | Tinkering |
-| **Penna da cartografo** | Mapmaker's Pen | [Cartography](/wiki/skill-cartography) | Mappe della zona esplorata | — | Tinkering |
-| **Grimaldello** | Lockpick | [Lockpicking](/wiki/skill-lockpicking) | Apre forzieri e porte chiuse a chiave | — | Tinkering |
-| **Bende** | Bandage | [Healing](/wiki/skill-healing) | Curano le ferite; si ricavano tagliando la stoffa con le forbici | — | chiunque, con le forbici |
+| Attrezzo | Nome UO | Skill | Cosa crea | Stazione necessaria | Usi | Peso | Chi lo crea |
+|----------|---------|-------|-----------|--------------------|-----|-------------|
+| **Martello da fabbro** | Smith's Hammer | [Blacksmithy](/wiki/skill-blacksmithy) | Armi e armature in metallo, scudi, ripara il metallo | Forgia + incudine entro 2 blocchi | 50 | 8 | Tinkering |
+| **Mazza da forgia** | Sledge Hammer | [Blacksmithy](/wiki/skill-blacksmithy) | Come il martello da fabbro, più usi | Forgia + incudine | — | — | Tinkering |
+| **Tenaglie** | Tongs | [Blacksmithy](/wiki/skill-blacksmithy) | Come il martello da fabbro; ripara senza consumare durabilità extra | Forgia + incudine | 50 | 1 | Tinkering |
+| **Kit da sarto** | Sewing Kit | [Tailoring](/wiki/skill-tailoring) | Vestiti, armature di cuoio, borchiate e d'osso, borse | — | 50 | 1 | Tinkering |
+| **Attrezzi da inventore** | Tinker's Tools | [Tinkering](/wiki/skill-tinkering) | Attrezzi, gioielli, serrature, trappole, congegni | — | 50 | 1 | Tinkering |
+| **Sega** | Saw / Dovetail Saw | [Carpentry](/wiki/skill-carpentry) | Mobili, bastoni, scudi di legno, casse, blocchi di legno lavorato | Banco da lavoro *(nuovo)* | 50 | 2 | Tinkering |
+| **Pialla** | Smoothing Plane / Jointing Plane | [Carpentry](/wiki/skill-carpentry) | Come la sega (strumento alternativo) | Banco da lavoro | — | — | Tinkering |
+| **Martello da carpentiere** *(nuovo)* | — | [Carpentry](/wiki/skill-carpentry) | Piazza e ruota blocchi da costruzione nelle case. Vedi [Sistema costruzioni](/wiki/sistema-costruzioni) | — | — | — | Tinkering |
+| **Attrezzi da arcaio** | Fletcher's Tools | [Bowcraft/Fletching](/wiki/skill-bowcraft-fletching) | Archi, balestre, aste di freccia, frecce e dardi | — | 50 | 1 | Tinkering |
+| **Mortaio e pestello** | Mortar and Pestle | [Alchemy](/wiki/skill-alchemy) | Pozioni, usando reagenti e bottiglie vuote. Vedi [Tossicità delle pozioni](/wiki/tossicita-pozioni) | — | 50 | 2 | Tinkering |
+| **Padella / Mattarello / Setaccio** | Skillet / Rolling Pin / Flour Sifter | [Cooking](/wiki/skill-cooking) | Cibo e bevande | Fuoco o forno | — | — | Tinkering |
+| **Penna da scriba** | Scribe's Pen | [Inscription](/wiki/skill-inscription) | Pergamene magiche e libri | — | — | — | Tinkering |
+| **Penna da cartografo** | Mapmaker's Pen | [Cartography](/wiki/skill-cartography) | Mappe della zona esplorata | — | — | — | Tinkering |
+| **Grimaldello** | Lockpick | [Lockpicking](/wiki/skill-lockpicking) | Apre forzieri e porte chiuse a chiave | — | — | — | Tinkering |
+| **Bende** | Bandage | [Healing](/wiki/skill-healing) | Curano le ferite; si ricavano tagliando la stoffa con le forbici | — | — | — | chiunque, con le forbici |
 
 ### Strumenti musicali
 

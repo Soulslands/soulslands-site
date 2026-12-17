@@ -68,7 +68,7 @@ Ogni uso utile di Parrying aggiunge 75 punti di progresso a **Destrezza (DEX)** 
 
 ## 💡 Consigli
 
-- Parrying funziona solo con lo scudo equipaggiato: ricordatelo quando cambi arma.
+- Parrying funziona con lo scudo equipaggiato o con un'arma a due mani, che para con il suo valore di blocco (1 punto, molto meno di uno scudo): ricordatelo quando cambi arma.
 
 ---
 
