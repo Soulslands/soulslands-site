@@ -59,7 +59,7 @@ In Soulslands i minerali sono **blocchi** incastonati nella roccia. Regola gener
 | [Dull Copper](/wiki/minerale-dull-copper) | +6 | — | — | — | — | +25 | Massimo bonus fisico puro |
 | [Shadow Iron](/wiki/minerale-shadow-iron) | +2 | +1 | — | — | +5 | +50 | Specialista energia. Molto durevole |
 | [Copper](/wiki/minerale-copper) | +1 | +1 | — | +5 | +2 | — | Specialista veleno |
-| [Rose](/wiki/minerale-rose) | +3 | — | — | — | +2 | — | Fisica con un tocco di energia |
+| [Rose](/wiki/minerale-rose) | +3 | +3 | — | — | +2 | — | Fisica e fuoco, con un tocco di energia |
 | [Silver](/wiki/minerale-silver) | +4 | — | +3 | — | +3 | — | Bilanciato freddo/energia. Ottimo contro i maghi |
 
 **Dull Copper**: il re della fisica pura. +6 è il bonus fisico più alto tra tutti i minerali.
@@ -149,6 +149,8 @@ Indossando **tutti e 6 i pezzi** (busto, gambe, braccia, elmo, guanti, gorgiera)
 | **Titanio** | +5 resistenza freddo, +2 rigenerazione stamina, +5 stamina |
 | **Cobalto** | +3 a tutte le resistenze, +1 rigenerazione HP |
 | **Demonic** | +5 resistenza fuoco, +5 resistenza energia, **-5 resistenza freddo** |
+
+> 💡 **Rigenerazione +N** vuol dire N punti in più ogni 10 secondi, uguale per vita, mana e stamina (**deciso da Aruto, 20/12/2026**; vedi [Statistiche](/wiki/statistiche#rigenerazione)).
 
 > ⚠️ **Demonic** è l'unico minerale con un **malus** nella passiva di set: fuoco ed energia potenti, ma paghi con -5 al freddo.
 

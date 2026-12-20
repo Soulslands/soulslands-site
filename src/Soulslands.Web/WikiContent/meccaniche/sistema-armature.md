@@ -168,15 +168,18 @@ TOTALE:                   Fisica 10, Fuoco 4, Freddo 5, Veleno 3, Energia 5
 
 ```
 BASE (busto di cuoio):    Fisica 2, Fuoco 4, Freddo 3, Veleno 3, Energia 3
-MATERIALE (Wyrm):         Fisica +4, Fuoco +4, Freddo +3, Veleno 0, Energia 0
+MATERIALE (Wyrm):         nessuna resistenza, Rigenerazione mana +1
 
-TOTALE:                   Fisica 6, Fuoco 8, Freddo 6, Veleno 3, Energia 3
+TOTALE:                   Fisica 2, Fuoco 4, Freddo 3, Veleno 3, Energia 3
+                          Rigenerazione mana: +1 (1 punto ogni 10 s)
                           Armor Rating: 13
                           Malus DEX: 0
                           + meditazione piena!
 ```
 
-**Il compromesso**: le piastre danno +32 di Armor e +4 di fisica (base), ma -12 DEX e niente meditazione. Il cuoio dà meditazione piena, nessun malus e più resistenza al fuoco.
+Le pelli non aggiungono resistenze come i minerali: danno un piccolo bonus fisso legato al mostro, per la Wyrm Leather la rigenerazione del mana (vedi [Materiali: cuoio](/wiki/materiali-armature-cuoio) e [Wyrm Leather](/wiki/cuoio-wyrm)).
+
+**Il compromesso**: le piastre danno +32 di Armor e +3 di fisica (base), ma -12 DEX e niente meditazione. Il cuoio dà meditazione piena, nessun malus e più resistenza al fuoco.
 
 ---
 

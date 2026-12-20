@@ -18,13 +18,15 @@ visibility: Pubblica
 | **Stat secondaria** | Forza (STR) |
 | **Difficoltà di allenamento** | Media-Alta |
 | **Skill di classe per** | [Arcanista](/wiki/classe-arcanista), [Necromante](/wiki/classe-necromante), [Sciamano](/wiki/classe-sciamano) |
-| **Serve** | Libro degli incantesimi e reagenti |
+| **Serve** | Libro degli incantesimi e reagenti, oppure una pergamena |
 
 ---
 
 ## 📜 Cosa fa
 
 **Magery** è la magia arcana classica: otto **cerchi** di incantesimi, scritti in un libro e lanciati consumando **mana** e **reagenti**. Più è alta, meno mana spendi per ogni incantesimo.
+
+Un libro degli incantesimi nuovo è **vuoto**: ogni incantesimo ci entra da una **pergamena magica** di Magery, che usi sul libro e che si consuma. Una pergamena si può anche lanciare una volta, senza libro e senza reagenti. Tutti i dettagli in [Sistema di casting](/wiki/sistema-di-casting#libro-e-pergamene) (**deciso da Aruto, 20/12/2026**).
 
 | Cerchio | Esempi | Costo in mana | Potenza |
 |---------|--------|---------------|---------|
@@ -95,7 +97,7 @@ Ogni uso utile di Magery aggiunge 75 punti di progresso a **Intelligenza (INT)**
 ## 💡 Consigli
 
 - L'[Elfo Oscuro](/wiki/razza-elfo-oscuro) (INT cap 160, Faster Casting +2) e il [Demone](/wiki/razza-demone) (INT cap 140) sono le razze ideali per la magia.
-- Tieni sempre una scorta di reagenti: senza reagenti il libro non serve a nulla.
+- Tieni sempre una scorta di reagenti: senza reagenti il libro non serve a nulla. Qualche pergamena di emergenza (Recall, Greater Heal) si lancia anche senza.
 
 ---
 

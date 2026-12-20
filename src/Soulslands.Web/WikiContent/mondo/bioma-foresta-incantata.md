@@ -18,7 +18,7 @@ La foresta incantata è un bioma raro, ispirato ai boschi fatati di UO dove vive
 | **Clima** | Mite, senza tempeste |
 | **Pericolo** | ⭐⭐⭐ |
 | **Luce** | Il bioma emette luce propria di notte (gli spawn ostili sono ridotti) |
-| **Bonus** | +rigenerazione mana durante la meditazione |
+| **Bonus** | +rigenerazione del mana |
 
 ---
 

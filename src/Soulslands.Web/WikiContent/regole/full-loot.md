@@ -25,8 +25,8 @@ Soulslands è un gioco **full loot**, come il vecchio Ultima Online: quando un p
 |---------|------------------|
 | Armi, armature, vestiti indossati | ✅ Sì |
 | Zaino e tutto il contenuto (oro, reagenti, risorse) | ✅ Sì |
-| Borse e contenitori nello zaino | ✅ Sì, con il contenuto |
-| Oggetti **benedetti** (alcuni oggetti iniziali, oggetti di missione, libri delle regole) | ❌ No, restano con il fantasma |
+| Borse e contenitori nello zaino | ✅ Sì, con il contenuto, tranne gli oggetti benedetti: escono dalla borsa e restano con te |
+| Oggetti **benedetti** (alcuni oggetti iniziali, oggetti di missione, libri delle regole) | ❌ No, restano con il fantasma in ogni morte, anche nella lava (**deciso da Aruto, 20/12/2026**) |
 | Contenuto della **banca** | ❌ No, mai |
 | Contenuto della **casa** | ❌ No (ma la casa può essere scassinata o assediata secondo le sue protezioni) |
 | Cavalcatura | ❌ Non è nel corpo: resta dove sei caduto, vulnerabile |
@@ -38,7 +38,7 @@ Soulslands è un gioco **full loot**, come il vecchio Ultima Online: quando un p
 | Caso | Cosa succede a ciò che portavi |
 |------|-------------------------------|
 | Il mondo ha la regola **tieni l'inventario** (`keep_inventory`) | Resta con te: torni in vita con tutto, e non resta nessun corpo. La regola è spenta di partenza; chi crea il mondo la accende tra le altre opzioni, e vale anche nei mondi hardcore (vedi [Modalità di gioco](/wiki/modalita-di-gioco)) |
-| Muori **nella lava**, o il corpo cadendo attraverserebbe la lava | **Distrutto**, tutto, qualunque sia la causa della morte, e non resta nessun corpo (**deciso da Aruto, 17/11/2026**) |
+| Muori **nella lava**, o il corpo cadendo attraverserebbe la lava | **Distrutto**, tutto tranne gli oggetti benedetti, qualunque sia la causa della morte, e non resta nessun corpo (**deciso da Aruto, 17/11/2026**) |
 | In ogni altro caso | Va nel corpo, che chiunque può saccheggiare |
 
 La regola del mondo viene prima: con "tieni l'inventario" accesa nemmeno la lava distrugge quello che porti.

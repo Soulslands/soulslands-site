@@ -98,6 +98,7 @@ Chi non ha il permesso non vede il comando nel menu. Se prova lo stesso (client 
 | **Casse** | Si aprono col tasto destro; vi si prende dalla tavolozza | Si aprono col tasto destro; si riordina e si sposta da e verso lo zaino |
 | **Danni, fame e sete** | Mai | Sì: fame e sete scendono, i danni tolgono vita e a zero vita si muore (vedi [Fame, sete e aria](/wiki/fame-sete-e-aria) e [Morte e fantasmi](/wiki/morte-e-fantasmi)) |
 | **Cadute** | Succedono, senza danni | I primi 3 blocchi di caduta non fanno niente, ogni blocco in più toglie 6 punti vita (4 blocchi: 6; 10 blocchi: 42; 20 blocchi: 102). L'acqua profonda almeno 2 blocchi ferma la caduta |
+| **Combattimento** (più avanti) | I tuoi colpi feriscono anche chi gioca in sopravvivenza, ma non consumano l'arma e non allenano nessuna skill (**deciso da Aruto, 18/12/2026 e 20/12/2026**) | I colpi consumano l'arma e allenano la sua skill |
 | **Lava e magma** | Niente | La lava toglie 10 punti vita al secondo, il blocco di magma 1 al secondo a chi ci sta sopra (**deciso da Aruto, 17/11/2026**) |
 
 Raggio d'azione e linea di vista valgono in entrambe: **5 blocchi** per scavare e piazzare, **3 blocchi** per aprire una cassa e per lasciare o raccogliere oggetti a terra. Il blocco `world_rock`, il fondo del mondo, resta indistruttibile anche in creativa *(proposta, da confermare)*.

@@ -62,7 +62,7 @@ Totale:        700
 
 L'Arcanista combatte sempre a distanza, tenendo lontani i nemici con spell di controllo come **Paralyze** ed **Energy Field**. Il tuo obiettivo è creare spazio e infliggere danni massicci con le spell offensive dei circoli alti come **Energy Bolt**, **Flamestrike** e **Meteor Swarm** (vedi [Sistema di casting](/wiki/sistema-di-casting)).
 
-La gestione del mana è fondamentale. Meditation ti permette di rigenerare rapidamente il mana quando non sei in combattimento attivo e, se sei un **Elfo**, la passiva Elven Meditation ti salva nei momenti critici quando il mana scende sotto il 30%. Impara a riconoscere quando meditare e quando muoverti.
+La gestione del mana è fondamentale. Meditation è passiva: rigenera il mana più in fretta in ogni momento, anche mentre combatti, purché l'armatura non la riduca; se sei un **Elfo**, la passiva Elven Meditation ti salva nei momenti critici quando il mana scende sotto il 30%. Impara a riconoscere quando fermarti dietro un riparo per recuperare e quando muoverti.
 
 Inscription non serve solo a creare scroll: aumenta anche l'efficacia delle spell di protezione come **Magic Reflection** e **Reactive Armor**. Un Arcanista con Inscription è molto più resistente di uno senza.
 
@@ -103,7 +103,7 @@ R: Tecnicamente sì, ma è sconsigliato. Le bende curano senza mana e funzionano
 R: Elfo Oscuro se vuoi il massimo danno (INT 160 + Faster Casting). Elfo se preferisci più mobilità (DEX 140) e sustain di mana (Elven Meditation). L'Elfo Oscuro è più glass cannon, l'Elfo è più bilanciato.
 
 **D: Come gestisco il mana nei combattimenti lunghi?**
-R: Alterna spell offensive e momenti di Meditation attiva. Porta pozioni di mana per le emergenze. Con Lower Mana Cost sull'equipaggiamento riduci i consumi. Non lanciare spell inutili: ogni lancio deve contare.
+R: Alterna spell offensive e brevi pause dietro un riparo: Meditation lavora sempre, e da fermo il mana torna un po' più in fretta. Porta pozioni di mana per le emergenze. Con Lower Mana Cost sull'equipaggiamento riduci i consumi. Non lanciare spell inutili: ogni lancio deve contare.
 
 ---
 

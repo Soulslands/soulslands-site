@@ -53,6 +53,8 @@ Il combattimento è **misto**. Mischia, archi, balestre, pozioni lanciate e alcu
 3. **Armatura**: dal danno si sottraggono i punti di armatura del bersaglio per quel tipo di danno (vedi [Sistema armature](/wiki/sistema-armature)). Un colpo che colpisce toglie sempre almeno 1 HP.
 4. **Scudo**: se il bersaglio tiene lo scudo alzato davanti a sé, il colpo viene parato o, con il tempismo giusto, contrattaccato (vedi [Scudi](/wiki/scudi)).
 
+Ogni attacco che raggiunge il bersaglio è un **uso utile** della skill dell'arma di chi attacca, anche quando il difensore lo para o lo contrattacca (**deciso da Aruto, 20/12/2026**).
+
 > **Esempio:** una katana (danno 12) in mano a un personaggio con STR 100 e lama di ferro (nessun bonus del materiale) fa 12 + 100/10 = **22**. Contro un set di piastre con 10 punti di armatura fisica passano **12 HP** per colpo, qualunque skill abbia chi la impugna. Formula completa in [Armi](/wiki/armi).
 
 ---

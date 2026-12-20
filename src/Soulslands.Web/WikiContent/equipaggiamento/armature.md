@@ -224,7 +224,7 @@ Oltre agli elmi dei set, il fabbro può forgiare elmi di forme diverse. Contano 
 
 ### Meditazione
 
-La rigenerazione del mana con [Meditation](/wiki/skill-meditation) dipende dal pezzo **più pesante** che indossi:
+[Meditation](/wiki/skill-meditation) è passiva e aumenta sempre la rigenerazione del mana; il suo bonus è pieno, dimezzato o nullo secondo il pezzo **più pesante** che indossi (**deciso da Aruto, 20/12/2026**):
 
 | Tipo | Meditazione |
 |------|-------------|
@@ -232,7 +232,7 @@ La rigenerazione del mana con [Meditation](/wiki/skill-meditation) dipende dal p
 | Cuoio borchiato | Dimezzata |
 | Osso, Anelli, Maglia, Piastre, Drago | Nessuna |
 
-> ⚠️ Basta **un solo pezzo** che blocca la meditazione per perdere tutta la rigenerazione attiva. I guanti a piastre su un mago sono un errore classico.
+> ⚠️ Basta **un solo pezzo** che blocca la meditazione per perdere tutto il bonus di Meditation. I guanti a piastre su un mago sono un errore classico.
 
 ### Furtività
 
