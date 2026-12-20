@@ -23,9 +23,9 @@ visibility: Pubblica
 
 ## 📜 Cosa fa
 
-**Meditation** aumenta la **rigenerazione del mana**. È passiva (il mana si rigenera più in fretta) e attiva (puoi meditare da fermo per recuperarlo molto più velocemente).
+**Meditation** aumenta la **rigenerazione del mana**. È una skill **passiva**: lavora da sola, sempre, anche mentre cammini, combatti o lanci incantesimi, e non c'è nessuna meditazione da attivare (**deciso da Aruto, 20/12/2026**).
 
-L'armatura pesante ostacola la meditazione:
+Il tipo di armatura riduce il bonus di Meditation: pieno, dimezzato o nullo, secondo il pezzo **più pesante** che indossi (colonna "Meditazione" del [Sistema armature](/wiki/sistema-armature)):
 
 | Armatura | Meditazione |
 |----------|-------------|
@@ -33,11 +33,11 @@ L'armatura pesante ostacola la meditazione:
 | Cuoio borchiato | Dimezzata |
 | Osso, anelli, maglia, piastre, scaglie di drago | Nessuna |
 
-Vedi [Sistema armature](/wiki/sistema-armature).
+Senza armatura il bonus è pieno. Vedi anche [Armature](/wiki/armature#meditazione).
 
 ## 🧱 Nel mondo a voxel
 
-Meditare richiede immobilità: siediti su un blocco, in una stanza tranquilla o accanto a una [Sfera di cristallo del mana](/wiki/sfera-di-cristallo-mana) della tua gilda. Muoversi, combattere o essere colpiti interrompe la meditazione attiva.
+Non serve sedersi né restare fermi: Meditation lavora anche mentre esplori, scavi o combatti, e un colpo non la interrompe. Per tutti, con o senza Meditation, il mana torna un po' più in fretta quando resti fermo (vedi [Statistiche](/wiki/statistiche)): fermarsi dietro un riparo tra un combattimento e l'altro aiuta sempre.
 
 ## 📈 Come sale
 
@@ -45,7 +45,7 @@ Meditation sale **usandola**, fino a un massimo di **100.0**. Ogni **uso utile**
 
 | Livello | Come allenarla |
 |---------|----------------|
-| **0-100** | Consuma il mana lanciando incantesimi e poi medita per recuperarlo; ripeti. Sale anche passivamente mentre il mana si rigenera. |
+| **0-100** | Consuma il mana lanciando incantesimi e lascia che si rigeneri; ripeti. Ogni punto di mana che torna mentre il mana non è pieno è un uso utile: con il mana pieno non sale. |
 
 > ⚠️ È una **skill di classe**: oltre 60.0 e 80.0 sale solo se anche le altre due skill della classe hanno raggiunto la stessa soglia (sistema a tier, vedi [Skill](/wiki/skill)).
 
@@ -61,7 +61,7 @@ Ogni uso utile di Meditation aggiunge 75 punti di progresso a **Intelligenza (IN
 | Skill | Perché |
 |-------|--------|
 | [Magery](/wiki/skill-magery) | Più incantesimi senza pause |
-| [Focus](/wiki/skill-focus) | Rigenerazione anche in movimento |
+| [Focus](/wiki/skill-focus) | Altra rigenerazione passiva, anche della stamina |
 | [Evaluating Intelligence](/wiki/skill-evaluating-intelligence) | Il trio dell'arcanista |
 | [Necromancy](/wiki/skill-necromancy) | Anche i negromanti hanno sete di mana |
 

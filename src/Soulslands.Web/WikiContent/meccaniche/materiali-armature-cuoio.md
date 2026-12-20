@@ -15,6 +15,7 @@ Le pelli dei mostri danno alle armature di cuoio un **piccolo bonus fisso** lega
 
 - Il bonus vale per **ogni singolo pezzo** ed è un numero di punti (1, o 2 per i punti vita).
 - Un **set completo** (6 pezzi della stessa pelle) aggiunge un bonus di set dello stesso tipo, poco più grande (2-3 punti).
+- Una **rigenerazione** (HP, stamina o mana) +N sono N punti in più ogni 10 secondi, uguale per tutte e tre (**deciso da Aruto, 20/12/2026**; vedi [Statistiche](/wiki/statistiche#rigenerazione)).
 - Nessuna pelle dà bonus al danno delle armi e non esiste la [qualità eccezionale](/wiki/qualita-eccezionale).
 
 Le pelli si ottengono [scuoiando](/wiki/scuoiare-e-smembrare) le creature corrispondenti con un coltello da scuoiatore, e si cuciono con [Tailoring](/wiki/skill-tailoring). Nel mondo di Soulslands ogni creatura vive nel suo bioma: per la pelle di ettin devi cercare gli ettin nelle loro terre, per quella di serpente le paludi e le coste, per quella di drago le tane nel profondo. Vedi [Cuoio](/wiki/cuoio) e [Mostri](/wiki/mostri).

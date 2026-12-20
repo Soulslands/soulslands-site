@@ -140,7 +140,7 @@ R: Puoi usare le spell offensive della Magery in caso di necessità, ma non è i
 R: Umano per statistiche bilanciate e versatilità (fino a 115 in ogni statistica). Gargoyle per la massima resistenza (STR 135, Stone Skin). L'Umano è più mago, il Gargoyle è più tank.
 
 **D: Come gestisco il mana nelle battaglie lunghe?**
-R: Alterna bende e spell. Le bende sono gratuite, usale sempre quando puoi. Medita nei momenti di calma. Porta pozioni di mana per le emergenze. Non usare mai una spell se basta una benda.
+R: Alterna bende e spell. Le bende sono gratuite, usale sempre quando puoi. Nei momenti di calma fermati: Meditation lavora sempre, e da fermo il mana torna un po' più in fretta. Porta pozioni di mana per le emergenze. Non usare mai una spell se basta una benda.
 
 **D: Posso redimere un red contro la sua volontà?**
 R: No. La redenzione è un rito che il giocatore red chiede; il Chierico è chi la rende possibile. I dettagli sono in [Player killer e redenzione](/wiki/player-killer-e-redenzione).

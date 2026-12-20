@@ -55,7 +55,7 @@ I valori di fame, sete e aria sono in [Fame, sete e aria](/wiki/fame-sete-e-aria
 ## 💀 Cosa succede quando muori
 
 1. Il personaggio cade e lascia un **corpo** nel punto della morte (vedi [Il corpo e il bottino](#il-corpo-e-il-bottino)).
-2. Tutto ciò che indossavi e portavi nello zaino resta **nel corpo**; più avanti faranno eccezione gli oggetti benedetti.
+2. Tutto ciò che indossavi e portavi nello zaino resta **nel corpo**; più avanti faranno eccezione gli oggetti benedetti (vedi [Il corpo e il bottino](#il-corpo-e-il-bottino)).
 3. Diventi un **fantasma**; più avanti con indosso una veste grigia.
 4. Lo schermo diventa grigio e una scritta dice come sei morto e quanto manca al ritorno in vita. Le finestre dei contenitori aperti si chiudono.
 
@@ -67,7 +67,7 @@ I valori di fame, sete e aria sono in [Fame, sete e aria](/wiki/fame-sete-e-aria
 |--------|-----------|
 | **Durata minima** | Resti fantasma **almeno 1 minuto** di gioco (il tempo passato disconnesso non conta): prima non puoi tornare in vita in nessun modo |
 | **Movimento** | Puoi muoverti liberamente, attraversare l'acqua camminando sul fondale; non puoi attraversare i blocchi solidi |
-| **Interazione** | Non puoi raccogliere, usare, piazzare o scavare nulla, né aprire porte e contenitori, nemmeno il tuo corpo. Non puoi cambiare modalità né scrivere nella chat globale |
+| **Interazione** | Non puoi raccogliere, usare, piazzare o scavare nulla, né aprire porte e contenitori, nemmeno il tuo corpo. Più avanti potrai usare solo santuari e guaritori, per chiedere di tornare in vita (vedi [Come tornare in vita](#come-tornare-in-vita)). Non puoi cambiare modalità né scrivere nella chat globale |
 | **Corpo del fantasma** | Non ti fai male, non ti serve aria e non ostacoli nessuno: chi costruisce può piazzare un blocco dove sei, e tu ne esci camminando |
 | **Parlare** | Gli altri fantasmi ti sentono; ai vivi vicini arriva solo la riga "You hear a ghostly moan.", senza il tuo nome né le tue parole. Più avanti chi ha [Spirit Speak](/wiki/skill-spirit-speak) capirà le tue parole |
 | **Visibilità** | I vivi non ti vedono; gli altri fantasmi sì. Più avanti potrai manifestarti |
@@ -89,14 +89,14 @@ Più avanti arriveranno anche questi tre modi, che ti fanno tornare in vita dove
 
 | Metodo | Dove | Requisiti | Note |
 |--------|------|-----------|------|
-| 🏥 **Guaritore NPC** | Feudi, alcune città di gilda | Fantasma blu o grigio | Gratuito. I guaritori **rifiutano** i fantasmi rossi |
+| 🏥 **Guaritore NPC** | Feudi, alcune città di gilda | Fantasma blu o grigio, che usa il guaritore | Gratuito. I guaritori **rifiutano** i fantasmi rossi |
 | ✝️ **Chierico (giocatore)** | Ovunque | Un giocatore con la spell Resurrection ([Magery](/wiki/skill-magery)) o la resurrezione sacra ([Chivalry](/wiki/skill-chivalry)), tipicamente un [Chierico](/wiki/classe-chierico) | Il modo più veloce sul campo. Il fantasma deve accettare |
-| ⛩️ **Santuario** | Feudi, santuari lungo le strade, alcuni dungeon, [città di gilda](/wiki/citta-di-gilda) che lo costruiscono | Raggiungere il santuario da fantasma | Sempre disponibile. I fantasmi rossi possono usare solo i **santuari del caos**, rari e mai vicini ai feudi con guardie |
+| ⛩️ **Santuario** | Feudi, santuari lungo le strade, alcuni dungeon, [città di gilda](/wiki/citta-di-gilda) che lo costruiscono | Raggiungere il santuario da fantasma e usarlo | Sempre disponibile. I fantasmi rossi possono usare solo i **santuari del caos**, rari e mai vicini ai feudi con guardie |
 
-Quando torni in vita con uno di questi modi (regole da confermare quando arriveranno):
-- Hai **pochi punti vita** (circa il 10%), stamina e mana bassi.
+**Deciso da Aruto (20/12/2026):** a un santuario o a un guaritore chiedi di tornare in vita **usandoli**, con lo stesso tasto con cui usi qualsiasi cosa, senza scrivere nulla. Quando torni in vita con uno di questi modi:
+- Hai **10 punti vita, 10 di stamina e 10 di mana**, valori fissi uguali per tutti (**deciso da Aruto, 20/12/2026**).
+- **Nessuna protezione**: i mostri possono attaccarti subito, come i giocatori.
 - Sei **nudo**, con solo la veste da fantasma (salvo resurrezione direttamente sul corpo, vedi sotto).
-- Per qualche secondo sei protetto dagli attacchi dei mostri, non dai giocatori.
 
 > 💡 Se vieni resuscitato **vicino al tuo corpo** (entro pochi blocchi) puoi raccogliere subito tutto con un clic: un buon Chierico ti resuscita sopra il corpo.
 
@@ -115,8 +115,8 @@ Quando torni in vita con uno di questi modi (regole da confermare quando arriver
 - Anche chi muore senza niente lascia un corpo, vuoto.
 - I tempi contano solo mentre il mondo è aperto e non in pausa.
 - Un pezzo di mondo tiene al massimo 64 corpi (scelta del team): quando ne arriva uno in più, il più vecchio si dissolve prima del tempo e lascia a terra il suo contenuto.
-- **Lava.** Se muori nella **lava**, o il corpo cadendo attraverserebbe la lava, tutto ciò che portavi viene distrutto e non resta nessun corpo, qualunque sia la causa della morte (**deciso da Aruto, 17/11/2026**).
-- Più avanti gli oggetti **benedetti** (alcuni oggetti iniziali, oggetti di missione) resteranno sempre con te.
+- **Lava.** Se muori nella **lava**, o il corpo cadendo attraverserebbe la lava, tutto ciò che portavi viene distrutto e non resta nessun corpo, qualunque sia la causa della morte (**deciso da Aruto, 17/11/2026**); più avanti faranno eccezione gli oggetti benedetti.
+- Più avanti gli oggetti **benedetti** (alcuni oggetti iniziali, oggetti di missione) resteranno sempre con te, in ogni morte, **anche nella lava**. Un oggetto benedetto dentro una borsa esce dalla borsa e resta con te, mentre la borsa va nel corpo (**deciso da Aruto, 20/12/2026**).
 - Se il mondo ha la regola **tieni l'inventario** (`keep_inventory`, spenta di partenza), alla morte tieni tutto e non resta nessun corpo, anche nella lava e anche in un mondo hardcore.
 - La **banca** e le **case** sono al sicuro: ciò che lasci lì non si perde mai morendo (vedi [Persistenza del mondo](/wiki/persistenza-del-mondo)).
 

@@ -29,9 +29,13 @@ Il lancio segue 4 fasi. Come tutto il combattimento è deterministico ([Regole d
 ### Fase 1 — Attivazione
 Quando scegli un incantesimo dal libro (o dalla barra rapida), il gioco controlla che:
 - tu sia vivo e in grado di lanciare;
+- l'incantesimo sia in un **libro degli incantesimi** che porti con te, oppure tu lo lanci da una **pergamena** (vedi [Libro e pergamene](#libro-e-pergamene));
+- tu abbia i **reagenti** dell'incantesimo (lanciando da una pergamena non servono);
 - tu abbia abbastanza **mana** (il costo scende con la skill: pieno a Magery 0.0, 70% a 100.0);
 - tu non sia paralizzato o congelato;
 - la zona in cui ti trovi permetta la magia.
+
+Se manca qualcosa l'incantesimo non parte e non costa nulla. La rigenerazione del mana non dipende da questa fase: [Meditation](/wiki/skill-meditation) è passiva e lavora sempre, ridotta solo dal tipo di armatura.
 
 ### Fase 2 — Scelta del bersaglio
 Il bersaglio è ciò che **guardi** quando attivi l'incantesimo: in prima persona l'entità al centro del mirino, in visuale isometrica quella sotto il cursore. Può essere un mostro, un animale, un giocatore o qualsiasi altra entità, e resta lo stesso fino alla fine del lancio. Se non guardi niente di valido, l'incantesimo non parte e **non costa nulla**.
@@ -67,9 +71,24 @@ Al termine della concentrazione il gioco verifica che il bersaglio sia ancora va
 
 Se **tutto è valido**: l'incantesimo colpisce, mana e reagenti vengono consumati.
 
-Se il **bersaglio non è più valido**: l'incantesimo fallisce. Perdi **metà del mana** e i **reagenti**.
+Se il **bersaglio non è più valido**: l'incantesimo fallisce. Perdi **metà del mana**; i **reagenti restano** nello zaino, perché si consumano solo quando l'incantesimo parte.
 
 **Nessun tempo di ricarica**: subito dopo puoi lanciarne un altro.
+
+---
+
+## 📖 Libro e pergamene
+
+**Deciso da Aruto (20/12/2026):** un **libro degli incantesimi** nuovo è **vuoto**, e gli incantesimi ci entrano dalle **pergamene magiche**, come in Ultima Online.
+
+Una pergamena ha **due usi**, e tutti e due la consumano:
+
+| Uso | Come | Cosa costa |
+|-----|------|-----------|
+| **Lanciarla** | La lanci una volta, senza libro e senza reagenti: la pergamena prende il posto dei reagenti | Mana, skill, bersaglio e tempi sono quelli di un lancio dal libro. La pergamena si consuma solo quando l'incantesimo parte: se il lancio è interrotto, annullato o il bersaglio non è più valido, la pergamena resta e perdi metà del mana come sempre |
+| **Scriverla nel libro** | La usi su un libro degli incantesimi della sua skill (una pergamena di Magery su un libro di Magery) | La pergamena sparisce e il suo incantesimo resta nel libro: da quel momento lo lanci dal libro, con i reagenti |
+
+Dal libro lanci solo gli incantesimi che contiene, e solo se il libro è con te. Le pergamene si scrivono con [Inscription](/wiki/skill-inscription) o si trovano nel bottino di alcune creature.
 
 ---
 
@@ -81,22 +100,29 @@ Il danno di un incantesimo è un valore unico per incantesimo (nessun intervallo
 
 ## ⚡ Interruzione
 
-Durante la concentrazione alcuni eventi fanno fallire l'incantesimo.
+Durante la concentrazione alcuni eventi fanno fallire l'incantesimo. Ogni interruzione costa come un annullamento: **metà del mana**, e i **reagenti non si consumano**.
+
+**Deciso da Aruto (20/12/2026):** un lancio interrotto perde metà del mana, come uno annullato; i reagenti si consumano solo quando l'incantesimo parte; oltre a colpi e frecce interrompe il danno fisico di cadute ed esplosioni, mai il danno che arriva nel tempo (veleno, fiamme, fame).
 
 ### Danno fisico
-Se subisci un **colpo fisico** (spada, freccia, mazza, arma da lancio...) l'incantesimo **fallisce sempre**. Nemmeno l'incantesimo *Protection* aiuta.
-- **Mana perso**: tutto.
+Se subisci **danno fisico** l'incantesimo **fallisce sempre**: un colpo (spada, mazza, arma da lancio...), una freccia, una caduta che ti ferisce, un'esplosione. Nemmeno l'incantesimo *Protection* aiuta.
+- **Mana perso**: metà.
+- **Reagenti**: non consumati.
 
-### Danno non fisico
-Se subisci **danno magico** (fuoco, freddo, veleno, energia) l'incantesimo **fallisce**, a meno che tu abbia attivo *Protection*: con *Protection* il danno non fisico non ti interrompe mai.
-- **Mana perso**: tutto.
+### Danno diretto di un incantesimo
+Se un incantesimo nemico ti colpisce direttamente (fuoco, freddo, energia...) l'incantesimo **fallisce**, a meno che tu abbia attivo *Protection*: con *Protection* il danno di un incantesimo non ti interrompe mai.
+- **Mana perso**: metà.
+- **Reagenti**: non consumati.
+
+### Danno nel tempo
+Il danno che arriva un po' alla volta **non interrompe mai** il lancio: il veleno, le fiamme che ti bruciano addosso, la fame e la sete. Toglie vita, ma la concentrazione va avanti.
 
 ### Annullamento volontario
 Puoi annullare il lancio:
 1. passando dalla modalità guerra a quella pace (o viceversa) con il tasto dedicato;
 2. lanciando un altro incantesimo prima che finisca la concentrazione.
 
-È meno costoso di un'interruzione:
+Costa come un'interruzione:
 - **Mana perso**: metà.
 - **Reagenti**: non consumati.
 
@@ -104,10 +130,13 @@ Puoi annullare il lancio:
 
 | Causa | Mana perso | Reagenti persi | Protection aiuta? |
 |-------|-----------|----------------|-------------------|
-| Danno fisico | Tutto | No | No: fallimento garantito |
-| Danno non fisico | Tutto | No | Sì: con Protection attivo non interrompe |
+| Danno fisico (colpi, frecce, cadute, esplosioni) | Metà | No | No: fallimento garantito |
+| Danno diretto di un incantesimo | Metà | No | Sì: con Protection attivo non interrompe |
+| Danno nel tempo (veleno, fiamme, fame, sete) | Nessuno: non interrompe | No | — |
 | Cambio modalità / nuovo incantesimo | Metà | No | — |
-| Bersaglio non valido | Metà | Sì | — |
+| Bersaglio non valido | Metà | No | — |
+
+I reagenti, o la pergamena se lanci da una pergamena, si consumano solo quando l'incantesimo parte.
 
 > Ogni fallimento produce un **effetto visivo** sopra la testa di chi lancia e un **suono** caratteristico: tu e i tuoi avversari saprete che l'incantesimo è andato a vuoto.
 
@@ -116,8 +145,8 @@ Puoi annullare il lancio:
 ## 🛡️ Il ruolo di Protection
 
 *Protection* (secondo cerchio di Magery) ha un ruolo preciso:
-- **Non protegge** dai danni fisici: un colpo di spada interrompe sempre.
-- **Protegge** dai danni magici: fa sì che nessun incantesimo nemico interrompa il tuo (il danno magico non ti interrompe più).
+- **Non protegge** dai danni fisici: un colpo di spada, una freccia, una caduta o un'esplosione interrompono sempre.
+- **Protegge** dai danni magici: fa sì che nessun incantesimo nemico interrompa il tuo (il danno diretto di un incantesimo non ti interrompe più).
 - **Penalità**: riduce il tuo Faster Casting di 2.
 
 Contro altri maghi ti rende più sicuro ma più lento; contro i guerrieri non serve.
@@ -131,7 +160,7 @@ Contro altri maghi ti rende più sicuro ma più lento; contro i guerrieri non se
 - Usa *Protection* contro altri maghi.
 - **Muoviti** mentre lanci: non restare fermo.
 - **Usa il terreno**: lancia da dietro una copertura, sali su un rialzo, metti un blocco tra te e un guerriero che ti carica.
-- Sotto pressione, **annulla** il lancio per perdere solo metà del mana invece di tutto.
+- Sotto pressione puoi **annullare** il lancio: perdi metà del mana, come se ti interrompessero, ma scegli tu quando e puoi subito spostarti o lanciarne un altro.
 - Niente tempo di ricarica: se non vieni interrotto puoi lanciare in rapida successione.
 
 ### Per i guerrieri
@@ -148,8 +177,8 @@ Contro altri maghi ti rende più sicuro ma più lento; contro i guerrieri non se
 
 ## 💡 Consigli
 - Impara a riconoscere il **suono del fallimento**: ti dice che l'avversario ha sprecato un incantesimo.
-- Un singolo **colpo fisico** basta a interrompere un mago.
-- Meglio **annullare** e perdere metà del mana che subire un'interruzione e perderlo tutto.
+- Un singolo **colpo fisico** basta a interrompere un mago; anche una caduta o un'esplosione lo interrompono.
+- Annullare e subire un'interruzione costano uguale, metà del mana; i reagenti si perdono solo quando l'incantesimo parte.
 - Il **Faster Casting** è fondamentale: meno tempo passi a concentrarti, meno occasioni dai di interromperti.
 - Un **Elfo Oscuro** con INT totale ≥ 170 ottiene +2 FC razziale: il lancio più veloce del gioco.
 
@@ -164,7 +193,10 @@ R: Sì, liberamente, anche saltare. Non sei mai bloccato.
 R: Cambiando modalità guerra/pace o lanciando un altro incantesimo. Perdi metà del mana di quello annullato.
 
 **D: Il danno da veleno interrompe il lancio?**
-R: È danno non fisico: interrompe il lancio, a meno che tu abbia *Protection* attivo. Il danno fisico invece interrompe sempre, anche con *Protection*.
+R: No. Il danno che arriva nel tempo (veleno, fiamme che bruciano addosso, fame e sete) non interrompe mai. Il danno fisico (colpi, frecce, cadute, esplosioni) interrompe sempre, anche con *Protection*; il danno diretto di un incantesimo nemico interrompe, a meno che tu abbia *Protection* attivo.
+
+**D: Posso lanciare un incantesimo che non è nel mio libro?**
+R: Solo da una pergamena di quell'incantesimo, che si consuma quando l'incantesimo parte. Per averlo nel libro usa la pergamena sul libro (vedi [Libro e pergamene](#libro-e-pergamene)).
 
 **D: C'è un tempo di ricarica tra un incantesimo e l'altro?**
 R: No. I limiti sono il mana e il tempo di concentrazione del successivo.
@@ -173,7 +205,7 @@ R: No. I limiti sono il mana e il tempo di concentrazione del successivo.
 R: Dipende dal nemico. Contro guerrieri e arcieri non serve e ti rallenta (-2 FC). Contro altri maghi può salvarti incantesimi importanti.
 
 **D: E se il bersaglio esce dal raggio o si nasconde dietro un muro durante la concentrazione?**
-R: Alla fine della concentrazione il gioco controlla raggio e linea di vista. Se non sono validi l'incantesimo fallisce: perdi metà del mana e i reagenti.
+R: Alla fine della concentrazione il gioco controlla raggio e linea di vista. Se non sono validi l'incantesimo fallisce: perdi metà del mana, mentre i reagenti restano.
 
 ---
 

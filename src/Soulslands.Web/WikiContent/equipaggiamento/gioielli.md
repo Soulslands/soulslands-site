@@ -62,7 +62,7 @@ I gioielli magici si trovano **nel bottino** dei mostri, nei forzieri delle dung
 | **Danno aumentato** (Damage Increase) | Aumenta il danno delle armi | +5 |
 | **Potenziamento pozioni** (Enhance Potions) | Le pozioni sono più efficaci | +5 (deciso da Aruto, 31/10/2026) |
 | **Resistenza** (una delle 5) | Aumenta una resistenza | +4 punti |
-| **Rigenerazione** (vita, stamina o mana) | Rigenera più in fretta | +2 |
+| **Rigenerazione** (vita, stamina o mana) | Aggiunge punti ogni 10 secondi, uguale per vita, stamina e mana (vedi [Statistiche](/wiki/statistiche#rigenerazione)) | +2 (2 punti ogni 10 s) |
 | **Visione notturna** (Night Sight) | Vedi al buio nelle grotte | sì / no |
 
 > ⚠️ Le resistenze date dai gioielli contano nel limite di **18 punti per singola resistenza** (nessun tetto sul totale) del [Sistema armature](/wiki/sistema-armature).

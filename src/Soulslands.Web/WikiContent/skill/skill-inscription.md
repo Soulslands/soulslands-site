@@ -26,6 +26,12 @@ visibility: Pubblica
 
 **Inscription** scrive **pergamene magiche** (incantesimi pronti da lanciare una volta), **libri degli incantesimi** vuoti, rune per il viaggio e libri. Per scrivere una pergamena devi conoscere l'incantesimo e avere mana e reagenti.
 
+Una pergamena ha **due usi**, e tutti e due la consumano (**deciso da Aruto, 20/12/2026**):
+- la **lanci** una volta, senza libro e senza reagenti (mana e skill come un lancio normale; la pergamena si consuma solo quando l'incantesimo parte);
+- la **usi su un libro degli incantesimi** della sua skill, e il suo incantesimo entra nel libro.
+
+Un libro degli incantesimi nasce vuoto: le pergamene sono il modo per riempirlo, e chi scrive pergamene rifornisce ogni mago. Vedi [Sistema di casting](/wiki/sistema-di-casting#libro-e-pergamene).
+
 Inoltre Inscription dà un **piccolo bonus al danno magico** e alla durata di alcuni incantesimi di protezione.
 
 ## 🧱 Nel mondo a voxel

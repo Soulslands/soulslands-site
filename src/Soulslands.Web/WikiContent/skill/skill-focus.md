@@ -23,7 +23,7 @@ visibility: Pubblica
 
 ## 📜 Cosa fa
 
-**Focus** è la capacità di restare concentrati sotto sforzo. È una skill **passiva**: aumenta la rigenerazione della **stamina** e, in misura minore, quella del **mana**, anche mentre combatti o ti muovi (a differenza di [Meditation](/wiki/skill-meditation), che rende al meglio da fermo).
+**Focus** è la capacità di restare concentrati sotto sforzo. È una skill **passiva**: aumenta la rigenerazione della **stamina** e, in misura minore, quella del **mana**, anche mentre combatti o ti muovi (come [Meditation](/wiki/skill-meditation), che però riguarda solo il mana).
 
 ## 🧱 Nel mondo a voxel
 
