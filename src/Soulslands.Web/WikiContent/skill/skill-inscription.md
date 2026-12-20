@@ -32,7 +32,7 @@ Una pergamena ha **due usi**, e tutti e due la consumano (**deciso da Aruto, 20/
 
 Un libro degli incantesimi nasce vuoto: le pergamene sono il modo per riempirlo, e chi scrive pergamene rifornisce ogni mago. Vedi [Sistema di casting](/wiki/sistema-di-casting#libro-e-pergamene).
 
-Inoltre Inscription dà un **piccolo bonus al danno magico** e alla durata di alcuni incantesimi di protezione.
+Inscription non aggiunge danno magico né durata agli incantesimi: il danno di un incantesimo è fisso più INT/10 di chi lancia (vedi [Sistema di casting](/wiki/sistema-di-casting)).
 
 ## 🧱 Nel mondo a voxel
 
