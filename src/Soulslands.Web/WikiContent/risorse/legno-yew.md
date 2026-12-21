@@ -47,7 +47,7 @@ Ogni specie d'albero è un tipo di tronco riconoscibile a vista. Vedi [Biomi](/w
 
 | Proprietà | Bonus |
 |-----------|-------|
-| Resistenza Fisica | +3 |
+| Resistenza Fisica | +3 punti |
 | Durabilità | +20 |
 
 ## 🏗️ Bonus sulle strutture
