@@ -96,9 +96,5 @@ public static class SiteFiles
         /lib/*
           Cache-Control: public, max-age=31536000, immutable
 
-        # Raw benchmark files are downloads, as on the dynamic site.
-        /benchmark/:milestone/raw/*
-          Content-Disposition: attachment
-
         """;
 }

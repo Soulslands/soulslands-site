@@ -1,6 +1,6 @@
 # Soulslands: sito web
 
-Sito ufficiale di Soulslands: pagine del gioco, devlog, pagine dei benchmark e wiki pubblica. È un **sito statico**: `scripts/build-static.sh` produce la cartella `dist/` e Cloudflare la serve su `soulslands.mahoroba.studio`.
+Sito ufficiale di Soulslands: pagine del gioco, devlog e wiki pubblica. È un **sito statico**: `scripts/build-static.sh` produce la cartella `dist/` e Cloudflare la serve su `soulslands.mahoroba.studio`.
 
 Tutto quello che ha bisogno di un server sta nel sito dello studio Mahoroba (`Arutosio/mahoroba-website`, SoulslandsGame ADR-0024): account, accesso, acquisto, key regalo, download, pagine legali, API del launcher e del session server (`/api/games/soulslands/`) e la bacheca degli annunci. Questo sito non ha account, database, cookie né segreti: rimanda allo studio con dei link.
 
@@ -22,7 +22,7 @@ L'anteprima mostra le stesse pagine della build statica, lette dai file di `Wiki
 | `Studio:AccountUrl` | Host degli account dello studio (negozio, download, key regalo, bacheca); sempre `https://` (con `http://` il sito non parte) | `https://account.mahoroba.studio` |
 | `Studio:StudioUrl` | Pagine dello studio (privacy, termini, contatti) | `https://mahoroba.studio` |
 | `Site:BaseUrl` | Indirizzo pubblico del sito, per i link assoluti del feed | vuoto (`dotnet run`); `https://soulslands.mahoroba.studio` nella build |
-| `Wiki:Directory`, `Devlog:Directory`, `Benchmark:Directory` | Cartelle di wiki, devlog e benchmark (assolute o relative alla cartella del sito); i test le puntano alle fixture | `WikiContent`, `WikiContent/devlog`, `WikiContent/benchmark` |
+| `Wiki:Directory`, `Devlog:Directory` | Cartelle di wiki e devlog (assolute o relative alla cartella del sito); i test le puntano alle fixture | `WikiContent`, `WikiContent/devlog` |
 
 ## Test
 
@@ -30,7 +30,7 @@ L'anteprima mostra le stesse pagine della build statica, lette dai file di `Wiki
 dotnet test
 ```
 
-I test non creano file di database (`NoDatabaseTests` lo verifica) e non leggono `WikiContent/` dove non serve: post, benchmark e pagine di prova vengono dalle fixture in `tests/Soulslands.Web.Tests/Fixtures/`.
+I test non creano file di database (`NoDatabaseTests` lo verifica) e non leggono `WikiContent/` dove non serve: post e pagine di prova vengono dalle fixture in `tests/Soulslands.Web.Tests/Fixtures/`.
 
 I test nel browser (Playwright, Chromium headless) stanno in `tests/Soulslands.Web.E2E/`, fuori da `Soulslands.slnx`, così `dotnet test` dalla radice non richiede un browser. Avviano il sito vero su Kestrel con una porta libera, e `StaticSiteE2ETests` prova la `dist/` servita come da Cloudflare. Per eseguirli la prima volta:
 
@@ -83,22 +83,11 @@ La cartella si può cambiare con `Devlog:Directory` (percorso assoluto o relativ
 
 Il feed Atom (`/devlog/feed.xml`) costruisce id e link da `Site:BaseUrl` (es. `https://soulslands.arutosio.com`), così restano stabili qualunque sia l'indirizzo della richiesta; se è vuoto (`dotnet run`) li prende dalla richiesta. Nella build statica lo imposta `scripts/build-static.sh` (variabile `SITE_BASE_URL`, predefinita `https://soulslands.mahoroba.studio`).
 
-## Benchmark
-
-I risultati dei benchmark sono file JSON nel formato v1 definito dall'ADR-0002 di SoulslandsGame (`docs/adr/0002-benchmark-result-v1.md`, schema in `docs/benchmark/`). Li pubblica il wiki-writer in `src/Soulslands.Web/WikiContent/benchmark/<milestone>/`, un file per scenario e macchina (`<scenario>--<macchina>.json`); i file grezzi stanno in `<milestone>/raw/`. Come per il devlog, il sito li legge al primo accesso e li tiene in memoria.
-
-- `/benchmark/{milestone}` (per esempio `/benchmark/m0`): una pagina pubblica per milestone con commit, data, hardware, sistema operativo, versioni e impostazioni di Soulslands e di Minecraft, scenario e la tabella delle metriche (p50, p99, massimo, soglia, valore di Minecraft). Le righe in cui Minecraft fa meglio sono segnate e mai nascoste; i valori di Minecraft con `origin: estimate` compaiono come stima con la fonte. Una milestone senza file validi risponde 404.
-- `/benchmark/{milestone}/raw/{file}`: scarica un file grezzo, solo se un risultato di quella milestone lo elenca in `raw`.
-- Un file con `format_version` diverso da 1, o senza un campo obbligatorio, viene ignorato e segnalato nel log con il suo percorso; gli altri file restano visibili. I campi sconosciuti vengono ignorati.
-- La build statica copia in `dist/` ogni file grezzo elencato da un risultato; i file `.json` restano in `WikiContent/` (le pagine li mostrano già).
-
-La cartella si può cambiare con `Benchmark:Directory` (percorso assoluto o relativo alla cartella del sito); i test usano le fixture in `tests/Soulslands.Web.Tests/Fixtures/Benchmark/`, copiate dagli esempi dell'ADR, che non sono misure e non vanno mai copiate in `WikiContent/`.
-
 ## Sito statico su Cloudflare
 
 `soulslands.mahoroba.studio` è un sito statico servito da Cloudflare Workers come *static assets* (progetto Workers Builds `soulslands-site`, configurazione in `wrangler.jsonc`: solo file, nessuno script Worker). `scripts/build-static.sh` avvia il sito in memoria (`src/Soulslands.StaticExport`, nessuna porta aperta), visita ogni pagina pubblica come un visitatore anonimo e scrive tutto in `dist/`:
 
-- ogni pagina come `<percorso>/index.html` (la home `index.html`, la pagina 404 `404.html`), il feed `devlog/feed.xml`, i file grezzi dei benchmark e i file di `wwwroot` che le pagine usano;
+- ogni pagina come `<percorso>/index.html` (la home `index.html`, la pagina 404 `404.html`), il feed `devlog/feed.xml` e i file di `wwwroot` che le pagine usano;
 - `_redirects`: le vecchie pagine passate allo studio (`/Acquista`, `/Riscatta`, `/Download` sull'host degli account, `/Privacy`, `/Termini`, `/Contatti` sul sito dello studio), `/Preferenze` verso la home e le grafie minuscole (`/media`, `/download`...), perché Cloudflare distingue maiuscole e minuscole;
 - `_headers`: Content-Security-Policy senza script inline (gli stili inline restano permessi: li usano i diagrammi mermaid e le barre di avanzamento), `nosniff`, `Referrer-Policy`, `X-Frame-Options: DENY`, `Permissions-Policy`;
 - `wiki/indice-ricerca.json`: l'indice della ricerca nella wiki, filtrato nel browser.
@@ -144,9 +133,9 @@ Aspetto e struttura sono separati. Tutti i colori del sito stanno in `wwwroot/cs
 
 ```
 src/Soulslands.Web/
-  Pages/            home, wiki, devlog, benchmark, regole, media, stato, pagine di errore
-  Services/         wiki (WikiStore, regola delle pagine pubbliche), Markdown, devlog, benchmark, indice di ricerca, link allo studio
-  WikiContent/      le pagine della wiki in Markdown; devlog/ contiene i post, benchmark/ i risultati dei benchmark
+  Pages/            home, wiki, devlog, regole, media, stato, pagine di errore
+  Services/         wiki (WikiStore, regola delle pagine pubbliche), Markdown, devlog, indice di ricerca, link allo studio
+  WikiContent/      le pagine della wiki in Markdown; devlog/ contiene i post
 src/Soulslands.StaticExport/   la build statica (dist/), avviata da scripts/build-static.sh
 tests/Soulslands.Web.Tests/    test unitari e di integrazione
 tests/Soulslands.Web.E2E/      test nel browser (Playwright)

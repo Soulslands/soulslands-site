@@ -139,7 +139,7 @@ public class StaticSiteE2ETests(StaticSiteFixture site) : IClassFixture<StaticSi
     {
         var wikiPage = "/wiki/" + SearchIndex()[0].GetProperty("slug").GetString();
         var (page, errors) = await site.NewPageAsync();
-        foreach (var path in new[] { "/", "/wiki", wikiPage, "/devlog", FirstPostPath(), "/benchmark", "/Regole", "/Media", "/Stato" })
+        foreach (var path in new[] { "/", "/wiki", wikiPage, "/devlog", FirstPostPath(), "/Regole", "/Media", "/Stato" })
         {
             var response = await page.GotoAsync(site.SiteUrl + path, new PageGotoOptions { WaitUntil = WaitUntilState.NetworkIdle });
             Assert.True(response?.Status == 200, $"{path}: {response?.Status}");

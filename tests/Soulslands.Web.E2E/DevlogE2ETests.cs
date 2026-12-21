@@ -18,7 +18,7 @@ public class DevlogE2ETests(BrowserFixture browser)
         var titles = page.Locator(".devlog-item h2 a");
         await Expect(titles).ToHaveCountAsync(3);
         // Newest first.
-        Assert.Equal(["Benchmark pubblici", "Il piano delle milestone", "Il sito è pronto"], await titles.AllInnerTextsAsync());
+        Assert.Equal(["Le prime regole", "Il piano delle milestone", "Il sito è pronto"], await titles.AllInnerTextsAsync());
 
         await titles.Nth(1).ClickAsync();
         await Expect(page).ToHaveURLAsync(Url("/devlog/secondo-post"));
@@ -56,7 +56,7 @@ public class DevlogE2ETests(BrowserFixture browser)
         Assert.Equal("Devlog di Soulslands", feed.Element(atom + "title")!.Value);
         var entries = feed.Elements(atom + "entry").ToList();
         Assert.Equal(3, entries.Count);
-        Assert.Equal("Benchmark pubblici", entries[0].Element(atom + "title")!.Value);
+        Assert.Equal("Le prime regole", entries[0].Element(atom + "title")!.Value);
         Assert.EndsWith("/devlog/terzo-post", entries[0].Element(atom + "link")!.Attribute("href")!.Value);
     }
 
@@ -68,9 +68,9 @@ public class DevlogE2ETests(BrowserFixture browser)
 
         var block = page.Locator("section[aria-labelledby=home-devlog-title]");
         await Expect(block.GetByRole(AriaRole.Heading, new() { Name = "Dal devlog" })).ToBeVisibleAsync();
-        await Expect(block.Locator(".devlog-item").First).ToContainTextAsync("Benchmark pubblici");
+        await Expect(block.Locator(".devlog-item").First).ToContainTextAsync("Le prime regole");
 
-        await block.GetByRole(AriaRole.Link, new() { Name = "Benchmark pubblici" }).ClickAsync();
+        await block.GetByRole(AriaRole.Link, new() { Name = "Le prime regole" }).ClickAsync();
         await Expect(page).ToHaveURLAsync(Url("/devlog/terzo-post"));
 
         await page.GotoAsync(Url("/"));
@@ -79,7 +79,7 @@ public class DevlogE2ETests(BrowserFixture browser)
     }
 
     [Fact]
-    public async Task MenuLinksReachDevlogAndBenchmark()
+    public async Task MenuLinkReachesDevlog()
     {
         var page = await browser.NewPageAsync();
         await page.GotoAsync(Url("/Regole"));
@@ -88,16 +88,10 @@ public class DevlogE2ETests(BrowserFixture browser)
         await nav.GetByRole(AriaRole.Link, new() { Name = "Devlog", Exact = true }).ClickAsync();
         await Expect(page).ToHaveURLAsync(Url("/devlog"));
         await Expect(page.Locator("h1")).ToHaveTextAsync("Devlog");
-
-        await nav.GetByRole(AriaRole.Link, new() { Name = "Benchmark", Exact = true }).ClickAsync();
-        await Expect(page).ToHaveURLAsync(Url("/benchmark"));
-        await Expect(page.Locator("h1")).ToHaveTextAsync("Benchmark");
     }
 
     [Theory]
     [InlineData("/devlog/non-esiste")]
-    [InlineData("/benchmark/m9")]
-    [InlineData("/benchmark/storia/nessuna.metrica")]
     public async Task UnknownPagesAnswer404(string path)
     {
         var page = await browser.NewPageAsync();

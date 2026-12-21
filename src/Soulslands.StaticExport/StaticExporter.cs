@@ -7,14 +7,13 @@ using Microsoft.AspNetCore.Routing;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Options;
 using Soulslands.Web.Services;
-using Soulslands.Web.Services.Benchmarks;
 using Soulslands.Web.Services.Devlog;
 
 namespace Soulslands.StaticExport;
 
 // Renders every public page of the site into a folder Cloudflare (or python3 -m http.server)
 // serves as is: pages as <path>/index.html, the home page as index.html, the not-found page as
-// 404.html, every other response (feed, raw benchmark files, wwwroot files) at its own path.
+// 404.html, every other response (feed, search index, wwwroot files) at its own path.
 // Starts from the known routes, then follows every same-origin href, src and CSS url() it finds.
 public static partial class StaticExporter
 {
@@ -255,26 +254,6 @@ public static partial class StaticExporter
             yield return Page("/Devlog/Post", new { slug = post.Slug });
         }
         yield return DevlogFeed.Path;
-        var benchmarks = services.GetRequiredService<BenchmarkStore>();
-        yield return Page("/Benchmark/Index");
-        foreach (var milestone in BenchmarkHistory.Milestones(benchmarks.Files))
-        {
-            yield return Page("/Benchmark/Milestone", new { milestone = milestone.Milestone });
-        }
-        foreach (var metric in BenchmarkHistory.Series(benchmarks.Files).Select(s => s.Metric).Distinct())
-        {
-            yield return Page("/Benchmark/History", new { metric });
-        }
-        foreach (var file in benchmarks.Files)
-        {
-            foreach (var raw in file.Result.Raw ?? [])
-            {
-                if (raw.Path is { } path && benchmarks.RawFilePath(file.Milestone, path) is not null)
-                {
-                    yield return $"/benchmark/{Uri.EscapeDataString(file.Milestone)}/{string.Join('/', path.Split('/').Select(Uri.EscapeDataString))}";
-                }
-            }
-        }
     }
 
     private static int PublicSourcePages(string wiki) =>

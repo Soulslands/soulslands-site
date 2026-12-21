@@ -7,7 +7,7 @@ public sealed record ExportOptions
     // Emptied and written by the export; refused when it holds files of something else.
     public required string OutputDirectory { get; init; }
 
-    // The WikiContent/ folder the site is built from (wiki pages, devlog/, benchmark/); default the
+    // The WikiContent/ folder the site is built from (wiki pages, devlog/); default the
     // repository's src/Soulslands.Web/WikiContent, found from the current folder upwards.
     public string? WikiDirectory { get; init; }
 

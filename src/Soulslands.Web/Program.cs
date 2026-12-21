@@ -1,10 +1,9 @@
 using Soulslands.Web.Services;
-using Soulslands.Web.Services.Benchmarks;
 using Soulslands.Web.Services.Devlog;
 
 // The Soulslands site is static (W-21, W-22): scripts/build-static.sh renders these pages into
 // dist/ with Soulslands.StaticExport, and Cloudflare serves the files. This app is the generator
-// and its local preview (dotnet run): pages read WikiContent/ (wiki, devlog, benchmark results)
+// and its local preview (dotnet run): pages read WikiContent/ (wiki pages and devlog posts)
 // from files, with no database, no sign-in and no cookies.
 var builder = WebApplication.CreateBuilder(args);
 
@@ -23,8 +22,6 @@ builder.Services.Configure<WikiOptions>(builder.Configuration.GetSection(WikiOpt
 builder.Services.AddSingleton<WikiStore>();
 builder.Services.Configure<DevlogOptions>(builder.Configuration.GetSection(DevlogOptions.Section));
 builder.Services.AddSingleton<DevlogStore>();
-builder.Services.Configure<BenchmarkOptions>(builder.Configuration.GetSection(BenchmarkOptions.Section));
-builder.Services.AddSingleton<BenchmarkStore>();
 
 var app = builder.Build();
 
