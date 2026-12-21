@@ -1,6 +1,6 @@
 ---
 name: website-dotnet
-description: Conventions of the two ASP.NET Core .NET 10 Razor Pages repos - soulslands-site (the static Soulslands site - devlog, benchmark and wiki pages read from files, exported to Cloudflare, no database) and mahoroba-website (the studio app - Identity, OIDC provider, EF Core with SQLite and Postgres migrations, Stripe, gift keys, launcher/session API, email). Use before changing or testing code in either repo.
+description: Conventions of the two ASP.NET Core .NET 10 Razor Pages repos - soulslands-site (the static Soulslands site - devlog and wiki pages read from files, exported to Cloudflare, no database) and mahoroba-website (the studio app - Identity, OIDC provider, EF Core with SQLite and Postgres migrations, Stripe, gift keys, launcher/session API, email). Use before changing or testing code in either repo.
 ---
 
 # Website conventions (soulslands-site and mahoroba-website)
@@ -16,7 +16,7 @@ Both repos have their own `CLAUDE.md`: read it first. Which feature lives in whi
 - C#: file-scoped namespaces, primary constructors, collection expressions `[]`, `required` members. Code, identifiers, comments and commits in English.
 - Colours (and in the studio fonts) live in one CSS file, checked by `ThemeTests`: soulslands-site `wwwroot/css/theme.css`, mahoroba-website `wwwroot/css/tokens.css` (`DESIGN.md`).
 - Tests: xUnit with `WebApplicationFactory` through a `SiteFactory` in the test project, `IClassFixture<SiteFactory>`; per-test settings with `WithWebHostBuilder(b => b.UseSetting(...))`. Playwright tests are in `tests/*.E2E`, outside the solution. Every new endpoint, page rule or refusal gets a test.
-- Page text: soulslands-site in Italian (page folders too: `Pages/Wiki`, `Devlog`, `Benchmark`); mahoroba-website in English with Japanese under `/ja` (`@T["English"]` plus `Resources/SharedResource.ja.resx`), Italian only on the dev host.
+- Page text: soulslands-site in Italian (page folders too: `Pages/Wiki`, `Devlog`); mahoroba-website in English with Japanese under `/ja` (`@T["English"]` plus `Resources/SharedResource.ja.resx`), Italian only on the dev host.
 
 ## soulslands-site (static)
 
@@ -24,11 +24,12 @@ Solution `Soulslands.slnx`: `src/Soulslands.Web` (the Razor app), `src/Soulsland
 
 - The site is static (W-21, W-22). `scripts/build-static.sh` runs `src/Soulslands.StaticExport`, which hosts the Razor app in memory (`WebApplicationFactory`), crawls every public page as an anonymous visitor and writes `dist/` with `_headers`, `_redirects` and the wiki search index. Cloudflare Workers Builds (project `soulslands-site`, static assets only, `wrangler.jsonc` `build.command`) runs it on every push to `main`.
 - Nothing dynamic comes back: no database, sign-in, cookie, form, secret or endpoint that writes. A dynamic feature belongs in the studio app. The export fails on runtime markers (sign-in, Admin, server list, `document.cookie`) and on an internal link without a file.
-- Content is files read once at startup: `WikiStore` (wiki pages, slug rule `WikiStore.IsValidSlug`), `DevlogStore` (`WikiContent/devlog/`), `BenchmarkStore` (`WikiContent/benchmark/`). The only minimal APIs are `DevlogFeed` and `SearchIndex` (`/wiki/indice-ricerca.json`).
+- Content is files read once at startup: `WikiStore` (wiki pages, slug rule `WikiStore.IsValidSlug`), `DevlogStore` (`WikiContent/devlog/`). The only minimal APIs are `DevlogFeed` and `SearchIndex` (`/wiki/indice-ricerca.json`).
+- No benchmarks (Aruto, docs/decisions.md 2026-12-21): soulslands-site holds no benchmark page, result file or machine id; benchmark pages are staff pages in soulslands-hq `wiki/sviluppo/benchmark/` (ADR-0002). `SiteTests.NoBenchmarkPageAnswers` and `StaticExportTests.ExportHasNoBenchmarkPart` guard it.
 - Public pages only: `Services/PublicPages.cs` (CODEOWNERS) fails closed. A wiki page needs exactly `visibility: Pubblica`, a post that or nothing; anything else stops `dotnet run` and the export, naming the file (ADR-0035). Page content in `WikiContent/` belongs to `wiki-writer`; the engine is yours.
 - "Aggiornata il" is the last Git commit of each file (`GitDates`). `build-static.sh` unshallows a shallow clone first; a test that needs dates builds a temp repository (`TestGit`).
 - `dist/` must stay byte-stable: Razor emits the source indentation, so removing an `@if` wrapper changes the output. When a layout changes, build `dist/` at the base and at the head and compare with `diff -r`.
-- Options: `Studio`, `Site`, `Wiki`, `Devlog`, `Benchmark`. Links to the studio come from `StudioOptions` (`Studio:AccountUrl`, https only, and `Studio:StudioUrl`). Pages moved to the studio redirect through `SiteFiles.MovedPages` (`dist/_redirects`).
+- Options: `Studio`, `Site`, `Wiki`, `Devlog`. Links to the studio come from `StudioOptions` (`Studio:AccountUrl`, https only, and `Studio:StudioUrl`). Pages moved to the studio redirect through `SiteFiles.MovedPages` (`dist/_redirects`).
 - Tests: `SiteFactory` (`tests/Soulslands.Web.Tests/SiteFactory.cs`) sets only the studio URLs; point a store at fixtures with `UseSetting("Wiki:Directory", dir)`. `NoDatabaseTests`, `NoPageSetsACookie` and `SiteTests.NothingOfTheDynamicSiteAnswers` guard the static shape; `StaticSiteE2ETests` runs on the exported `dist/`.
 - CI (`ci.yml`): `build-and-test`, `e2e` and `static-site` (the export, a server-parts grep, the browser tests on `dist/`).
 

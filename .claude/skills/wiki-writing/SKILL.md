@@ -56,6 +56,11 @@ author: Il team di Soulslands
 - A post with a missing or invalid field, or a repeated slug, is skipped and logged with its file name, so check it shows on `/devlog` when running the site locally.
 - Posts are public: no staff-only details (costs, keys, internal decisions not yet announced), no dates or durations for milestones, no "Ultima" or "Britannia". By convention the body starts with `# Title` (without it the page shows the front-matter title) and follows the Italian style below. Field rules are in the website `README.md`, section Devlog.
 
+## Benchmarks are staff-only
+
+- Aruto, docs/decisions.md 2026-12-21: a milestone's benchmark page is a staff page, `soulslands-hq/wiki/sviluppo/benchmark/sviluppo-benchmark-<milestone>.md` (model: `sviluppo-benchmark-m0.md`), never in `WikiContent/`. Its tables come from the result files in soulslands-game `game/docs/benchmark/<milestone>/` (soulslands-game ADR-0002).
+- Public pages and devlog posts carry no benchmark table, no link to result files or to staff benchmark pages, and no machine id or host name.
+
 ## Keeping it consistent
 
 - When a fact changes, grep both roots (`WikiContent/` and `soulslands-hq/wiki/`) for the old fact and update every page in the same PR.
