@@ -70,7 +70,7 @@ Parrying con uno [scudo](/wiki/scudi) ti rende un muro. Ogni attacco bloccato è
 
 Healing è la tua unica fonte di cura: niente magia significa niente Greater Heal. Ma le bende con Anatomy alta curano tantissimo e funzionano anche sotto Mortal Strike. Impara i tempi delle bende e non aspettare di essere troppo basso per curarti.
 
-Magic Resist è essenziale. Senza magia tua sei vulnerabile ai caster: Magic Resist riduce i danni magici e ti aiuta a resistere a Paralyze, Poison e agli altri debuff che fermerebbero la tua avanzata.
+Magic Resist è essenziale. Senza magia tua sei vulnerabile ai caster: Magic Resist accorcia Paralyze, Poison e gli altri debuff che fermerebbero la tua avanzata; contro il danno delle magie ti difendono le resistenze dell'armatura.
 
 ## 🌍 Nel mondo di Soulslands
 

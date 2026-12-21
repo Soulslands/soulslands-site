@@ -169,7 +169,7 @@ HP: 112  Mana: 80  Stam: 120
 
 1. **Mantieni la distanza**: con 112 HP max il corpo a corpo è fatale. Usa arco o magia da lontano
 2. **Gestisci il mana**: la passiva si attiva sotto il 30%. In combattimento non sprecare mana in spell inutili
-3. **Investi in Resist**: con pochi HP ogni colpo conta. Resist Spells è fondamentale per sopravvivere
+3. **Investi in Resist**: con pochi HP non puoi restare a lungo paralizzato o maledetto. Resist Spells accorcia questi effetti
 4. **Equipaggia bonus HP**: ogni punto HP extra conta molto quando il cap è così basso
 5. **PvP**: gioca mordi e fuggi. Colpisci da lontano, nasconditi con Hiding, riposizionati
 6. **Esplorazione**: sfrutta il nuoto per fuggire attraverso l'acqua, dove gli inseguitori più lenti ti perdono

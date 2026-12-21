@@ -51,7 +51,7 @@ Con 137 HP max la soglia di attivazione è circa **55 HP**. Questo significa che
 - si combina perfettamente con le armature pesanti per raggiungere resistenze altissime;
 - uccidere un Gargoyle in mischia è più difficile appena scende sotto il 40% degli HP.
 
-> 💡 Attenzione: il bonus protegge solo dai **danni fisici**. Le magie elementali (fuoco, freddo, veleno, energia) ignorano Stone Skin. Investi in Resist Spells per coprire questa debolezza.
+> 💡 Attenzione: il bonus protegge solo dai **danni fisici**. Le magie elementali (fuoco, freddo, veleno, energia) ignorano Stone Skin. Contro di esse contano le resistenze dell'armatura per quel tipo di danno; Resist Spells accorcia solo la durata degli effetti magici dannosi.
 
 ---
 
@@ -167,7 +167,7 @@ HP: 137   Mana: 95  Stam: 55
 
 ## 💡 Consigli di gioco
 
-1. **Investi in Resist Spells**: Stone Skin copre il fisico, ma sei vulnerabile alla magia
+1. **Cura le resistenze elementali**: Stone Skin copre il fisico, ma contro la magia contano le resistenze dell'armatura; Resist Spells accorcia paralisi e maledizioni
 2. **Non temere gli HP bassi**: sotto il 40% la tua resistenza fisica aumenta di 4 punti
 3. **Armatura pesante**: combina Stone Skin con [armature](/wiki/armature) ad alta Physical Resist per valori assurdi
 4. **Healing è fondamentale**: devi poterti curare per restare nella zona sotto il 40% senza morire

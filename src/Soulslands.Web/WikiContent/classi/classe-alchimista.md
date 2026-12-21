@@ -59,7 +59,7 @@ Totale:        700
 
 ## ⚔️ Stile di gioco
 
-L'Alchimista è un combattente non convenzionale. Mentre gli altri brandiscono spade o lanciano fulmini, tu lanci bottiglie. Le **Explosion Potion** sono il tuo attacco principale in PvP: danni ad area che ignorano la Magic Resist e colpiscono anche i bersagli in movimento. Combinale con le **Poison Potion** per creare zone di morte.
+L'Alchimista è un combattente non convenzionale. Mentre gli altri brandiscono spade o lanciano fulmini, tu lanci bottiglie. Le **Explosion Potion** sono il tuo attacco principale in PvP: danni ad area che colpiscono anche i bersagli in movimento. Combinale con le **Poison Potion** per creare zone di morte.
 
 Poisoning è la tua arma persistente. Avvelena tutto: le armi degli alleati, il cibo lasciato in giro, le trappole. Il Deadly Poison applicato con Poisoning alto ha durata e danno molto superiori. Ogni nemico avvelenato subisce danni continui che si sommano ai tuoi attacchi magici.
 

@@ -25,8 +25,9 @@ Soulslands è un gioco **full loot**, come il vecchio Ultima Online: quando un p
 |---------|------------------|
 | Armi, armature, vestiti indossati | ✅ Sì |
 | Zaino e tutto il contenuto (oro, reagenti, risorse) | ✅ Sì |
-| Borse e contenitori nello zaino | ✅ Sì, con il contenuto, tranne gli oggetti benedetti: escono dalla borsa e restano con te |
+| Borse e contenitori normali nello zaino | ✅ Sì, con il contenuto, tranne gli oggetti benedetti: escono dalla borsa e restano con te |
 | Oggetti **benedetti** (alcuni oggetti iniziali, oggetti di missione, libri delle regole) | ❌ No, restano con il fantasma in ogni morte, anche nella lava (**deciso da Aruto, 20/12/2026**) |
+| Borsa **benedetta** | ❌ No, resta con il fantasma con tutto ciò che contiene, anche gli oggetti normali (**deciso da Aruto, 21/12/2026**) |
 | Contenuto della **banca** | ❌ No, mai |
 | Contenuto della **casa** | ❌ No (ma la casa può essere scassinata o assediata secondo le sue protezioni) |
 | Cavalcatura | ❌ Non è nel corpo: resta dove sei caduto, vulnerabile |

@@ -47,6 +47,9 @@ Si muore in sopravvivenza quando la vita arriva a zero. In creativa non si muore
 | **Esplosione** | Il gas di miniera che esplode vicino a te | "You were blown up." |
 | **Fame** | Fame a zero | "You starved to death." |
 | **Sete** | Sete a zero | "You died of thirst." |
+| **Combattimento** | Un colpo in mischia o un proiettile (freccia, arma da lancio) che porta la vita a zero; il gioco la registra con la causa `soulslands:combat` | "You were slain." |
+
+La morte in combattimento arriva più avanti con il combattimento: finché non c'è, una morte per colpi mostra "You died.".
 
 I valori di fame, sete e aria sono in [Fame, sete e aria](/wiki/fame-sete-e-aria), i gas e le esplosioni in [Gas](/wiki/gas). Cadute, lava, magma, annegamento, gas ed esplosioni fanno lo stesso danno in ogni difficoltà. Tutti i valori sono quelli di partenza accettati da Aruto il 17/11/2026, da tarare dopo la prima prova.
 
@@ -116,7 +119,9 @@ Più avanti arriveranno anche questi tre modi, che ti fanno tornare in vita dove
 - I tempi contano solo mentre il mondo è aperto e non in pausa.
 - Un pezzo di mondo tiene al massimo 64 corpi (scelta del team): quando ne arriva uno in più, il più vecchio si dissolve prima del tempo e lascia a terra il suo contenuto.
 - **Lava.** Se muori nella **lava**, o il corpo cadendo attraverserebbe la lava, tutto ciò che portavi viene distrutto e non resta nessun corpo, qualunque sia la causa della morte (**deciso da Aruto, 17/11/2026**); più avanti faranno eccezione gli oggetti benedetti.
-- Più avanti gli oggetti **benedetti** (alcuni oggetti iniziali, oggetti di missione) resteranno sempre con te, in ogni morte, **anche nella lava**. Un oggetto benedetto dentro una borsa esce dalla borsa e resta con te, mentre la borsa va nel corpo (**deciso da Aruto, 20/12/2026**).
+- Più avanti gli oggetti **benedetti** (alcuni oggetti iniziali, oggetti di missione) resteranno sempre con te, in ogni morte, **anche nella lava** (**deciso da Aruto, 20/12/2026**):
+  - un oggetto benedetto dentro una borsa normale esce dalla borsa e resta con te, mentre la borsa va nel corpo con il resto del contenuto (**deciso da Aruto, 20/12/2026**);
+  - una **borsa benedetta** resta con te con **tutto** ciò che contiene, anche gli oggetti normali (**deciso da Aruto, 21/12/2026**).
 - Se il mondo ha la regola **tieni l'inventario** (`keep_inventory`, spenta di partenza), alla morte tieni tutto e non resta nessun corpo, anche nella lava e anche in un mondo hardcore.
 - La **banca** e le **case** sono al sicuro: ciò che lasci lì non si perde mai morendo (vedi [Persistenza del mondo](/wiki/persistenza-del-mondo)).
 

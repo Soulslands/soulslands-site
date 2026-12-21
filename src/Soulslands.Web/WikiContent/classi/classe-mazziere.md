@@ -103,7 +103,7 @@ R: Wrestling ti difende quando sei disarmato (e in PvP succede), ti dà accesso 
 R: War Hammer per Armor Ignore, essenziale contro i tank in piastre. Maul per Crushing Blow, più danno grezzo. Portali entrambi e scegli in base al nemico.
 
 **D: Come gestisco i caster che mi tengono a distanza?**
-R: Magic Resist riduce i danni e la durata dei debuff. Porta pozioni di cura per tamponare. Se il caster mantiene la distanza, aspetta: prima o poi dovrà avvicinarsi o finirà il mana. La pazienza è la tua arma migliore.
+R: Magic Resist accorcia la durata dei debuff; il danno delle magie lo riducono solo le resistenze dell'armatura. Porta pozioni di cura per tamponare. Se il caster mantiene la distanza, aspetta: prima o poi dovrà avvicinarsi o finirà il mana. La pazienza è la tua arma migliore.
 
 **D: Orco o Nano?**
 R: Orco per il danno massimo (STR 160, Brute Force). Nano per la difesa e l'equipaggiamento autoprodotto (142 HP, Mastersmith). L'Orco ha più STR, il Nano si arma più in fretta. Scegli il tuo stile.
