@@ -23,7 +23,9 @@ visibility: Pubblica
 
 ## 📜 Cosa fa
 
-**Resisting Spells** (detta anche *Magic Resistance* o *Magic Resist*) riduce il **danno** e la **durata degli effetti** degli incantesimi nemici: paralisi, veleni magici, maledizioni e drenaggi. È essenziale per i guerrieri senza magia, che altrimenti sarebbero indifesi contro un mago.
+**Resisting Spells** (detta anche *Magic Resistance* o *Magic Resist*) accorcia la **durata degli effetti dannosi** degli incantesimi che subisci: paralisi, veleni magici, maledizioni e gli altri effetti che durano nel tempo. Più è alta, più l'effetto finisce presto: a 100.0 dura la metà. È essenziale per i guerrieri senza magia, che altrimenti resterebbero a lungo paralizzati o maledetti da un mago.
+
+**Non riduce il danno.** Il danno di un incantesimo è fisso: il valore dell'incantesimo più INT/10 di chi lancia, meno i punti di armatura del bersaglio per quel tipo di danno, e nessuna skill lo alza o lo abbassa (vedi [Quanto fa male una magia](/wiki/sistema-di-casting#quanto-fa-male-una-magia)). Contro il danno magico ti difendono le resistenze dell'armatura (vedi [Sistema armature](/wiki/sistema-armature)).
 
 ## 🧱 Nel mondo a voxel
 
