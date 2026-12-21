@@ -85,7 +85,7 @@ Ogni uso utile di Magery aggiunge 75 punti di progresso a **Intelligenza (INT)**
 | [Evaluating Intelligence](/wiki/skill-evaluating-intelligence) | Skill di studio degli incantesimi; non aggiunge danno |
 | [Meditation](/wiki/skill-meditation) | Recuperi il mana più in fretta |
 | [Resisting Spells](/wiki/skill-resisting-spells) | Resisti agli incantesimi nemici |
-| [Inscription](/wiki/skill-inscription) | Scrivi pergamene e potenzi la magia |
+| [Inscription](/wiki/skill-inscription) | Scrivi le pergamene che riempiono il libro o si lanciano senza libro (non aggiunge danno né durata agli incantesimi) |
 | [Wrestling](/wiki/skill-wrestling) | Difesa in mischia senza armi |
 
 ## 🎭 Classi che la usano
