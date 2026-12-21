@@ -24,7 +24,7 @@ Una precisazione onesta: le build del launcher e del server non sono ancora pubb
 
 ## Il piano, in parole semplici
 
-Il piano ha dieci traguardi, da M0 a M9. **Non ha date né stime di durata**: un traguardo è chiuso quando passano i suoi controlli, non quando scade un termine. Ogni traguardo finisce con un benchmark pubblico, cioè una misura fatta da un gruppo di giocatori simulati (i "bot"), e con un post in questo devlog.
+Il piano ha dieci traguardi, da M0 a M9. **Non ha date né stime di durata**: un traguardo è chiuso quando passano i suoi controlli, non quando scade un termine. Ogni traguardo finisce con le sue misure, fatte anche con un gruppo di giocatori simulati (i "bot"), e con un post in questo devlog. *Nota del 21/12/2026: in origine questa frase prometteva che le misure di ogni traguardo sarebbero state pubbliche. Abbiamo cambiato idea: le misure restano nella documentazione interna del team, e il devlog continua a raccontare ogni traguardo.*
 
 1. **M0, Fondamenta.** La base tecnica: il progetto in Rust, i controlli automatici che girano a ogni modifica su Linux, Windows e macOS, il server che parte in un container e genera un mondo senza schermo.
 2. **M1, Vedere il mondo.** Il client mostra il terreno, con la telecamera isometrica e quella in prima persona, e permette di scavare e piazzare blocchi. Funziona su Windows, Linux e macOS.
