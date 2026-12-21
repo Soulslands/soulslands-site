@@ -47,7 +47,7 @@ In Soulslands Mining è letteralmente **scavare**. Il mondo è fatto di blocchi 
 - La **pietra** comune estratta serve da materiale da costruzione ed è la skill secondaria per le strutture in pietra di [Architecture](/wiki/skill-architecture).
 - Attenzione: scavare apre **grotte**, falde d'acqua e sacche di lava, e nel buio delle profondità vivono creature pericolose.
 
-I minerali grezzi si **fondono** in una forgia (blocco piazzabile) per ottenere i lingotti.
+I minerali grezzi si **fondono** in una forgia (blocco piazzabile) per ottenere i lingotti: **1 minerale dà 1 lingotto** (non 2 come in Ultima Online; **deciso da Aruto, 21/12/2026**).
 
 ## 📈 Come sale
 

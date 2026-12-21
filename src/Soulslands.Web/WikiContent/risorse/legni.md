@@ -73,15 +73,17 @@ Tutti i legni si tagliano e si lavorano da skill 0.0: nessun legno richiede un l
 ## 🛡️ Bonus su scudi e armature
 *Scudi di legno e protezioni in legno*
 
+Le resistenze di questa tabella sono **punti** che si aggiungono così come sono scritti alle resistenze dello scudo o della protezione, non percentuali: non si dividono per 4 come le percentuali delle armature (**deciso da Aruto, 21/12/2026**).
+
 | Legno | Bonus |
 |-------|-------|
 | [Legno comune](/wiki/legno-regular) | — |
-| [Quercia](/wiki/legno-oak) | Resistenza Fisica +2 |
-| [Frassino](/wiki/legno-ash) | Requisiti di Forza −10, Resistenza al Freddo +2 |
-| [Tasso](/wiki/legno-yew) | Resistenza Fisica +3, Durabilità +20 |
-| [Cuoredilegno](/wiki/legno-heartwood) | Resistenza Fisica +3, Durabilità +50 |
+| [Quercia](/wiki/legno-oak) | Resistenza Fisica +2 punti |
+| [Frassino](/wiki/legno-ash) | Requisiti di Forza −10, Resistenza al Freddo +2 punti |
+| [Tasso](/wiki/legno-yew) | Resistenza Fisica +3 punti, Durabilità +20 |
+| [Cuoredilegno](/wiki/legno-heartwood) | Resistenza Fisica +3 punti, Durabilità +50 |
 | [Legno sanguigno](/wiki/legno-bloodwood) | Rigenerazione HP +2 |
-| [Legno di brina](/wiki/legno-frostwood) | Resistenza al Freddo +3, Resistenza al Fuoco +1 |
+| [Legno di brina](/wiki/legno-frostwood) | Resistenza al Freddo +3 punti, Resistenza al Fuoco +1 punto |
 
 ---
 

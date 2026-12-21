@@ -49,7 +49,7 @@ Ogni specie d'albero è un tipo di tronco riconoscibile a vista. Vedi [Biomi](/w
 | Proprietà | Bonus |
 |-----------|-------|
 | Requisiti di Forza | −10 punti |
-| Resistenza al Freddo | +2 |
+| Resistenza al Freddo | +2 punti |
 
 ## 🏗️ Bonus sulle strutture
 

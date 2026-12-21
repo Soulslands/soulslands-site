@@ -98,6 +98,7 @@ Più avanti arriveranno anche questi tre modi, che ti fanno tornare in vita dove
 
 **Deciso da Aruto (20/12/2026):** a un santuario o a un guaritore chiedi di tornare in vita **usandoli**, con lo stesso tasto con cui usi qualsiasi cosa, senza scrivere nulla. Quando torni in vita con uno di questi modi:
 - Hai **10 punti vita, 10 di stamina e 10 di mana**, valori fissi uguali per tutti (**deciso da Aruto, 20/12/2026**).
+- Come nel ritorno allo spawn, **fame e sete sono ad almeno 10** e l'**aria è piena**; non hai nessun debito di stamina e la [fatica](/wiki/fame-sete-e-aria#la-fatica) riparte da zero.
 - **Nessuna protezione**: i mostri possono attaccarti subito, come i giocatori.
 - Sei **nudo**, con solo la veste da fantasma (salvo resurrezione direttamente sul corpo, vedi sotto).
 

@@ -25,7 +25,9 @@ visibility: Pubblica
 
 **Meditation** aumenta la **rigenerazione del mana**. È una skill **passiva**: lavora da sola, sempre, anche mentre cammini, combatti o lanci incantesimi, e non c'è nessuna meditazione da attivare (**deciso da Aruto, 20/12/2026**).
 
-Il tipo di armatura riduce il bonus di Meditation: pieno, dimezzato o nullo, secondo il pezzo **più pesante** che indossi (colonna "Meditazione" del [Sistema armature](/wiki/sistema-armature)):
+Quanto vale (**deciso da Aruto, 21/12/2026**): a Meditation **100.0** il mana si rigenera **due volte più in fretta**, perché il tempo tra un punto di mana e il successivo si dimezza; a **50.0** quel tempo è **tre quarti** del normale. È la stessa regola di velocità delle altre skill: il tempo si moltiplica per (1 − skill/200). A Meditation 0.0 il mana torna come per chi non ha la skill.
+
+Il tipo di armatura riduce il bonus di Meditation: pieno, dimezzato o nullo, secondo il pezzo **più pesante** che indossi (colonna "Meditazione" del [Sistema armature](/wiki/sistema-armature)). Con un'armatura che la dimezza hai **metà del bonus**, con una che la blocca **nessun bonus** e il mana torna come a Meditation 0.0 (**deciso da Aruto, 21/12/2026**):
 
 | Armatura | Meditazione |
 |----------|-------------|
