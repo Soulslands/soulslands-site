@@ -4,7 +4,7 @@ using Microsoft.AspNetCore.Mvc.Testing;
 namespace Soulslands.Web.Tests;
 
 // The site in memory, reading the real WikiContent/ unless a subclass or WithWebHostBuilder points
-// Wiki:Directory, Devlog:Directory or Benchmark:Directory elsewhere. No database, no sign-in.
+// Wiki:Directory or Devlog:Directory elsewhere. No database, no sign-in.
 public class SiteFactory : WebApplicationFactory<Program>
 {
     public const string AccountUrl = "https://account.studio.test";

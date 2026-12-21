@@ -1,5 +1,5 @@
 ---
-title: Benchmark pubblici
+title: Le prime regole
 slug: terzo-post
 date: 2026-10-18
 summary: Riassunto di prova per terzo-post

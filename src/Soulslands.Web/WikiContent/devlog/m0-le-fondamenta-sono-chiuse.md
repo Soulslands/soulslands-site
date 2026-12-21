@@ -30,8 +30,6 @@ Tutti i numeri sono misurati da noi, sul PC su cui lavora il team (Intel Core i9
 
 Lungo la strada questi controlli hanno anche trovato tre benchmark più lenti del previsto. Ne abbiamo trovato le cause (in due casi solo la posizione del codice in memoria, nel terzo il costo vero di un sistema nuovo del server) e abbiamo sistemato il modo di misurarli prima di dichiarare chiuso il traguardo.
 
-Le tabelle complete, con commit, hardware, versioni e i file grezzi di ogni prova, sono nella pagina [Benchmark M0](/benchmark/m0) e, spiegate in italiano, nella pagina della wiki [Benchmark M0, le fondamenta](/wiki/benchmark-m0).
-
 ## Cosa il controllo non copre
 
 Diciamo anche cosa manca, perché un benchmark vale solo se è chiaro dove finisce:

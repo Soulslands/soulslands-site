@@ -11,8 +11,7 @@ public class ResponsiveE2ETests(BrowserFixture browser)
 {
     public static TheoryData<string> Pages => new()
     {
-        "/", "/devlog", "/devlog/primo-post", "/benchmark", "/benchmark/m2", "/benchmark/m0",
-        "/benchmark/storia/gen.chunk_us", "/Stato",
+        "/", "/devlog", "/devlog/primo-post", "/Stato",
     };
 
     [Theory]
@@ -59,7 +58,7 @@ public class ResponsiveE2ETests(BrowserFixture browser)
     }
 
     [Fact]
-    public async Task PhoneMenuOpensAndReachesDevlogAndBenchmark()
+    public async Task PhoneMenuOpensAndReachesDevlog()
     {
         var page = await browser.NewPageAsync(BrowserFixture.Phone);
         await page.GotoAsync(browser.Site.BaseUrl + "/");
@@ -68,22 +67,8 @@ public class ResponsiveE2ETests(BrowserFixture browser)
         await Expect(devlog).ToBeHiddenAsync();
         await page.Locator(".navbar-toggler").ClickAsync();
         await Expect(devlog).ToBeVisibleAsync();
-        await Expect(page.Locator("nav.navbar").GetByRole(AriaRole.Link, new() { Name = "Benchmark", Exact = true })).ToBeVisibleAsync();
         await devlog.ClickAsync();
         await Expect(page).ToHaveURLAsync(browser.Site.BaseUrl + "/devlog");
-    }
-
-    [Fact]
-    public async Task WideTablesScrollInsideTheirOwnBoxOnAPhone()
-    {
-        var page = await browser.NewPageAsync(BrowserFixture.Phone);
-        await page.GotoAsync(browser.Site.BaseUrl + "/benchmark/m2");
-
-        var wrap = page.Locator(".bench-table-wrap").First;
-        var overflowX = await wrap.EvaluateAsync<string>("e => getComputedStyle(e).overflowX");
-        Assert.Contains(overflowX, new[] { "auto", "scroll" });
-        // The table is wider than its box, so it scrolls there.
-        Assert.True(await wrap.EvaluateAsync<bool>("e => e.scrollWidth > e.clientWidth"));
     }
 
     private static async Task AssertNoHorizontalScrollAsync(IPage page, string what)

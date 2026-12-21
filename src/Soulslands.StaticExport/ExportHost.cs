@@ -5,7 +5,7 @@ using Microsoft.AspNetCore.TestHost;
 namespace Soulslands.StaticExport;
 
 // The real Soulslands.Web app in memory (no socket), as an anonymous visitor, reading its wiki,
-// devlog and benchmark results from the given WikiContent/ folder.
+// devlog posts from the given WikiContent/ folder.
 internal sealed class ExportHost(string wikiDirectory, string baseUrl, Action<IWebHostBuilder>? configure = null)
     : WebApplicationFactory<Program>
 {
@@ -20,8 +20,7 @@ internal sealed class ExportHost(string wikiDirectory, string baseUrl, Action<IW
         builder.UseSetting("Site:BaseUrl", baseUrl);
         builder.UseSetting("Wiki:Directory", wikiDirectory);
         builder.UseSetting("Devlog:Directory", Path.Combine(wikiDirectory, "devlog"));
-        builder.UseSetting("Benchmark:Directory", Path.Combine(wikiDirectory, "benchmark"));
-        // Warnings only (invalid wiki pages, devlog and benchmark files): appsettings.json asks Information.
+        // Warnings only (invalid wiki pages and devlog files): appsettings.json asks Information.
         builder.UseSetting("Logging:LogLevel:Default", "Warning");
         builder.UseSetting("Logging:LogLevel:Microsoft.AspNetCore", "Warning");
         builder.UseSetting("Logging:LogLevel:Microsoft.Hosting.Lifetime", "Warning");

@@ -9,7 +9,7 @@ using Soulslands.Web.Services;
 namespace Soulslands.Web.Tests;
 
 // The static site of W-21 (scripts/build-static.sh): one export of a small fixture wiki
-// (Fixtures/StaticWiki plus the benchmark fixtures), shared by the tests of this class.
+// (Fixtures/StaticWiki), shared by the tests of this class.
 public sealed class StaticExportFixture : IAsyncLifetime
 {
     public string Wiki { get; } = StaticExportTests.FixtureWiki();
@@ -36,16 +36,12 @@ public class StaticExportTests(StaticExportFixture export) : IClassFixture<Stati
 {
     private static readonly string Fixtures = Path.Combine(AppContext.BaseDirectory, "Fixtures");
 
-    // The fixture wiki in a temporary folder: two public pages, one devlog post and two benchmark
-    // milestones (one raw file); extra pages are written next to them.
+    // The fixture wiki in a temporary folder: two public pages and one devlog post; extra pages are
+    // written next to them.
     public static string FixtureWiki(params (string Name, string Text)[] extraPages)
     {
         var wiki = Directory.CreateTempSubdirectory("static-wiki-").FullName;
         Copy(Path.Combine(Fixtures, "StaticWiki"), wiki);
-        foreach (var milestone in new[] { "m0", "m2" })
-        {
-            Copy(Path.Combine(Fixtures, "Benchmark", milestone), Path.Combine(wiki, "benchmark", milestone));
-        }
         foreach (var (name, text) in extraPages)
         {
             File.WriteAllText(Path.Combine(wiki, name), text);
@@ -88,19 +84,28 @@ public class StaticExportTests(StaticExportFixture export) : IClassFixture<Stati
                      "wiki/index.html", "wiki/lanterna-di-prova/index.html", "wiki/diagramma-di-prova/index.html",
                      "wiki/indice-ricerca.json",
                      "devlog/index.html", "devlog/post-statico/index.html", "devlog/feed.xml",
-                     "benchmark/index.html", "benchmark/m0/index.html", "benchmark/m2/index.html",
-                     "benchmark/m2/raw/wander-build--aruto-linux-pc.ticks.csv.gz",
                  })
         {
             Assert.True(File.Exists(Path.Combine(export.Dist, page)), page);
         }
-        Assert.NotEmpty(Directory.GetDirectories(Path.Combine(export.Dist, "benchmark", "storia")));
         Assert.Contains("Pagine wiki esportate: 2 (file pubblici in WikiContent fuori da devlog/: 2)", export.Output);
         // The page with a diagram brings mermaid along; the 404 page is the site's own.
         Assert.Matches(@"<script src=""/lib/mermaid/mermaid[^""]*\.js""", Read("wiki/diagramma-di-prova/index.html"));
         Assert.Single(Directory.GetFiles(Path.Combine(export.Dist, "lib", "mermaid"), "mermaid*.js", SearchOption.AllDirectories));
         Assert.Contains("404", Read("404.html"));
         Assert.Contains("https://soulslands.mahoroba.studio/devlog/post-statico", Read("devlog/feed.xml"));
+    }
+
+    // Benchmarks live only in the staff wiki (decision of 2026-12-21, M3-95a): no exported path
+    // and no _headers rule names them.
+    [Fact]
+    public void ExportHasNoBenchmarkPart()
+    {
+        Assert.True(export.ExitCode == 0, export.Errors);
+        var paths = Directory.EnumerateFileSystemEntries(export.Dist, "*", SearchOption.AllDirectories)
+            .Select(p => Path.GetRelativePath(export.Dist, p).Replace('\\', '/'));
+        Assert.DoesNotContain(paths, p => p.Contains("benchmark", StringComparison.OrdinalIgnoreCase));
+        Assert.DoesNotContain("/benchmark", Read("_headers"), StringComparison.OrdinalIgnoreCase);
     }
 
     [Fact]

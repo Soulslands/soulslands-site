@@ -35,7 +35,6 @@ public class SiteTests(SiteFactory factory) : IClassFixture<SiteFactory>
     [InlineData("/Media")]
     [InlineData("/Stato")]
     [InlineData("/devlog")]
-    [InlineData("/benchmark")]
     public async Task PublicSectionsLoad(string path)
     {
         Assert.Equal(HttpStatusCode.OK, (await Client().GetAsync(path)).StatusCode);
@@ -59,6 +58,32 @@ public class SiteTests(SiteFactory factory) : IClassFixture<SiteFactory>
     public async Task NothingOfTheDynamicSiteAnswers(string path)
     {
         Assert.Equal(HttpStatusCode.NotFound, (await Client().GetAsync(path)).StatusCode);
+    }
+
+    // Benchmarks live only in the staff wiki (decision of 2026-12-21, M3-95a): the old section, its
+    // result and raw files and the public wiki page answer the site's 404 page, with no redirect.
+    [Theory]
+    [InlineData("/benchmark")]
+    [InlineData("/benchmark/m0")]
+    [InlineData("/benchmark/m0/raw/x.json")]
+    [InlineData("/wiki/benchmark-m0")]
+    public async Task NoBenchmarkPageAnswers(string path)
+    {
+        Assert.Equal(HttpStatusCode.NotFound, (await Client().GetAsync(path)).StatusCode);
+    }
+
+    [Fact]
+    public async Task TheMenuHasNoBenchmarkLink()
+    {
+        var html = await Client().GetStringAsync("/");
+        var start = html.IndexOf("<nav", StringComparison.Ordinal);
+        var end = html.IndexOf("</nav>", start, StringComparison.Ordinal);
+        Assert.True(start >= 0 && end > start, "the layout has no <nav>");
+        var nav = html[start..end];
+
+        Assert.Contains("href=\"/devlog\"", nav);
+        Assert.DoesNotContain("href=\"/benchmark", nav, StringComparison.OrdinalIgnoreCase);
+        Assert.DoesNotContain(">Benchmark<", nav, StringComparison.OrdinalIgnoreCase);
     }
 
     [Theory]
@@ -131,7 +156,7 @@ public class NoDatabaseTests
         {
             contentRoot = site.Services.GetRequiredService<IWebHostEnvironment>().ContentRootPath;
             var client = site.CreateClient();
-            foreach (var path in new[] { "/", "/wiki", "/wiki/razze", "/Regole", "/Stato", "/devlog", "/benchmark" })
+            foreach (var path in new[] { "/", "/wiki", "/wiki/razze", "/Regole", "/Stato", "/devlog" })
             {
                 Assert.Equal(HttpStatusCode.OK, (await client.GetAsync(path)).StatusCode);
             }

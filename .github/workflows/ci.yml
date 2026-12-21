@@ -31,7 +31,7 @@ jobs:
       - run: dotnet build --no-restore
       - run: dotnet test --no-build
 
-  # Browser tests (Playwright, headless Chromium) of the devlog and benchmark pages and of every page at phone width.
+  # Browser tests (Playwright, headless Chromium) of the devlog pages and of every page at phone width.
   # Kept out of Soulslands.slnx so build-and-test needs no browser. Chromium is installed with the node bundled in
   # the Playwright package (no pwsh, no sudo).
   e2e:
