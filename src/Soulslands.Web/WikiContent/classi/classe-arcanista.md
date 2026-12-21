@@ -64,7 +64,7 @@ L'Arcanista combatte sempre a distanza, tenendo lontani i nemici con spell di co
 
 La gestione del mana è fondamentale. Meditation è passiva: rigenera il mana più in fretta in ogni momento, anche mentre combatti, purché l'armatura non la riduca; se sei un **Elfo**, la passiva Elven Meditation ti salva nei momenti critici quando il mana scende sotto il 30%. Impara a riconoscere quando fermarti dietro un riparo per recuperare e quando muoverti.
 
-Inscription non serve solo a creare scroll: aumenta anche l'efficacia delle spell di protezione come **Magic Reflection** e **Reactive Armor**. Un Arcanista con Inscription è molto più resistente di uno senza.
+Inscription serve a scrivere le **pergamene**: il tuo libro degli incantesimi nasce vuoto e si riempie solo con le pergamene, e una pergamena si può anche lanciare una volta senza libro e senza reagenti (vedi [Libro e pergamene](/wiki/sistema-di-casting#libro-e-pergamene)). Inscription non aggiunge danno magico né durata agli incantesimi, nemmeno a quelli di protezione (**deciso da Aruto, 20/12/2026**): un Arcanista con Inscription non lancia incantesimi più forti, ma non resta mai senza.
 
 Anatomy e Healing sono la tua rete di sicurezza. Le bende curano senza spendere mana e funzionano anche sotto Mortal Strike, quando le cure magiche falliscono. Non sottovalutare mai il valore di una cura gratuita.
 
@@ -94,7 +94,7 @@ Anatomy e Healing sono la tua rete di sicurezza. Le bende curano senza spendere 
 ## ❓ FAQ
 
 **D: Perché Inscription invece di un'altra skill offensiva?**
-R: Inscription potenzia le spell difensive (Protection, Magic Reflection, Reactive Armor) e ti permette di creare scroll, essenziali per l'autosufficienza. È il moltiplicatore nascosto della build.
+R: Perché ti rende autosufficiente: scrivi da solo le pergamene che riempiono il tuo libro e quelle di emergenza (Recall, Greater Heal) che si lanciano senza libro e senza reagenti. Non rende più forti gli incantesimi: Inscription non aggiunge danno magico né durata (**deciso da Aruto, 20/12/2026**).
 
 **D: Posso fare l'Arcanista senza Healing?**
 R: Tecnicamente sì, ma è sconsigliato. Le bende curano senza mana e funzionano sotto Mortal Strike. Senza Healing dipendi troppo dal mana per sopravvivere.
