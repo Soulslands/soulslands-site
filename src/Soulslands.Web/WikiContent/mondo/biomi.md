@@ -11,7 +11,7 @@ visibility: Pubblica
 
 ## 📜 Panoramica
 
-Il [mondo](/wiki/mondo) di Soulslands è diviso in **biomi**, regioni con clima, blocchi, vegetazione, risorse e creature proprie. I biomi sono ispirati alle terre di Ultima Online: le foreste di Yew, le paludi di Fens, i deserti di Britannia, i ghiacci di Dagger Isle, le terre vulcaniche di Fire Island, le Lande d'Ombra di Ilshenar. In Soulslands però non hanno una posizione fissa: vengono generati in base a **temperatura**, **umidità**, quota e forma del terreno.
+Il [mondo](/wiki/mondo) di Soulslands è diviso in **biomi**, regioni con clima, blocchi, vegetazione, risorse e creature proprie. I biomi sono ispirati alle terre di Ultima Online, ma non ne riproducono i luoghi e non hanno una posizione fissa: vengono generati in base a **temperatura**, **umidità**, quota e forma del terreno.
 
 > 💡 Regola d'oro: **un bioma è pericoloso per quello che è, non per dove si trova**: bioma, luogo e notte decidono, in ogni punto del mondo (**deciso da Aruto, 02/11/2026**).
 

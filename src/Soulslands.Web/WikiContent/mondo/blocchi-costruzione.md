@@ -462,7 +462,7 @@ Le navi del mondo (relitti, navi fantasma, la nave arenata del covo dei pirati) 
 | `ship_wheel` | Timone | Carpentry | |
 | `capstan` | Argano | Carpentry | Alza l'ancora |
 | `anchor` | Ancora | Blacksmithy | |
-| `cannon` | Cannone | Blacksmithy | Navi e fortezze dei pirati, porto dei bucanieri |
+| `cannon` | Cannone | Blacksmithy | Navi e fortezze dei pirati, porto dei pirati |
 | `mooring_post` | Bitta | Carpentry | Sui moli, per ormeggiare |
 | `fishing_net` | Rete da pesca | Tailoring | Appesa ad asciugare nei villaggi di pescatori |
 

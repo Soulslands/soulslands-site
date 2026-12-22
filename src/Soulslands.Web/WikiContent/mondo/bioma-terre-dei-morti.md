@@ -11,7 +11,7 @@ visibility: Pubblica
 
 ## 📜 Panoramica
 
-Le Terre dei Morti sono un bioma corrotto, grigio e nebbioso, ispirato ai cimiteri di Britain, a Deceit e alle terre maledette di UO. L'erba è secca, gli alberi sono morti e il suolo è punteggiato di tombe, mausolei e cripte. Qui il sole è sempre velato: **i non-morti escono anche di giorno**, solo un po' meno numerosi. È il territorio preferito dei [Necromanti](/wiki/classe-necromante).
+Le Terre dei Morti sono un bioma corrotto, grigio e nebbioso. L'erba è secca, gli alberi sono morti e il suolo è punteggiato di tombe, mausolei e cripte. Qui il sole è sempre velato: **i non-morti escono anche di giorno**, solo un po' meno numerosi. È il territorio preferito dei [Necromanti](/wiki/classe-necromante).
 
 | Caratteristica | Valore |
 |----------------|--------|

@@ -11,7 +11,7 @@ visibility: Pubblica
 
 ## 📜 Panoramica
 
-Le paludi sono distese di acqua bassa e fangosa, ispirate alle Fens e alle paludi intorno a Trinsic e Yew. Il terreno è un mosaico di isolotti, canneti e alberi contorti. È la casa dei lizardman, dei troll e degli alligatori, e una fonte preziosa di reagenti.
+Le paludi sono distese di acqua bassa e fangosa. Il terreno è un mosaico di isolotti, canneti e alberi contorti. È la casa dei lizardman, dei troll e degli alligatori, e una fonte preziosa di reagenti.
 
 | Caratteristica | Valore |
 |----------------|--------|

@@ -11,7 +11,7 @@ visibility: Pubblica
 
 ## 📜 Panoramica
 
-La foresta profonda è una distesa di alberi secolari, ispirata ai boschi di Yew e alle foreste che circondavano le fortezze degli orchi. Le chiome sono fitte e il suolo è in ombra, ma di giorno resta abbastanza chiaro: a mezzogiorno la luce al suolo va da 9 a 13 (misurato da noi). Le creature ostili compaiono di giorno solo dove il suolo è davvero buio, a luce 7 o meno, come in ogni altro bioma (**deciso da Aruto, 02/12/2026**). Qui si trovano gli alberi di Yew e, nel cuore del bosco, i rari Heartwood.
+La foresta profonda è una distesa di alberi secolari dove gli orchi costruiscono le loro fortezze. Le chiome sono fitte e il suolo è in ombra, ma di giorno resta abbastanza chiaro: a mezzogiorno la luce al suolo va da 9 a 13 (misurato da noi). Le creature ostili compaiono di giorno solo dove il suolo è davvero buio, a luce 7 o meno, come in ogni altro bioma (**deciso da Aruto, 02/12/2026**). Qui si trovano i tassi (Yew) e, nel cuore del bosco, i rari Heartwood.
 
 | Caratteristica | Valore |
 |----------------|--------|
