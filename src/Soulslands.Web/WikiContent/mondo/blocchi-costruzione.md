@@ -235,6 +235,8 @@ Porte, botole, staccionate e cancelletti di legno sono nella tabella del [legno]
 | `dart_trap` | Trappola a dardi | Tinkering | Nascosta in un muro, spara dardi avvelenati; tempietti della giungla |
 | `spike_trap` | Trappola a punte | Tinkering | Punte che escono dal pavimento; dungeon e piramidi |
 
+> 🚧 **In arrivo: porte al centro del muro.** Oggi una porta sta sul bordo della sua cella. Starà nel mezzo, in linea con muretti, staccionate e pannelli di vetro, che si uniranno ai suoi due lati senza lasciare fessure, con la porta aperta o chiusa. Le porte già piazzate restano al loro posto e prendono la forma nuova da sole.
+
 > 🔐 Ogni porta, botola e contenitore può avere una **serratura** fatta con Tinkering, con la sua chiave. Le serrature si scassinano con [Lockpicking](/wiki/skill-lockpicking), le trappole si trovano con Detect Hidden e si disinnescano con [Remove Trap](/wiki/skill-remove-trap).
 
 ---
@@ -366,6 +368,8 @@ Le stazioni sono i blocchi accanto ai quali si lavora (vedi [Attrezzi](/wiki/att
 | `station_fletcher_bench` | Banco da arcaio | Banco di [Bowcraft/Fletching](/wiki/skill-bowcraft-fletching) | Carpentry |
 | `station_tanning_rack` | Telaio per pelli | Decorazione di concerie e capanne di cacciatori | Carpentry |
 
+> 🚧 **In arrivo: stazioni con un davanti.** Oggi forgia, incudine, banco da lavoro, forno, filatoio, telaio e vasca da tintore sono cubi pieni. Avranno una forma propria e, tranne la vasca, un davanti che si gira verso chi li piazza. Forgia e forno continueranno a occupare la cella intera. Le stazioni già piazzate guarderanno a nord finché non si piazzano di nuovo.
+
 > 💡 Alchemy, Inscription e Bowcraft non chiedono una stazione: i loro banchi sono facoltativi e servono ad arredare laboratori e botteghe. Il banco da costruzione si consuma con l'uso (~500 utilizzi, vedi [Sistema di costruzioni](/wiki/sistema-costruzioni#banco-da-costruzione)).
 
 ---
@@ -405,6 +409,8 @@ Un contenitore piazzato si può **raccogliere** con tutto il suo contenuto, come
 | `clay_vase` | Vaso di terracotta | Architecture | Piccolo; nelle abitazioni nella roccia nasconde oro e gemme |
 | `coffin` | Bara | Carpentry | Cimiteri, cripte; dentro c'è il corredo del morto (profanarlo abbassa il [karma](/wiki/karma-e-fama)) |
 | `sarcophagus` | Sarcofago | Mining | Di pietra, 1 × 2; piramidi, tombe del deserto, mausolei |
+
+> 🚧 **In arrivo: forzieri con un davanti.** Oggi il forziere di legno, la botte e la cassa sono cubi pieni. Avranno una forma propria, più piccola della cella, e il forziere un davanti che si gira verso chi lo piazza; botte e cassa non hanno un davanti. I forzieri già piazzati tengono il loro contenuto e guarderanno a nord finché non si piazzano di nuovo.
 
 ### Mobili contenitori
 
