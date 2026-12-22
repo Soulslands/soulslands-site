@@ -109,7 +109,7 @@ Le città che genera il mondo si chiamano **feudi**: grandi città murate in sti
 I mercanti non sono ancora nel gioco; quando arriveranno varranno queste regole.
 
 - **Orari.** Le botteghe chiudono di notte, dalle 22:00 alle 06:00 (vedi [Giorno e notte](/wiki/giorno-e-notte#i-feudi-di-notte)).
-- **Si possono uccidere.** **Deciso da Aruto (22/12/2026):** un mercante si può ferire e uccidere, ma attaccarlo è un [crimine](/wiki/karma-e-fama#azioni-criminali) e in un feudo intervengono le [guardie](/wiki/guardie-cittadine). Banchieri, guaritori e guardie dei feudi restano invulnerabili.
+- **Si possono uccidere.** **Deciso da Aruto (22/12/2026):** un mercante ha il nome blu, come un innocente, e si può ferire e uccidere, ma attaccarlo è un [crimine](/wiki/karma-e-fama#azioni-criminali). Quando viene colpito grida da sé "Guardie!", e in un feudo le [guardie](/wiki/guardie-cittadine) arrivano anche se non c'è nessun altro giocatore. Ucciderlo non aggiunge un'uccisione al [conteggio](/wiki/player-killer-e-redenzione#il-conteggio-delle-uccisioni). Banchieri, guaritori e guardie dei feudi restano invulnerabili.
 - **Bottega chiusa.** Finché il mercante è morto la sua bottega è chiusa; dopo un po' il mercante ricompare e la riapre. Il suo corpo non contiene né la merce né l'oro della bottega.
 - **Vendere una borsa.** **Deciso da Aruto (22/12/2026):** un mercante compra una borsa, o un altro contenitore, solo se è vuota. Se dentro c'è qualcosa la rifiuta e ti dice di svuotarla prima.
 

@@ -136,7 +136,7 @@ Dopo la cattura, il Leader usa la pietra per aprire il **pannello di gestione**,
 - **Consenti edifici**: abilita o disabilita i lotti della [città di gilda](/wiki/citta-di-gilda)
 - **Campo anti-magia**: attiva un campo che impedisce di lanciare incantesimi nell'area
 - **Tassa giornaliera**: da 0 a 10.000 oro per membro (vedi [Contabile di Gilda](/wiki/contabile-gilda))
-- **Contabile di Gilda**: piazza o sposta l'NPC esattore
+- **Contabile di Gilda**: piazza o sposta l'NPC esattore, che può essere ucciso e ricompare dopo un po'
 - **Tesoreria**: ritira oro dalla cassa del territorio
 - **Distruggi pietra**: elimina il territorio (l'oro in tesoreria torna al Leader)
 
@@ -256,7 +256,7 @@ La pagina **Mercanti** permette di piazzare NPC commercianti nel territorio.
 - **Elimina**: lo rimuove
 - **Massimo**: 15 mercanti per territorio
 
-I mercanti si possono ferire e uccidere, e dopo un po' ricompaiono; il banchiere invece è invulnerabile (vedi [Le botteghe e i mercanti](/wiki/strutture#le-botteghe-e-i-mercanti)).
+I mercanti si possono ferire e uccidere, e dopo un po' ricompaiono; il banchiere invece è invulnerabile (vedi [Le botteghe e i mercanti](/wiki/strutture#le-botteghe-e-i-mercanti)). Anche il [Contabile di Gilda](/wiki/contabile-gilda#se-il-contabile-viene-ucciso) può essere ucciso e ricompare dopo un po': finché è morto nessuno può pagare o guardare il conto da lui, ma il credito dei membri è al sicuro. Nel territorio non arrivano le guardie dei feudi: ci sono solo quelle della gilda, se sono attive (vedi [Sicurezza e guardie](#sicurezza-e-guardie)).
 
 ---
 

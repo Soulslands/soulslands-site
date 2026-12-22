@@ -81,14 +81,14 @@ Il titolo appare davanti al nome quando qualcuno ti esamina. Esempi (fama alta):
 
 | Colore | Significato | Si può attaccare senza conseguenze? |
 |--------|-------------|-------------------------------------|
-| 🔵 **Blu** | Innocente | No: attaccarlo ti rende criminale, ucciderlo ti dà un'uccisione |
+| 🔵 **Blu** | Innocente: un giocatore o un mercante | No: attaccarlo ti rende criminale e, se è un giocatore, ucciderlo ti dà un'uccisione |
 | ⚪ **Grigio** | Criminale (temporaneo, circa 2 minuti) o aggressore | Il criminale sì, da chiunque; l'aggressore solo da chi è coinvolto (chi ha colpito o è stato colpito) |
 | 🟠 **Arancione** | Nemico della tua gilda in [guerra](/wiki/gilde) | Sì |
 | 🟢 **Verde** | Membro della tua gilda, di una gilda alleata o del tuo party | Non conviene: è un alleato |
 | 🔴 **Rosso** | Assassino ([player killer](/wiki/player-killer-e-redenzione)) | Sì, da chiunque, e le guardie lo attaccano |
 | 🟡 **Giallo** | NPC invulnerabile (banchieri, guaritori, guardie dei feudi) | No |
 
-I [mercanti](/wiki/strutture#le-botteghe-e-i-mercanti) non sono invulnerabili, quindi non sono gialli: si possono ferire e uccidere, ma attaccarli è un crimine (**deciso da Aruto, 22/12/2026**).
+I [mercanti](/wiki/strutture#le-botteghe-e-i-mercanti) hanno il nome blu e non sono invulnerabili: si possono ferire e uccidere, ma è un crimine. Uccidere un mercante però non aggiunge un'uccisione al conteggio (**deciso da Aruto, 22/12/2026**).
 
 Se più colori valgono insieme, vince il più grave: rosso e criminale si vedono sopra verde e arancione, così un membro rosso della tua gilda resta rosso anche per te. Il giallo vince su tutto tranne che su sé stessi: un personaggio vede sé stesso nel proprio colore di base (rosso, criminale o blu), mai verde o arancione ([ADR-0013](https://github.com/Soulslands/soulslands-game/blob/main/docs/adr/0013-society-notoriety-world-services.md)).
 

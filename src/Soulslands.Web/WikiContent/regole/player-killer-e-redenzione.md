@@ -39,6 +39,7 @@ Quando un giocatore **blu** muore per mano di altri giocatori, il suo fantasma p
 | **Uccisioni a lungo termine** | Tutte le uccisioni accumulate | 1 ogni **40 ore** di gioco online |
 
 Non contano come uccisioni:
+- Uccidere un [mercante](/wiki/strutture#le-botteghe-e-i-mercanti): è un crimine, ma il conteggio cresce solo con la denuncia di un giocatore morto (**deciso da Aruto, 22/12/2026**).
 - Uccidere giocatori **grigi**, **rossi** o **arancioni** (nemici in guerra di gilda).
 - Uccidere chi ti ha attaccato per primo (legittima difesa).
 - Uccisioni durante eventi PvP ufficiali e nelle arene.

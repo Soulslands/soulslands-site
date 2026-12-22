@@ -54,6 +54,10 @@ Il credito accumulato presso il contabile è importante anche per la [città di 
 
 > 💡 Il contabile non cammina: resta fermo dove lo metti. Conviene metterlo al coperto, in una sala di gilda.
 
+### Se il contabile viene ucciso
+
+**Deciso da Aruto (22/12/2026):** il contabile può essere ucciso, come i [mercanti](/wiki/strutture#le-botteghe-e-i-mercanti), e ricompare dopo un po'. Finché è morto nessuno può pagare o guardare il conto da lui. Il credito dei membri è al sicuro.
+
 ---
 
 ## 💳 Pagare le tasse
@@ -179,7 +183,7 @@ R: Sì, il conto è permanente, debiti compresi.
 R: Nella **tesoreria** del territorio, da cui il Leader può ritirarlo e da cui si pagano mercanti, espansioni e lotti della città.
 
 **D: Il contabile può essere ucciso?**
-R: Sì, ma ricompare automaticamente dopo pochi secondi.
+R: Sì, e ricompare dopo un po'. Il credito dei membri è al sicuro (vedi [Se il contabile viene ucciso](#se-il-contabile-viene-ucciso)).
 
 **D: E se il territorio viene conquistato?**
 R: I conti dei membri della vecchia gilda vengono chiusi: il credito non ritirato è perso. Un buon motivo per difendere il territorio!
