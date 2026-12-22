@@ -11,7 +11,7 @@ visibility: Pubblica
 
 ## 📜 Panoramica
 
-Le pianure sono distese erbose e collinari, ispirate alle campagne intorno a Britain, Minoc e Vesper. Sono il bioma più adatto all'agricoltura, all'allevamento e alla costruzione di grandi città di gilda: il terreno è piatto, l'acqua è vicina e i pericoli sono pochi.
+Le pianure sono distese erbose e collinari. Sono il bioma più adatto all'agricoltura, all'allevamento e alla costruzione di grandi città di gilda: il terreno è piatto, l'acqua è vicina e i pericoli sono pochi.
 
 | Caratteristica | Valore |
 |----------------|--------|

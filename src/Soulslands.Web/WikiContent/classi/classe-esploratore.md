@@ -72,7 +72,7 @@ La Magery fornisce tutto il supporto di cui hai bisogno: Recall per viaggiare al
 ## 🌍 Nel mondo di Soulslands
 
 - **Un mondo che non finisce**: Soulslands si genera man mano che lo si esplora, quindi c'è sempre una regione che nessuno ha ancora visto. L'Esploratore è il primo ad arrivarci (vedi [Mondo](/wiki/mondo) e [Biomi](/wiki/biomi)).
-- **Mappe del tesoro a coordinate**: non esiste una mappa fissa di Britannia: ogni mappa del tesoro indica un punto preciso del mondo generato, che può trovarsi in qualsiasi bioma, su un'isola in mezzo all'[oceano](/wiki/oceani) o sotto una montagna.
+- **Mappe del tesoro a coordinate**: non esiste una mappa fissa del mondo: ogni mappa del tesoro indica un punto preciso del mondo generato, che può trovarsi in qualsiasi bioma, su un'isola in mezzo all'[oceano](/wiki/oceani) o sotto una montagna.
 - **Scavare davvero**: il forziere è sepolto nel terreno a blocchi. Mining ti serve per scavare fino a raggiungerlo, a volte attraverso pietra e roccia.
 - **Grotte e sottosuolo**: Tracking e Detect Hidden sono preziosi nelle [grotte](/wiki/grotte-e-sottosuolo) generate proceduralmente, piene di passaggi nascosti e creature in agguato.
 - **Rune e cartografia per la gilda**: un Esploratore che segna rune verso giacimenti, rovine e territori liberi è una risorsa preziosa per la conquista dei territori (vedi [Gilde](/wiki/gilde)).

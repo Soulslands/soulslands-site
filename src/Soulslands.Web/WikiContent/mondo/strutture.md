@@ -29,7 +29,7 @@ visibility: Pubblica
 
 Oltre al terreno, il generatore del [mondo](/wiki/mondo) costruisce da solo le **strutture**: feudi (le città murate) e villaggi, santuari, accampamenti, torri, templi, dungeon, relitti e tesori sepolti. Ogni struttura nasce insieme ai chunk che la contengono, sempre identica per lo stesso seme, e da quel momento fa parte del mondo come una montagna: ciò che i giocatori scavano, saccheggiano o bonificano resta così per tutti (vedi [Persistenza del mondo](/wiki/persistenza-del-mondo)). Una struttura che attraversa più chunk viene decisa dal seme della zona in cui comincia, così i suoi pezzi combaciano sempre.
 
-L'idea viene da Minecraft, l'anima da Ultima Online: feudi presidiati dalle guardie, santuari delle otto virtù, dungeon classici e mappe del tesoro. Le strutture sono fatte degli stessi blocchi che usano i giocatori: muri, tetti, porte, mobili, luci e forzieri sono nel catalogo dei [Blocchi da costruzione](/wiki/blocchi-costruzione).
+L'idea viene da Minecraft, l'anima da Ultima Online: feudi presidiati dalle guardie, santuari delle otto virtù, dungeon classici e mappe del tesoro. I luoghi però non sono quelli di Ultima Online: il mondo è generato dal seme, quindi non esistono città o posti fissi con un nome già deciso (**deciso da Aruto, 22/12/2026**). Le strutture sono fatte degli stessi blocchi che usano i giocatori: muri, tetti, porte, mobili, luci e forzieri sono nel catalogo dei [Blocchi da costruzione](/wiki/blocchi-costruzione).
 
 | In Minecraft | In Soulslands | In Minecraft | In Soulslands |
 |--------------|---------------|--------------|---------------|
@@ -66,7 +66,7 @@ L'idea viene da Minecraft, l'anima da Ultima Online: feudi presidiati dalle guar
 
 | Tipo | Cosa si può fare | Esempi |
 |------|------------------|--------|
-| 🔒 **Protetti** | Nessuno può scavarli, piazzarvi blocchi o danneggiarli, nemmeno con esplosioni o magie | Feudi, santuari, carovaniere, porto dei bucanieri |
+| 🔒 **Protetti** | Nessuno può scavarli, piazzarvi blocchi o danneggiarli, nemmeno con esplosioni o magie | Feudi, santuari, carovaniere, porto dei pirati |
 | 🧱 **Rinforzati** | Si scavano, ma da 5 a 10 volte più piano della roccia dello stesso strato e solo con un piccone adatto; rotti lasciano soltanto pietrisco | Muri, pavimenti e soffitti di dungeon, fortezze, templi, torri, piramidi, città sommerse |
 | ⛏️ **Normali** | Si scavano e si raccolgono come qualsiasi blocco del mondo | Villaggi (terra libera), accampamenti, capanne, fattorie, rovine, relitti, cerchi di pietre |
 
@@ -110,6 +110,7 @@ I mercanti non sono ancora nel gioco; quando arriveranno varranno queste regole.
 
 - **Orari.** Le botteghe chiudono di notte, dalle 22:00 alle 06:00 (vedi [Giorno e notte](/wiki/giorno-e-notte#i-feudi-di-notte)).
 - **Si possono uccidere.** **Deciso da Aruto (22/12/2026):** un mercante ha il nome blu, come un innocente, e si può ferire e uccidere, ma attaccarlo è un [crimine](/wiki/karma-e-fama#azioni-criminali). Quando viene colpito grida da sé "Guardie!", e in un feudo le [guardie](/wiki/guardie-cittadine) arrivano anche se non c'è nessun altro giocatore. Ucciderlo non aggiunge un'uccisione al [conteggio](/wiki/player-killer-e-redenzione#il-conteggio-delle-uccisioni). Banchieri, guaritori e guardie dei feudi restano invulnerabili.
+- **Anche prima delle guardie.** **Deciso da Aruto (22/12/2026):** i mercanti si potranno uccidere appena si potranno uccidere le creature, senza aspettare che nel gioco ci siano le guardie. Fino ad allora il loro grido non farà arrivare nessuno.
 - **Bottega chiusa.** Finché il mercante è morto la sua bottega è chiusa; dopo un po' il mercante ricompare e la riapre. Il suo corpo non contiene né la merce né l'oro della bottega.
 - **Vendere una borsa.** **Deciso da Aruto (22/12/2026):** un mercante compra una borsa, o un altro contenitore, solo se è vuota. Se dentro c'è qualcosa la rifiuta e ti dice di svuotarla prima.
 
@@ -117,7 +118,7 @@ I mercanti non sono ancora nel gioco; quando arriveranno varranno queste regole.
 
 - Un villaggio non ha mura né guardie: è **terra libera**, i suoi blocchi si scavano e ci si può costruire. Per questo le guardie non arrivano (vedi [Guardie cittadine](/wiki/guardie-cittadine)).
 - Ogni villaggio ha un nome generato, che compare quando ci entri, sui cartelli e sulle mappe di Cartography.
-- Il villaggio di pescatori, la carovaniera e il porto dei bucanieri restano insediamenti speciali rari.
+- Il villaggio di pescatori, la carovaniera e il porto dei pirati restano insediamenti speciali rari.
 
 ### 🛤️ Le strade
 
@@ -152,16 +153,18 @@ I santuari sono i punti di resurrezione del mondo: un fantasma che raggiunge l'a
 
 Ogni santuario delle virtù è dedicato a una delle otto virtù di Ultima Online, con il suo colore e il mantra inciso sull'altare. Ogni feudo ne ha uno; la virtù è scelta dal seme in base al bioma, e nel mondo le virtù si ripetono.
 
-| Virtù | Mantra | Colore | Bioma preferito | Città di UO |
-|-------|--------|--------|-----------------|-------------|
-| Onestà (Honesty) | AHM | Blu | [Foresta incantata](/wiki/bioma-foresta-incantata) | Moonglow |
-| Compassione (Compassion) | MU | Giallo | [Pianure](/wiki/bioma-pianure) | Britain |
-| Valore (Valor) | RA | Rosso | [Isole](/wiki/bioma-isole) | Jhelom |
-| Giustizia (Justice) | BEH | Verde | [Foresta profonda](/wiki/bioma-foresta-profonda) | Yew |
-| Sacrificio (Sacrifice) | CAH | Arancione | [Montagne](/wiki/bioma-montagne) | Minoc |
-| Onore (Honor) | SUMM | Viola | [Coste](/wiki/bioma-coste) | Trinsic |
-| Spiritualità (Spirituality) | OM | Bianco | [Brughiera](/wiki/bioma-brughiera) | Skara Brae |
-| Umiltà (Humility) | LUM | Nero | [Taiga](/wiki/bioma-taiga) | Magincia |
+**Deciso da Aruto (22/12/2026):** i mantra restano queste parole e per ora non hanno alcun effetto. Come funzioneranno si deciderà più avanti.
+
+| Virtù | Mantra | Colore | Bioma preferito |
+|-------|--------|--------|-----------------|
+| Onestà (Honesty) | AHM | Blu | [Foresta incantata](/wiki/bioma-foresta-incantata) |
+| Compassione (Compassion) | MU | Giallo | [Pianure](/wiki/bioma-pianure) |
+| Valore (Valor) | RA | Rosso | [Isole](/wiki/bioma-isole) |
+| Giustizia (Justice) | BEH | Verde | [Foresta profonda](/wiki/bioma-foresta-profonda) |
+| Sacrificio (Sacrifice) | CAH | Arancione | [Montagne](/wiki/bioma-montagne) |
+| Onore (Honor) | SUMM | Viola | [Coste](/wiki/bioma-coste) |
+| Spiritualità (Spirituality) | OM | Bianco | [Brughiera](/wiki/bioma-brughiera) |
+| Umiltà (Humility) | LUM | Nero | [Taiga](/wiki/bioma-taiga) |
 
 ### 🌙 Niente moongate
 
@@ -202,7 +205,7 @@ Prima le strutture che compaiono in molti biomi, poi quelle tipiche di ciascun b
 | Struttura e id | Dove | Rarità, dimensione | Abitanti e boss | Bottino | Blocchi |
 |----------------|------|--------------------|-----------------|---------|---------|
 | **Fortezza orchesca** `soulslands:orc_fortress` | Cuore del bioma e colline boscose | Rara; grande, tre piani più i sotterranei | Orchi di ogni tipo, orchi bombaroli, capitani e bruti; boss: il Signore degli orchi (Orc Lord), nel covo orchesco sotto la fortezza | Forzieri ricchi: oro, gemme, oggetti magici, pozioni esplosive | 🧱 |
-| **Abbazia in rovina** `soulslands:ruined_abbey` | Radure buie, come l'abbazia dei boschi di Yew | Rara; grande | Spettri e scheletri maghi; di notte wraith | Libri, candelabri d'argento, vino d'abbazia, pergamene | ⛏️ |
+| **Abbazia in rovina** `soulslands:ruined_abbey` | Radure buie | Rara; grande | Spettri e scheletri maghi; di notte wraith | Libri, candelabri d'argento, vino d'abbazia, pergamene | ⛏️ |
 
 ### ✨ Foresta incantata
 
@@ -361,10 +364,10 @@ Le strutture marine seguono le profondità di [Oceani](/wiki/oceani): per esplor
 | **Tempio sommerso** `soulslands:sunken_temple` | Fondale di `deep_ocean`, `deep_warm_ocean` e `deep_cold_ocean`, tra Y -5 e Y 20 | Rara; grande, circa 60 × 60 | Serpenti degli abissi, elementali d'acqua; tre Guardiani, elementali delle profondità con nome | Lingotti d'oro e di [Orialco](/wiki/minerale-orialco), perle nere, oggetti magici | 🧱 |
 | **Città sommersa** `soulslands:sunken_city` | Fondo delle fosse oceaniche (`ocean_trench`), verso Y -30 | Molto rara; enorme | Serpenti degli abissi, elementali delle profondità, kraken, pirati annegati; boss: il Leviatano (Leviathan) | Tesoro leggendario, Orialco, le armi marine uniche del Leviatano | 🧱 |
 | **Nave fantasma** `soulslands:ghost_ship` | Arenata sulle isole maledette, avvolta nella nebbia | Rara; media | Pirati annegati, scheletri, wraith; boss: il capitano, un pirata annegato con nome | Forziere del capitano, mappe del tesoro di livello alto | ⛏️ |
-| **Porto dei bucanieri** `soulslands:buccaneer_den` | Isole remote, come Buccaneer's Den in Ultima Online | Molto rara; grande | Mercanti NPC e nessuna guardia | Mercanti che servono anche i rossi, cantiere navale, un santuario del caos poco lontano | 🔒 |
+| **Porto dei pirati** `soulslands:buccaneer_den` | Isole remote | Molto rara; grande | Mercanti NPC e nessuna guardia | Mercanti che servono anche i rossi, cantiere navale, un santuario del caos poco lontano | 🔒 |
 
 - Finché i tre Guardiani del tempio sommerso sono vivi, chi è dentro subisce la **maledizione del minatore** e scava dieci volte più piano: aprirsi una via d'aria nei muri è quasi impossibile.
-- Le isole più grandi possono avere un feudo con il suo porto e il cantiere navale, come Jhelom, Moonglow o Magincia in Ultima Online.
+- Le isole più grandi possono avere un feudo con il suo porto e il cantiere navale.
 
 | Tipo di isola ([Isole](/wiki/bioma-isole)) | Strutture tipiche |
 |--------------------------------------------|-------------------|
@@ -418,7 +421,7 @@ Il pericolo e il bottino **non crescono con la distanza** dai feudi né dal cent
 | Semplici, di superficie | Villaggi, fattorie, mulini, capanne, cimiteri, santuari del crocevia, tane dei ratman | 1 |
 | Accampamenti e rovine | Briganti e predoni nomadi, accampamenti orcheschi, rovine sepolte, miniere abbandonate, tumuli, relitti, formicai | 1 – 2 |
 | Fortezze, templi e torri | Fortezze orchesche, piramidi, templi della giungla, torri del mago e del lich, fortezze di ghiaccio, nidi di wyvern, covi dei pirati, tempio sommerso, roccaforti | 2 – 4 |
-| Rare e profonde | Templi demoniaci, portali, nidi di draghi, città perduta e sommersa, santuari del caos, porto dei bucanieri e tane leggendarie | 4 – 6 |
+| Rare e profonde | Templi demoniaci, portali, nidi di draghi, città perduta e sommersa, santuari del caos, porto dei pirati e tane leggendarie | 4 – 6 |
 
 - Nessun accampamento, dungeon o torre nasce a meno di 300 blocchi da un feudo o di 100 da un villaggio; fanno eccezione i cimiteri e le tane dei ratman, che stanno appena fuori dalle mura. Due strutture non si sovrappongono mai.
 - Il bioma decide che cosa può nascere. I biomi corrotti (Terre dei Morti, Lande d'Ombra, terre vulcaniche) sono frequenti allo stesso modo in tutto il mondo, e con loro le loro strutture. Sottoterra conta anche la profondità: lo stesso dungeon è più ricco negli strati più bassi.
@@ -451,7 +454,7 @@ Il pericolo e il bottino **non crescono con la distanza** dai feudi né dal cent
 | 🌑 [Lande d'Ombra](/wiki/bioma-lande-d-ombra) | Portali demoniaci, fortezze in rovina | Tana del wyrm d'ombra, tempio demoniaco |
 | 🌊 [Coste](/wiki/bioma-coste) | Feudi con porto, villaggi di pescatori, fari, relitti spiaggiati, grotte dei contrabbandieri, santuario dell'Onore | Grotte marine naturali |
 | 🏔️ [Fiordi e gole](/wiki/bioma-fiordi-e-gole) | Nessuna struttura tipica ancora definita | Nessun dungeon tipico |
-| 🏝️ [Isole](/wiki/bioma-isole) | Covi dei pirati, relitti e navi fantasma, fari, nidi di wyvern, santuari antichi, tesori dei pirati, porto dei bucanieri; sulle più grandi un feudo con porto, spesso con il santuario del Valore | Caverne di ghiaccio e cripte, secondo il tipo di isola |
+| 🏝️ [Isole](/wiki/bioma-isole) | Covi dei pirati, relitti e navi fantasma, fari, nidi di wyvern, santuari antichi, tesori dei pirati, porto dei pirati; sulle più grandi un feudo con porto, spesso con il santuario del Valore | Caverne di ghiaccio e cripte, secondo il tipo di isola |
 | ⚓ [Oceani](/wiki/oceani) e barriere coralline | Relitti, rovine sommerse piccole | Nessuno |
 | ⚓ Oceani profondi | Relitti più ricchi, rovine sommerse con il kraken, tempio sommerso | Nessuno |
 | ⚓ Fosse oceaniche | Città sommersa | Nessuno |

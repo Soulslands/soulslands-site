@@ -11,7 +11,7 @@ visibility: Pubblica
 
 ## 📜 Panoramica
 
-La tundra è un bioma gelido di pianure innevate, laghi ghiacciati e radi boschetti di pini di brina, ispirato a Dagger Isle e alle terre del ghiaccio di UO. Il freddo infligge danno a chi non indossa vestiti pesanti o armature con buona resistenza al freddo. Sotto il ghiaccio si nascondono caverne di cristallo con creature di ghiaccio.
+La tundra è un bioma gelido di pianure innevate, laghi ghiacciati e radi boschetti di pini di brina. Il freddo infligge danno a chi non indossa vestiti pesanti o armature con buona resistenza al freddo. Sotto il ghiaccio si nascondono caverne di cristallo con creature di ghiaccio.
 
 | Caratteristica | Valore |
 |----------------|--------|

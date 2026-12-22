@@ -11,7 +11,7 @@ visibility: Pubblica
 
 ## 📜 Panoramica
 
-Il deserto è un mare di dune e altipiani rocciosi, ispirato alle sabbie a sud di Britannia e alle terre dei Gargoyle. Di giorno il caldo consuma la stamina, di notte la temperatura crolla. Sotto la sabbia si nascondono **tombe** piene di mummie e tesori, e il sottosuolo è ricco d'oro.
+Il deserto è un mare di dune e altipiani rocciosi. Di giorno il caldo consuma la stamina, di notte la temperatura crolla. Sotto la sabbia si nascondono **tombe** piene di mummie e tesori, e il sottosuolo è ricco d'oro.
 
 | Caratteristica | Valore |
 |----------------|--------|

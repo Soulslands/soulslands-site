@@ -11,7 +11,7 @@ visibility: Pubblica
 
 ## 📜 Panoramica
 
-La foresta temperata è il bioma più comune delle terre temperate, dove nascono i feudi, ispirato ai boschi che circondavano Britain e Trinsic. Querce e frassini, radure con fiori, ruscelli e qualche collina. È il luogo ideale per imparare [Lumberjacking](/wiki/skill-lumberjacking), cacciare i primi animali e allenare le skill di combattimento contro creature deboli.
+La foresta temperata è il bioma più comune delle terre temperate, dove nascono i feudi. Querce e frassini, radure con fiori, ruscelli e qualche collina. È il luogo ideale per imparare [Lumberjacking](/wiki/skill-lumberjacking), cacciare i primi animali e allenare le skill di combattimento contro creature deboli.
 
 | Caratteristica | Valore |
 |----------------|--------|

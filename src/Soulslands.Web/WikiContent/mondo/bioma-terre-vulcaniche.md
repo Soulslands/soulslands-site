@@ -11,7 +11,7 @@ visibility: Pubblica
 
 ## 📜 Panoramica
 
-Le terre vulcaniche sono distese di roccia nera, fiumi di lava e camini fumanti, ispirate a Fire Island e ai dungeon di fuoco di UO. Sono tra i biomi più pericolosi del mondo, ma anche tra i più ricchi: qui i minerali del fuoco affiorano a pochi blocchi dalla superficie e nei crateri fanno il nido i draghi.
+Le terre vulcaniche sono distese di roccia nera, fiumi di lava e camini fumanti. Sono tra i biomi più pericolosi del mondo, ma anche tra i più ricchi: qui i minerali del fuoco affiorano a pochi blocchi dalla superficie e nei crateri fanno il nido i draghi.
 
 | Caratteristica | Valore |
 |----------------|--------|

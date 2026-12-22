@@ -23,7 +23,7 @@ visibility: Pubblica
 
 ## 📜 Panoramica
 
-Gli oceani di Soulslands sono punteggiati di **isole** e arcipelaghi, ispirati a Buccaneer's Den, Moonglow, Nujel'm, Magincia e alle isole sperdute dei mari di UO. Il contorno di un'isola è irregolare, con baie e promontori, non un cerchio ([#345](https://github.com/Soulslands/soulslands-game/pull/345), [ADR-0032](https://github.com/Soulslands/soulslands-game/blob/main/docs/adr/0032-generator-versions-terrain-v2.md); nel pacchetto del gioco le isole più piccole restano in un pezzo solo, [#347](https://github.com/Soulslands/soulslands-game/pull/347)). Un'isola può avere un bioma proprio (tropicale, roccioso, vulcanico, innevato) e spesso nasconde qualcosa che sul continente non c'è: minerali rari, creature uniche, rovine sommerse. Più un'isola è lontana dalla costa, più è pericolosa e ricca.
+Gli oceani di Soulslands sono punteggiati di **isole** e arcipelaghi. Il contorno di un'isola è irregolare, con baie e promontori, non un cerchio ([#345](https://github.com/Soulslands/soulslands-game/pull/345), [ADR-0032](https://github.com/Soulslands/soulslands-game/blob/main/docs/adr/0032-generator-versions-terrain-v2.md); nel pacchetto del gioco le isole più piccole restano in un pezzo solo, [#347](https://github.com/Soulslands/soulslands-game/pull/347)). Un'isola può avere un bioma proprio (tropicale, roccioso, vulcanico, innevato) e spesso nasconde qualcosa che sul continente non c'è: minerali rari, creature uniche, rovine sommerse. Più un'isola è lontana dalla costa, più è pericolosa e ricca.
 
 | Tipo di isola | Pericolo | Caratteristiche |
 |---------------|----------|-----------------|
