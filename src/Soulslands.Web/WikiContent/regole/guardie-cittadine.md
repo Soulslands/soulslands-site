@@ -35,12 +35,13 @@ I **feudi** del [mondo](/wiki/mondo), le città murate che genera il generatore 
 | Un giocatore **rosso** entra nella zona | Le guardie lo attaccano a vista |
 | Un giocatore diventa **grigio** (criminale) e qualcuno grida **"Guardie!"** | Una guardia compare accanto al criminale e lo uccide |
 | Un giocatore attacca un innocente | Diventa criminale: basta chiamare le guardie |
+| Un giocatore attacca un [mercante](/wiki/strutture#le-botteghe-e-i-mercanti) | Diventa criminale, e il mercante colpito grida da sé "Guardie!": le guardie arrivano anche se non c'è nessun altro giocatore (**deciso da Aruto, 22/12/2026**) |
 | Un mostro ostile entra nella zona (inseguendo qualcuno o portato da un giocatore) | Le guardie lo uccidono |
 | Qualcuno ruba ed è scoperto | Diventa criminale: guardie chiamabili (vedi [Furto](/wiki/furto)) |
 | Combattimento tra gilde in **guerra** (arancioni) | Le guardie **non intervengono**: le guerre tra gilde si combattono anche in città |
 | Duello consensuale | Le guardie non intervengono |
 
-> ⚠️ Le guardie arrivano solo se **qualcuno le chiama** (tranne che per i rossi e i mostri, che attaccano da sole). In un feudo affollato qualcuno griderà sempre "Guardie!"; i villaggi non hanno guardie.
+> ⚠️ Le guardie arrivano solo se **qualcuno le chiama** (tranne che per i rossi e i mostri, che attaccano da sole). Può chiamarle un giocatore, oppure un mercante quando viene colpito. In un feudo affollato qualcuno griderà sempre "Guardie!"; i villaggi non hanno guardie.
 
 ---
 

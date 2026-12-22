@@ -275,7 +275,8 @@ La radice di mandragora (`mandrake_plant`) cresce a ogni ora, ma si riconosce so
 
 - Al tramonto i feudi accendono da soli lampioni e bracieri lungo le strade e nelle piazze, che restano illuminati fino all'alba.
 - Di notte le [guardie cittadine](/wiki/guardie-cittadine) girano con una **torcia** in mano: si vedono da lontano e rischiarano i vicoli. Proteggono come di giorno e arrivano quando qualcuno le chiama.
-- Le **botteghe** e i banchi del mercato chiudono dalle 22:00 alle 06:00, cioè per 40 minuti reali, quando i mercanti vanno a dormire. **Banca, guaritore, stalle, taverna e locanda** restano sempre aperti.
+- Le **botteghe** e i banchi del mercato chiudono dalle 22:00 alle 06:00, cioè per 40 minuti reali, quando i mercanti vanno a dormire. **Banca, guaritore, stalle, taverna e locanda** restano aperti anche di notte.
+- Una bottega è chiusa, a qualsiasi ora, anche finché il suo mercante è morto: riapre quando lui ricompare, dopo un po' (vedi [Le botteghe e i mercanti](/wiki/strutture#le-botteghe-e-i-mercanti)).
 - Nella **locanda** si affitta un letto per passare la notte e uscire dal gioco al sicuro (vedi [Dormire e riposare](#dormire-e-riposare)).
 
 ---
