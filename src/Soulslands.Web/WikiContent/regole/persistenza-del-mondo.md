@@ -61,7 +61,7 @@ La **classe** non si sceglie né si salva: i livelli di classe si calcolano dall
 | Banca | 125 oggetti, nessun limite di peso |
 | Borse e casse | 125 oggetti e 400 stone |
 
-I contenitori si annidano fino a 8 livelli. La distanza per aprire un contenitore è di 3 blocchi.
+I contenitori si annidano fino a 8 livelli. La distanza per aprire un contenitore è di 3 blocchi. Per vendere una borsa a un [mercante](/wiki/strutture#le-botteghe-e-i-mercanti) devi prima svuotarla.
 
 ---
 

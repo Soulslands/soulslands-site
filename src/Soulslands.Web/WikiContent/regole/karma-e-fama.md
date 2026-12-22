@@ -30,7 +30,7 @@ Come in Ultima Online, ogni personaggio ha due valori di reputazione:
 | **Fama** | 0 – 15.000 | Quanto sei famoso: cresce sconfiggendo creature pericolose, cala morendo e con il tempo |
 | **Karma** | -15.000 – +15.000 | Quanto sei buono o malvagio: cresce con le buone azioni, cala con quelle malvagie |
 
-Fama e karma insieme danno il tuo **titolo**. Il **colore del nome** invece dipende dalle tue azioni contro gli altri giocatori.
+Fama e karma insieme danno il tuo **titolo**. Il **colore del nome** invece dipende dalle tue azioni contro gli altri giocatori e contro i mercanti.
 
 ---
 
@@ -86,7 +86,9 @@ Il titolo appare davanti al nome quando qualcuno ti esamina. Esempi (fama alta):
 | 🟠 **Arancione** | Nemico della tua gilda in [guerra](/wiki/gilde) | Sì |
 | 🟢 **Verde** | Membro della tua gilda, di una gilda alleata o del tuo party | Non conviene: è un alleato |
 | 🔴 **Rosso** | Assassino ([player killer](/wiki/player-killer-e-redenzione)) | Sì, da chiunque, e le guardie lo attaccano |
-| 🟡 **Giallo** | NPC invulnerabile (banchieri, guaritori, guardie) | No |
+| 🟡 **Giallo** | NPC invulnerabile (banchieri, guaritori, guardie dei feudi) | No |
+
+I [mercanti](/wiki/strutture#le-botteghe-e-i-mercanti) non sono invulnerabili, quindi non sono gialli: si possono ferire e uccidere, ma attaccarli è un crimine (**deciso da Aruto, 22/12/2026**).
 
 Se più colori valgono insieme, vince il più grave: rosso e criminale si vedono sopra verde e arancione, così un membro rosso della tua gilda resta rosso anche per te. Il giallo vince su tutto tranne che su sé stessi: un personaggio vede sé stesso nel proprio colore di base (rosso, criminale o blu), mai verde o arancione ([ADR-0013](https://github.com/Soulslands/soulslands-game/blob/main/docs/adr/0013-society-notoriety-world-services.md)).
 
@@ -97,6 +99,7 @@ Se più colori valgono insieme, vince il più grave: rosso e criminale si vedono
 Queste azioni ti rendono **grigio** per circa 2 minuti: chiunque può attaccarti senza conseguenze e le [guardie](/wiki/guardie-cittadine) intervengono se le chiamano.
 
 - Attaccare per primo un giocatore blu.
+- Attaccare un [mercante](/wiki/strutture#le-botteghe-e-i-mercanti).
 - Saccheggiare il corpo di un giocatore blu che non sia della tua gilda o del tuo party.
 - Farsi vedere mentre si ruba a un giocatore blu, o perdere la sfida del furto (vedi [Furto](/wiki/furto)). Uno snooping scoperto costa solo karma, e rubare a un rosso o a un grigio non è mai criminale.
 - Danneggiare o uccidere l'animale domato di un altro giocatore blu.

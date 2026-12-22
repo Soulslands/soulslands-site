@@ -256,6 +256,8 @@ La pagina **Mercanti** permette di piazzare NPC commercianti nel territorio.
 - **Elimina**: lo rimuove
 - **Massimo**: 15 mercanti per territorio
 
+I mercanti si possono ferire e uccidere, e dopo un po' ricompaiono; il banchiere invece è invulnerabile (vedi [Le botteghe e i mercanti](/wiki/strutture#le-botteghe-e-i-mercanti)).
+
 ---
 
 ## 🔮 Barriere magiche
