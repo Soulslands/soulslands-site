@@ -26,11 +26,8 @@ Una macro ha da **1 a 10 passi**. Le crei nelle opzioni, scegliendo ogni passo d
 
 | Passo | Cosa fa |
 |-------|---------|
-| **Lancia** un incantesimo | Dal libro o da una pergamena che porti con te; al massimo **due** per macro, pergamene comprese |
+| **Lancia** un incantesimo | Dal libro che hai in mano, o da una pergamena che porti con te se hai le mani vuote; al massimo **due** per macro, pergamene comprese |
 | **Usa** un oggetto | Mangia, beve o lancia una pozione; ogni tipo di oggetto **una volta sola** per macro |
-| **Prendi in mano** | Un'arma, un attrezzo o uno scudo dallo zaino |
-| **Metti via** | Quello che hai in una mano torna nello zaino |
-| **Riprendi** | La mano riprende quello che teneva prima |
 | **Attacca** | Al massimo **un** colpo, o un tiro, per macro |
 | **Guerra o pace** | Passa a guerra, a pace, o dall'una all'altra |
 | **Parla** | Una frase, detta, sussurrata o gridata |
@@ -38,7 +35,7 @@ Una macro ha da **1 a 10 passi**. Le crei nelle opzioni, scegliendo ogni passo d
 
 I limiti su incantesimi, oggetti e colpo (scelta del team, 23/12/2026) ci sono perché un tasto solo non possa combattere un intero duello.
 
-Una macro **non** cammina, non salta, non rotola, non gira la visuale, non scava, non piazza blocchi e non dà comandi.
+Una macro **non** cambia quello che hai in mano né l'armatura che indossi, non cammina, non salta, non rotola, non gira la visuale, non scava, non piazza blocchi e non dà comandi.
 
 ---
 
@@ -56,8 +53,8 @@ Un passo che ha bisogno di un bersaglio lo dice:
 
 - Ogni passo comincia quando il precedente è finito: due incantesimi si seguono senza annullarsi.
 - Se un passo **fallisce**, la macro si ferma e il gioco ti dice perché.
-- L'arma messa via **torna comunque in mano**, se la macro lo prevedeva: anche se un passo fallisce, se fai partire un'altra macro o se metti in pausa. Non torna se nel frattempo hai cambiato tu quella mano, e aspetta finché un tuo incantesimo ha bisogno della mano libera.
-- **Nessun passo interrompe un incantesimo in corso**: lo aspetta. Per annullarlo usa il tasto di guerra, o lancia un altro incantesimo con i tuoi tasti.
+- **Quello che hai in mano lo decidi solo tu** (**deciso da Aruto, 23/12/2026**): nessun passo prende o mette via qualcosa. Prima di una macro che lancia prendi il libro, con una tacca di rotella; se premi il tasto subito dopo, la macro aspetta che il libro sia in mano. Senza il libro si ferma e te lo dice.
+- **Nessun passo interrompe un incantesimo in corso**: lo aspetta. Per annullarlo usa il tasto di guerra, lancia un altro incantesimo con i tuoi tasti o prendi in mano qualcos'altro.
 - Tenere premuto il tasto, o premerlo di nuovo mentre la macro è in corso, non la fa ripartire. Il tasto di un'altra macro prende il suo posto.
 - Intanto puoi camminare, girarti e usare gli altri tasti. **Quello che fai con le tue mani vince sempre sulla macro.**
 - Una macro può avere un tasto da solo o insieme a **Ctrl** e **Maiusc**. Questi due sono anche i tasti di corsa e furtività: `Maiusc+F1`, per esempio, ti fa anche accovacciare.
@@ -67,9 +64,9 @@ Un passo che ha bisogno di un bersaglio lo dice:
 
 | Macro | Passi |
 |-------|-------|
-| **Curami** | Lancia Heal su te stesso |
-| **Curami con la spada in mano** | Metti via l'arma; lancia Heal su te stesso; riprendi l'arma |
-| **Scudo** | Prendi in mano lo scudo; guardia |
+| **Curami** | Lancia Heal su te stesso (con il libro in mano) |
+| **Cura completa** | Lancia Heal su te stesso; bevi una pozione; lancia Cure su te stesso |
+| **Colpo e guardia** | Attacca l'ultimo bersaglio; guardia |
 
 ---
 

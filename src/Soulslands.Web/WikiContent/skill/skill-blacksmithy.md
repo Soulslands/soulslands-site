@@ -26,7 +26,7 @@ visibility: Pubblica
 
 **Blacksmithy** forgia **armi e armature in metallo** a partire dai lingotti, e **ripara** l'equipaggiamento metallico danneggiato.
 
-- Nel menu dello strumento scegli il **materiale** (il tipo di lingotto) e poi la ricetta. Il materiale cambia i bonus dell'oggetto: vedi [Materiali delle armature: minerali](/wiki/materiali-armature-minerali).
+- Nel menu dello strumento scegli il **materiale** (il tipo di lingotto) e poi la ricetta. Il materiale cambia i bonus dell'oggetto: vedi [Materiali delle armature: minerali](/wiki/materiali-armature-minerali). Se non scegli, si usa prima il metallo più comune (vedi [Skill di crafting](/wiki/skill-crafting#regole)).
 - Nessun materiale richiede un livello minimo di skill: forgi qualsiasi lingotto da 0.0.
 - Il lavoro riesce sempre se hai lingotti, martello, forgia e incudine; non esiste la [Qualità eccezionale](/wiki/qualita-eccezionale).
 - Più la skill è alta, più il lavoro è rapido: a 100.0 dura la metà del tempo base.
@@ -34,7 +34,21 @@ visibility: Pubblica
 
 ## 🧱 Nel mondo a voxel
 
-In Soulslands **forgia** e **incudine** sono blocchi da costruire e piazzare: per lavorare devi trovarti vicino a entrambi. Le città hanno fucine pubbliche, ma puoi costruirne una nella tua casa o nella [città di gilda](/wiki/citta-di-gilda).
+In Soulslands **forgia** e **incudine** sono blocchi da costruire e piazzare: per lavorare devi trovarti vicino a entrambi. Puoi costruirli da te e metterli nella tua casa o nella [città di gilda](/wiki/citta-di-gilda):
+
+| Cosa | Materiali | Dove si fa |
+|------|-----------|------------|
+| **Forgia** | 75 lingotti di ferro e 8 pietrisco (`cobblestone`) | Ovunque, basta l'attrezzo |
+| **Incudine** | 150 lingotti di ferro | Vicino a una forgia |
+
+Per tutti e due serve un attrezzo da fabbro (martello da fabbro, mazza da forgia o tenaglie) e nessun livello di skill: a 0.0 il lavoro dura 12 secondi. Le quantità sono valori di partenza.
+
+**La prima forgia.** I lingotti si fondono in una forgia, quindi per la prima usa quella di qualcun altro, oppure compra i lingotti:
+
+- **Nella fucina di un feudo o di un villaggio** forgia e incudine sono di tutti: le usi quando vuoi, ma non puoi portarle via, e se le rompi non lasciano ferro (**deciso dal PM per delega di Aruto, 23/12/2026**).
+- **Nelle rovine lontane**, cioè la forgia abbandonata e la rocca dei nani (vedi [Strutture](/wiki/strutture)), le usi sul posto oppure le riprendi intere e te le porti a casa.
+
+> 🚧 **Non ancora nel gioco:** la fabbricazione degli oggetti e le fucine dei villaggi con forgia e incudine.
 
 I minerali si estraggono con [Mining](/wiki/skill-mining) scavando i blocchi di minerale nel sottosuolo, e si fondono nella forgia per ottenere i lingotti (vedi [Minerali](/wiki/minerali)). Con Blacksmithy si forgiano anche i **blocchi metallici** da costruzione (grate, porte e cancelli in metallo) usati da [Architecture](/wiki/skill-architecture).
 

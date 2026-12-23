@@ -30,7 +30,7 @@ visibility: Pubblica
 
 ## 🧱 Nel mondo a voxel
 
-In Soulslands gli alberi sono fatti di blocchi: **tronco**, rami e foglie. Con l'accetta abbatti i blocchi di tronco uno per uno, oppure colpisci la base per far crollare l'intero albero e raccogliere tutti i tronchi in una volta: con skill alta servono meno colpi. Ogni bioma ha le sue specie: querce nelle foreste temperate, tassi e frassini nelle valli, legno di gelo nelle terre ghiacciate. Ogni albero abbattuto lascia sempre **2 germogli** da ripiantare: le foreste si possono rimboschire.
+In Soulslands gli alberi sono fatti di blocchi: **tronco**, rami e foglie. Con l'accetta abbatti i blocchi di tronco uno per uno, oppure colpisci la base per far crollare l'intero albero e raccogliere tutti i tronchi in una volta: con skill alta servono meno colpi. Ogni bioma ha le sue specie: querce nelle foreste temperate, tassi e frassini nelle valli, legno di gelo nelle terre ghiacciate. Ogni albero abbattuto lascia sempre **2 germogli** da ripiantare, con il taglio del suo tronco più basso (vedi [Alberi](/wiki/alberi#dove-tagliare)): le foreste si possono rimboschire.
 
 ## 📈 Come sale
 
@@ -55,7 +55,6 @@ Il lavoro fatto con Lumberjacking allena anche due statistiche, tre parti per **
 
 | Skill | Perché |
 |-------|--------|
-| [Swordsmanship](/wiki/skill-swordsmanship) | Bonus danno con le asce |
 | [Carpentry](/wiki/skill-carpentry) | Trasformi i tronchi in oggetti e blocchi |
 | [Bowcraft/Fletching](/wiki/skill-bowcraft-fletching) | Archi e frecce |
 | [Architecture](/wiki/skill-architecture) | Strutture in legno |

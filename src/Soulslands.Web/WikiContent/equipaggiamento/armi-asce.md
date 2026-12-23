@@ -52,9 +52,11 @@ L'ascia è l'arma simbolo del [Guerriero](/wiki/classe-guerriero), che unisce Sw
 | Grande ascia da battaglia | Whirlwind Attack | Bleed Attack | 6 | 50 |
 | Ascia a due mani | Double Strike | Shadow Strike | 8 | 60 |
 | Ascia ornata | Disarm | Crushing Blow | 12 | 45 |
-| Accetta | Armor Ignore | Disarm | 4 | 55 |
-| Piccone | Double Strike | Disarm | 11 | 45 |
+| Accetta | Armor Ignore | Disarm | 4 | 50 |
+| Piccone | Double Strike | Disarm | 11 | 50 |
 | Ascia da guerra | Armor Ignore | Bleed Attack | 6 | 55 |
+
+> 💡 Qui la durabilità base è il numero di colpi che l'arma regge in combattimento. Quando abbatte alberi o scava dura otto volte tanto, da 360 a 560 usi: vedi [Attrezzi](/wiki/attrezzi).
 
 ---
 

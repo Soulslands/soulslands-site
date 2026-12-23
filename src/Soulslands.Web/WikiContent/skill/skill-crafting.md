@@ -171,6 +171,7 @@ Quando apri il menu di uno strumento (martello, kit da cucito, ecc.) puoi scegli
 - Nessun materiale richiede una skill minima: puoi usare qualsiasi materiale da skill 0.0.
 - Il materiale **cambia i bonus** dell'oggetto (resistenze, danni, attributi), sempre per valori fissi.
 - Se il materiale non basta, il lavoro non parte.
+- **Se non scegli**, il gioco usa prima il materiale più comune, così quelli rari restano nello zaino. Per i metalli va dal livello più basso al più alto e, nello stesso livello, dalla vena più comune alla più rara (vedi [Minerali](/wiki/minerali)); prende il primo che basta per tutto l'oggetto (**deciso dal PM per delega di Aruto, 23/12/2026**). Esempio: hai Shadow Iron e Rose, tutti e due di livello 2, e ne basta uno qualsiasi: usa lo Shadow Iron, che è più comune. Lo stesso vale per i tronchi: prima la quercia, poi il cuoredilegno. In arrivo insieme alla fabbricazione.
 - Puoi cambiare materiale in qualsiasi momento senza chiudere il menu.
 
 ---

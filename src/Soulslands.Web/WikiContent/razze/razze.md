@@ -197,6 +197,8 @@ Ogni personaggio **inizia come Umano**, al centro del mondo, nelle terre selvagg
 
 > ⚠️ **Attenzione**: cambiare razza resetta le statistiche base! Dovrai riallenarle. Lo Stat Cap e i bonus di progressione invece restano.
 
+**Se eri Umano e hai più di 700 punti di skill**, non ne perdi nessuno: tieni tutto, ma nessuna skill sale finché il tuo totale non è sotto il cap della nuova razza (**deciso da Aruto, 23/12/2026**). Esempio: un Umano con 740.0 punti diventa Elfo, che ha un cap di 700.0. Resta a 740.0, e finché ci resta le sue skill non salgono. Finché sei sopra il cap, ogni uso che avrebbe fatto salire una skill fa invece scendere, dello stesso passo, una skill impostata su **Giù**; se non ne hai nessuna su Giù non cambia nulla, e la finestra delle skill ti dice perché (**deciso dal PM per delega di Aruto, 23/12/2026**). In arrivo insieme alle altre razze.
+
 **Il cambio di razza non si paga mai**: né oro né oggetti né acquisti sul sito (**deciso da Aruto, 26/10/2026**).
 
 ### 🗺️ Dove sono le Pedane

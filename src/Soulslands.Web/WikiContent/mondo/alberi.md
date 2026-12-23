@@ -50,16 +50,28 @@ Gli alberi prendono il meglio da due giochi. Come in **Valheim**, un albero abba
 1. **Colpisci la base** del tronco con un'accetta (un'ascia da battaglia funziona, ma più piano). Ogni colpo apre una tacca visibile nella corteccia.
 2. **Servono tanti colpi quanti sono i tronchi dell'albero**: tre o quattro per un alberello, centinaia per un gigante. Ogni tronco si abbatte in un numero di colpi che dipende dal materiale dell'ascia (pietra 10, ferro 8, fino a 4 per i metalli migliori), moltiplicato per (1 − skill/200) e rapportato a 10: a Lumberjacking 100.0 bastano la metà dei colpi, e un'ascia di metallo raro taglia più in fretta. La taglia dell'albero conta per il numero e la durezza dei suoi tronchi: la colonna "Tronchi" della tabella sotto è il tempo con un'ascia di pietra a skill 0.0, un tronco per ogni colpo di riferimento (regola dei tempi di scavo, ADR-0030 sezione 5.1). Nessun albero richiede una skill minima.
 3. **L'albero scricchiola e cade** dalla parte opposta a quella da cui arriva l'ultimo colpo, quindi scegli bene dove metterti. Se da quella parte c'è una parete o una costruzione, cade nella direzione libera più vicina.
-4. **Nell'urto la chioma si sfalda** e lascia cadere sempre **2 germogli** della specie (anche per le specie rare), 2 bastoncini e, se la specie ne ha uno, 1 frutto (bastoncini e frutto sono proposte); il fusto si spezza e i tronchi restano a terra lungo la linea di caduta. A terra sono di chi li raccoglie per primo.
+4. **Nell'urto la chioma si sfalda** e lascia cadere sempre **2 germogli** della specie (anche per le specie rare; arrivano con il taglio del tronco più basso, vedi [Dove tagliare](#dove-tagliare)), 2 bastoncini e, se la specie ne ha uno, 1 frutto (bastoncini e frutto sono proposte); il fusto si spezza e i tronchi restano a terra lungo la linea di caduta. A terra sono di chi li raccoglie per primo.
 5. **Resta il ceppo**: il blocco più basso del tronco (per i tronchi larghi, l'intero strato di base con le radici che affiorano). Puoi lasciarlo o tagliarlo, e dà un tronco per blocco; per ripiantare nello stesso punto devi prima toglierlo.
 
 - Il legno non pone limiti di skill (vedi [Legni](/wiki/legni)): da 0.0 puoi abbattere qualsiasi albero, solo più lentamente.
-- Il punto in cui colpisci è il punto del taglio: se colpisci il tronco più in alto, da una scala o da un ponteggio, cade solo la parte sopra. Così si abbatte un pezzo alla volta un albero cresciuto troppo vicino a una casa.
+- Il punto in cui colpisci è il punto del taglio: se colpisci il tronco più in alto, da una scala o da un ponteggio, cade solo la parte sopra, senza germogli (vedi [Dove tagliare](#dove-tagliare)). Così si abbatte un pezzo alla volta un albero cresciuto troppo vicino a una casa.
 - Le tacche si rimarginano se nessuno colpisce l'albero per 10 minuti.
 - Un albero che cade spezza le chiome che incontra e abbatte gli alberi piccoli di legno comune (effetto domino). Non distrugge mai i blocchi costruiti dai giocatori: se cade su un tetto, si spezza lì sopra.
 - Tronchi e foglie piazzati da un giocatore sono normali blocchi da costruzione: non crollano e non appassiscono.
 
 > ⚠️ Un albero che ti cade addosso fa male: da 5 punti vita per un alberello fino a 80 per un gigante, e il Germoglio dell'Albero del Mondo uccide chiunque. Dentro i feudi gli alberi non si tagliano.
+
+### Dove tagliare
+
+Un albero dà i suoi germogli **una volta sola**, comunque lo tagli: arrivano con il taglio del suo **tronco più basso**, insieme ai bastoncini e al frutto (**deciso dal PM per delega di Aruto, 23/12/2026**).
+
+- **Taglio a metà.** Se tagli un pino a metà altezza cade la parte sopra, con i suoi tronchi ma senza germogli. I 2 germogli arrivano quando tagli alla base quello che è rimasto in piedi.
+- **Giganti con le radici.** Il tronco più basso può essere la **punta di una radice**, un blocco o più sotto il piede del tronco. Se il gigante è caduto e i germogli non ci sono, cerca la radice rimasta e tagliala.
+- **Il taglio può scendere da solo.** Se colpisci vicino alle radici, il taglio può scendere di uno strato o più, così non restano in piedi due pezzi separati dello stesso albero. Colpendo il blocco più basso del fusto succede a circa un albero con radici su quattro, e si scende da 1 a 3 strati (misurato da noi).
+- **Alberi che si toccano.** Se i tronchi o le radici di due alberi della stessa specie si toccano, contano come **un albero solo**: i colpi da dare sono quelli di tutti e due, cadono insieme e lasciano i germogli di uno. È raro, meno di 3 alberi su 100 (misurato da noi). Capita più spesso nella giungla, dove gli alberi piccoli crescono tra le radici dei giganti.
+- **Pezzi rimasti in aria.** Un'esplosione o un incendio può lasciare un pezzo di tronco sospeso, che non poggia a terra. Se lo abbatti dà i suoi tronchi, ma **nessun germoglio**.
+
+> 🚧 **Non ancora nel gioco:** oggi gli alberi non cadono e i tronchi si rompono uno per uno.
 
 ### Taglie e alberi giganti
 
@@ -71,7 +83,7 @@ Gli alberi prendono il meglio da due giochi. Come in **Valheim**, un albero abba
 | 🏔️ **Gigante** | 3×3, oppure 2×2 oltre i 28 blocchi | 12–40 | 100–250 | Chiunque, ma da solo ci vuole molto tempo: in gruppo i colpi si sommano | 50–80 |
 | 🌍 **Colossale** | 4×4 | 55–75 | 600–900 | Chiunque: da solo si può, ma lentissimo; in gruppo i colpi si sommano e va molto più veloce | Mortale |
 
-I **giganti** hanno una corteccia così spessa che servono moltissimi colpi, ma non serve alcuna skill: sono blocchi più duri, non porte chiuse. Da solo puoi abbatterne uno, con pazienza. Se sei in più persone a colpire la stessa base, ognuno entro 10 secondi dall'altro, i colpi si sommano e il gigante cade molto prima. Il **colossale**, il Germoglio dell'Albero del Mondo, si può abbattere anche da solo, ma solo molto lentamente: in gruppo è molto più veloce, ed è un'impresa da gilda.
+I **giganti** hanno una corteccia così spessa che servono moltissimi colpi, ma non serve alcuna skill: sono blocchi più duri, non porte chiuse. Da solo puoi abbatterne uno, con pazienza. Se siete in più persone a colpire la stessa base i colpi si sommano, e il gigante cade molto prima. La tacca resta per **10 minuti dall'ultimo colpo**, di chiunque sia: potete anche darvi il cambio. Il **colossale**, il Germoglio dell'Albero del Mondo, si può abbattere anche da solo, ma solo molto lentamente: in gruppo è molto più veloce, ed è un'impresa da gilda.
 
 > **Deciso da Aruto (31/10/2026):** un albero colossale può essere abbattuto da una persona sola, solo lentamente; in gruppo è più veloce.
 
@@ -81,7 +93,7 @@ I **giganti** hanno una corteccia così spessa che servono moltissimi colpi, ma 
 
 Le foglie restano vive finché si trovano entro **6 blocchi** da un tronco della loro specie, come in Minecraft. Quando l'albero cade la chioma si sfalda nell'urto, mentre le foglie rimaste senza tronco (dopo un incendio o un taglio alto) appassiscono e cadono da sole in uno o due minuti. Con le **forbici** si raccoglie il blocco di foglie intero, per decorare; a mani nude o con l'accetta si rompe.
 
-Un blocco di foglie rotto da solo **non lascia nulla**: i germogli vengono solo dall'albero abbattuto, che ne lascia sempre **esattamente 2** della sua specie, per quanto sia grande e anche se è raro. Un bosco di legni rari si può curare, ma non moltiplicare. Il Germoglio dell'Albero del Mondo fa eccezione: quando cade lascia un solo germoglio, ma sicuro.
+Un blocco di foglie rotto da solo **non lascia nulla**: i germogli vengono solo dall'albero abbattuto, che ne lascia sempre **esattamente 2** della sua specie, una volta sola, per quanto sia grande e anche se è raro. Un bosco di legni rari si può curare, ma non moltiplicare. Il Germoglio dell'Albero del Mondo fa eccezione: quando cade lascia un solo germoglio, ma sicuro.
 
 > **Deciso da Aruto (28/10/2026):** ogni albero abbattuto lascia 2 germogli della sua specie. **Deciso dal PM per delega di Aruto (25/10/2026):** il pino di brina conta come legno raro e l'albero carbonizzato lascia il carbone di legna anche a mani nude.
 

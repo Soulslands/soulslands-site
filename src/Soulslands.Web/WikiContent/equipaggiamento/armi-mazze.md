@@ -19,7 +19,7 @@ Caratteristiche delle armi contundenti in Soulslands:
 - **Ignorano parzialmente l'armatura** del bersaglio: sono la risposta naturale a chi gira in piastre.
 - **Consumano la durabilità dell'armatura** colpita più delle altre armi.
 - **Prosciugano la stamina** del bersaglio a ogni colpo andato a segno.
-- I **bastoni** (nero, nodoso, ferrato, da pastore) sono in legno: li costruisce il carpentiere e sono molto amati da maghi e druidi perché non ostacolano il lancio degli incantesimi.
+- I **bastoni** (nero, nodoso, ferrato, da pastore) sono in legno: li costruisce il carpentiere, e quasi tutti chiedono poca Forza.
 
 Classi che usano le mazze: [Mazziere](/wiki/classe-mazziere), [Templare](/wiki/classe-templare), [Chierico](/wiki/classe-chierico), [Sciamano](/wiki/classe-sciamano) (bastoni).
 
@@ -48,6 +48,8 @@ Classi che usano le mazze: [Mazziere](/wiki/classe-mazziere), [Templare](/wiki/c
 > Il **Martello da fabbro** è un [attrezzo](/wiki/attrezzi) per forgiare, ma si può usare come arma di emergenza. Il **Bastone da pastore** serve anche a guidare gli animali (skill [Herding](/wiki/skill-herding)).
 
 > La **Bacchetta magica** non si costruisce: si trova nei forzieri e sui mostri e contiene cariche di un incantesimo.
+
+> I **bastoni** e la **bacchetta** sono armi come le altre: tenerli in mano non serve a lanciare incantesimi, per quello si prende in mano il libro (**deciso da Aruto, 23/12/2026**; in arrivo con la magia, vedi [Sistema di casting](/wiki/sistema-di-casting#le-mani-di-chi-lancia)). Le cariche della bacchetta avranno regole loro.
 
 ---
 
