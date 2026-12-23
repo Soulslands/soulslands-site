@@ -42,11 +42,11 @@ Il bersaglio lo scegli con il tasto che premi (**deciso da Aruto, 23/12/2026**; 
 
 | Tasto | Bersaglio |
 |-------|-----------|
-| `G` | **Chi miri**: in prima persona chi è al centro del mirino, in visuale isometrica chi è sotto il cursore |
+| `Y` | **Chi miri**: in prima persona chi è al centro del mirino, in visuale isometrica chi è sotto il cursore |
 | `H` | **Te stesso** |
-| `N` | **L'ultimo bersaglio** |
+| `J` | **L'ultimo bersaglio** |
 
-Può essere un mostro, un animale, un giocatore o qualsiasi altra creatura viva, e resta lo stesso fino alla fine del lancio. Se lì non c'è nessuno, l'incantesimo non parte e **non costa nulla**, anche se è una cura: nessun incantesimo sceglie il bersaglio da solo. Un incantesimo che fa male non si può lanciare su sé stessi. Quelli **liberi** partono con `G` verso il punto in cui guardi; gli altri due tasti con loro non fanno nulla.
+Può essere un mostro, un animale, un giocatore o qualsiasi altra creatura viva, e resta lo stesso fino alla fine del lancio. Se lì non c'è nessuno, l'incantesimo non parte e **non costa nulla**, anche se è una cura: nessun incantesimo sceglie il bersaglio da solo. Un incantesimo che fa male non si può lanciare su sé stessi. Quelli **liberi** partono con `Y` verso il punto in cui guardi; gli altri due tasti con loro non fanno nulla.
 
 **L'ultimo bersaglio** sono in realtà due, che il gioco ricorda separati: l'ultimo che hai **colpito**, per gli incantesimi che fanno male, e l'ultimo che hai **aiutato**, per le cure e gli altri aiuti. Così curare un amico non lo rende mai il bersaglio del colpo dopo. Il gioco dimentica ognuno dei due quando muore, quando muori tu o lasci il mondo, e dopo 10 secondi in cui non lo vedi. Se non lo vedi l'incantesimo non parte, e il gioco non ti dice mai dove si trova.
 

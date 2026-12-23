@@ -157,7 +157,7 @@ Nel mondo a voxel le stazioni di lavoro sono **blocchi** che si piazzano nella p
 ## ⭐ Qualità e materiali degli attrezzi
 
 - Non esiste la [qualità eccezionale](/wiki/qualita-eccezionale): un attrezzo ha gli stessi usi chiunque lo fabbrichi.
-- Un attrezzo spezzato dall'usura lascia indietro **un quinto** dei materiali con cui era fatto (arrotondato per difetto); un attrezzo piazzato (una forgia, un banco) si recupera intero con l'azione di raccolta.
+- Un attrezzo spezzato dall'usura lascia indietro **un quinto** dei materiali con cui era fatto (arrotondato per difetto); un attrezzo piazzato (una forgia, un banco) si recupera intero con l'azione di raccolta (tenendo premuto `I` di partenza, in arrivo).
 - Gli attrezzi in metallo forgiati con metalli rari **lavorano più in fretta**: un piccone in [Steel](/wiki/minerale-steel) dura di più, un piccone in un metallo raro scava con meno colpi. Nessun minerale richiede una skill: il materiale e la skill sommano i loro effetti sul tempo.
 
 ---
