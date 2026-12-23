@@ -113,6 +113,13 @@ I mercanti non sono ancora nel gioco; quando arriveranno varranno queste regole.
 - **Anche prima delle guardie.** **Deciso da Aruto (22/12/2026):** i mercanti si potranno uccidere appena si potranno uccidere le creature, senza aspettare che nel gioco ci siano le guardie. Fino ad allora il loro grido non farà arrivare nessuno.
 - **Bottega chiusa.** Finché il mercante è morto la sua bottega è chiusa; dopo un po' il mercante ricompare e la riapre. Il suo corpo non contiene né la merce né l'oro della bottega.
 - **Vendere una borsa.** **Deciso da Aruto (22/12/2026):** un mercante compra una borsa, o un altro contenitore, solo se è vuota. Se dentro c'è qualcosa la rifiuta e ti dice di svuotarla prima.
+- **Vendere un libro degli incantesimi.** Un mercante compra solo un libro **vuoto**: se contiene anche un solo incantesimo lo rifiuta, così non vendi per sbaglio un libro pieno al prezzo di uno nuovo (**deciso dal PM per delega di Aruto, 23/12/2026**).
+
+### ⚒️ La fucina
+
+La fucina di un feudo o di un villaggio ha una **forgia** e un'**incudine** che può usare chiunque. Non si possono portare via e, se in un villaggio qualcuno le rompe, non lasciano ferro (**deciso dal PM per delega di Aruto, 23/12/2026**). Quelle delle rovine lontane, la forgia abbandonata e la rocca dei nani in rovina, si possono invece riprendere e portare a casa. Per costruirne di tue vedi [Blacksmithy](/wiki/skill-blacksmithy).
+
+> 🚧 **Non ancora nel gioco:** oggi le fucine dei villaggi non hanno né forgia né incudine.
 
 ### 🏘️ I villaggi
 

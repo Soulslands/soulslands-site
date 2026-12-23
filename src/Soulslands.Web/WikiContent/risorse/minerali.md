@@ -91,7 +91,7 @@ La **rarità della vena** (X/1000) indica quante vene su 1000, tra quelle che po
 | [Demonic](/wiki/minerale-demonic) | 4 | 4 | 2/1000 | Y -50 / Y -64 | [Terre vulcaniche](/wiki/bioma-terre-vulcaniche), [Lande d'Ombra](/wiki/bioma-lande-d-ombra) |
 
 
-Il **Livello** dice quanti colpi serve un piccone fatto con quel minerale (i valori sono approvati da Aruto, 28/10/2026; la pietra ne vale 10). Per esempio un piccone di Demonic (livello 4) scava un blocco in 4 colpi invece di 10, e a Mining 100.0 in 2. Il livello non limita chi può scavare quel minerale.
+Il **Livello** dice quanti colpi serve un piccone fatto con quel minerale (i valori sono approvati da Aruto, 28/10/2026; la pietra ne vale 10). Per esempio un piccone di Demonic (livello 4) scava un blocco in 4 colpi invece di 10, e a Mining 100.0 in 2. Il livello non limita chi può scavare quel minerale. Rusty, Dull Copper, Steel e Black Rock fanno anche **durare di più** l'attrezzo: vedi [Attrezzi](/wiki/attrezzi).
 
 ---
 

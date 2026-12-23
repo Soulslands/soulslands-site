@@ -56,6 +56,8 @@ L'ascia è l'arma simbolo del [Guerriero](/wiki/classe-guerriero), che unisce Sw
 | Piccone | Double Strike | Disarm | 11 | 45 |
 | Ascia da guerra | Armor Ignore | Bleed Attack | 6 | 55 |
 
+> 💡 Per le asce la durabilità base è il numero di colpi che reggono in combattimento. Quando abbattono alberi durano otto volte tanto, da 360 a 560 usi: vedi [Attrezzi](/wiki/attrezzi).
+
 ---
 
 ## 🧭 Quale ascia scegliere?

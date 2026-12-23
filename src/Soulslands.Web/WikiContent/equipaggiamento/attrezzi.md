@@ -31,17 +31,44 @@ Questi attrezzi agiscono direttamente sui blocchi del mondo.
 
 | Attrezzo | Nome UO | Skill | Cosa fa nel mondo a voxel | Usi | Peso | Chi lo crea |
 |----------|---------|-------|---------------------------|-----|-----|-------------|
-| **Piccone** | Pickaxe | [Mining](/wiki/skill-mining) | Rompe blocchi di pietra, roccia e **minerale**. Dai blocchi di minerale ottieni minerale grezzo, in quantità fissa. Qualsiasi [minerale](/wiki/minerali) si scava da skill 0.0: la skill e il materiale del piccone decidono solo quanto ci metti | 50 | 11 | Tinkering |
+| **Piccone** | Pickaxe | [Mining](/wiki/skill-mining) | Rompe blocchi di pietra, roccia e **minerale**. Dai blocchi di minerale ottieni minerale grezzo, in quantità fissa. Qualsiasi [minerale](/wiki/minerali) si scava da skill 0.0: la skill e il materiale del piccone decidono solo quanto ci metti | 400 | 11 | Tinkering |
 | **Cunei da cava** *(nuovo, in arrivo)* | — | [Mining](/wiki/skill-mining) | Prendono una **vena intera**, come blocco, al posto del suo minerale: ci mettono **tre volte** il tempo di un piccone. In inglese *Quarry Wedges* (nome **deciso da Aruto, 23/12/2026**) | 20 (proposta) | 5 (proposta) | Tinkering |
-| **Pala** | Shovel | [Mining](/wiki/skill-mining) | Scava rapidamente terra, sabbia, ghiaia, argilla e neve.  La ghiaia dà ghiaia: la selce si ottiene con una ricetta (3 ghiaia fanno 1 selce, proposta) | 50 | 5 | Tinkering |
-| **Accetta** | Hatchet | [Lumberjacking](/wiki/skill-lumberjacking) | Abbatte gli alberi: colpendo il tronco alla base, l'albero crolla e lascia **tronchi**. Taglia anche blocchi di legno lavorato. Il tipo di [legno](/wiki/legni) dipende dall'albero e dal bioma | 50 | 4 | Tinkering |
-| **Ascia** (qualsiasi) | Axe | [Lumberjacking](/wiki/skill-lumberjacking) | Come l'accetta, più lenta ma è anche un'arma migliore. Vedi [Asce](/wiki/armi-asce) | — | 4-12 | Blacksmithy |
+| **Pala** | Shovel | [Mining](/wiki/skill-mining) | Scava rapidamente terra, sabbia, ghiaia, argilla e neve.  La ghiaia dà ghiaia: la selce si ottiene con una ricetta (3 ghiaia fanno 1 selce, proposta) | 400 | 5 | Tinkering |
+| **Accetta** | Hatchet | [Lumberjacking](/wiki/skill-lumberjacking) | Abbatte gli alberi: colpendo il tronco alla base, l'albero crolla e lascia **tronchi**. Taglia anche blocchi di legno lavorato. Il tipo di [legno](/wiki/legni) dipende dall'albero e dal bioma | 400 | 4 | Tinkering |
+| **Ascia** (qualsiasi) | Axe | [Lumberjacking](/wiki/skill-lumberjacking) | Come l'accetta, più lenta ma è anche un'arma migliore. Vedi [Asce](/wiki/armi-asce) | 360-560 | 4-12 | Blacksmithy |
 | **Canna da pesca** | Fishing Pole | [Fishing](/wiki/skill-fishing) | Si lancia in un blocco d'acqua: pesci, scarpe vecchie, bottiglie con messaggi e, in alto mare, creature marine. Vedi [Oceani](/wiki/oceani) | 50 | — | Carpentry |
 | **Coltello da scuoiare** | Skinning Knife | — | Scuoia e smembra i cadaveri per ricavarne cuoio, carne, piume e scaglie. Vedi [Scuoiare e smembrare](/wiki/scuoiare-e-smembrare) e [Attrezzi per le creature](#attrezzi-per-le-creature) | 50 | 1 | Tinkering |
 | **Mannaia / Coltello da macellaio** | Cleaver / Butcher Knife | — | Come il coltello da scuoiare, con più carne e meno cuoio | 50 | 2 | Tinkering |
 | **Forbici** | Scissors | [Tailoring](/wiki/skill-tailoring) | Tagliano il cuoio grezzo in pezzi lavorabili, tosano le pecore e recuperano stoffa dai vestiti vecchi | 50 | 1 | Tinkering |
 | **Zappa** *(nuovo)* | — | — | Ara i blocchi di terra per coltivare cotone, lino, grano e ortaggi | 50 | — | Tinkering |
 | **Secchio** *(nuovo)* | — | — | Raccoglie e versa un blocco d'acqua o di lava; serve anche per mungere | 100 | 2 | Tinkering |
+
+### Quanto durano
+
+Piccone, pala e accetta durano **400 usi**, cioè 400 blocchi (**deciso da Aruto, 23/12/2026**; prima erano 50). Quattro metalli li fanno durare di più, gli altri non aggiungono usi:
+
+| Metallo dell'attrezzo | Usi in più | Piccone, pala, accetta |
+|-----------------------|------------|------------------------|
+| Iron e tutti gli altri | — | 400 |
+| [Rusty](/wiki/minerale-rusty) | +160 | 560 |
+| [Dull Copper](/wiki/minerale-dull-copper) | +400 | 800 |
+| [Steel](/wiki/minerale-steel) | +640 | 1.040 |
+| [Black Rock](/wiki/minerale-black-rock) | +800 | 1.200 |
+
+Le asce partono da usi diversi, e gli stessi quattro metalli aggiungono gli stessi usi:
+
+| Ascia | Usi |
+|-------|-----|
+| Ascia, ascia doppia | 560 |
+| Ascia a due mani | 480 |
+| Ascia da guerra | 440 |
+| Ascia da battaglia, ascia del boia, grande ascia da battaglia | 400 |
+| Ascia ornata | 360 |
+
+- **In combattimento** un colpo o una parata con un'ascia consuma **8 usi**. Così un'ascia di ferro regge gli stessi colpi di prima: l'ascia doppia ha 560 usi, cioè 70 colpi. In Steel ne regge 80 in più.
+- Esempio: con un piccone di ferro scavi 400 blocchi di pietra, con uno di Steel 1.040.
+
+> 🚧 **Non ancora nel gioco:** oggi scavare non consuma l'attrezzo. Gli usi delle asce e quelli aggiunti dai metalli sono valori di partenza, da bilanciare.
 
 ### Velocità di scavo
 
@@ -95,7 +122,7 @@ Ogni creatura dà materiali diversi a seconda dello **strumento** che usi: con i
 | **Secchio** *(nuovo)* | `tool_bucket` | Munge il latte (mucche, capre, pecore) | Raccoglie melma e liquidi in grande quantità | 100 | 2 | Tinkering |
 | **Fiala vuota** | `tool_empty_vial` | Munge il veleno da serpenti e ragni domati o immobilizzati | Sangue, veleno, icore, ectoplasma | 1 (si riempie) | 0,1 | Si compra dagli alchimisti |
 | **Sacchetto per reagenti** *(nuovo)* | `tool_reagent_pouch` | — | Polveri e ceneri (polvere spettrale, polvere di lich, cenere di demone, essenze degli elementali): senza il sacchetto svaniscono | 30 | 1 | Tailoring |
-| **Piccone** | `tool_pickaxe` | — | Minerale, cristalli e pietra dai corpi di elementali e gargoyle | 50 | 11 | Tinkering |
+| **Piccone** | `tool_pickaxe` | — | Minerale, cristalli e pietra dai corpi di elementali e gargoyle | 400 | 11 | Tinkering |
 | **A mani nude** | — | Uova, piume cadute, letame | Oggetti già staccati | — | — | — |
 
 > 💡 [Animal Lore](/wiki/skill-animal-lore) ti dice se un animale è pronto per essere munto o tosato; ogni creatura dà sempre la stessa quantità di materiali, con qualsiasi skill.
@@ -144,8 +171,8 @@ Nel mondo a voxel le stazioni di lavoro sono **blocchi** che si piazzano nella p
 
 | Stazione | Usata per | Come si ottiene |
 |----------|-----------|-----------------|
-| **Forgia** | Fondere minerale in lingotti, Blacksmithy | Carpentry + Blacksmithy, pietra e lingotti |
-| **Incudine** | Blacksmithy | Blacksmithy, lingotti di ferro |
+| **Forgia** | Fondere minerale in lingotti, Blacksmithy | [Blacksmithy](/wiki/skill-blacksmithy): 75 lingotti di ferro e 8 pietrisco |
+| **Incudine** | Blacksmithy | [Blacksmithy](/wiki/skill-blacksmithy), vicino a una forgia: 150 lingotti di ferro |
 | **Banco da lavoro** *(nuovo)* | Carpentry | Carpentry, assi |
 | **Filatoio** | Filare cotone, lino, lana | Carpentry |
 | **Telaio** | Tessere la stoffa | Carpentry |
@@ -158,7 +185,7 @@ Nel mondo a voxel le stazioni di lavoro sono **blocchi** che si piazzano nella p
 
 - Non esiste la [qualità eccezionale](/wiki/qualita-eccezionale): un attrezzo ha gli stessi usi chiunque lo fabbrichi.
 - Un attrezzo spezzato dall'usura lascia indietro **un quinto** dei materiali con cui era fatto (arrotondato per difetto); un attrezzo piazzato (una forgia, un banco) si recupera intero con l'azione di raccolta (tenendo premuto `I` di partenza, in arrivo).
-- Gli attrezzi in metallo forgiati con metalli rari **lavorano più in fretta**: un piccone in [Steel](/wiki/minerale-steel) dura di più, un piccone in un metallo raro scava con meno colpi. Nessun minerale richiede una skill: il materiale e la skill sommano i loro effetti sul tempo.
+- Gli attrezzi in metallo forgiati con metalli rari **lavorano più in fretta**: un piccone in un metallo raro scava con meno colpi. Altri lo fanno **durare di più**: un piccone in [Steel](/wiki/minerale-steel) scava 1.040 blocchi invece di 400 (vedi la tabella in "Quanto durano"). Nessun minerale richiede una skill: il materiale e la skill sommano i loro effetti sul tempo.
 
 ---
 

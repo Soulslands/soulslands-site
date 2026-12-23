@@ -351,8 +351,8 @@ Le stazioni sono i blocchi accanto ai quali si lavora (vedi [Attrezzi](/wiki/att
 
 | Id | Nome | Serve a | Come si ottiene |
 |----|------|---------|-----------------|
-| `station_forge` | Forgia | Fondere il minerale in lingotti, [Blacksmithy](/wiki/skill-blacksmithy) | Carpentry e Blacksmithy, pietra e lingotti |
-| `station_anvil` | Incudine | Blacksmithy, insieme alla forgia | Blacksmithy, lingotti di ferro |
+| `station_forge` | Forgia | Fondere il minerale in lingotti, [Blacksmithy](/wiki/skill-blacksmithy) | Blacksmithy: 75 lingotti di ferro e 8 pietrisco |
+| `station_anvil` | Incudine | Blacksmithy, insieme alla forgia | Blacksmithy, vicino a una forgia: 150 lingotti di ferro |
 | `station_workbench` | Banco da lavoro | [Carpentry](/wiki/skill-carpentry): assi, mobili, blocchi di legno | Carpentry, assi |
 | `station_construction_bench` | Banco da costruzione | Architecture: le strutture rinforzate del [Sistema di costruzioni](/wiki/sistema-costruzioni) | Tinkering o Carpentry |
 | `station_stonecutter` | Banco da scalpellino | Mining: pietra lavorata, tegole di ardesia, statue | Tinkering, lingotti e pietra |

@@ -100,6 +100,8 @@ Una pergamena ha **due usi**, e tutti e due la consumano:
 
 Dal libro lanci solo gli incantesimi che contiene, e solo se il libro è con te. Le pergamene si scrivono con [Inscription](/wiki/skill-inscription) o si trovano nel bottino di alcune creature.
 
+Un [mercante](/wiki/strutture#le-botteghe-e-i-mercanti) **non compra** un libro che contiene incantesimi, nemmeno uno solo: compra solo quelli vuoti (**deciso dal PM per delega di Aruto, 23/12/2026**). I mercanti non sono ancora nel gioco.
+
 ---
 
 ## 💥 Quanto fa male una magia
