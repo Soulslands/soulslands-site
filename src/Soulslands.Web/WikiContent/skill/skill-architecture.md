@@ -30,18 +30,10 @@ visibility: Pubblica
 - **Costruzione di strutture**: muri, pavimenti, tetti, scale, mobili fissi, porte, cancelli, luci e meccanismi.
 - **Sempre a buon fine**: con i materiali e il banco da costruzione la struttura riesce sempre; la skill accorcia il tempo di lavoro (la metà a 100.0).
 - **Nessuna qualità eccezionale**: una struttura è uguale chiunque la costruisca, e porta il nome del costruttore.
-- **Allenamento**: ogni uso utile dello strumento da costruzione conta per la skill (vedi sotto).
+- **Allenamento**: anche il lavoro fatto con lo strumento da costruzione conta per la skill (vedi sotto).
 
 ### Tutte le strutture da 0.0
-Nessuna struttura richiede un livello minimo di Architecture (**Deciso da Aruto, 27/10/2026**): puoi costruire tutto da skill 0.0. La tabella dice fino a che livello ogni gruppo di strutture fa ancora salire la skill.
-
-| Gruppo di strutture | Insegna fino a Architecture |
-|---------------------|----------------------------|
-| Pavimenti semplici, rocce decorative | 30.0 |
-| Muri in legno, staccionate, luci | 40.0 |
-| Tetti, muri in pietra, scale, mobili | 50.0 |
-| Porte in metallo, cancelli | 60.0 |
-| Tutte le altre strutture | 100.0 |
+Nessuna struttura richiede un livello minimo di Architecture (**Deciso da Aruto, 27/10/2026**): puoi costruire tutto da skill 0.0. Ogni struttura insegna a qualsiasi livello, dal pavimento semplice al cancello: una che richiede più lavoro insegna di più.
 
 ### Durabilità
 Ogni struttura ha punti struttura fissi: 100 di base, più il bonus del [legno](/wiki/legni) o del materiale usato. Non dipendono da chi la costruisce.
@@ -74,9 +66,9 @@ In Soulslands chiunque può scavare e piazzare blocchi semplici, come in ogni mo
 
 ## 📈 Come sale
 
-Architecture sale **usandola**, fino a un massimo di **100.0**. Ogni **uso utile** conta verso il prossimo 0.1, senza alcun tiro: servono 1 + t²/18.000 usi, con t il tuo valore in decimi (1 uso a 0.0, 14 a 50.0, 56 a 99.9), circa 19.000 usi in tutto e circa **40 ore** di azione per arrivare a 100.0; un uso conta al massimo una volta ogni 7,5 secondi. Le azioni troppo facili per il tuo livello non insegnano nulla. La skill deve essere impostata su **Su** (freccia in alto); se hai raggiunto il cap totale, perché salga deve scenderne un'altra impostata su **Giù**. Regole generali nella [panoramica delle skill](/wiki/skill).
+Architecture sale **usandola**, fino a un massimo di **100.0**. Tutto quello che finisci insegna, e insegna quanto il lavoro che ti è costato; solo ciò che ha piazzato un giocatore non insegna nulla (**deciso da Aruto, 23/12/2026**). Non ci sono attese tra un guadagno e l'altro né limiti per chi si allena sempre nello stesso posto: da 0.0 a 100.0 servono circa **40 ore** di lavoro, pause escluse. La skill deve essere impostata su **Su** (freccia in alto); se hai raggiunto il cap totale, perché salga deve scenderne un'altra impostata su **Giù**. Regole generali nella [panoramica delle skill](/wiki/skill).
 
-Architecture sale in **due modi**: realizzando strutture al banco da costruzione (la skill sale solo se la ricetta insegna ancora al tuo livello) e usando lo **strumento da costruzione** per piazzare, spostare, ruotare o bloccare una struttura. Lo strumento è il modo più economico di allenarla: non consuma risorse, solo la sua durabilità.
+Architecture sale in **due modi**: realizzando strutture al banco da costruzione (ognuna insegna quanto il lavoro che richiede) e usando lo **strumento da costruzione** per piazzare, spostare, ruotare o bloccare una struttura. Lo strumento è il modo più economico di allenarla: non consuma risorse, solo la sua durabilità.
 
 | Livello | Come allenarla |
 |---------|----------------|
@@ -88,7 +80,7 @@ Architecture sale in **due modi**: realizzando strutture al banco da costruzione
 
 ## 💪 Statistiche collegate
 
-Ogni uso utile di Architecture aggiunge 75 punti di progresso a **Intelligenza (INT)** e 25 a **Forza (STR)**; una statistica sale di 1 quando raggiunge 2000 punti (la principale ogni 27 usi), sempre entro i cap della tua razza (vedi [Statistiche](/wiki/statistiche)).
+Il lavoro fatto con Architecture allena anche due statistiche, tre parti per **Intelligenza (INT)** e una per **Forza (STR)**: la prima sale di 1 circa ogni 200 secondi di lavoro, la seconda circa ogni 10 minuti, sempre entro i cap della tua razza (vedi [Statistiche](/wiki/statistiche)).
 
 - **INT**: più mana (Mana = INT) e una rigenerazione del mana migliore.
 - **STR**: più punti vita (HP = 70 + STR/2), più peso trasportabile e più danno in mischia.

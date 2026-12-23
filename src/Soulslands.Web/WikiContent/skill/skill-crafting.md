@@ -55,7 +55,7 @@ Ogni ricetta ha un tempo base. Il tempo di lavoro è **tempo base × (1 − skil
 | 100.0 | metà del tempo base |
 
 - **Nessun fallimento**: se hai materiali, attrezzo e postazione il lavoro finisce, sempre. Non si spreca materiale e non esistono più i "lavori falliti".
-- **Nessuna ricetta bloccata**: puoi preparare qualsiasi ricetta da 0.0; sarà solo lenta. Ogni ricetta insegna la skill finché la tua skill è sotto il suo livello (vedi [Skill](/wiki/skill)): le ricette troppo facili per te non fanno più salire la skill.
+- **Nessuna ricetta bloccata**: puoi preparare qualsiasi ricetta da 0.0; sarà solo lenta. Ogni ricetta insegna a qualsiasi livello, e una lunga insegna più di una breve (vedi [Skill](/wiki/skill)).
 - **Nessuna qualità eccezionale**: un oggetto è identico chiunque lo fabbrichi (vedi [Qualità eccezionale](/wiki/qualita-eccezionale)).
 - Il bonus del Grand Master (+20.0) vale solo nelle sfide tra giocatori, non nel crafting.
 

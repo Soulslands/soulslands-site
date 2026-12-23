@@ -27,7 +27,8 @@ Soulslands è un mondo duro: PvP aperto, [full loot](/wiki/full-loot), [furto](/
 
 ## 2. ⚔️ Gioco
 
-- **Vietati** programmi di terze parti che automatizzano il gioco (bot, macro di raccolta o di combattimento, script che giocano al posto tuo).
+- **Vietati** i programmi esterni al gioco che premono tasti, giocano o decidono al posto tuo (bot, programmi di macro per raccogliere o combattere, script).
+- **Permesse** le [macro del gioco](/wiki/macro), in arrivo: le crei nelle opzioni, una pressione del tasto ne esegue una sola volta i passi e nessuna si ripete da sola (**deciso da Aruto, 23/12/2026**).
 - **Mod**: Soulslands è moddabile e ogni server decide quali mod ammettere. Le mod che danno un vantaggio sleale restano vietate: vedere attraverso i blocchi (x-ray), radar di giocatori o minerali, rimuovere il grigio del campo visivo, auto-loot o auto-combattimento. Ogni server fissa le proprie regole.
 - **Vietato** sfruttare bug ed exploit (duplicazione di oggetti, attraversare i muri, uscire dai limiti delle zone protette, abusi della generazione del mondo). I bug vanno segnalati tramite il modulo di contatto: le segnalazioni utili vengono premiate.
 - **Multiboxing**: massimo **2 account** collegati contemporaneamente per persona. Vietato usare il secondo account per avvantaggiarsi in PvP (per esempio per curarsi in combattimento con un personaggio controllato da sé o fare da esca).

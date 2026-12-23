@@ -224,7 +224,7 @@ Quattro gas sono blocchi che si attraversano come l'aria, ma tolgono il respiro:
 
 ## 💎 Minerali grezzi
 
-Ogni [minerale](/wiki/minerali) di Soulslands si trova nel mondo come blocco **vena** (`<nome>_vein`, per esempio "Vena di ferro" `iron_vein`), incastonato nella roccia in gruppi di più blocchi. La vena e il minerale sono due cose diverse, come in Minecraft: scavando la vena con il **piccone** si ottiene l'oggetto **minerale** (`<nome>_ore`, "Minerale di ferro" `iron_ore`), da fondere in lingotti alla forgia. Oggi scavare dà sempre il minerale e la vena intera si prende solo in modalità creativa; più avanti un attrezzo speciale permetterà anche in sopravvivenza di raccogliere la vena intera (**Deciso da Aruto, 11/11/2026**). L'aspetto della vena si adatta alla roccia dello strato in cui si trova, ma l'id resta lo stesso; nell'interfaccia (tavolozza creativa, inventario) la vena si vede come un piccolo blocco, il minerale con la sua icona.
+Ogni [minerale](/wiki/minerali) di Soulslands si trova nel mondo come blocco **vena** (`<nome>_vein`, per esempio "Vena di ferro" `iron_vein`), incastonato nella roccia in gruppi di più blocchi. La vena e il minerale sono due cose diverse, come in Minecraft: scavando la vena con il **piccone** si ottiene l'oggetto **minerale** (`<nome>_ore`, "Minerale di ferro" `iron_ore`), da fondere in lingotti alla forgia. Oggi scavare dà sempre il minerale e la vena intera si prende solo in modalità creativa; più avanti i **Cunei da cava** (vedi [Attrezzi](/wiki/attrezzi)) permetteranno anche in sopravvivenza di raccogliere la vena intera (**Deciso da Aruto, 11/11/2026**). L'aspetto della vena si adatta alla roccia dello strato in cui si trova, ma l'id resta lo stesso; nell'interfaccia (tavolozza creativa, inventario) la vena si vede come un piccolo blocco, il minerale con la sua icona.
 
 | Id della vena | Minerale | Mining | Profondità tipica |
 |----|----------|--------|-------------------|
@@ -413,7 +413,7 @@ Gli otto reagenti classici di Ultima Online, usati da [Magery](/wiki/skill-mager
 | Cenere sulfurea (Sulfurous Ash) | Setaccio o piccone | `ash_soil`, `sulfur_vein` | Terre vulcaniche |
 | Seta di ragno (Spider's Silk) | Ragnatela o ragni uccisi | `cobweb` | Grotte, giungla, covi dei ragni |
 
-Le piante di reagenti ricrescono dopo qualche ora se si lascia la radice: chi le estirpa del tutto le fa sparire da quel punto.
+Una pianta selvatica **colta a mano** dà 1 reagente e ricresce in circa 18 minuti; **scavata** dà 1 reagente e 2 semi, e da quel punto sparisce (**deciso da Aruto, 23/12/2026**).
 
 ---
 

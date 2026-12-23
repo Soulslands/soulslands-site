@@ -1,0 +1,93 @@
+---
+title: Macro
+slug: macro
+category: Meccaniche
+visibility: Pubblica
+---
+# ⌨️ Macro
+
+*Una tua sequenza di azioni, su un tasto scelto da te*
+
+---
+
+## 📜 Panoramica
+
+Una **macro** è un breve elenco di azioni che prepari tu e a cui dai un tasto: lo premi, e il personaggio le fa una dopo l'altra. È l'idea delle macro di Ultima Online.
+
+**Deciso da Aruto (23/12/2026):** ogni giocatore crea le sue macro dentro il gioco. **Una pressione del tasto la esegue una volta sola**, e una macro **non si ripete mai da sola**.
+
+> ⚠️ **Stato del lavoro.** Le macro non sono ancora nel gioco: arrivano subito dopo la magia, e la schermata per crearle poco dopo. I dettagli di questa pagina possono cambiare fino ad allora.
+
+---
+
+## 🧩 Cosa può fare
+
+Una macro ha da **1 a 10 passi**. Le crei nelle opzioni, scegliendo ogni passo da un elenco.
+
+| Passo | Cosa fa |
+|-------|---------|
+| **Lancia** un incantesimo | Dal libro che porti con te |
+| **Usa** un oggetto | Mangia, beve, lancia una pozione o usa una pergamena |
+| **Prendi in mano** | Un'arma, un attrezzo o uno scudo dallo zaino |
+| **Metti via** | Quello che hai in una mano torna nello zaino |
+| **Riprendi** | La mano riprende quello che teneva prima |
+| **Attacca** | Un solo colpo, o un solo tiro, per macro |
+| **Parla** | Una frase, detta, sussurrata o gridata |
+| **Guardia** | Alza lo scudo finché tieni premuto il tasto; solo come ultimo passo |
+
+Una macro **non** cammina, non salta, non rotola, non gira la visuale, non scava, non piazza blocchi e non dà comandi.
+
+---
+
+## 🎯 Su chi agisce
+
+Un passo che ha bisogno di un bersaglio lo dice:
+
+- **chi miri** nel momento in cui premi il tasto;
+- **te stesso** (per gli incantesimi e le pergamene che aiutano);
+- **l'ultimo bersaglio**, quello che hai attaccato o su cui hai mirato un incantesimo per ultimo. Il gioco lo dimentica se muore, se muori tu o lasci il mondo, e dopo 10 secondi in cui non lo vedi; non ti dice mai dove si trova.
+
+---
+
+## ▶️ Come si svolge
+
+- Ogni passo comincia quando il precedente è finito: due incantesimi si seguono senza annullarsi.
+- Se un passo **fallisce**, la macro si ferma e il gioco ti dice perché. L'arma messa via torna comunque in mano, se la macro lo prevedeva.
+- Tenere premuto il tasto, o premerlo di nuovo mentre la macro è in corso, non la fa ripartire. Il tasto di un'altra macro prende il suo posto.
+- Intanto puoi camminare, girarti e usare gli altri tasti.
+- Le regole restano le stesse: una macro costa stamina, mana, reagenti e tempo quanto le stesse azioni fatte a mano.
+
+### Esempi
+
+| Macro | Passi |
+|-------|-------|
+| **Curami** | Lancia Heal su te stesso |
+| **Curami con la spada in mano** | Metti via l'arma; lancia Heal su te stesso; riprendi l'arma |
+| **Scudo** | Prendi in mano lo scudo; guardia |
+
+---
+
+## 🚫 Cosa resta vietato
+
+I programmi **esterni al gioco** che premono tasti, giocano o decidono al posto tuo restano vietati, anche se fanno le stesse cose di una macro (vedi [Regolamento](/wiki/regolamento)).
+
+---
+
+## ❓ FAQ
+
+**D: Devo per forza usare le macro per lanciare incantesimi?**
+R: No. Scegli l'incantesimo nel libro e usa i tasti per chi miri, per te stesso e per l'ultimo bersaglio (vedi [Sistema di casting](/wiki/sistema-di-casting)).
+
+**D: Posso mettere una macro sulla barra rapida?**
+R: No: la barra rapida tiene oggetti. Una macro ha il suo tasto.
+
+**D: Posso fare una macro che scava o raccoglie da sola?**
+R: No. Scavare e camminare non sono passi possibili, e nessuna macro si ripete.
+
+---
+
+## 🔗 Vedi anche
+
+- [Sistema di casting](/wiki/sistema-di-casting) — come si lanciano gli incantesimi e su chi
+- [Modalità di gioco](/wiki/modalita-di-gioco) — la barra rapida e gli slot rapidi
+- [Regolamento](/wiki/regolamento) — cosa è permesso e cosa no

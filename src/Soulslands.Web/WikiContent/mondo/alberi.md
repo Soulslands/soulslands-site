@@ -170,7 +170,7 @@ Le specie sono raggruppate per famiglia, nello stesso ordine delle sezioni che s
 | **Albero sanguigno** | `bloodwood` | [Legno sanguigno](/wiki/legno-bloodwood) | Folto della giungla, Lande d'Ombra, isole remote | 10–16 | — | Linfa sanguigna |
 | **Germoglio dell'Albero del Mondo** | `world_tree_shoot` | [Cuoredilegno](/wiki/legno-heartwood) | Foresta incantata (rarissimo) | 55–75 (4×4) | colossale 🌍 | Chioma luminosa (luce 8); un germoglio sicuro |
 | **Albero morto** | `dead_tree` | [Comune](/wiki/legno-regular), secco | Terre dei Morti, canyon rossi, deserto | 4–7 | — | Molti bastoncini |
-| **Albero carbonizzato** | `charred_tree` | [Comune](/wiki/legno-regular), quasi tutto carbone | Terre vulcaniche | 4–7 | — | Carbone di legna |
+| **Albero carbonizzato** | `charred_tree` | Nessuno, solo carbone | Terre vulcaniche | 4–7 | — | Carbone di legna |
 
 🏔️ Gigante: nessuna skill, ma molti colpi: in gruppo i colpi si sommano. 🌍 Colossale: stessa regola, ancora più colpi.
 
@@ -244,7 +244,7 @@ Crescono dove scorre la magia, chiara o oscura. Sono rari, si riconoscono da lon
 Non tutti gli alberi sono vivi. Nelle terre maledette, aride o bruciate restano in piedi tronchi senza foglie, che danno poco legno ma risorse utili.
 
 - **Albero morto** (`dead_tree`): tronco grigio e scortecciato, con rami contorti senza una foglia; le sue foglie (`dead_tree_leaves`) sono grovigli di rametti secchi. Cresce nelle [Terre dei Morti](/wiki/bioma-terre-dei-morti), nei canyon rossi e nel deserto. Dà poco legno comune, secco e ottimo da ardere, e molti bastoncini. I [corvi](/wiki/animale-corvo) lo usano come posatoio, e sotto i suoi rami si trovano piume nere (`raven_feather`). Il suo germoglio è un rametto contorto che attecchisce solo dove nulla di vivo cresce.
-- **Albero carbonizzato** (`charred_tree`): tronco nero e spaccato, con crepe di brace che brillano appena (luce 3). È l'unico albero delle [terre vulcaniche](/wiki/bioma-terre-vulcaniche). Colpito con l'accetta, o anche a mani nude, si sbriciola in carbone di legna, da 1 a 2 per blocco; una volta su quattro il blocco si stacca intero e si sega in assi comuni. Non prende più fuoco.
+- **Albero carbonizzato** (`charred_tree`): tronco nero e spaccato, con crepe di brace che brillano appena (luce 3). È l'unico albero delle [terre vulcaniche](/wiki/bioma-terre-vulcaniche). Colpito con l'accetta, o anche a mani nude, si sbriciola in **carbone di legna, 1 per blocco**: il tronco intero non si stacca, quindi non dà assi. Non prende più fuoco.
 
 > 💡 Anche un incendio di bosco lascia alberi carbonizzati: quando il fuoco divora la chioma, i tronchi anneriti restano in piedi come `charred_tree_log`. Gli alberi dei legni rari non bruciano.
 
@@ -254,7 +254,7 @@ Non tutti gli alberi sono vivi. Nelle terre maledette, aride o bruciate restano 
 
 | Bioma | Alberi principali | Non comuni e rari | Note |
 |-------|-------------------|-------------------|------|
-| [Steppa](/wiki/bioma-steppa) (`steppe`) | — | — | Ginepro, rarissimo e isolato | Quasi nessun albero: il legno si porta dalle pianure |
+| [Steppa](/wiki/bioma-steppa) (`steppe`) | — | Ginepro, rarissimo e isolato | Quasi nessun albero: il legno si porta dalle pianure |
 | [Pianure e praterie](/wiki/bioma-pianure) (`plains`) | Faggio e frassino, in boschetti sparsi | Melo | Terre aperte: il legno si trova nei boschetti e lungo i fiumi, tra i salici |
 | [Foresta temperata](/wiki/bioma-foresta-temperata) (`forest`) | Quercia, betulla, faggio, acero, frassino | Melo | Salici lungo i ruscelli; in autunno il bosco si accende di rosso e giallo |
 | [Foresta autunnale](/wiki/bioma-foresta-autunnale) (`autumn_forest`) | Acero e faggio con le foglie autunnali (blocchi `maple_leaves_autumn` e `beech_leaves_autumn`) | Qualche quercia e qualche frassino; ai margini le altre specie della foresta temperata | Rosso e rame tutto l'anno: le foglie autunnali sono blocchi a sé, senza tinta di bioma |
@@ -315,13 +315,13 @@ Ogni specie ha tre blocchi, tutti con il prefisso `soulslands:` (vedi [Blocchi d
 | Albero sanguigno | `bloodwood_log` | `bloodwood_leaves` | `bloodwood_sapling` | `bloodwood_planks` |
 | Germoglio dell'Albero del Mondo | `world_tree_shoot_log` | `world_tree_shoot_leaves` | `world_tree_shoot_sapling` | `heartwood_planks` |
 | Albero morto | `dead_tree_log` | `dead_tree_leaves` (rametti secchi) | `dead_tree_sapling` | `plain_planks` |
-| Albero carbonizzato | `charred_tree_log` | `charred_tree_leaves` (ramaglia bruciata) | `charred_tree_sapling` | `plain_planks`, se il tronco si stacca intero |
+| Albero carbonizzato | `charred_tree_log` | `charred_tree_leaves` (ramaglia bruciata) | `charred_tree_sapling` | Nessuna: dà carbone di legna |
 
 ### Assi per legno
 
 | Legno | Assi | Specie |
 |-------|------|--------|
-| [Legno comune](/wiki/legno-regular) | `plain_planks` | Betulla, faggio, acero, melo, abete rosso, abete bianco, pino, ginepro, salice, mangrovia, albero della giungla, palma, acacia, baobab, albero morto, albero carbonizzato |
+| [Legno comune](/wiki/legno-regular) | `plain_planks` | Betulla, faggio, acero, melo, abete rosso, abete bianco, pino, ginepro, salice, mangrovia, albero della giungla, palma, acacia, baobab, albero morto |
 | [Quercia](/wiki/legno-oak) | `oak_planks` | Quercia, guscio della quercia antica |
 | [Frassino](/wiki/legno-ash) | `ash_planks` | Frassino, argentofoglia |
 | [Tasso](/wiki/legno-yew) | `yew_planks` | Tasso, cipresso di palude |

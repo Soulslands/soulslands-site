@@ -23,9 +23,16 @@ visibility: Pubblica
 
 ## 📜 Panoramica
 
-I mostri di Soulslands sono **tutti i mostri classici di Ultima Online**, riportati da Cursed Souls e distribuiti nel mondo a voxel secondo [bioma](/wiki/biomi), profondità, luce e ora del giorno (vedi [Spawn delle creature](/wiki/spawn-creature)). Ogni mostro ucciso lascia un **corpo** con il suo bottino e, quasi sempre, materiali da ricavare smembrandolo: pelli che diventano [cuoio](/wiki/cuoio) speciale, ossa, scaglie, reagenti.
+I mostri di Soulslands sono **tutti i mostri classici di Ultima Online**, riportati da Cursed Souls e distribuiti nel mondo a voxel secondo [bioma](/wiki/biomi), profondità, luce e ora del giorno (vedi [Spawn delle creature](/wiki/spawn-creature)). Ogni mostro morto lascia un **corpo** con il suo bottino e, quasi sempre, materiali da ricavare smembrandolo: pelli che diventano [cuoio](/wiki/cuoio) speciale, ossa, scaglie, reagenti.
 
-> 📌 HP e resistenze sono **valori fissi**: ogni esemplare di una specie ha gli stessi, e gli stessi tiri non esistono ([Regole deterministiche](/wiki/regole-deterministiche)). Gli attacchi dei mostri sono **telegrafati**: prima di colpire il mostro mostra la mossa, e colpisce chi si trova nella sua area quando scatta. Il bottino è fisso per creatura; i materiali rari vengono dalle creature rare e dai boss.
+> 📌 HP e resistenze sono **valori fissi**: ogni esemplare di una specie ha gli stessi, e gli stessi tiri non esistono ([Regole deterministiche](/wiki/regole-deterministiche)). Gli attacchi dei mostri sono **telegrafati**: prima di colpire il mostro mostra la mossa, e colpisce chi si trova nella sua area quando scatta. La mossa si vede **solo dal suo corpo**, senza segni a terra, e continuare a camminare non basta per evitarla: esci in tempo dall'area, oppure rotola via. Il bottino è fisso per creatura; i materiali rari vengono dalle creature rare e dai boss.
+
+**Deciso da Aruto (23/12/2026):**
+
+- **Il bottino resta comunque sia morto**: per mano tua, in una trappola, per una caduta, nell'acqua o al sole. Se nessun giocatore lo aveva ferito, il corpo è subito di tutti. Un corpo che finisce nella **lava** brucia subito con tutto quello che contiene, come ogni cosa che ci cade dentro. Spettri, wraith e ombre che si dissolvono all'alba invece non muoiono: se ne vanno, e non lasciano nulla (vedi [Giorno e notte](/wiki/giorno-e-notte#il-sole-e-i-non-morti)).
+- **Il corpo dura 10 minuti**, poi sparisce con quello che contiene ancora (vedi [Full loot](/wiki/full-loot#tempi)).
+- **Il nome** di una creatura compare quando la miri o quando è stata appena ferita.
+- **In difficoltà pacifica i mostri non ci sono** (vedi [Fame, sete e aria](/wiki/fame-sete-e-aria#difficolta-e-regole-del-mondo)).
 
 ---
 

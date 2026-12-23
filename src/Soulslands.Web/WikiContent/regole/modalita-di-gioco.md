@@ -40,7 +40,7 @@ La schermata **Create world** offre, oltre a nome, personaggio e seme:
 | Scelta | Di partenza | Note |
 |--------|-------------|------|
 | **Modalità** (`Mode`) | **Sopravvivenza**, già selezionata | Oppure creativa |
-| **Difficoltà** (`Difficulty`) | Normale | Pacifica, facile, normale o difficile: cosa cambia è in [Fame, sete e aria](/wiki/fame-sete-e-aria#difficolta-e-regole-del-mondo) |
+| **Difficoltà** (`Difficulty`) | Normale | Pacifica, facile, normale o difficile. In pacifica non ci sono mostri (**deciso da Aruto, 23/12/2026**); cos'altro cambia è in [Fame, sete e aria](/wiki/fame-sete-e-aria#difficolta-e-regole-del-mondo) |
 | **Hardcore** | Spento | Una vita sola, sempre in difficile: alla morte si resta spettatori per sempre (vedi [Morte e fantasmi](/wiki/morte-e-fantasmi)). Solo per i mondi sopravvivenza |
 | **Durata del giorno** (`Day length`) | 2 ore | Un cursore da 20 minuti a 4 ore, a passi di 10 minuti (vedi [Durata del giorno sul server](/wiki/giorno-e-notte#durata-del-giorno-sul-server)) |
 | **Seme del cielo** (`Sky seed`) e pulsante **Genera** (`Generate`) | A caso | Decide le nuvole del mondo. Vuoto vuol dire a caso; puoi scrivere un testo, o premere Genera per un seme nuovo da annotare. Un seme nella forma `0x` e 16 cifre esadecimali, quella che l'elenco dei mondi mostra, dà lo stesso cielo di quel mondo. Se è uguale al seme del mondo la schermata avvisa che chi entra può scoprire il seme del mondo (vedi [Il seme del cielo](/wiki/giorno-e-notte#il-seme-del-cielo)) |

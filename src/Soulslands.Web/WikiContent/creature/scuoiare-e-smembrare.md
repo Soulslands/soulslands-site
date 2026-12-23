@@ -150,7 +150,8 @@ Scuoiare **non richiede skill** e nessuna skill cambia cosa ottieni: le quantit�
 
 ## ⚖️ Regole e diritti sul corpo
 
-- Il corpo di un **mostro** appartiene per qualche minuto a chi ha fatto più danno (e al suo party). Scuoiarlo prima è possibile solo per loro; dopo, il corpo è di tutti.
+- Il corpo di un **mostro** appartiene per qualche minuto a chi ha fatto più danno (e al suo party). Scuoiarlo prima è possibile solo per loro; dopo, il corpo è di tutti. Se nessun giocatore lo ha ferito, è di tutti da subito.
+- Il corpo di una **creatura** dura **10 minuti**, poi sparisce con quello che contiene ancora (**deciso da Aruto, 23/12/2026**).
 - Il corpo di un **giocatore** non si smembra mai: si può solo saccheggiare (vedi [Full loot](/wiki/full-loot)). Smembrare il corpo di un giocatore è impossibile anche per le razze più feroci.
 - Scuoiare un **animale domato** di un altro giocatore è un atto criminale (vedi [Karma e fama](/wiki/karma-e-fama)).
 - I corpi nella **lava** bruciano subito con tutto il loro contenuto.
