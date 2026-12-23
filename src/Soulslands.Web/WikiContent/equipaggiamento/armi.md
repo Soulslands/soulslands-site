@@ -200,7 +200,7 @@ Ogni arma ha dei **punti durabilità** (es. 45/60). Ogni colpo andato a segno, e
 - Le armi in legno (bastoni, archi, balestre) si riparano con [Carpentry](/wiki/skill-carpentry) o [Bowcraft/Fletching](/wiki/skill-bowcraft-fletching).
 - Ogni riparazione **riduce di 1 la durabilità massima**: un'arma riparata troppe volte diventa fragile.
 - Una riparazione non fallisce mai (deciso da Aruto, 31/10/2026): servono comunque i materiali, e costa 1 punto di durabilità massima.
-- Alcuni materiali, come [Steel](/wiki/minerale-steel) e [Shadow Iron](/wiki/minerale-shadow-iron), aumentano molto la durabilità.
+- Quattro metalli fanno durare di più un'arma: [Rusty](/wiki/minerale-rusty) (+20), [Dull Copper](/wiki/minerale-dull-copper) (+50), [Steel](/wiki/minerale-steel) (+80) e [Black Rock](/wiki/minerale-black-rock) (+100).
 
 | Durabilità tipica | Valore base |
 |-------------------|-------------|

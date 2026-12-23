@@ -55,7 +55,6 @@ Il lavoro fatto con Lumberjacking allena anche due statistiche, tre parti per **
 
 | Skill | Perché |
 |-------|--------|
-| [Swordsmanship](/wiki/skill-swordsmanship) | Bonus danno con le asce |
 | [Carpentry](/wiki/skill-carpentry) | Trasformi i tronchi in oggetti e blocchi |
 | [Bowcraft/Fletching](/wiki/skill-bowcraft-fletching) | Archi e frecce |
 | [Architecture](/wiki/skill-architecture) | Strutture in legno |

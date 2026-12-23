@@ -65,7 +65,7 @@ Le asce partono da usi diversi, e gli stessi quattro metalli aggiungono gli stes
 | Ascia da battaglia, ascia del boia, grande ascia da battaglia | 400 |
 | Ascia ornata | 360 |
 
-- **In combattimento** un colpo o una parata con un'ascia consuma **8 usi**. Così un'ascia di ferro regge gli stessi colpi di prima: l'ascia doppia ha 560 usi, cioè 70 colpi. In Steel ne regge 80 in più.
+- **In combattimento** un colpo o una parata con un'ascia, un'accetta o un piccone consuma **8 usi**. Così reggono gli stessi colpi di prima: l'ascia doppia di ferro ha 560 usi, cioè 70 colpi, il piccone e l'accetta 50. In Steel ne reggono 80 in più.
 - Esempio: con un piccone di ferro scavi 400 blocchi di pietra, con uno di Steel 1.040.
 
 > 🚧 **Non ancora nel gioco:** oggi scavare non consuma l'attrezzo. Gli usi delle asce e quelli aggiunti dai metalli sono valori di partenza, da bilanciare.

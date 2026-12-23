@@ -83,7 +83,7 @@ Un albero dà i suoi germogli **una volta sola**, comunque lo tagli: arrivano co
 | 🏔️ **Gigante** | 3×3, oppure 2×2 oltre i 28 blocchi | 12–40 | 100–250 | Chiunque, ma da solo ci vuole molto tempo: in gruppo i colpi si sommano | 50–80 |
 | 🌍 **Colossale** | 4×4 | 55–75 | 600–900 | Chiunque: da solo si può, ma lentissimo; in gruppo i colpi si sommano e va molto più veloce | Mortale |
 
-I **giganti** hanno una corteccia così spessa che servono moltissimi colpi, ma non serve alcuna skill: sono blocchi più duri, non porte chiuse. Da solo puoi abbatterne uno, con pazienza. Se sei in più persone a colpire la stessa base, ognuno entro 10 secondi dall'altro, i colpi si sommano e il gigante cade molto prima. Il **colossale**, il Germoglio dell'Albero del Mondo, si può abbattere anche da solo, ma solo molto lentamente: in gruppo è molto più veloce, ed è un'impresa da gilda.
+I **giganti** hanno una corteccia così spessa che servono moltissimi colpi, ma non serve alcuna skill: sono blocchi più duri, non porte chiuse. Da solo puoi abbatterne uno, con pazienza. Se siete in più persone a colpire la stessa base i colpi si sommano, e il gigante cade molto prima. La tacca resta per **10 minuti dall'ultimo colpo**, di chiunque sia: potete anche darvi il cambio. Il **colossale**, il Germoglio dell'Albero del Mondo, si può abbattere anche da solo, ma solo molto lentamente: in gruppo è molto più veloce, ed è un'impresa da gilda.
 
 > **Deciso da Aruto (31/10/2026):** un albero colossale può essere abbattuto da una persona sola, solo lentamente; in gruppo è più veloce.
 

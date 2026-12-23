@@ -137,7 +137,7 @@ Il lavoro di una skill, anche su **Giù** o **Bloccata**, allena le sue due stat
 | Skill | Stat | Uso |
 |-------|------|-----|
 | [Fishing](/wiki/skill-fishing) | DEX | Pesca in fiumi, laghi e oceani |
-| [Lumberjacking](/wiki/skill-lumberjacking) | STR | Abbattere alberi, bonus con le asce |
+| [Lumberjacking](/wiki/skill-lumberjacking) | STR | Abbattere alberi |
 | [Mining](/wiki/skill-mining) | STR | Scavare minerali e pietra |
 
 ### 🥷 Furtività

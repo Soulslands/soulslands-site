@@ -76,7 +76,7 @@ I valori di fame, sete e aria sono in [Fame, sete e aria](/wiki/fame-sete-e-aria
 | **Visibilità** | I vivi non ti vedono; gli altri fantasmi sì. Più avanti potrai manifestarti |
 | **Mostri** | I mostri ignorano i fantasmi |
 | **Corpo** | Il gioco ricorda dove sei morto; più avanti il corpo ti verrà indicato sulla bussola finché esiste |
-| **Hardcore** | In un mondo hardcore il fantasma resta per sempre uno **spettatore**: vola, i blocchi lo fermano, vede quello che vedrebbe un personaggio lì e non torna mai in vita. La schermata di morte dice "This was a hardcore world: you cannot return to life." e offre "Spectate" (guardare) o "Quit to title" (uscire al titolo) |
+| **Hardcore** | In un mondo hardcore il fantasma resta per sempre uno **spettatore**: vola, i blocchi lo fermano, vede quello che vedrebbe un personaggio lì e non torna mai in vita. La schermata di morte dice "This was a hardcore world: you cannot return to life." e offre "Spectate" (guardare) o "Quit to title" (uscire al titolo). Uno spettatore **chiuso dentro** (dietro una porta, o in un buco senza uscita) si ritrova entro 10 secondi all'aria aperta sopra quel punto. Se lì dentro con lui c'è un giocatore vivo, resta finché quello non esce |
 
 > 💡 Usa il minuto da fantasma per guardare chi ti ha ucciso, dove sono i nemici e chi sta saccheggiando il tuo corpo: puoi dirlo al tuo party o alla tua gilda.
 
