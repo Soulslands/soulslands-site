@@ -32,7 +32,7 @@ In Soulslands le serrature sono su **porte, botole e contenitori** piazzati nel 
 
 ## 📈 Come sale
 
-Lockpicking sale **usandola**, fino a un massimo di **100.0**. Ogni **uso utile** conta verso il prossimo 0.1, senza alcun tiro: servono 1 + t²/18.000 usi, con t il tuo valore in decimi (1 uso a 0.0, 14 a 50.0, 56 a 99.9), circa 19.000 usi in tutto e circa **40 ore** di azione per arrivare a 100.0; un uso conta al massimo una volta ogni 7,5 secondi. Le azioni troppo facili per il tuo livello non insegnano nulla. La skill deve essere impostata su **Su** (freccia in alto); se hai raggiunto il cap totale, perché salga deve scenderne un'altra impostata su **Giù**. Regole generali nella [panoramica delle skill](/wiki/skill).
+Lockpicking sale **usandola**, fino a un massimo di **100.0**. Tutto quello che finisci insegna, e insegna quanto il lavoro che ti è costato; solo ciò che ha piazzato un giocatore non insegna nulla (**deciso da Aruto, 23/12/2026**). Non ci sono attese tra un guadagno e l'altro né limiti per chi si allena sempre nello stesso posto: da 0.0 a 100.0 servono circa **40 ore** di lavoro, pause escluse. La skill deve essere impostata su **Su** (freccia in alto); se hai raggiunto il cap totale, perché salga deve scenderne un'altra impostata su **Giù**. Regole generali nella [panoramica delle skill](/wiki/skill).
 
 | Livello | Come allenarla |
 |---------|----------------|
@@ -44,7 +44,7 @@ Lockpicking sale **usandola**, fino a un massimo di **100.0**. Ogni **uso utile*
 
 ## 💪 Statistiche collegate
 
-Ogni uso utile di Lockpicking aggiunge 75 punti di progresso a **Destrezza (DEX)** e 25 a **Intelligenza (INT)**; una statistica sale di 1 quando raggiunge 2000 punti (la principale ogni 27 usi), sempre entro i cap della tua razza (vedi [Statistiche](/wiki/statistiche)).
+Il lavoro fatto con Lockpicking allena anche due statistiche, tre parti per **Destrezza (DEX)** e una per **Intelligenza (INT)**: la prima sale di 1 circa ogni 200 secondi di lavoro, la seconda circa ogni 10 minuti, sempre entro i cap della tua razza (vedi [Statistiche](/wiki/statistiche)).
 
 - **DEX**: più stamina (Stamina = DEX), attacchi e bendaggi più rapidi.
 - **INT**: più mana (Mana = INT) e una rigenerazione del mana migliore.

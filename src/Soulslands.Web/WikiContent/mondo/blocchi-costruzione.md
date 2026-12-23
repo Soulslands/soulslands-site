@@ -306,8 +306,8 @@ I mobili si fanno con [Carpentry](/wiki/skill-carpentry), come in Ultima Online,
 
 | Id | Nome | Skill | Note |
 |----|------|-------|------|
-| `training_dummy` | Manichino da addestramento | Carpentry | Si colpisce per allenare le skill di combattimento ai livelli bassi |
-| `archery_butte` | Bersaglio da tiro | Carpentry | Per [Archery](/wiki/skill-archery) ai livelli bassi |
+| `training_dummy` | Manichino da addestramento | Carpentry | Arredo per caserme e cortili: colpirlo non allena nessuna skill, perché si impara solo colpendo qualcosa di vivo |
+| `archery_butte` | Bersaglio da tiro | Carpentry | Arredo: tirarci non fa salire [Archery](/wiki/skill-archery) |
 | `weapon_rack` | Rastrelliera per armi | Carpentry | Armerie, caserme; mostra fino a 4 armi |
 | `armor_stand` | Manichino per armature | Carpentry | Mostra un'armatura completa |
 

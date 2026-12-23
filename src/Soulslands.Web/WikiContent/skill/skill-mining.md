@@ -26,15 +26,15 @@ visibility: Pubblica
 
 **Mining** estrae **minerali, pietra e gemme** dalla roccia e fonde i minerali in **lingotti** nella forgia. È la base dell'economia del metallo: senza minatori non esistono armi né armature in metallo.
 
-Nessun minerale richiede un livello minimo di Mining (**Deciso da Aruto, 28/10/2026**): da skill 0.0 scavi e fondi qualsiasi minerale. La skill, insieme al materiale del piccone, decide solo **quanti colpi** servono: colpi = colpi del piccone × (1 − skill/200), mai meno di 1. Il piccone di pietra ne vale 10, uno di Iron 8, uno di un minerale di livello 4 ne vale 4 (vedi [Attrezzi](/wiki/attrezzi) e [Minerali](/wiki/minerali)). La tabella dice fino a che livello di Mining ogni gruppo di minerali fa ancora salire la skill:
+Nessun minerale richiede un livello minimo di Mining (**Deciso da Aruto, 28/10/2026**): da skill 0.0 scavi e fondi qualsiasi minerale. La skill, insieme al materiale del piccone, decide solo **quanti colpi** servono: colpi = colpi del piccone × (1 − skill/200), mai meno di 1. Il piccone di pietra ne vale 10, uno di Iron 8, uno di un minerale di livello 4 ne vale 4 (vedi [Attrezzi](/wiki/attrezzi) e [Minerali](/wiki/minerali)). Ogni minerale insegna a qualsiasi livello di Mining, e uno più duro insegna di più. I gruppi, dal più comune al più raro:
 
-| Gruppo | Insegna fino a Mining | Minerali |
-|--------|-----------------------|----------|
-| **0 — Base** | 35.0 | [Iron](/wiki/minerale-iron), [Rusty](/wiki/minerale-rusty) |
-| **1 — Bassi** | 55.0 | [Old Copper](/wiki/minerale-old-copper), [Steel](/wiki/minerale-steel) |
-| **2 — Medi** | 75.0 | [Dull Copper](/wiki/minerale-dull-copper), [Shadow Iron](/wiki/minerale-shadow-iron), [Copper](/wiki/minerale-copper), [Rose](/wiki/minerale-rose), [Silver](/wiki/minerale-silver) |
-| **3 — Alti** | 90.0 | [Bronze](/wiki/minerale-bronze), [Gold](/wiki/minerale-gold), [Orialco](/wiki/minerale-orialco), [Agapite](/wiki/minerale-agapite), [Blood Rock](/wiki/minerale-blood-rock) |
-| **4 — Top** | 100.0 | [Verite](/wiki/minerale-verite), [Valorite](/wiki/minerale-valorite), [Mytheril](/wiki/minerale-mytheril), [Black Rock](/wiki/minerale-black-rock), [Titanio](/wiki/minerale-titanio), [Cobalto](/wiki/minerale-cobalto), [Demonic](/wiki/minerale-demonic) |
+| Gruppo | Minerali |
+|--------|----------|
+| **0 — Base** | [Iron](/wiki/minerale-iron), [Rusty](/wiki/minerale-rusty) |
+| **1 — Bassi** | [Old Copper](/wiki/minerale-old-copper), [Steel](/wiki/minerale-steel) |
+| **2 — Medi** | [Dull Copper](/wiki/minerale-dull-copper), [Shadow Iron](/wiki/minerale-shadow-iron), [Copper](/wiki/minerale-copper), [Rose](/wiki/minerale-rose), [Silver](/wiki/minerale-silver) |
+| **3 — Alti** | [Bronze](/wiki/minerale-bronze), [Gold](/wiki/minerale-gold), [Orialco](/wiki/minerale-orialco), [Agapite](/wiki/minerale-agapite), [Blood Rock](/wiki/minerale-blood-rock) |
+| **4 — Top** | [Verite](/wiki/minerale-verite), [Valorite](/wiki/minerale-valorite), [Mytheril](/wiki/minerale-mytheril), [Black Rock](/wiki/minerale-black-rock), [Titanio](/wiki/minerale-titanio), [Cobalto](/wiki/minerale-cobalto), [Demonic](/wiki/minerale-demonic) |
 
 Le proprietà di ogni minerale sulle armature sono in [Materiali delle armature: minerali](/wiki/materiali-armature-minerali).
 
@@ -51,7 +51,7 @@ I minerali grezzi si **fondono** in una forgia (blocco piazzabile) per ottenere 
 
 ## 📈 Come sale
 
-Mining sale **usandola**, fino a un massimo di **100.0**. Ogni **uso utile** conta verso il prossimo 0.1, senza alcun tiro: servono 1 + t²/18.000 usi, con t il tuo valore in decimi (1 uso a 0.0, 14 a 50.0, 56 a 99.9), circa 19.000 usi in tutto e circa **40 ore** di azione per arrivare a 100.0; un uso conta al massimo una volta ogni 7,5 secondi. Le azioni troppo facili per il tuo livello non insegnano nulla. La skill deve essere impostata su **Su** (freccia in alto); se hai raggiunto il cap totale, perché salga deve scenderne un'altra impostata su **Giù**. Regole generali nella [panoramica delle skill](/wiki/skill).
+Mining sale **usandola**, fino a un massimo di **100.0**. Tutto quello che finisci insegna, e insegna quanto il lavoro che ti è costato; solo ciò che ha piazzato un giocatore non insegna nulla (**deciso da Aruto, 23/12/2026**). Non ci sono attese tra un guadagno e l'altro né limiti per chi si allena sempre nello stesso posto: da 0.0 a 100.0 servono circa **40 ore** di lavoro, pause escluse. La skill deve essere impostata su **Su** (freccia in alto); se hai raggiunto il cap totale, perché salga deve scenderne un'altra impostata su **Giù**. Regole generali nella [panoramica delle skill](/wiki/skill).
 
 | Livello | Come allenarla |
 |---------|----------------|
@@ -61,11 +61,13 @@ Mining sale **usandola**, fino a un massimo di **100.0**. Ogni **uso utile** con
 | **75-90** | Sottosuolo profondo: Bronze, Gold, Orialco, Agapite, Blood Rock. |
 | **90-100** | Le profondità estreme e i biomi rari: i minerali top. |
 
+Sono consigli, non limiti: le rocce profonde sono più dure e a ogni blocco insegnano di più. Una vena presa intera e piazzata di nuovo non insegna nulla.
+
 > ⚠️ È una **skill di classe**: oltre 60.0 e 80.0 sale solo se anche le altre due skill della classe hanno raggiunto la stessa soglia (sistema a tier, vedi [Skill](/wiki/skill)).
 
 ## 💪 Statistiche collegate
 
-Ogni uso utile di Mining aggiunge 75 punti di progresso a **Forza (STR)** e 25 a **Destrezza (DEX)**; una statistica sale di 1 quando raggiunge 2000 punti (la principale ogni 27 usi), sempre entro i cap della tua razza (vedi [Statistiche](/wiki/statistiche)).
+Il lavoro fatto con Mining allena anche due statistiche, tre parti per **Forza (STR)** e una per **Destrezza (DEX)**: la prima sale di 1 circa ogni 200 secondi di lavoro, la seconda circa ogni 10 minuti, sempre entro i cap della tua razza (vedi [Statistiche](/wiki/statistiche)).
 
 - **STR**: più punti vita (HP = 70 + STR/2), più peso trasportabile e più danno in mischia.
 - **DEX**: più stamina (Stamina = DEX), attacchi e bendaggi più rapidi.

@@ -32,6 +32,7 @@ Questi attrezzi agiscono direttamente sui blocchi del mondo.
 | Attrezzo | Nome UO | Skill | Cosa fa nel mondo a voxel | Usi | Peso | Chi lo crea |
 |----------|---------|-------|---------------------------|-----|-----|-------------|
 | **Piccone** | Pickaxe | [Mining](/wiki/skill-mining) | Rompe blocchi di pietra, roccia e **minerale**. Dai blocchi di minerale ottieni minerale grezzo, in quantità fissa. Qualsiasi [minerale](/wiki/minerali) si scava da skill 0.0: la skill e il materiale del piccone decidono solo quanto ci metti | 50 | 11 | Tinkering |
+| **Cunei da cava** *(nuovo, in arrivo)* | — | [Mining](/wiki/skill-mining) | Prendono una **vena intera**, come blocco, al posto del suo minerale: ci mettono **tre volte** il tempo di un piccone. In inglese *Quarry Wedges* (nome **deciso da Aruto, 23/12/2026**) | 20 (proposta) | 5 (proposta) | Tinkering |
 | **Pala** | Shovel | [Mining](/wiki/skill-mining) | Scava rapidamente terra, sabbia, ghiaia, argilla e neve.  La ghiaia dà ghiaia: la selce si ottiene con una ricetta (3 ghiaia fanno 1 selce, proposta) | 50 | 5 | Tinkering |
 | **Accetta** | Hatchet | [Lumberjacking](/wiki/skill-lumberjacking) | Abbatte gli alberi: colpendo il tronco alla base, l'albero crolla e lascia **tronchi**. Taglia anche blocchi di legno lavorato. Il tipo di [legno](/wiki/legni) dipende dall'albero e dal bioma | 50 | 4 | Tinkering |
 | **Ascia** (qualsiasi) | Axe | [Lumberjacking](/wiki/skill-lumberjacking) | Come l'accetta, più lenta ma è anche un'arma migliore. Vedi [Asce](/wiki/armi-asce) | — | 4-12 | Blacksmithy |
@@ -156,7 +157,7 @@ Nel mondo a voxel le stazioni di lavoro sono **blocchi** che si piazzano nella p
 ## ⭐ Qualità e materiali degli attrezzi
 
 - Non esiste la [qualità eccezionale](/wiki/qualita-eccezionale): un attrezzo ha gli stessi usi chiunque lo fabbrichi.
-- Un attrezzo spezzato dall'usura lascia indietro **un quinto** dei materiali con cui era fatto (arrotondato per difetto); un attrezzo piazzato (una forgia, un banco) si recupera intero con l'azione di raccolta.
+- Un attrezzo spezzato dall'usura lascia indietro **un quinto** dei materiali con cui era fatto (arrotondato per difetto); un attrezzo piazzato (una forgia, un banco) si recupera intero con l'azione di raccolta (tenendo premuto `I` di partenza, in arrivo).
 - Gli attrezzi in metallo forgiati con metalli rari **lavorano più in fretta**: un piccone in [Steel](/wiki/minerale-steel) dura di più, un piccone in un metallo raro scava con meno colpi. Nessun minerale richiede una skill: il materiale e la skill sommano i loro effetti sul tempo.
 
 ---

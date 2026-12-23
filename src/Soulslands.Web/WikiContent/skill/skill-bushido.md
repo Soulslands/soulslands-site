@@ -43,7 +43,7 @@ Nel mondo a voxel le tecniche di Bushido funzionano con il combattimento reale: 
 
 ## 📈 Come sale
 
-Bushido sale **usandola**, fino a un massimo di **100.0**. Ogni **uso utile** conta verso il prossimo 0.1, senza alcun tiro: servono 1 + t²/18.000 usi, con t il tuo valore in decimi (1 uso a 0.0, 14 a 50.0, 56 a 99.9), circa 19.000 usi in tutto e circa **40 ore** di azione per arrivare a 100.0; un uso conta al massimo una volta ogni 7,5 secondi. Le azioni troppo facili per il tuo livello non insegnano nulla. La skill deve essere impostata su **Su** (freccia in alto); se hai raggiunto il cap totale, perché salga deve scenderne un'altra impostata su **Giù**. Regole generali nella [panoramica delle skill](/wiki/skill).
+Bushido sale **usandola**, fino a un massimo di **100.0**. Tutto quello che finisci insegna, e insegna quanto il lavoro che ti è costato; solo ciò che ha piazzato un giocatore non insegna nulla (**deciso da Aruto, 23/12/2026**). Non ci sono attese tra un guadagno e l'altro né limiti per chi si allena sempre nello stesso posto: da 0.0 a 100.0 servono circa **40 ore** di lavoro, pause escluse. La skill deve essere impostata su **Su** (freccia in alto); se hai raggiunto il cap totale, perché salga deve scenderne un'altra impostata su **Giù**. Regole generali nella [panoramica delle skill](/wiki/skill).
 
 | Livello | Come allenarla |
 |---------|----------------|
@@ -53,7 +53,7 @@ Bushido sale **usandola**, fino a un massimo di **100.0**. Ogni **uso utile** co
 
 ## 💪 Statistiche collegate
 
-Ogni uso utile di Bushido aggiunge 75 punti di progresso a **Forza (STR)** e 25 a **Destrezza (DEX)**; una statistica sale di 1 quando raggiunge 2000 punti (la principale ogni 27 usi), sempre entro i cap della tua razza (vedi [Statistiche](/wiki/statistiche)).
+Il lavoro fatto con Bushido allena anche due statistiche, tre parti per **Forza (STR)** e una per **Destrezza (DEX)**: la prima sale di 1 circa ogni 200 secondi di lavoro, la seconda circa ogni 10 minuti, sempre entro i cap della tua razza (vedi [Statistiche](/wiki/statistiche)).
 
 - **STR**: più punti vita (HP = 70 + STR/2), più peso trasportabile e più danno in mischia.
 - **DEX**: più stamina (Stamina = DEX), attacchi e bendaggi più rapidi.

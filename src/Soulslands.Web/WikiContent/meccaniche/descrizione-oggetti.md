@@ -91,11 +91,12 @@ Una barra sottile sul fondo dell'icona dice quanto resta senza aprire la descriz
 
 ## 💎 La rarità e il colore del nome
 
-**Deciso da Aruto (29/11/2026):** la rarità di un oggetto ha **cinque gradi**: comune, non comune, raro, epico, leggendario. Il grado colora **solo il nome** nella descrizione e **non cambia nessun numero**: né danno, né durabilità, né bottino, né prezzo (vedi [Regole deterministiche](/wiki/regole-deterministiche#rarita-degli-oggetti)).
+**Deciso da Aruto (29/11/2026 e 23/12/2026):** la rarità di un oggetto ha **cinque gradi**: comune, raro, epico, leggendario, mitico (l'ultimo potrebbe chiamarsi ancestrale: il nome si sceglie insieme all'aspetto). Il grado è **solo un aspetto** e **non cambia nessun numero**: né danno, né durabilità, né bottino, né prezzo (vedi [Regole deterministiche](/wiki/regole-deterministiche#rarita-degli-oggetti)).
 
 - Il grado si decide **per tipo di oggetto** nel pacchetto dati del gioco; senza un grado un oggetto è comune.
 - Un oggetto **fabbricato** prende il grado più alto tra quello del suo tipo e quello del suo materiale.
-- **Oggi** i gradi non sono ancora nei dati, quindi ogni nome è scritto nello stesso colore, quello del testo comune. I colori arriveranno quando gli oggetti avranno i loro gradi.
+- **Per ora tutto è comune**, quindi ogni nome è scritto nello stesso colore.
+- **Più avanti** il grado si vedrà in tre modi: il colore del nome, una cornice della descrizione diversa per ogni grado e un luccichio sugli oggetti mitici.
 
 ---
 
@@ -105,7 +106,7 @@ Senza date, nell'ordine in cui servono:
 
 - **Materiale, durabilità e chi l'ha fabbricato**: le righe 4, 5 e 7 e la barra dell'usura su un oggetto vero, quando gli oggetti avranno materiale, usura e firma dell'artigiano.
 - **Il paperdoll, le mani, la banca e le borse annidate**: anche lì gli oggetti avranno descrizione e barra, quando arriveranno quelle finestre.
-- **I colori della rarità**: quando il pacchetto dati darà a ogni tipo di oggetto il suo grado.
+- **L'aspetto della rarità**: il colore del nome, la cornice della descrizione e il luccichio degli oggetti mitici. Fino ad allora tutto è comune.
 - **Le proprietà magiche**: quando esisteranno gli oggetti magici.
 
 ---
@@ -122,7 +123,7 @@ R: Sì: in **Options → Video** porta *Tooltip delay* a 0.
 R: No: è piena. La barra blu compare appena bevi il primo sorso.
 
 **D: Un oggetto leggendario è più forte di uno comune?**
-R: No. La rarità cambia solo il colore del nome; i numeri dipendono dal tipo di oggetto e dal suo materiale.
+R: No. La rarità cambia solo l'aspetto, e per ora tutto è comune; i numeri dipendono dal tipo di oggetto e dal suo materiale.
 
 ---
 

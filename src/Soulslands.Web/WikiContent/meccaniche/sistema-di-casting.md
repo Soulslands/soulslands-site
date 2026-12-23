@@ -27,7 +27,7 @@ Gli incantesimi sono di due tipi, e la pagina di ogni incantesimo dice quale:
 Il lancio segue 4 fasi. Come tutto il combattimento è deterministico ([Regole deterministiche](/wiki/regole-deterministiche)): con il mana, i reagenti e un bersaglio valido l'incantesimo **riesce sempre**, a qualsiasi livello di Magery e per qualsiasi cerchio. Non esiste un tiro di fallimento e nessun cerchio richiede una skill minima.
 
 ### Fase 1 — Attivazione
-Quando scegli un incantesimo dal libro (o dalla barra rapida), il gioco controlla che:
+Scegli un incantesimo nel libro: diventa l'incantesimo **pronto**, e lo lanci con un tasto. In alternativa lo lanci da una [macro](/wiki/macro). Gli incantesimi non vanno mai sulla barra rapida. Quando lo lanci, il gioco controlla che:
 - tu sia vivo e in grado di lanciare;
 - l'incantesimo sia in un **libro degli incantesimi** che porti con te, oppure tu lo lanci da una **pergamena** (vedi [Libro e pergamene](#libro-e-pergamene));
 - tu abbia i **reagenti** dell'incantesimo (lanciando da una pergamena non servono);
@@ -38,7 +38,17 @@ Quando scegli un incantesimo dal libro (o dalla barra rapida), il gioco controll
 Se manca qualcosa l'incantesimo non parte e non costa nulla. La rigenerazione del mana non dipende da questa fase: [Meditation](/wiki/skill-meditation) è passiva e lavora sempre, ridotta solo dal tipo di armatura.
 
 ### Fase 2 — Scelta del bersaglio
-Il bersaglio è ciò che **guardi** quando attivi l'incantesimo: in prima persona l'entità al centro del mirino, in visuale isometrica quella sotto il cursore. Può essere un mostro, un animale, un giocatore o qualsiasi altra entità, e resta lo stesso fino alla fine del lancio. Se non guardi niente di valido, l'incantesimo non parte e **non costa nulla**.
+Il bersaglio lo scegli con il tasto che premi (**deciso da Aruto, 23/12/2026**; i tasti arrivano con la magia e si cambiano nelle opzioni):
+
+| Tasto | Bersaglio |
+|-------|-----------|
+| `Y` | **Chi miri**: in prima persona chi è al centro del mirino, in visuale isometrica chi è sotto il cursore |
+| `H` | **Te stesso** |
+| `J` | **L'ultimo bersaglio** |
+
+Può essere un mostro, un animale, un giocatore o qualsiasi altra creatura viva, e resta lo stesso fino alla fine del lancio. Se lì non c'è nessuno, l'incantesimo non parte e **non costa nulla**, anche se è una cura: nessun incantesimo sceglie il bersaglio da solo. Un incantesimo che fa male non si può lanciare su sé stessi. Quelli **liberi** partono con `Y` verso il punto in cui guardi; gli altri due tasti con loro non fanno nulla.
+
+**L'ultimo bersaglio** sono in realtà due, che il gioco ricorda separati: l'ultimo che hai **colpito**, per gli incantesimi che fanno male, e l'ultimo che hai **aiutato**, per le cure e gli altri aiuti. Così curare un amico non lo rende mai il bersaglio del colpo dopo. Il gioco dimentica ognuno dei due quando muore, quando muori tu o lasci il mondo, e dopo 10 secondi in cui non lo vedi. Se non lo vedi l'incantesimo non parte, e il gioco non ti dice mai dove si trova.
 
 Puoi bersagliare solo ciò che **vedi**: ciò che è fuori dal campo visivo del personaggio (le zone in grigio) o dietro blocchi solidi non è selezionabile. Gli incantesimi ad area si mirano su un blocco del terreno.
 
@@ -122,6 +132,8 @@ Puoi annullare il lancio:
 1. passando dalla modalità guerra a quella pace (o viceversa) con il tasto dedicato;
 2. lanciando un altro incantesimo prima che finisca la concentrazione.
 
+Premere di nuovo il tasto dell'incantesimo che stai già lanciando non fa nulla.
+
 Costa come un'interruzione:
 - **Mana perso**: metà.
 - **Reagenti**: non consumati.
@@ -188,6 +200,9 @@ Contro altri maghi ti rende più sicuro ma più lento; contro i guerrieri non se
 
 **D: Posso muovermi mentre lancio?**
 R: Sì, liberamente, anche saltare. Non sei mai bloccato.
+
+**D: Come curo me stesso?**
+R: Con il tasto per te stesso (`H`), oppure con una [macro](/wiki/macro). Se hai spada e scudo in mano, una macro può mettere via l'arma, curarti e riprenderla.
 
 **D: Come annullo un incantesimo?**
 R: Cambiando modalità guerra/pace o lanciando un altro incantesimo. Perdi metà del mana di quello annullato.

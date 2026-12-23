@@ -131,8 +131,8 @@ Si sale da 255 a 285 con le imprese descritte in [Progressione dello stat cap](/
 
 Le stat salgono **usando le skill**:
 - Ogni skill ha una **stat primaria** e, spesso, una **secondaria** (indicate in ogni pagina skill).
-- Ogni **uso utile** di una skill aggiunge punti di progresso alle sue stat, senza alcun tiro: **75** alla primaria e **25** alla secondaria. Una stat sale di **1 punto** quando il suo progresso raggiunge 2000 (una stat primaria sale ogni 27 usi circa).
-- Restano il breve tempo di attesa tra un guadagno e l'altro, che ogni stat conta per conto suo, e le frecce Su, Giù e Bloccata della stat. La freccia della skill usata invece non conta: anche una skill su Giù o Bloccata allena le sue stat.
+- Il **lavoro** di una skill allena le sue due stat, senza alcun tiro: **tre parti** alla primaria e **una** alla secondaria. La primaria sale di **1 punto** circa ogni 200 secondi di lavoro, la secondaria circa ogni 10 minuti (**deciso da Aruto, 23/12/2026**).
+- Non c'è attesa tra un guadagno e l'altro. Restano le frecce Su, Giù e Bloccata della stat. La freccia della skill usata invece non conta: anche una skill su Giù o Bloccata allena le sue stat.
 - Una stat non sale oltre il **cap della razza**, e la somma non supera lo **stat cap totale**.
 
 ### Blocco delle stat

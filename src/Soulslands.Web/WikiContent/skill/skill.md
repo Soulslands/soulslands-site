@@ -12,11 +12,11 @@ visibility: Pubblica
 
 ## 📜 Panoramica
 
-In Soulslands il sistema delle skill segue il modello classico di Ultima Online, ereditato dallo shard **Cursed Souls**: le skill aumentano **usandole**. Più usi la spada, più diventi bravo con la spada; più scavi, più diventi un minatore esperto.
+In Soulslands il sistema delle skill segue il modello classico di Ultima Online, ereditato dallo shard **Cursed Souls**: le skill aumentano **usandole**. Tutto quello che finisci insegna, e insegna quanto il lavoro che ti è costato; solo ciò che ha piazzato un giocatore non insegna nulla (**deciso da Aruto, 23/12/2026**).
 
 Sei libero di combinare qualsiasi skill, ma le **skill di classe** hanno una progressione a tier che richiede di svilupparle insieme (vedi il Sistema delle classi più sotto e [Classi](/wiki/classi)).
 
-Le skill crescono nel mondo a voxel con azioni concrete: [Mining](/wiki/skill-mining) sale scavando blocchi di minerale, [Lumberjacking](/wiki/skill-lumberjacking) abbattendo alberi, [Carpentry](/wiki/skill-carpentry) e [Architecture](/wiki/skill-architecture) costruendo, [Fishing](/wiki/skill-fishing) pescando in fiumi e oceani. Tutto ciò che impari appartiene al tuo personaggio, che vive nel mondo condiviso e non lo lascia mai (vedi [Persistenza del mondo](/wiki/persistenza-del-mondo)).
+Le skill crescono nel mondo a voxel con azioni concrete, quando le porti a termine: [Mining](/wiki/skill-mining) sale quando un blocco di roccia o di minerale si rompe, [Lumberjacking](/wiki/skill-lumberjacking) abbattendo alberi, [Carpentry](/wiki/skill-carpentry) e [Architecture](/wiki/skill-architecture) finendo un pezzo, [Fishing](/wiki/skill-fishing) pescando in fiumi e oceani. Tutto ciò che impari appartiene al tuo personaggio, che vive nel mondo condiviso e non lo lascia mai (vedi [Persistenza del mondo](/wiki/persistenza-del-mondo)).
 
 ---
 
@@ -62,32 +62,24 @@ Una skill a 100.0 conta come **120.0**: il bonus è un **+20.0 fisso** (non una 
 
 ## 📈 Come aumentano le skill
 
-### Usare la skill
-Ogni **uso utile** di una skill conta verso il prossimo 0.1, senza alcun tiro:
-1. L'uso conta con qualsiasi freccia, ma la skill sale solo se è su **Su**. Su **Giù** o **Bloccata** resta ferma e gli usi si accumulano fino a quelli che servono per il prossimo 0.1: quando la rimetti su **Su**, il primo uso utile la fa salire di 0.1, non di più. Le statistiche si allenano in ogni caso (vedi sotto).
-2. L'uso è utile se produce qualcosa (un blocco raccolto, un oggetto fabbricato, un incantesimo completato, una creatura domata), se colpisce un bersaglio vivo che non è un tuo animale o un compagno di party, o se è una sfida contro un altro giocatore.
-3. Le azioni troppo facili per il tuo livello non insegnano nulla: ogni azione ha un livello fino al quale insegna.
-4. Un uso conta al massimo una volta ogni **7,5 secondi** per skill.
+### Finire qualcosa
+**Tutto quello che finisci insegna, e insegna quanto il lavoro che ti è costato; solo ciò che ha piazzato un giocatore non insegna nulla** (**deciso da Aruto, 23/12/2026**). Nessun tiro decide un guadagno.
 
-Servono **1 + t²/18.000** usi per ogni 0.1, con t il tuo valore in decimi: 1 uso a 0.0, 14 a 50.0, 56 a 99.9. Da 0.0 a 100.0 sono circa **19.000 usi**, cioè circa **40 ore** di azione, uguali per tutte le skill (**Deciso da Aruto, 27/10/2026**). La formula è la stessa per ogni skill, quindi nessuna è "veloce" o "lenta": cambia solo quanto è comodo ripetere l'azione.
+1. **Che cosa insegna**: un blocco che si rompe, un oggetto fabbricato, un colpo che arriva a segno, un incantesimo che parte. Quello che non finisci non insegna: un lavoro interrotto, un colpo a vuoto, un incantesimo annullato. Non insegna nemmeno combattere contro un compagno di party, una creatura domata o evocata, o chi non può perdere vita.
+2. **Quanto insegna**: quanto il tempo che il lavoro richiede. Un blocco duro insegna più di uno tenero, un'armatura più di un pugnale, il colpo di un'arma pesante più di quello di una leggera; un incantesimo vale il tempo che il suo mana impiega a tornare.
+3. **Nessuna attesa e nessun limite**: due guadagni possono seguirsi subito, e puoi allenarti quanto vuoi nello stesso posto.
+4. **Niente va perso**: quello che avanza dopo un guadagno conta per il prossimo 0.1.
+5. **Le frecce**: la skill sale solo se è su **Su**. Su **Giù** o **Bloccata** resta ferma e mette da parte al massimo il lavoro di un guadagno: quando la rimetti su **Su** sale subito di 0.1, non di più. Le statistiche si allenano in ogni caso (vedi sotto).
 
-### Fino a dove insegna un'azione
+Da 0.0 a 100.0 servono circa **40 ore di lavoro**, uguali per tutte le skill e senza contare le pause: circa 6 ore per arrivare a 50.0, 15 per 70.0 e 30 per 90.0. Un attrezzo migliore fa salire un po' più in fretta. Contro le creature il lavoro di un combattimento conta **una volta e mezza**, perché tra una e l'altra bisogna cercarle e curarsi.
 
-| Skill attuale | Azioni che insegnano ancora |
-|---------------|------------------------------|
-| 0-30 | Azioni facili (lezioni dagli NPC, crafting di base, minerali di superficie) |
-| 30-50 | Azioni medie (mostri deboli, gallerie poco profonde) |
-| 50-70 | Azioni difficili (mostri medi, crafting avanzato, grotte) |
-| 70-90 | Azioni molto difficili (sottosuolo profondo, crafting raro) |
-| 90-100 | Azioni estreme (boss, materiali top) |
-
-La tabella dice quali azioni valgono ancora quando la tua skill è a quel livello; una ricetta o un blocco smettono di insegnare quando la tua skill supera il loro livello. Anche rompere un blocco che hai piazzato tu conta come allenamento.
+Tutto insegna a ogni livello; con le cose difficili sali prima, perché perdi meno tempo tra una e l'altra. Un blocco che ha piazzato un giocatore non insegna nulla.
 
 ### Lezioni dagli NPC
 Alcuni NPC dei feudi insegnano le basi di una skill: parla con l'insegnante giusto (ad esempio un mago per Magery), paga in oro e la skill sale subito fino a un livello di base.
 
 ### Crescita delle statistiche
-Ogni uso utile di una skill, anche su **Giù** o **Bloccata**, aggiunge **75 punti di progresso** alla stat primaria e **25** alla secondaria; una stat sale di 1 quando raggiunge 2000 punti (la primaria ogni 27 usi), sempre entro i cap della tua razza. Tutti i dettagli in [Statistiche](/wiki/statistiche).
+Il lavoro di una skill, anche su **Giù** o **Bloccata**, allena le sue due stat: **tre parti** alla primaria e **una** alla secondaria. La primaria sale di 1 circa ogni 200 secondi di lavoro, la secondaria circa ogni 10 minuti, sempre entro i cap della tua razza. Tutti i dettagli in [Statistiche](/wiki/statistiche).
 
 ---
 
@@ -303,7 +295,7 @@ R: No. Con 700.0 di cap totale (750.0 per l'Umano) puoi avere al massimo 7 skill
 R: Solo se un'altra skill su "Su" sale e sei al cap totale: allora scende di 0.1 una skill su "Giù". Blocca le skill che non vuoi perdere. Fanno eccezione le skill di classe, che decadono se un'altra skill della stessa classe scende sotto la soglia del tier.
 
 **D: Serve molto tempo per arrivare a Grand Master?**
-R: Circa 40 ore di azione utile, uguali per tutte le skill: servono circa 19.000 usi e un uso conta al massimo ogni 7,5 secondi.
+R: Circa 40 ore di lavoro, uguali per tutte le skill; le pause non contano.
 
 **D: Il bonus del Grand Master funziona anche a skill bassa?**
 R: No: è un +20.0 fisso che si aggiunge solo quando la skill reale è 100.0, e vale solo nelle sfide contro altri giocatori.

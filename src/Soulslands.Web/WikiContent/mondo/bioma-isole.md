@@ -204,7 +204,7 @@ Tutti i blocchi sono descritti in [Blocchi](/wiki/blocchi).
 | Pino (`pine`) | [Regular](/wiki/legno-regular) + resina | Isole rocciose, faraglioni, arcipelaghi dei mari temperati |
 | Abete rosso (`spruce`) | [Regular](/wiki/legno-regular) | Valli riparate delle isole ghiacciate |
 | Pino di brina (`frost_pine`) | [Frostwood](/wiki/legno-frostwood) | Raro, isole ghiacciate |
-| Albero carbonizzato (`charred_tree`) | [Regular](/wiki/legno-regular), soprattutto carbone | Isole vulcaniche |
+| Albero carbonizzato (`charred_tree`) | Nessuno: dà carbone di legna | Isole vulcaniche |
 | Albero morto (`dead_tree`) | Legno morto ([Regular](/wiki/legno-regular)) | Isole maledette |
 
 Le isole dei funghi non hanno alberi: i funghi giganti non danno legno. Tutte le specie sono descritte in [Alberi](/wiki/alberi).

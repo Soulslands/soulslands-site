@@ -39,7 +39,7 @@ In Ultima Online i mostri comparivano da "spawner" piazzati a mano su una mappa 
 |---------|-------------|
 | **Generazione del chunk** | Quando un chunk viene generato per la prima volta riceve una popolazione iniziale di **animali** adatti al bioma (branchi di cervi, mandrie di cavalli, greggi) e gli **abitanti delle strutture** (orchi nelle fortezze, non-morti nelle cripte, boss nei dungeon). |
 | **Spawn continuo** | Ogni pochi secondi il server prova a far comparire nuove creature nei chunk vicini ai giocatori (tra **24 e 96 blocchi** di distanza), mai sotto gli occhi di un giocatore. |
-| **Scomparsa** | Le creature ostili comuni lontane da tutti i giocatori (oltre 128 blocchi) per alcuni minuti scompaiono, per lasciare spazio a nuovi spawn. Animali domati, creature con nome, boss e abitanti delle strutture non scompaiono mai. |
+| **Scomparsa** | Le creature ostili comuni scompaiono, per lasciare spazio a nuovi spawn, quando per alcuni minuti tutti i giocatori sono lontani (oltre 128 blocchi), e anche vicino a un giocatore quando per 5 minuti nessuno si avvicina a meno di 24 blocchi; mai sotto gli occhi di qualcuno, né mentre combattono o appena ferite. Animali domati, creature con nome, boss e abitanti delle strutture non scompaiono mai. |
 
 ---
 
@@ -140,6 +140,7 @@ Un boss ucciso lascia il corpo con il bottino: i **diritti di loot** vanno prima
 
 ## 🚫 Zone senza spawn
 
+- In un mondo a difficoltà **pacifica**, per i mostri: non ce n'è nessuno (vedi [Fame, sete e aria](/wiki/fame-sete-e-aria#difficolta-e-regole-del-mondo)).
 - Dentro le zone di guardia dei feudi.
 - Dentro le case e le costruzioni chiuse e illuminate dei giocatori.
 - Sui blocchi non naturali illuminati (strade, pavimenti) per gli animali.

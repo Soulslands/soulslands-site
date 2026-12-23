@@ -25,7 +25,7 @@ Molte pagine della wiki descrivono ancora i valori ereditati da Cursed Souls (pe
 | Parata | Attiva: la fa il giocatore, non un tiro |
 | Creature | Attaccano con schemi telegrafati, che si possono leggere e schivare |
 | Artigianato | Con materiali, attrezzo e postazione giusti non fallisce mai; qualsiasi ricetta è aperta da skill 0.0 e la skill rende il lavoro più rapido. Non esiste la qualità eccezionale (Aruto, 28/10/2026) |
-| Skill | Non sbloccano nulla: qualsiasi minerale, legno, ricetta o creatura domabile è aperto da 0.0. Le azioni di raccolta e di crafting durano il tempo base × (1 − skill/200); il guadagno è fisso: 1 + t²/18.000 usi per ogni 0,1, circa 40 ore fino a 100.0 |
+| Skill | Non sbloccano nulla: qualsiasi minerale, legno, ricetta o creatura domabile è aperto da 0.0. Le azioni di raccolta e di crafting durano il tempo base × (1 − skill/200); il guadagno è fisso: tutto quello che finisci insegna, e insegna quanto il lavoro che ti è costato; solo ciò che ha piazzato un giocatore non insegna nulla. Circa 40 ore di lavoro fino a 100.0 (Aruto, 23/12/2026) |
 | Bottino | Fisso per ogni creatura; la rarità viene da creature e boss rari. Non esiste la Fortuna (Luck); i blocchi danno sempre lo stesso |
 | Risorse | Minerali e risorse vengono dalla generazione del mondo e dallo scavo, mai da una probabilità di trovarli |
 | Sfide tra giocatori | Solo le azioni contro un altro giocatore (rubare, curiosare, cercare un nascosto, scassinare la serratura di un altro giocatore) sono sfide skill contro skill, con vittoria solo per valore strettamente più alto; a 100.0 una skill conta come 120.0 (+20.0 fisso). Domare riesce sempre, ma le creature forti non si possono domare |
@@ -40,9 +40,9 @@ Il resto del combattimento è affidato all'abilità di chi gioca: [Sistema di ca
 
 ## 💎 Rarità degli oggetti
 
-**Deciso da Aruto (29/11/2026):** la rarità di un oggetto ha **cinque gradi** (comune, non comune, raro, epico, leggendario) e **colora solo il nome** dell'oggetto nella sua descrizione: non cambia nessun numero, né danno, né durabilità, né bottino, né prezzo. Il grado si decide per **tipo di oggetto**; un oggetto fabbricato prende il grado più alto tra quello del suo tipo e quello del suo materiale. Non è la rarità del bottino della tabella sopra, che resta un elenco fisso per creatura.
+**Deciso da Aruto (29/11/2026 e 23/12/2026):** la rarità di un oggetto ha **cinque gradi** (comune, raro, epico, leggendario, mitico) ed è **solo un aspetto**: non cambia nessun numero, né danno, né durabilità, né bottino, né prezzo. Il grado si decide per **tipo di oggetto**; un oggetto fabbricato prende il grado più alto tra quello del suo tipo e quello del suo materiale. Non è la rarità del bottino della tabella sopra, che resta un elenco fisso per creatura.
 
-Oggi i gradi non sono ancora nei dati del gioco, quindi ogni nome ha lo stesso colore; i nomi prenderanno i loro colori quando gli oggetti avranno i loro gradi. Vedi [Descrizione degli oggetti](/wiki/descrizione-oggetti).
+Per ora **tutto è comune** e ogni nome ha lo stesso colore; i gradi e il loro aspetto arrivano più avanti. Vedi [Descrizione degli oggetti](/wiki/descrizione-oggetti).
 
 ## ✍️ Nota di stile per chi scrive la wiki
 

@@ -46,7 +46,7 @@ Gli scudi grandi parano meglio (costano meno stamina per colpo) ma pesano, richi
 
 ## 🎯 Come funziona la parata
 
-Tutto si decide con il tasto di guardia e il tempismo, non con un tiro.
+Tutto si decide con il tasto di guardia (`F` di partenza, in arrivo) e il tempismo, non con un tiro.
 
 - **Guardia.** Finché tieni lo scudo alzato, sei in guardia: ogni colpo in mischia o freccia che arriva da davanti a te (entro 75° dalla direzione in cui guardi) è **parato** e non toglie PV. In guardia non puoi attaccare, lanciare o schivare, e cammini piano.
 - **Costo.** Ogni colpo parato ti costa stamina: il danno che avrebbe fatto dopo l'armatura meno il blocco dello scudo, almeno 1, ridotto dalla tua skill Parrying (70% a 100.0). Alzare lo scudo costa anche 2 punti di stamina ogni volta.

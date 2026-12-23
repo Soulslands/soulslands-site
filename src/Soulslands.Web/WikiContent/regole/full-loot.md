@@ -55,17 +55,21 @@ La regola del mondo viene prima: con "tieni l'inventario" accesa nemmeno la lava
 | Nemico di gilda in **guerra** (arancione) | Chiunque della gilda nemica | Nessuna |
 | Membro della propria **gilda** o del proprio **party** | Compagni | Nessuna (attenzione alle regole interne della gilda!) |
 | Giocatore **blu** | Chiunque altro | Diventi **criminale** (grigio) per 2 minuti e perdi karma |
-| **Mostro** | Chi ha fatto più danno e il suo party per i primi minuti, poi chiunque | Nessuna |
+| **Mostro** | Chi ha fatto più danno e il suo party per i primi minuti, poi chiunque. Se nessun giocatore lo ha ferito, chiunque da subito | Nessuna |
 
 ---
 
 ## ⏳ Tempi
+
+Il corpo di un **personaggio**:
 
 | Fase | Tempo dalla morte |
 |------|-------------------|
 | Corpo intero | 0 – 20 minuti |
 | Mucchio d'ossa (contenuto ancora presente) | 20 – 30 minuti |
 | Oggetti rimasti a terra | Dopo 30 minuti, scompaiono dopo 1 ora di mondo aperto |
+
+Il corpo di una **creatura** dura **10 minuti**, poi sparisce con quello che contiene ancora (**deciso da Aruto, 23/12/2026**).
 
 Vedi [Morte e fantasmi](/wiki/morte-e-fantasmi) per i dettagli.
 

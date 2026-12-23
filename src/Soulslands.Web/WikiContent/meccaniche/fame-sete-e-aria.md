@@ -149,6 +149,9 @@ La difficoltà si sceglie quando crei il mondo (vedi [Modalità di gioco](/wiki/
 | **Fame o sete a zero** | Nessun danno | 2 punti vita, mai sotto 1 | 2 punti vita, fino alla morte | 3 punti vita, fino alla morte |
 | **Vita a fame e sete basse** | Torna sempre | Come nella tabella sopra | Come nella tabella sopra | Come nella tabella sopra |
 | **Cadute, lava, magma, annegamento, gas, esplosioni** | Uguali in ogni difficoltà | | | |
+| **Mostri** | Nessuno | Sì | Sì | Sì |
+
+**In un mondo pacifico non ci sono mostri** (**deciso da Aruto, 23/12/2026**): non ne compaiono, e quelli di cripte e accampamenti non si vedono. I lupi e gli altri animali ci sono, ma si difendono soltanto. Se la difficoltà cambia, i mostri tornano.
 
 Tre **regole del mondo** cambiano i bisogni:
 
