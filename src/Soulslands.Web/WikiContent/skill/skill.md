@@ -44,6 +44,8 @@ Ogni skill ha tre stati, che imposti dalla finestra delle skill:
 
 Quando sei al cap totale e una skill sale, un'altra impostata su **Giù** scende di 0.1.
 
+Chi era Umano e cambia razza può trovarsi **sopra** il nuovo cap: non perde punti, ma nessuna skill sale finché il totale non è sotto il cap (**deciso da Aruto, 23/12/2026**); in arrivo insieme alle altre razze. Vedi [Razze](/wiki/razze).
+
 ---
 
 ## ⏱️ Cosa fa una skill: rende più veloce

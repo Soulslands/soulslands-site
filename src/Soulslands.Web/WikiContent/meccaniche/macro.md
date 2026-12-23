@@ -61,6 +61,7 @@ Un passo che ha bisogno di un bersaglio lo dice:
 - Tenere premuto il tasto, o premerlo di nuovo mentre la macro è in corso, non la fa ripartire. Il tasto di un'altra macro prende il suo posto.
 - Intanto puoi camminare, girarti e usare gli altri tasti. **Quello che fai con le tue mani vince sempre sulla macro.**
 - Una macro può avere un tasto da solo o insieme a **Ctrl** e **Maiusc**. Questi due sono anche i tasti di corsa e furtività: `Maiusc+F1`, per esempio, ti fa anche accovacciare.
+- Una macro cambia solo **quello che hai in mano**, mai l'armatura che indossi (**deciso da Aruto, 23/12/2026**).
 - Le regole restano le stesse: una macro costa stamina, mana, reagenti e tempo quanto le stesse azioni fatte a mano.
 
 ### Esempi
