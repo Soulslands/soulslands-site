@@ -48,7 +48,7 @@ Il bersaglio lo scegli con il tasto che premi (**deciso da Aruto, 23/12/2026**; 
 
 Può essere un mostro, un animale, un giocatore o qualsiasi altra creatura viva, e resta lo stesso fino alla fine del lancio. Se lì non c'è nessuno, l'incantesimo non parte e **non costa nulla**, anche se è una cura: nessun incantesimo sceglie il bersaglio da solo. Un incantesimo che fa male non si può lanciare su sé stessi. Quelli **liberi** partono con `G` verso il punto in cui guardi; gli altri due tasti con loro non fanno nulla.
 
-**L'ultimo bersaglio** è l'ultimo che hai attaccato, o su cui hai mirato un incantesimo. Il gioco lo dimentica quando muore, quando muori tu o lasci il mondo, e dopo 10 secondi in cui non lo vedi. Se non lo vedi l'incantesimo non parte, e il gioco non ti dice mai dove si trova.
+**L'ultimo bersaglio** sono in realtà due, che il gioco ricorda separati: l'ultimo che hai **colpito**, per gli incantesimi che fanno male, e l'ultimo che hai **aiutato**, per le cure e gli altri aiuti. Così curare un amico non lo rende mai il bersaglio del colpo dopo. Il gioco dimentica ognuno dei due quando muore, quando muori tu o lasci il mondo, e dopo 10 secondi in cui non lo vedi. Se non lo vedi l'incantesimo non parte, e il gioco non ti dice mai dove si trova.
 
 Puoi bersagliare solo ciò che **vedi**: ciò che è fuori dal campo visivo del personaggio (le zone in grigio) o dietro blocchi solidi non è selezionabile. Gli incantesimi ad area si mirano su un blocco del terreno.
 

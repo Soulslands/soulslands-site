@@ -298,7 +298,7 @@ Quasi tutte si raccolgono a mani nude, all'istante; erbe e fiori alti si taglian
 
 | Id | Nome | Dove | Cosa lascia |
 |----|------|------|-------------|
-| `tall_grass` | Erba alta | Pianure, savana, foreste | A volte semi di grano |
+| `tall_grass` | Erba alta | Pianure, savana, foreste | 1 seme di grano, sempre |
 | `fern` | Felce | Foreste, taiga, giungla | Felce |
 | `bush` | Cespuglio | Ovunque ci sia erba | Bastoncini |
 | `berry_bush` | Cespuglio di bacche | Foreste, taiga | Bacche (cibo, tinture) |
@@ -317,7 +317,7 @@ Quasi tutte si raccolgono a mani nude, all'istante; erbe e fiori alti si taglian
 | `brown_mushroom`, `red_mushroom` | Funghi | Posti bui, foreste | Funghi (cucina, alchimia) |
 | `glow_mushroom` | Fungo luminoso | Grotte, caverne dei funghi | Luce 7; ingrediente alchemico |
 | `giant_mushroom_stem`, `giant_mushroom_cap` | Fungo gigante | Caverne dei funghi, isole dei funghi | Funghi in quantità |
-| `wheat_sprout`, `wheat_growing`, `wheat_ripe` | Grano (tre stadi) | Campi coltivati, villaggi | 1 grano e da 1 a 3 semi |
+| `wheat_sprout`, `wheat_growing`, `wheat_ripe` | Grano (tre stadi) | Campi coltivati, villaggi | Maturo: 1 grano e 2 semi |
 | `cotton_plant_sprout`, `cotton_plant_growing`, `cotton_plant_ripe` | Cotone (tre stadi) | Pianure, savana, campi | Cotone per [Tailoring](/wiki/skill-tailoring) |
 | `flax_plant_sprout`, `flax_plant_growing`, `flax_plant_ripe` | Lino (tre stadi) | Pianure, rive | Lino per stoffa e corde |
 

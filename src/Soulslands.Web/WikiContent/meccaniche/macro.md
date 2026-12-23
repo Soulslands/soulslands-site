@@ -26,14 +26,16 @@ Una macro ha da **1 a 10 passi**. Le crei nelle opzioni, scegliendo ogni passo d
 
 | Passo | Cosa fa |
 |-------|---------|
-| **Lancia** un incantesimo | Dal libro che porti con te |
+| **Lancia** un incantesimo | Dal libro che porti con te; al massimo **due** incantesimi per macro |
 | **Usa** un oggetto | Mangia, beve, lancia una pozione o usa una pergamena |
 | **Prendi in mano** | Un'arma, un attrezzo o uno scudo dallo zaino |
 | **Metti via** | Quello che hai in una mano torna nello zaino |
 | **Riprendi** | La mano riprende quello che teneva prima |
-| **Attacca** | Un solo colpo, o un solo tiro, per macro |
+| **Attacca** | Al massimo **un** colpo, o un tiro, per macro |
 | **Parla** | Una frase, detta, sussurrata o gridata |
 | **Guardia** | Alza lo scudo finché tieni premuto il tasto; solo come ultimo passo |
+
+I limiti sugli incantesimi e sul colpo (scelta del team, 23/12/2026) ci sono perché un tasto solo non possa combattere un intero duello.
 
 Una macro **non** cammina, non salta, non rotola, non gira la visuale, non scava, non piazza blocchi e non dà comandi.
 
@@ -45,7 +47,7 @@ Un passo che ha bisogno di un bersaglio lo dice:
 
 - **chi miri** nel momento in cui premi il tasto;
 - **te stesso** (per gli incantesimi e le pergamene che aiutano);
-- **l'ultimo bersaglio**, quello che hai attaccato o su cui hai mirato un incantesimo per ultimo. Il gioco lo dimentica se muore, se muori tu o lasci il mondo, e dopo 10 secondi in cui non lo vedi; non ti dice mai dove si trova.
+- **l'ultimo bersaglio**. Il gioco ne ricorda **due, separati**: l'ultimo che hai **colpito** e l'ultimo che hai **aiutato**. Un colpo o un incantesimo che fa male va al primo, una cura al secondo: curare un amico non lo rende mai il bersaglio del colpo dopo. Il gioco li dimentica se muoiono, se muori tu o lasci il mondo, e dopo 10 secondi in cui non li vedi; non ti dice mai dove si trovano.
 
 ---
 
@@ -54,7 +56,7 @@ Un passo che ha bisogno di un bersaglio lo dice:
 - Ogni passo comincia quando il precedente è finito: due incantesimi si seguono senza annullarsi.
 - Se un passo **fallisce**, la macro si ferma e il gioco ti dice perché. L'arma messa via torna comunque in mano, se la macro lo prevedeva.
 - Tenere premuto il tasto, o premerlo di nuovo mentre la macro è in corso, non la fa ripartire. Il tasto di un'altra macro prende il suo posto.
-- Intanto puoi camminare, girarti e usare gli altri tasti.
+- Intanto puoi camminare, girarti e usare gli altri tasti. **Quello che fai con le tue mani vince sempre sulla macro.**
 - Le regole restano le stesse: una macro costa stamina, mana, reagenti e tempo quanto le stesse azioni fatte a mano.
 
 ### Esempi
@@ -76,7 +78,7 @@ I programmi **esterni al gioco** che premono tasti, giocano o decidono al posto 
 ## ❓ FAQ
 
 **D: Devo per forza usare le macro per lanciare incantesimi?**
-R: No. Scegli l'incantesimo nel libro e usa i tasti per chi miri, per te stesso e per l'ultimo bersaglio (vedi [Sistema di casting](/wiki/sistema-di-casting)).
+R: No. Scegli l'incantesimo nel libro e usa i tasti per chi miri, per te stesso e per l'ultimo bersaglio (vedi [Sistema di casting](/wiki/sistema-di-casting)). Anche per colpire l'ultimo bersaglio c'è un tasto apposta.
 
 **D: Posso mettere una macro sulla barra rapida?**
 R: No: la barra rapida tiene oggetti. Una macro ha il suo tasto.
