@@ -27,9 +27,9 @@ Gli incantesimi sono di due tipi, e la pagina di ogni incantesimo dice quale:
 Il lancio segue 4 fasi. Come tutto il combattimento è deterministico ([Regole deterministiche](/wiki/regole-deterministiche)): con il mana, i reagenti e un bersaglio valido l'incantesimo **riesce sempre**, a qualsiasi livello di Magery e per qualsiasi cerchio. Non esiste un tiro di fallimento e nessun cerchio richiede una skill minima.
 
 ### Fase 1 — Attivazione
-Scegli un incantesimo nel libro: diventa l'incantesimo **pronto**, e lo lanci con un tasto. In alternativa lo lanci da una [macro](/wiki/macro). Gli incantesimi non vanno mai sulla barra rapida. Quando lo lanci, il gioco controlla che:
+Apri il libro degli incantesimi (se lo hai in mano, con il tasto d'uso) e scegli un incantesimo: diventa l'incantesimo **pronto**, e lo lanci con un tasto. In alternativa lo lanci da una [macro](/wiki/macro). Gli incantesimi non vanno mai sulla barra rapida. Quando lo lanci, il gioco controlla che:
 - tu sia vivo e in grado di lanciare;
-- l'incantesimo sia in un **libro degli incantesimi** che porti con te, oppure tu lo lanci da una **pergamena** (vedi [Libro e pergamene](#libro-e-pergamene));
+- tu abbia **in mano il libro degli incantesimi** che contiene l'incantesimo, con **l'altra mano vuota**; lanciando da una **pergamena**, invece, che siano **vuote tutte e due** (vedi [Le mani di chi lancia](#le-mani-di-chi-lancia));
 - tu abbia i **reagenti** dell'incantesimo (lanciando da una pergamena non servono);
 - tu abbia abbastanza **mana** (il costo scende con la skill: pieno a Magery 0.0, 70% a 100.0);
 - tu non sia paralizzato o congelato;
@@ -87,6 +87,27 @@ Se il **bersaglio non è più valido**: l'incantesimo fallisce. Perdi **metà de
 
 ---
 
+## ✋ Le mani di chi lancia
+
+**Deciso da Aruto (23/12/2026):** una mano tiene il libro, l'altra è quella da cui parte la magia. Quello che hai in mano lo decidi **solo tu**: né un tasto di lancio né una [macro](/wiki/macro) prendono o mettono via qualcosa.
+
+| Situazione | Cosa succede |
+|------------|--------------|
+| **Prendi il libro** | Lo scegli sulla barra rapida, con il numero o con la rotella, come un'arma a due mani: arma e scudo vanno nello zaino in un solo gesto. Se lo zaino è pieno fino all'ultimo posto e hai in mano spada e scudo, il libro resta dov'è e il gioco ti dice perché |
+| **Lanci senza il libro in mano** | L'incantesimo non parte, non costa nulla e il gioco te lo dice. L'arma resta dov'è |
+| **Premi il tasto subito dopo la rotella** | L'incantesimo aspetta che il libro sia in mano, poi parte |
+| **Scegli altro mentre ti concentri** | Un'arma, un blocco, un cibo o una casella vuota della barra rapida mettono via il libro; uno scudo o una torcia lo rimandano nello zaino. L'incantesimo **si annulla** e perdi metà del mana |
+| **Bevi una pozione** | Puoi, anche mentre ti concentri: la bevi con la mano vuota. Usala da uno **slot rapido**, che non tocca le mani |
+| **Dopo l'incantesimo** | Il libro resta in mano finché non scegli altro |
+| **Hai più libri** | Conta solo quello che tieni in mano |
+| **Colpisci con il libro in mano** | Dai un pugno ([Wrestling](/wiki/skill-wrestling)). Non puoi parare: non hai scudo |
+
+Un combattente con spada e scudo che vuole curarsi: una tacca di rotella sul libro, il tasto dell'incantesimo, una tacca indietro sulla spada e `Maiusc` + rotella per lo scudo. Continuare a scambiare spada e libro non fa guadagnare niente: ogni volta che riprendi la spada l'attesa del colpo ricomincia.
+
+> 🚧 **Non ancora nel gioco:** il libro in mano arriva con la magia.
+
+---
+
 ## 📖 Libro e pergamene
 
 **Deciso da Aruto (20/12/2026):** un **libro degli incantesimi** nuovo è **vuoto**, e gli incantesimi ci entrano dalle **pergamene magiche**, come in Ultima Online.
@@ -95,10 +116,10 @@ Una pergamena ha **due usi**, e tutti e due la consumano:
 
 | Uso | Come | Cosa costa |
 |-----|------|-----------|
-| **Lanciarla** | La lanci una volta, senza libro e senza reagenti: la pergamena prende il posto dei reagenti | Mana, skill, bersaglio e tempi sono quelli di un lancio dal libro. La pergamena si consuma solo quando l'incantesimo parte: se il lancio è interrotto, annullato o il bersaglio non è più valido, la pergamena resta e perdi metà del mana come sempre |
+| **Lanciarla** | La lanci una volta, senza libro e senza reagenti, **con tutte e due le mani vuote**: mentre la leggi la tieni in mano, e prende il posto dei reagenti. Con il libro in mano il lancio viene rifiutato, e il gioco ti dice cosa mettere via | Mana, skill, bersaglio e tempi sono quelli di un lancio dal libro. La pergamena si consuma solo quando l'incantesimo parte: se il lancio è interrotto, annullato o il bersaglio non è più valido, la pergamena resta tua e perdi metà del mana come sempre |
 | **Scriverla nel libro** | La usi su un libro degli incantesimi della sua skill (una pergamena di Magery su un libro di Magery) | La pergamena sparisce e il suo incantesimo resta nel libro: da quel momento lo lanci dal libro, con i reagenti |
 
-Dal libro lanci solo gli incantesimi che contiene, e solo se il libro è con te. Le pergamene si scrivono con [Inscription](/wiki/skill-inscription) o si trovano nel bottino di alcune creature.
+Dal libro lanci solo gli incantesimi che contiene, e solo se lo hai in mano. Le pergamene si scrivono con [Inscription](/wiki/skill-inscription) o si trovano nel bottino di alcune creature.
 
 Un [mercante](/wiki/strutture#le-botteghe-e-i-mercanti) **non compra** un libro che contiene incantesimi, nemmeno uno solo: compra solo quelli vuoti (**deciso dal PM per delega di Aruto, 23/12/2026**). I mercanti non sono ancora nel gioco.
 
@@ -132,7 +153,8 @@ Il danno che arriva un po' alla volta **non interrompe mai** il lancio: il velen
 ### Annullamento volontario
 Puoi annullare il lancio:
 1. passando dalla modalità guerra a quella pace (o viceversa) con il tasto dedicato;
-2. lanciando un altro incantesimo prima che finisca la concentrazione.
+2. lanciando un altro incantesimo prima che finisca la concentrazione;
+3. prendendo in mano qualcos'altro.
 
 Premere di nuovo il tasto dell'incantesimo che stai già lanciando non fa nulla.
 
@@ -147,7 +169,7 @@ Costa come un'interruzione:
 | Danno fisico (colpi, frecce, cadute, esplosioni) | Metà | No | No: fallimento garantito |
 | Danno diretto di un incantesimo | Metà | No | Sì: con Protection attivo non interrompe |
 | Danno nel tempo (veleno, fiamme, fame, sete) | Nessuno: non interrompe | No | — |
-| Cambio modalità / nuovo incantesimo | Metà | No | — |
+| Cambio modalità / nuovo incantesimo / qualcos'altro in mano | Metà | No | — |
 | Bersaglio non valido | Metà | No | — |
 
 I reagenti, o la pergamena se lanci da una pergamena, si consumano solo quando l'incantesimo parte.
@@ -204,10 +226,10 @@ Contro altri maghi ti rende più sicuro ma più lento; contro i guerrieri non se
 R: Sì, liberamente, anche saltare. Non sei mai bloccato.
 
 **D: Come curo me stesso?**
-R: Con il tasto per te stesso (`H`), oppure con una [macro](/wiki/macro). Se hai spada e scudo in mano, una macro può mettere via l'arma, curarti e riprenderla.
+R: Con il tasto per te stesso (`H`), oppure con una [macro](/wiki/macro). In tutti e due i casi devi avere il libro in mano: se combatti con spada e scudo, prima lo prendi con una tacca di rotella.
 
 **D: Come annullo un incantesimo?**
-R: Cambiando modalità guerra/pace o lanciando un altro incantesimo. Perdi metà del mana di quello annullato.
+R: Cambiando modalità guerra/pace, lanciando un altro incantesimo o prendendo in mano qualcos'altro. Perdi metà del mana di quello annullato.
 
 **D: Il danno da veleno interrompe il lancio?**
 R: No. Il danno che arriva nel tempo (veleno, fiamme che bruciano addosso, fame e sete) non interrompe mai. Il danno fisico (colpi, frecce, cadute, esplosioni) interrompe sempre, anche con *Protection*; il danno diretto di un incantesimo nemico interrompe, a meno che tu abbia *Protection* attivo.

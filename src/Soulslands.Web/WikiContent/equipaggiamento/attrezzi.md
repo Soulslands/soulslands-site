@@ -80,6 +80,7 @@ Regole di scavo (decisione del PM per delega di Aruto, 18/10/2026; il tempo base
 | Attrezzo sbagliato | **3 volte** il tempo base |
 | Mani nude su un blocco senza attrezzo associato (`tool = "none"`) | Il tempo base del blocco, cioè la sua durezza |
 | Mani nude su un blocco che ha un attrezzo associato | **3 volte** il tempo base, come con l'attrezzo sbagliato |
+| Cambi quello che hai in mano mentre scavi *(in arrivo)* | Lo scavo si ferma: il blocco resta intero e l'attrezzo non si consuma. Se tieni premuto il tasto, riparte da capo con quello che hai in mano adesso (**regola generale decisa da Aruto, 23/12/2026**: un'azione che ha bisogno di un oggetto in mano finisce senza effetto quando l'oggetto lascia la mano) |
 | Pietra, minerali e altri blocchi che senza l'attrezzo giusto non lasciano nulla | Senza l'attrezzo giusto non lasciano nulla (come in Minecraft) |
 | Tronchi, terra, sabbia | Si rompono anche a mani nude, a 3 volte il tempo, e lasciano comunque i loro materiali |
 | Portata | 5 blocchi, per scavare e per piazzare |

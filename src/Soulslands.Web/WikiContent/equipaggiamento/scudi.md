@@ -12,7 +12,9 @@ visibility: Pubblica
 
 ## 📜 Panoramica
 
-Lo scudo si porta nella mano libera insieme a un'arma **a una mano**. Ha due funzioni:
+Lo scudo si porta nella mano libera insieme a un'arma **a una mano**. Lo prendi con uno dei tre **slot della mano sinistra** (`Maiusc` + rotella, in arrivo), oppure dalla barra rapida, da uno slot rapido o dal paperdoll. Un'arma a due mani o il libro degli incantesimi (in arrivo) lo rimandano nello zaino, e prendere lo scudo rimanda nello zaino loro. Quando torni alla spada lo scudo **non** torna da solo: lo riprendi tu (**deciso da Aruto, 23/12/2026**).
+
+Ha due funzioni:
 
 1. **Parare** — finché tieni lo scudo alzato, ogni colpo in mischia o freccia che arriva davanti a te viene parato: non fa danno e ti costa stamina. La parata è un'azione, non un tiro di dado: nessun colpo "passa per fortuna".
 2. **Proteggere** — come un pezzo di armatura, aggiunge Armor Rating e qualche punto di resistenza.
@@ -74,7 +76,7 @@ Tutto si decide con il tasto di guardia (`F` di partenza, in arrivo) e il tempis
 
 | Obiettivo | Scelta consigliata | Perché |
 |-----------|-------------------|--------|
-| Mago o arciere in emergenza | **Brocchiere** | Leggero, nessun malus |
+| Mago o arciere in emergenza | **Brocchiere** | Leggero, nessun malus; per prenderlo metti via il libro o l'arco |
 | Combattente agile | **Scudo a goccia di metallo** | Buon blocco, Forza moderata |
 | Tank puro | **Scudo a torre** | Il blocco più alto tra gli scudi costruibili |
 | Assedi tra gilde | **Scudo dell'Ordine / Caos** | Il massimo dell'AR, se sei in una gilda schierata |
