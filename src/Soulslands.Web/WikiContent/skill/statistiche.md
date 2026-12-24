@@ -70,12 +70,14 @@ I bonus da equipaggiamento, incantesimi e pozioni si **sommano** oltre il cap de
 
 | Risorsa | Si rigenera con | Cosa la migliora | Cosa la peggiora |
 |---------|-----------------|------------------|------------------|
-| ❤️ **HP** | Lentamente, nel tempo | Cibo e sazietà, [Healing](/wiki/skill-healing), [Spirit Speak](/wiki/skill-spirit-speak), pozioni, set di armatura con rigenerazione HP, passiva *Blood Feast* del [Vampiro](/wiki/razza-vampiro) | Fame, sete, veleno, sanguinamento |
+| ❤️ **HP** | Lentamente, nel tempo | Cibo e sazietà, [Healing](/wiki/skill-healing), [Spirit Speak](/wiki/skill-spirit-speak), pozioni, set di armatura con rigenerazione HP, passiva *Blood Feast* del [Vampiro](/wiki/razza-vampiro) | Fame, sete, sanguinamento; il veleno la ferma |
 | ⚡ **Stamina** | Più in fretta da fermi o camminando | [Focus](/wiki/skill-focus), cibo, pozioni di ristoro, set con rigenerazione stamina | Correre, saltare, nuotare, combattere, peso eccessivo |
 | 🔷 **Mana** | Nel tempo, meglio da fermi | [Meditation](/wiki/skill-meditation), [Focus](/wiki/skill-focus), INT alta, passiva *Elven Meditation* dell'[Elfo](/wiki/razza-elfo), set con rigenerazione mana | Armature pesanti (riducono o annullano il bonus di Meditation), muoversi |
 | 💠 **Scudo di energia** | Da solo, dopo qualche secondo senza danni ([Scudo di energia](/wiki/energy-shield)) | Niente: attesa e velocità sono fisse | Ogni danno fa ripartire l'attesa |
 
 **Rigenerazione dall'equipaggiamento** (**deciso da Aruto, 20/12/2026**): il numero scritto su un oggetto ("Rigenerazione HP +1", "Rigenerazione stamina +2") sono i punti che l'oggetto aggiunge **ogni 10 secondi**, con un tempo tutto suo, oltre alla rigenerazione di base. Vale allo stesso modo per vita, mana e stamina: +2 stamina sono 2 punti in più ogni 10 secondi. I bonus di più pezzi si sommano: sei pezzi con Rigenerazione HP +1 danno 6 punti ogni 10 secondi. Il bonus alla vita si ferma finché fame e sete fermano la rigenerazione di base della vita (vedi [Fame, sete e aria](/wiki/fame-sete-e-aria#la-vita-torna-se-sei-sazio)).
+
+**Il veleno ferma la vita che torna da sola** (scelta del team, 24/12/2026; arriva con la magia): finché un veleno agisce, la vita non si rigenera, nemmeno con il bonus dell'equipaggiamento. Vale per una creatura come per un personaggio. Cure, pozioni e incantesimi funzionano lo stesso, e stamina e mana continuano a tornare.
 
 > 💡 Un personaggio affamato o assetato rigenera male: porta sempre del cibo (vedi [Cooking](/wiki/skill-cooking)). Le pozioni sono istantanee ma accumulano [tossicità](/wiki/tossicita-pozioni).
 

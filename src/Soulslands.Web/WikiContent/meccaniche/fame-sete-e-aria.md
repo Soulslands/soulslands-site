@@ -96,6 +96,7 @@ La vita e la stamina tornano da sole, a un punto alla volta. Conta il **più bas
 - Mentre corri la stamina non torna. Se hai un debito, la stamina che torna lo ripaga prima.
 - Con la regola del mondo **rigenerazione naturale** spenta la vita non torna mai da sola; la stamina sì.
 - Più avanti l'equipaggiamento con **Rigenerazione HP** aggiungerà i suoi punti ogni 10 secondi, ma solo finché la vita torna da sola: quando fame e sete la fermano (Basso e Vuoto), si ferma anche il bonus (**deciso da Aruto, 20/12/2026**; vedi [Statistiche](/wiki/statistiche#rigenerazione)).
+- Quando arriverà la magia, chi è **avvelenato** non recupererà vita da solo finché il veleno agisce, bonus dell'equipaggiamento compreso; cure, pozioni e incantesimi funzioneranno lo stesso, e la stamina tornerà come sempre (scelta del team, 24/12/2026).
 
 ---
 

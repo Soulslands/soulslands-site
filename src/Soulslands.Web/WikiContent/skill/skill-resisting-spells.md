@@ -41,6 +41,8 @@ Resisting Spells sale **usandola**, fino a un massimo di **100.0**. Tutto quello
 | **50-80** | Affronta creature che lanciano incantesimi. |
 | **80-100** | Incantesimi di cerchio alto, di creature potenti o di avversari esperti. |
 
+Un incantesimo dannoso che lanci **su te stesso** non allena Resisting Spells: insegna solo la skill con cui lo lanci (scelta del team, 24/12/2026; arriva con la magia).
+
 ## 💪 Statistiche collegate
 
 Il lavoro fatto con Resisting Spells allena anche due statistiche, tre parti per **Forza (STR)** e una per **Intelligenza (INT)**: la prima sale di 1 circa ogni 200 secondi di lavoro, la seconda circa ogni 10 minuti, sempre entro i cap della tua razza (vedi [Statistiche](/wiki/statistiche)).
