@@ -27,7 +27,21 @@ Gli incantesimi sono di due tipi, e la pagina di ogni incantesimo dice quale:
 Il lancio segue 4 fasi. Come tutto il combattimento è deterministico ([Regole deterministiche](/wiki/regole-deterministiche)): con il mana, i reagenti e un bersaglio valido l'incantesimo **riesce sempre**, a qualsiasi livello di Magery e per qualsiasi cerchio. Non esiste un tiro di fallimento e nessun cerchio richiede una skill minima.
 
 ### Fase 1 — Attivazione
-Apri il libro degli incantesimi (se lo hai in mano, con il tasto d'uso) e scegli un incantesimo: diventa l'incantesimo **pronto**, e lo lanci con un tasto. In alternativa lo lanci da una [macro](/wiki/macro). Gli incantesimi non vanno mai sulla barra rapida. Quando lo lanci, il gioco controlla che:
+**Deciso da Aruto (24/12/2026):** si lancia dal **libro aperto**, senza bisogno di una macro. Con il libro in mano:
+
+| Comando | Cosa fa |
+|---------|---------|
+| **Tasto destro** | Apre e chiude il libro. Una porta, una cassa o una lampada che stai mirando vengono prima |
+| **Rotella**, a libro aperto | Sfoglia: la scelta passa dall'incantesimo della pagina sinistra a quello della destra, poi alle pagine dopo |
+| **Numeri da `1` a `8`**, a libro aperto | Vanno al cerchio con quel numero; premuto di nuovo, lo stesso numero passa all'incantesimo dopo dello stesso cerchio |
+| **Tasto sinistro**, a libro aperto o chiuso | Lancia l'incantesimo scelto su chi miri |
+| **`G` tenuto premuto + tasto sinistro** | Lo lancia su te stesso |
+
+A libro aperto cammini, corri e miri come sempre. Quando lo chiudi, la rotella e i numeri tornano alla barra rapida e l'incantesimo scelto resta scelto. Con il libro in mano il tasto sinistro non scava e non dà pugni. In alternativa lanci da una [macro](/wiki/macro). Gli incantesimi non vanno mai sulla barra rapida.
+
+> 🚧 **Non ancora nel gioco:** il libro aperto e i tasti di questa pagina arrivano con la magia.
+
+Quando lanci, il gioco controlla che:
 - tu sia vivo e in grado di lanciare;
 - tu abbia **in mano il libro degli incantesimi** che contiene l'incantesimo, con **l'altra mano vuota**; lanciando da una **pergamena**, invece, che siano **vuote tutte e due** (vedi [Le mani di chi lancia](#le-mani-di-chi-lancia));
 - tu abbia i **reagenti** dell'incantesimo (lanciando da una pergamena non servono);
@@ -38,15 +52,19 @@ Apri il libro degli incantesimi (se lo hai in mano, con il tasto d'uso) e scegli
 Se manca qualcosa l'incantesimo non parte e non costa nulla. La rigenerazione del mana non dipende da questa fase: [Meditation](/wiki/skill-meditation) è passiva e lavora sempre, ridotta solo dal tipo di armatura.
 
 ### Fase 2 — Scelta del bersaglio
-Il bersaglio lo scegli con il tasto che premi (**deciso da Aruto, 23/12/2026**; i tasti arrivano con la magia e si cambiano nelle opzioni):
+Il bersaglio lo scegli con il tasto che premi (**deciso da Aruto, 23/12/2026 e 24/12/2026**; i tasti arrivano con la magia e si cambiano nelle opzioni):
 
 | Tasto | Bersaglio |
 |-------|-----------|
-| `Y` | **Chi miri**: in prima persona chi è al centro del mirino, in visuale isometrica chi è sotto il cursore |
-| `H` | **Te stesso** |
+| **Tasto sinistro** con il libro in mano, oppure `Y` | **Chi miri**: in prima persona chi è al centro del mirino, in visuale isometrica chi è sotto il cursore |
+| `G` tenuto premuto, con uno dei due qui sopra | **Te stesso**. Prima del clic un segno ti avverte che è su di te |
 | `J` | **L'ultimo bersaglio** |
 
-Può essere un mostro, un animale, un giocatore o qualsiasi altra creatura viva, e resta lo stesso fino alla fine del lancio. Se lì non c'è nessuno, l'incantesimo non parte e **non costa nulla**, anche se è una cura: nessun incantesimo sceglie il bersaglio da solo. Un incantesimo che fa male non si può lanciare su sé stessi. Quelli **liberi** partono con `Y` verso il punto in cui guardi; gli altri due tasti con loro non fanno nulla.
+Una pergamena si lancia con `Y` o con `J`, non con il tasto sinistro. Chi vuole un tasto solo per lanciare su di sé lo può scegliere nelle opzioni: di partenza quell'azione non ne ha.
+
+Può essere un mostro, un animale, un giocatore o qualsiasi altra creatura viva, e resta lo stesso fino alla fine del lancio. Se lì non c'è nessuno, l'incantesimo non parte e **non costa nulla**, anche se è una cura: nessun incantesimo sceglie il bersaglio da solo.
+
+**Ogni incantesimo che agisce su qualcuno si può lanciare su sé stessi, anche uno che fa male** (**deciso da Aruto, 24/12/2026**): contro gli errori ci sono il tasto da tenere premuto e il segno che vedi prima del clic, non un divieto. Quelli **liberi** partono verso il punto in cui guardi; con `G` colpiscono te, e `J` con loro non fa nulla.
 
 **L'ultimo bersaglio** sono in realtà due, che il gioco ricorda separati: l'ultimo che hai **colpito**, per gli incantesimi che fanno male, e l'ultimo che hai **aiutato**, per le cure e gli altri aiuti. Così curare un amico non lo rende mai il bersaglio del colpo dopo. Il gioco dimentica ognuno dei due quando muore, quando muori tu o lasci il mondo, e dopo 10 secondi in cui non lo vedi. Se non lo vedi l'incantesimo non parte, e il gioco non ti dice mai dove si trova.
 
@@ -100,7 +118,7 @@ Se il **bersaglio non è più valido**: l'incantesimo fallisce. Perdi **metà de
 | **Bevi una pozione** | Puoi, anche mentre ti concentri: la bevi con la mano vuota. Usala da uno **slot rapido**, che non tocca le mani |
 | **Dopo l'incantesimo** | Il libro resta in mano finché non scegli altro |
 | **Hai più libri** | Conta solo quello che tieni in mano |
-| **Colpisci con il libro in mano** | Dai un pugno ([Wrestling](/wiki/skill-wrestling)). Non puoi parare: non hai scudo |
+| **Vuoi colpire con il libro in mano** | Il tasto sinistro lancia. Il pugno ([Wrestling](/wiki/skill-wrestling)) è su `M`, contro l'ultimo che hai colpito. Non puoi parare: non hai scudo |
 
 Un combattente con spada e scudo che vuole curarsi: una tacca di rotella sul libro, il tasto dell'incantesimo, una tacca indietro sulla spada e `Maiusc` + rotella per lo scudo. Continuare a scambiare spada e libro non fa guadagnare niente: ogni volta che riprendi la spada l'attesa del colpo ricomincia.
 
@@ -153,7 +171,7 @@ Il danno che arriva un po' alla volta **non interrompe mai** il lancio: il velen
 ### Annullamento volontario
 Puoi annullare il lancio:
 1. passando dalla modalità guerra a quella pace (o viceversa) con il tasto dedicato;
-2. lanciando un altro incantesimo prima che finisca la concentrazione;
+2. lanciando un altro incantesimo prima che finisca la concentrazione, con `Y` o `J`: il tasto sinistro, invece, non annulla mai un incantesimo in corso;
 3. prendendo in mano qualcos'altro.
 
 Premere di nuovo il tasto dell'incantesimo che stai già lanciando non fa nulla.
@@ -226,10 +244,10 @@ Contro altri maghi ti rende più sicuro ma più lento; contro i guerrieri non se
 R: Sì, liberamente, anche saltare. Non sei mai bloccato.
 
 **D: Come curo me stesso?**
-R: Con il tasto per te stesso (`H`), oppure con una [macro](/wiki/macro). In tutti e due i casi devi avere il libro in mano: se combatti con spada e scudo, prima lo prendi con una tacca di rotella.
+R: Con il libro in mano scegli la cura, tieni premuto `G` e premi il tasto sinistro (oppure `Y`). Puoi anche farti una [macro](/wiki/macro). Se combatti con spada e scudo, prima prendi il libro con una tacca di rotella.
 
 **D: Come annullo un incantesimo?**
-R: Cambiando modalità guerra/pace, lanciando un altro incantesimo o prendendo in mano qualcos'altro. Perdi metà del mana di quello annullato.
+R: Cambiando modalità guerra/pace, lanciando un altro incantesimo con `Y` o `J`, o prendendo in mano qualcos'altro. Perdi metà del mana di quello annullato.
 
 **D: Il danno da veleno interrompe il lancio?**
 R: No. Il danno che arriva nel tempo (veleno, fiamme che bruciano addosso, fame e sete) non interrompe mai. Il danno fisico (colpi, frecce, cadute, esplosioni) interrompe sempre, anche con *Protection*; il danno diretto di un incantesimo nemico interrompe, a meno che tu abbia *Protection* attivo.
