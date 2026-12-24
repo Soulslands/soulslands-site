@@ -140,7 +140,7 @@ Il muro si alza **di traverso** rispetto a dove guardi. Posto e direzione sono q
 | **Si attraversa** (*Fire Field* e simili) | Nasce anche sotto di lui e agisce su chiunque, **anche su chi l'ha lanciato**: il fuoco brucia pure te |
 | **Blocca il passaggio** (*Wall of Stone*) | Lascia un **varco** dove si trova un corpo |
 
-Un incantesimo **ad area** (*Earthquake*, *Meteor Swarm*, *Chain Lightning*) colpisce **tutti quelli che sono nell'area, amici compresi, tranne chi lo lancia**. *Earthquake* parte da chi lo lancia, quindi non chiede un bersaglio.
+Un incantesimo **ad area** (*Earthquake*, *Meteor Swarm*, *Chain Lightning*) colpisce **tutti quelli che sono nell'area, amici compresi, tranne chi lo lancia**. *Earthquake* parte da chi lo lancia, quindi non chiede un bersaglio. *Meteor Swarm* e *Chain Lightning* si lanciano su un punto come i muri: quello che guardi, dove sei tu o dove si trova il tuo bersaglio (**deciso da Aruto, 25/12/2026**).
 
 ---
 
