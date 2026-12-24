@@ -71,7 +71,7 @@ Sotto la taiga le prime grotte sono [grotte di muschio](/wiki/grotte-e-sottosuol
 | [Uccelli](/wiki/animale-uccello), [corvo](/wiki/animale-corvo) | Giorno; il corvo anche al crepuscolo | No |
 | [Orso bruno](/wiki/animale-orso-bruno) | Giorno, vicino a laghi e torrenti | Se provocato |
 | [Cinghiale](/wiki/animale-cinghiale) | Notte e crepuscolo | Se provocato |
-| [Lupo grigio](/wiki/animale-lupo-grigio) e lupo dei boschi (Timber Wolf) | Soprattutto di notte; più numerosi con la luna piena | Sì |
+| [Lupo grigio](/wiki/animale-lupo-grigio) e lupo dei boschi (Timber Wolf) | Soprattutto di notte; più agitati con la luna piena | Sì |
 | [Lupo bianco](/wiki/animale-lupo-bianco) | Sempre, d'inverno o al confine con la tundra | Sì |
 | [Orso grizzly](/wiki/animale-orso-grizzly) | Sempre | Sì |
 | [Orco](/wiki/mostro-orco) (bande; negli accampamenti un Orc Captain, nei covi l'Orc Lord) | Sempre | Sì |

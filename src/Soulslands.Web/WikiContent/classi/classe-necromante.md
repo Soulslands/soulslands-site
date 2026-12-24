@@ -74,7 +74,7 @@ Poisoning potenzia la spell Poison della Magery e ti permette di avvelenare anch
 
 ## 🛡️ Equipaggiamento consigliato
 
-- **Armatura**: cuoio o Mage Armor, per non penalizzare Meditation
+- **Armatura**: nessuna, perché in armatura non si lanciano incantesimi (vedi [Sistema di casting](/wiki/sistema-di-casting#niente-magia-in-armatura)); porta una veste e dei gioielli
 - **Arma**: spellbook con bonus (Faster Casting, Lower Mana Cost). Considera un libro di Necromancy
 - **Accessori**: anelli e bracciali con bonus INT, Mana Regeneration, Lower Reagent Cost
 - **Reagenti**: porta reagenti per entrambe le scuole di magia: Necromancy usa reagenti specifici

@@ -24,36 +24,71 @@ visibility: Pubblica
 
 ## 📜 Cosa fa
 
-**Magery** è la magia arcana classica: otto **cerchi** di incantesimi, scritti in un libro e lanciati consumando **mana** e **reagenti**. Più è alta, meno mana spendi per ogni incantesimo.
+**Magery** è la magia arcana classica: otto **cerchi** di incantesimi, scritti in un libro e lanciati consumando **mana** e **reagenti**. Più è alta, più cerchi puoi lanciare e meno mana spendi per ogni incantesimo.
 
 Un libro degli incantesimi nuovo è **vuoto**: ogni incantesimo ci entra da una **pergamena magica** di Magery, che usi sul libro e che si consuma. Una pergamena si può anche lanciare una volta, senza libro e senza reagenti. Tutti i dettagli in [Sistema di casting](/wiki/sistema-di-casting#libro-e-pergamene) (**deciso da Aruto, 20/12/2026**).
 
-| Cerchio | Esempi | Costo in mana | Potenza |
-|---------|--------|---------------|---------|
-| 1-3 | Magic Arrow, Heal, Fireball | Basso | Debole |
-| 4-5 | Lightning, Greater Heal, Paralyze | Medio | Medio |
-| 6 | Energy Bolt, Explosion | Alto | Forte |
-| 7 | Flamestrike, Chain Lightning | Molto alto | Molto forte |
-| 8 | Resurrection, Earthquake | Altissimo | Devastante |
+| Cerchio | Magery richiesta | Esempi | Costo in mana | Potenza |
+|---------|------------------|--------|---------------|---------|
+| 1 | 0.0 | Magic Arrow, Heal | 4 | Debole |
+| 2 | 30.0 | Harm, Protection | 6 | Debole |
+| 3 | 40.0 | Fireball, Bless | 9 | Debole |
+| 4 | 50.0 | Lightning, Greater Heal | 11 | Medio |
+| 5 | 60.0 | Paralyze | Medio | Medio |
+| 6 | 70.0 | Energy Bolt, Explosion | Alto | Forte |
+| 7 | 80.0 | Flamestrike, Chain Lightning | Molto alto | Molto forte |
+| 8 | 90.0 | Resurrection, Earthquake | Altissimo | Devastante |
 
 ### Nessun incantesimo fallisce
 
-Un incantesimo con il mana, i reagenti e un bersaglio valido riesce sempre, a qualsiasi livello di Magery: non c'è un tiro di fallimento e nessun cerchio richiede una Magery minima. Si può lanciare un incantesimo dell'ottavo cerchio anche a 0.0.
+Ogni cerchio dopo il primo chiede un livello di Magery, quello della tabella (**deciso da Aruto, 23/12/2026**; i gradini dopo il secondo cerchio sono una scelta del team). Sotto quel livello l'incantesimo non parte e non costa nulla, nemmeno da una pergamena. Se invece parte, con il mana, i reagenti e un bersaglio valido, riesce sempre: non c'è un tiro di fallimento. Lo fermano solo le [interruzioni](/wiki/sistema-di-casting).
 
-Magery fa una cosa sola, come le skill di combattimento: **abbassa il mana** che un incantesimo costa. Il costo è pieno a 0.0 e scende al 70% a 100.0 (85% a 50.0). Non aggiunge danno né cura, e non rende il lancio più veloce.
+Con un'**armatura** addosso, anche un pezzo solo, non si lancia nulla, né dal libro né da una pergamena (vedi [Niente magia in armatura](/wiki/sistema-di-casting#niente-magia-in-armatura)).
+
+Magery fa due cose: **apre i cerchi** e **abbassa il mana** che un incantesimo costa. Il costo è pieno a 0.0 e scende al 70% a 100.0 (85% a 50.0). Non aggiunge danno né cura, e non rende il lancio più veloce.
 
 - **Danno di un incantesimo** = valore dell'incantesimo + INT/10 di chi lancia, meno l'armatura del bersaglio per quel tipo di danno. Lo stesso per le cure.
 - Il bonus del Grand Master (100.0 conta come 120.0) vale solo nelle sfide tra giocatori, non negli incantesimi.
 
 Il lancio degli incantesimi segue il [Sistema di casting](/wiki/sistema-di-casting): prima scegli il bersaglio, poi il personaggio si concentra e puoi muoverti mentre lanci.
 
+## 📖 I primi incantesimi
+
+> 🚧 **Non ancora nel gioco:** la magia arriva con questi diciannove incantesimi dei primi quattro cerchi. Gli altri vengono dopo. I numeri sono valori di partenza, da bilanciare.
+
+Sono gli incantesimi di Ultima Online come li aveva Cursed Souls (**deciso da Aruto, 24/12/2026**). Ognuno si può lanciare su un amico, un nemico, una creatura o te stesso, fino a 10 blocchi, e consuma uno di ogni reagente. Al danno va tolta l'armatura del bersaglio.
+
+| Incantesimo | Cerchio | Reagenti | Effetto |
+|-------------|---------|----------|---------|
+| **Clumsy** | 1 | Muschio sanguigno, belladonna | -10 DEX per 2 minuti |
+| **Feeblemind** | 1 | Ginseng, belladonna | -10 INT per 2 minuti |
+| **Heal** | 1 | Aglio, ginseng, seta di ragno | Cura 14 + INT/10 |
+| **Magic Arrow** | 1 | Cenere sulfurea | 12 + INT/10 danni da fuoco, con un proiettile che insegue |
+| **Night Sight** | 1 | Seta di ragno, cenere sulfurea | Vista al buio per 20 minuti |
+| **Reactive Armor** | 1 | Aglio, seta di ragno, cenere sulfurea | +15 di [scudo di energia](/wiki/energy-shield) per 2 minuti |
+| **Weaken** | 1 | Aglio, belladonna | -10 STR per 2 minuti |
+| **Agility** | 2 | Muschio sanguigno, mandragora | +10 DEX per 2 minuti |
+| **Cunning** | 2 | Mandragora, belladonna | +10 INT per 2 minuti |
+| **Cure** | 2 | Aglio, ginseng | Toglie un veleno di livello 1 o 2 |
+| **Harm** | 2 | Belladonna, seta di ragno | 20 + INT/10 danni da freddo, subito: pieno fino a 2 blocchi, metà fino a 4, un quarto oltre |
+| **Protection** | 2 | Aglio, ginseng, cenere sulfurea | Per 60 secondi gli incantesimi non interrompono chi ce l'ha, ma ogni suo lancio dura mezzo secondo in più (vedi [Il ruolo di Protection](/wiki/sistema-di-casting#il-ruolo-di-protection)) |
+| **Strength** | 2 | Mandragora, belladonna | +10 STR per 2 minuti |
+| **Bless** | 3 | Aglio, mandragora | +10 STR, DEX e INT per 2 minuti |
+| **Fireball** | 3 | Perla nera | 22 + INT/10 danni da fuoco, con un proiettile che insegue |
+| **Poison** | 3 | Belladonna | Veleno: 30 danni in 30 secondi |
+| **Curse** | 4 | Aglio, belladonna, cenere sulfurea | -10 STR, DEX e INT per 2 minuti |
+| **Greater Heal** | 4 | Aglio, ginseng, mandragora, seta di ragno | Cura 38 + INT/10 |
+| **Lightning** | 4 | Mandragora, cenere sulfurea | 25 + INT/10 danni da energia, subito |
+
+Dove si trovano i reagenti: [Reagenti nel mondo](/wiki/blocchi#reagenti-nel-mondo).
+
 ## 🧱 Nel mondo a voxel
 
 Nel mondo a voxel la magia rispetta il terreno: ogni incantesimo mirato richiede **linea di vista** sul bersaglio, e i blocchi solidi la interrompono. Alcuni incantesimi interagiscono con il mondo:
 - **Teletrasporto e Recall** ti spostano su blocchi liberi e calpestabili; non puoi comparire dentro un muro.
-- I **campi** (Wall of Stone, Fire Field, Energy Field) si appoggiano al terreno e sono perfetti per chiudere un corridoio scavato.
-- **Earthquake** scuote l'area attorno al mago colpendo le creature, ma non distrugge i blocchi delle costruzioni protette.
-- **Nightsight** è preziosissimo nelle [grotte e nel sottosuolo](/wiki/grotte-e-sottosuolo), dove la luce del sole non arriva.
+- I **campi** (Wall of Stone, Fire Field, Energy Field) si appoggiano al terreno e sono perfetti per chiudere un corridoio scavato. Li lanci sul punto che guardi, su di te o sul bersaglio (non ancora nel gioco, vedi [Muri, campi e aree](/wiki/sistema-di-casting#muri-campi-e-aree)).
+- **Earthquake** scuote l'area attorno al mago e colpisce tutti tranne lui, amici compresi, ma **non rompe nessun blocco** (non ancora nel gioco).
+- **Night Sight** è preziosissimo nelle [grotte e nel sottosuolo](/wiki/grotte-e-sottosuolo), dove la luce del sole non arriva.
 
 I reagenti si raccolgono nei biomi (vedi [Biomi](/wiki/biomi)) o si comprano dai mercanti.
 
@@ -63,10 +98,10 @@ Magery sale **usandola**, fino a un massimo di **100.0**. Tutto quello che finis
 
 | Livello | Come allenarla |
 |---------|----------------|
-| **0-30** | Lezioni da un mago NPC, poi incantesimi del 1° e 2° cerchio. |
-| **30-50** | Incantesimi del 3° e 4° cerchio (ad esempio Fireball, Greater Heal). |
-| **50-70** | Incantesimi del 5° e 6° cerchio. |
-| **70-90** | Incantesimi del 7° cerchio, come Flamestrike. |
+| **0-30** | Lezioni da un mago NPC, poi incantesimi del 1° cerchio. |
+| **30-50** | Incantesimi del 2° cerchio e, da 40.0, del 3° (ad esempio Harm, Fireball). |
+| **50-70** | Incantesimi del 4° cerchio e, da 60.0, del 5° (ad esempio Lightning, Greater Heal). |
+| **70-90** | Incantesimi del 6° cerchio e, da 80.0, del 7°, come Flamestrike. |
 | **90-100** | Incantesimi dell'8° cerchio, come gli elementali o Earthquake. |
 
 > ⚠️ È una **skill di classe**: oltre 60.0 e 80.0 sale solo se anche le altre due skill della classe hanno raggiunto la stessa soglia (sistema a tier, vedi [Skill](/wiki/skill)).

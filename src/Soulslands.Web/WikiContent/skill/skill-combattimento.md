@@ -103,7 +103,7 @@ Ogni colpo che raggiunge il bersaglio insegna a chi attacca quanto l'attesa dell
 | 7 | Flamestrike, Chain Lightning | Molto alto | Molto forte |
 | 8 | Resurrection, Earthquake | Altissimo | Devastante |
 
-Nessun incantesimo fallisce per caso, a nessun livello di skill, e nessun cerchio richiede una Magery minima: chi ha il mana, i reagenti e un bersaglio valido completa il lancio. Il danno di una magia è il valore dell'incantesimo + INT/10; la Magery non lo cambia, abbassa solo il mana speso (costo pieno a 0.0, 70% a 100.0, vedi la sezione Stamina e mana più sotto). Regole complete in [Sistema di casting](/wiki/sistema-di-casting).
+Ogni cerchio dopo il primo chiede un livello di Magery, da 30.0 per il secondo a 90.0 per l'ottavo, e in armatura non si lancia nulla. Un incantesimo che parte, però, non fallisce mai per caso. Il danno di una magia è il valore dell'incantesimo + INT/10; la Magery non lo cambia, abbassa solo il mana speso (costo pieno a 0.0, 70% a 100.0, vedi la sezione Stamina e mana più sotto). Regole complete in [Sistema di casting](/wiki/sistema-di-casting).
 
 ### Razze ideali per la magia
 - [Elfo Oscuro](/wiki/razza-elfo-oscuro): INT cap 160, passiva Faster Casting +2.

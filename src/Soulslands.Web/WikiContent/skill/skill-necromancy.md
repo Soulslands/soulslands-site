@@ -30,6 +30,8 @@ Incantesimi tipici: *Curse Weapon*, *Blood Oath*, *Corpse Skin*, *Evil Omen*, *P
 
 Lancia gli incantesimi secondo il [Sistema di casting](/wiki/sistema-di-casting); il cap di Faster Casting è +2 come per Magery.
 
+**Deciso da Aruto (23/12/2026):** gli incantesimi oscuri chiedono gli stessi livelli di quelli del mago, qui di Necromancy: 0.0 per il primo cerchio, 30.0 per il secondo, fino a 90.0 per l'ottavo (vedi [Il livello che chiede ogni cerchio](/wiki/sistema-di-casting#il-livello-che-chiede-ogni-cerchio)). In **armatura** non si lanciano, né dal libro né da una pergamena.
+
 ## 🧱 Nel mondo a voxel
 
 *Animate Dead* rianima i cadaveri delle creature uccise: nel mondo a voxel i tuoi servitori non-morti scavano gallerie con te e combattono nei cunicoli. *Wraith Form* permette di muoversi come uno spettro e succhiare mana; le forme di trasformazione cambiano il modo in cui ti muovi tra i blocchi.

@@ -95,7 +95,7 @@ Varianti estetiche con le stesse statistiche: **Corsetto di cuoio** (Leather Bus
 
 ## 🔩 Cuoio borchiato (Studded Leather)
 
-Cuoio rinforzato con borchie di metallo: più protezione, ma la meditazione è dimezzata. L'ibrido per bardi e guerrieri-maghi.
+Cuoio rinforzato con borchie di metallo: più protezione, ma la meditazione è dimezzata. L'ibrido per bardi e combattenti leggeri.
 
 | Pezzo | Nome UO | Slot | AR | FOR | Malus DEX |
 |-------|---------|------|----|-----|-----------|
@@ -232,7 +232,9 @@ Oltre agli elmi dei set, il fabbro può forgiare elmi di forme diverse. Contano 
 | Cuoio borchiato | Dimezzata |
 | Osso, Anelli, Maglia, Piastre, Drago | Nessuna |
 
-> ⚠️ Basta **un solo pezzo** che blocca la meditazione per perdere tutto il bonus di Meditation. I guanti a piastre su un mago sono un errore classico.
+> ⚠️ Basta **un solo pezzo** che blocca la meditazione per perdere tutto il bonus di Meditation.
+>
+> Un mago o un negromante non lancia **nulla** con un'armatura addosso, nemmeno di cuoio (**deciso da Aruto, 23/12/2026**, vedi [Niente magia in armatura](/wiki/sistema-di-casting#niente-magia-in-armatura)).
 
 ### Furtività
 

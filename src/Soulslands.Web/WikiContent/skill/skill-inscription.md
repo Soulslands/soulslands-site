@@ -18,16 +18,16 @@ visibility: Pubblica
 | **Stat secondaria** | Destrezza (DEX) |
 | **Difficoltà di allenamento** | Media |
 | **Skill di classe per** | Nessuna classe: sale liberamente fino a 100.0 |
-| **Serve** | Penna da scriba, pergamene vuote, reagenti |
+| **Serve** | Banco da scrittura, penna e calamaio, pergamene vuote, reagenti |
 
 ---
 
 ## 📜 Cosa fa
 
-**Inscription** scrive **pergamene magiche** (incantesimi pronti da lanciare una volta), **libri degli incantesimi** vuoti, rune per il viaggio e libri. Per scrivere una pergamena devi conoscere l'incantesimo e avere mana e reagenti.
+**Inscription** scrive **pergamene magiche** (incantesimi pronti da lanciare una volta), **libri degli incantesimi** vuoti, rune per il viaggio e libri. Per scrivere una pergamena devi avere l'incantesimo **nel tuo libro** e **il livello per lanciarlo**, oltre a mana e reagenti. Si scrive con penna e calamaio su una pergamena vuota, a un **banco da scrittura**, una postazione nuova che Ultima Online non aveva (**deciso da Aruto, 23/12/2026**; non ancora nel gioco).
 
 Una pergamena ha **due usi**, e tutti e due la consumano (**deciso da Aruto, 20/12/2026**):
-- la **lanci** una volta, senza libro e senza reagenti (mana e skill come un lancio normale; la pergamena si consuma solo quando l'incantesimo parte);
+- la **lanci** una volta, senza libro e senza reagenti (mana e livello di skill come un lancio normale, e niente armatura; la pergamena si consuma solo quando l'incantesimo parte);
 - la **usi su un libro degli incantesimi** della sua skill, e il suo incantesimo entra nel libro.
 
 Un libro degli incantesimi nasce vuoto: le pergamene sono il modo per riempirlo, e chi scrive pergamene rifornisce ogni mago. Vedi [Sistema di casting](/wiki/sistema-di-casting#libro-e-pergamene).
@@ -36,7 +36,7 @@ Inscription non aggiunge danno magico né durata agli incantesimi: il danno di u
 
 ## 🧱 Nel mondo a voxel
 
-Le **rune** in Soulslands memorizzano un punto del mondo (coordinate di un blocco) per gli incantesimi di viaggio. Un **libro delle rune** permette di tenere molti luoghi: la tua casa, la miniera preferita, l'ingresso di una grotta. Le pergamene vuote si fanno con la carta, prodotta dal legno.
+Le **rune** in Soulslands memorizzano un punto del mondo (coordinate di un blocco) per gli incantesimi di viaggio. Un **libro delle rune** permette di tenere molti luoghi: la tua casa, la miniera preferita, l'ingresso di una grotta. Le pergamene vuote si fanno con legno e carta o pelle.
 
 ## 📈 Come sale
 
@@ -59,7 +59,7 @@ Il lavoro fatto con Inscription allena anche due statistiche, tre parti per **In
 
 | Skill | Perché |
 |-------|--------|
-| [Magery](/wiki/skill-magery) | Serve conoscere gli incantesimi che scrivi |
+| [Magery](/wiki/skill-magery) | Scrivi solo gli incantesimi che hai nel libro e che sai lanciare |
 | [Meditation](/wiki/skill-meditation) | Recuperi il mana tra una pergamena e l'altra |
 | [Cartography](/wiki/skill-cartography) | Lo scriba disegna anche mappe |
 
