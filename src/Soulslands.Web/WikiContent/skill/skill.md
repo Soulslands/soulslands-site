@@ -50,7 +50,7 @@ Chi era Umano e cambia razza può trovarsi **sopra** il nuovo cap: non perde pun
 
 ## ⏱️ Cosa fa una skill: rende più veloce
 
-Nessuna skill sblocca qualcosa (**Deciso da Aruto, 27/10/2026**, vedi [Regole deterministiche](/wiki/regole-deterministiche)): a skill 0.0 puoi già scavare qualsiasi minerale, abbattere qualsiasi albero, preparare qualsiasi ricetta e domare qualsiasi creatura domabile. Come in Minecraft, tutti possono fare tutto; la skill serve a farlo **più in fretta**.
+Nessuna skill sblocca qualcosa (**Deciso da Aruto, 27/10/2026**, vedi [Regole deterministiche](/wiki/regole-deterministiche)): a skill 0.0 puoi già scavare qualsiasi minerale, abbattere qualsiasi albero, preparare qualsiasi ricetta e domare qualsiasi creatura domabile. Come in Minecraft, tutti possono fare tutto; la skill serve a farlo **più in fretta**. La magia fa eccezione: ogni cerchio dopo il primo chiede un livello della sua skill (**deciso da Aruto, 23/12/2026**, vedi [Sistema di casting](/wiki/sistema-di-casting#il-livello-che-chiede-ogni-cerchio)).
 
 Ogni azione a tempo (raccogliere, fabbricare, domare, curare) dura il suo tempo base moltiplicato per **(1 − skill/200)**, con la skill reale: a 50.0 dura tre quarti del tempo base, a 100.0 la metà. Per la raccolta il tempo base è quello dei colpi dell'attrezzo: i colpi necessari sono i colpi del materiale dell'attrezzo × (1 − skill/200), mai meno di 1 (per esempio un piccone da 10 colpi ne chiede 10, 8 e 5 a skill 0.0, 50.0 e 100.0; uno da 4 colpi ne chiede 4, 3 e 2). Il lavoro **riesce sempre** se hai materiali, attrezzo e postazione: non esistono fallimenti né tiri. Dettagli in [Skill di crafting](/wiki/skill-crafting) e [Attrezzi](/wiki/attrezzi).
 

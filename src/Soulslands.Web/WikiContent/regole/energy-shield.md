@@ -62,7 +62,7 @@ Senza fonti il massimo dello scudo è **0**. Ogni fonte aggiunge un numero fisso
 |-------|-----------------------------|------|
 | 👘 **Veste** da mago ([Vestiti](/wiki/vestiti)) | +10 | L'abito di chi usa la magia |
 | 💍 **Gioielli**: anello, bracciale, collana, orecchini ([Gioielli](/wiki/gioielli)) | +5 ciascuno | Con tutti e quattro, +20 |
-| 🔮 ***Reactive Armor***, primo cerchio di [Magery](/wiki/skill-magery) | +15 per 2 minuti | Quando lo lanci lo scudo sale subito di 15; rilanciarlo mentre è attivo rinnova solo la durata |
+| 🔮 ***Reactive Armor***, primo cerchio di [Magery](/wiki/skill-magery) | +15 per 2 minuti | Si lancia su di te o su chi vuoi. Lo scudo di chi lo riceve sale subito di 15; rilanciarlo mentre è attivo rinnova solo la durata |
 | 🧙 Creature | Un valore fisso nei dati di ogni creatura | 0 per quasi tutte; per esempio il [Lich](/wiki/mostro-lich) e il [Signore dei lich](/wiki/mostro-signore-dei-lich) |
 
 - **Le armature di metallo, cuoio e osso non danno scudo**: chi lo vuole rinuncia a un po' di armatura, come in Path of Exile. Un materiale, un set o un effetto può aggiungere punti di scudo come aggiunge gli altri bonus fissi; quali lo fanno lo decide chi scrive i dati del gioco, e le mod usano lo stesso bonus.

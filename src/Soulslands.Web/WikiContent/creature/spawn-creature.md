@@ -29,6 +29,10 @@ visibility: Pubblica
 
 In Ultima Online i mostri comparivano da "spawner" piazzati a mano su una mappa fissa. In Soulslands il mondo è generato man mano che lo si esplora, quindi le creature seguono **regole di spawn** come in Minecraft: il server decide cosa far comparire in base a [bioma](/wiki/biomi), profondità, luce, ora del giorno, luogo e notte, rispettando un limite di creature per chunk.
 
+**Gli animali seguono una regola diversa dai mostri** (**deciso da Aruto, 24/12/2026**): **l'ora non fa mai comparire né sparire un animale**. Un animale che esiste resta, di giorno e di notte; l'ora cambia solo **quello che fa**, per esempio se riposa o caccia. Animali nuovi arrivano soltanto al posto di quelli morti.
+
+> 🚧 **Non ancora nel gioco:** le abitudini degli animali secondo l'ora e gli animali nuovi al posto di quelli morti.
+
 > 📌 I numeri di spawn di questa pagina sono nostre stime e possono cambiare con il bilanciamento. Il caso decide solo quando e dove compare una creatura, mai cosa porta con sé: il bottino è fisso per creatura ([Regole deterministiche](/wiki/regole-deterministiche)).
 
 ---
@@ -38,8 +42,9 @@ In Ultima Online i mostri comparivano da "spawner" piazzati a mano su una mappa 
 | Momento | Cosa succede |
 |---------|-------------|
 | **Generazione del chunk** | Quando un chunk viene generato per la prima volta riceve una popolazione iniziale di **animali** adatti al bioma (branchi di cervi, mandrie di cavalli, greggi) e gli **abitanti delle strutture** (orchi nelle fortezze, non-morti nelle cripte, boss nei dungeon). |
-| **Spawn continuo** | Ogni pochi secondi il server prova a far comparire nuove creature nei chunk vicini ai giocatori (tra **24 e 96 blocchi** di distanza), mai sotto gli occhi di un giocatore. |
-| **Scomparsa** | Le creature ostili comuni scompaiono, per lasciare spazio a nuovi spawn, quando per alcuni minuti tutti i giocatori sono lontani (oltre 128 blocchi), e anche vicino a un giocatore quando per 5 minuti nessuno si avvicina a meno di 24 blocchi; mai sotto gli occhi di qualcuno, né mentre combattono o appena ferite. Animali domati, creature con nome, boss e abitanti delle strutture non scompaiono mai. |
+| **Spawn continuo dei mostri** | Ogni pochi secondi il server prova a far comparire nuovi mostri nei chunk vicini ai giocatori (tra **24 e 96 blocchi** di distanza), mai sotto gli occhi di un giocatore. |
+| **Animali nuovi** | Prendono solo il posto di quelli **morti**, poco alla volta e mai sotto gli occhi di un giocatore, a qualsiasi ora. Più avanti ci penserà la riproduzione. |
+| **Scomparsa** | Le creature ostili comuni scompaiono, per lasciare spazio a nuovi spawn, quando per alcuni minuti tutti i giocatori sono lontani (oltre 128 blocchi), e anche vicino a un giocatore quando per 5 minuti nessuno si avvicina a meno di 24 blocchi; mai sotto gli occhi di qualcuno, né mentre combattono o appena ferite. Gli animali, selvatici o domati, le creature con nome, i boss e gli abitanti delle strutture non scompaiono mai. |
 
 ---
 
@@ -65,12 +70,13 @@ Il bioma in superficie influenza anche il sottosuolo: sotto le [terre vulcaniche
 
 La luce è la regola più importante, come in Minecraft.
 
-| Livello di luce del blocco | Spawn ostili | Spawn di animali |
+| Livello di luce del blocco | Spawn ostili | Animali nuovi in superficie |
 |---------------------------|--------------|------------------|
 | **0 – 4** (buio) | Sì, pieni | No |
 | **5 – 7** (penombra) | Sì, ridotti | Rari |
 | **8 – 15** (illuminato) | **No** | Sì, se il blocco è erba o terreno naturale |
 
+- Per gli **animali in superficie** conta la luce che il posto ha **a mezzogiorno**, cioè quanto è aperto, non quella del momento: l'ora non c'entra. Quelli delle grotte, come i ratti giganti, vengono dal buio come i mostri.
 - Una **torcia** illumina un raggio di circa 7 blocchi; lanterne e fuochi di più.
 - Illuminare bene casa, miniera e accampamento impedisce che i mostri compaiano dentro.
 - Le creature che compaiono altrove **possono comunque camminare** nelle zone illuminate.
@@ -82,10 +88,12 @@ La luce è la regola più importante, come in Minecraft.
 
 | Fase | Superficie | Sottosuolo |
 |------|-----------|-----------|
-| ☀️ Giorno | Pochi mostri, molti animali; i non-morti esposti al sole si indeboliscono | Invariato |
+| ☀️ Giorno | Pochi mostri; i non-morti esposti al sole si indeboliscono | Invariato |
 | 🌑 Notte | Spawn ostili **×2**, compaiono non-morti, mongbat, wraith, nightmare | Invariato |
 | 🌑 Luna nuova | Come la notte, più la possibilità di spawn rari (vedi sotto) | Invariato |
 | 🌫️ Nebbia o temporale | Spawn ostili come al crepuscolo anche di giorno | Invariato |
+
+La tabella riguarda i mostri: gli animali sono gli stessi a ogni ora, e cambia solo quello che fanno.
 
 Di giorno i mostri compaiono solo dove il suolo è davvero buio, a luce 7 o meno: per esempio in una grotta o sotto un tetto. Le chiome degli alberi, anche quelle fitte della [foresta profonda](/wiki/bioma-foresta-profonda), fanno ombra ma non abbastanza: lì a mezzogiorno il suolo ha luce da 9 a 13 (misurato da noi; **deciso da Aruto, 02/12/2026:** la foresta profonda resta così, solo più in ombra).
 

@@ -171,7 +171,7 @@ La luna ha **8 fasi** e passa alla successiva ogni giorno a mezzogiorno, quando 
 
 | Giorno | Fase | Luce della luna | Effetti |
 |--------|------|-----------------|---------|
-| 1 | 🌕 **Luna piena** | 4 | La notte più chiara. Le bestie si agitano: i branchi di [lupi grigi](/wiki/animale-lupo-grigio) e di [lupi bianchi](/wiki/animale-lupo-bianco) sono più numerosi e cacciano più lontano dalla tana, le [melme](/wiki/mostro-slime) delle paludi compaiono più spesso e nella [foresta incantata](/wiki/bioma-foresta-incantata) unicorni e Ki-Rin vengono a bere alle fonti della luna (vedi [Strutture](/wiki/strutture)) |
+| 1 | 🌕 **Luna piena** | 4 | La notte più chiara. Le bestie si agitano: i branchi di [lupi grigi](/wiki/animale-lupo-grigio) e di [lupi bianchi](/wiki/animale-lupo-bianco) cacciano più lontano dalla tana, le [melme](/wiki/mostro-slime) delle paludi compaiono più spesso e nella [foresta incantata](/wiki/bioma-foresta-incantata) unicorni e Ki-Rin vengono a bere alle fonti della luna (vedi [Strutture](/wiki/strutture)) |
 | 2 | 🌖 **Gibbosa calante** | 3 | Le bestie sono ancora agitate, ma meno |
 | 3 | 🌗 **Ultimo quarto** | 2 | Notte normale |
 | 4 | 🌘 **Falce calante** | 1 | Notte buia: [spettri](/wiki/mostro-spettro) e [wraith](/wiki/mostro-wraith) più frequenti |
@@ -229,7 +229,7 @@ I valori sono misurati da noi sotto una nuvola spessa. L'ombra non è mai nera, 
 
 | Aspetto | ☀️ Di giorno | 🌙 Di notte |
 |---------|-------------|-------------|
-| **Spawn in superficie** | Soprattutto animali e creature diurne; mostri solo dove il suolo resta buio | Spawn ostili raddoppiati: escono non-morti, mongbat, wraith e nightmare |
+| **Spawn in superficie** | Mostri solo dove il suolo resta buio | Spawn ostili raddoppiati: escono non-morti, mongbat, wraith e nightmare |
 | **Spawn sotto terra** | Invariati | Invariati |
 | **Non-morti e creature d'ombra** | Bruciano, si indeboliscono o si ritirano (vedi sotto) | Liberi di vagare |
 | **Vista** | Piena | Ridotta: serve una luce o una razza che vede al buio (vedi [Vedere al buio](#vedere-al-buio)) |
@@ -283,7 +283,7 @@ La radice di mandragora (`mandrake_plant`) cresce a ogni ora, ma si riconosce so
 
 ## 🐺 Creature del giorno e della notte
 
-Ogni creatura ha le sue ore: in quelle è attiva e si incontra più spesso, nelle altre dorme, si nasconde o si ritira. Le ore contano **in superficie**: sotto terra, nelle cripte e nei dungeon è sempre buio, quindi anche le creature notturne sono attive a ogni ora.
+Ogni creatura ha le sue ore: in quelle è attiva e si incontra più spesso, nelle altre dorme, si nasconde o si ritira. Un **animale** però resta nel mondo a ogni ora: la notte non lo fa sparire e il giorno non lo fa comparire, cambia solo quello che fa (**deciso da Aruto, 24/12/2026**; le abitudini secondo l'ora non sono ancora nel gioco). Le ore contano **in superficie**: sotto terra, nelle cripte e nei dungeon è sempre buio, quindi anche le creature notturne sono attive a ogni ora.
 
 | Quando | Animali | Mostri |
 |--------|---------|--------|
@@ -314,7 +314,7 @@ In Soulslands ciò che il personaggio non vede è mostrato in grigio. Di notte l
 I raggi sono indicativi e possono cambiare con il bilanciamento.
 
 - **Luci portatili**: una torcia o una lanterna in mano illumina intorno a te mentre cammini, con il colore della sua luce, ma ti fa notare da lontano. Chi vede al buio ti scorge molto prima che tu possa vedere lui. È luce per vedere e basta: non conta per nessuna regola, e gli spawn e le piante contano solo la luce dei blocchi piazzati. Chi tiene in mano il libro degli incantesimi non può tenere anche la torcia: se la prendi, il libro torna nello zaino *(in arrivo)*.
-- **Magia e pozioni**: l'incantesimo Nightsight di [Magery](/wiki/skill-magery) e la pozione di Visione notturna di [Alchemy](/wiki/skill-alchemy) danno a chiunque, per un po' di tempo, la vista notturna. La pozione si prepara con ingredienti come l'occhio di [gazer](/wiki/mostro-gazer), l'ala di [mongbat](/wiki/mostro-mongbat), i baffi di [gatto](/wiki/animale-gatto) o l'occhio di [ragno gigante](/wiki/mostro-ragno-gigante); con l'occhio di [gatto infernale](/wiki/mostro-gatto-infernale) dura il doppio.
+- **Magia e pozioni**: l'incantesimo Night Sight di [Magery](/wiki/skill-magery) e la pozione di Visione notturna di [Alchemy](/wiki/skill-alchemy) danno a chiunque, per un po' di tempo, la vista notturna. La pozione si prepara con ingredienti come l'occhio di [gazer](/wiki/mostro-gazer), l'ala di [mongbat](/wiki/mostro-mongbat), i baffi di [gatto](/wiki/animale-gatto) o l'occhio di [ragno gigante](/wiki/mostro-ragno-gigante); con l'occhio di [gatto infernale](/wiki/mostro-gatto-infernale) dura il doppio.
 - **Vedere non è illuminare**: per gli spawn conta la luce dei blocchi, non i tuoi occhi. Anche chi vede al buio deve piazzare torce per tenere lontani i mostri (vedi [Razze](/wiki/razze)).
 
 ---

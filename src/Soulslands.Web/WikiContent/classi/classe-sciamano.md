@@ -81,7 +81,7 @@ La sinergia tra Spirit Speak e Animal Lore crea un guaritore naturale unico: cur
 
 ## 🛡️ Equipaggiamento consigliato
 
-- **Armatura**: cuoio o Mage Armor, che non penalizzano la meditazione
+- **Armatura**: nessuna, perché in armatura non si lanciano gli incantesimi di Magery (vedi [Sistema di casting](/wiki/sistema-di-casting#niente-magia-in-armatura)); porta una veste e dei gioielli
 - **Arma**: spellbook con Mana Regen, Faster Casting, Lower Mana Cost
 - **Accessori**: anelli con bonus INT, Mana Regeneration, Lower Reagent Cost
 - **Bende**: per curare gli animali con Veterinary, portane in quantità

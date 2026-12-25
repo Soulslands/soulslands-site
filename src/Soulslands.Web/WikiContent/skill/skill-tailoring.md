@@ -67,7 +67,7 @@ Nessuna classe la richiede: è una skill libera che chiunque può inserire nel p
 
 ## 💡 Consigli
 
-- Le armature di cuoio permettono la meditazione piena: sono le preferite di maghi, ladri e arcieri.
+- Le armature di cuoio permettono la meditazione piena: sono le preferite di ladri e arcieri. I maghi non portano armatura: per loro ci sono vesti e vestiti.
 
 ---
 

@@ -76,7 +76,7 @@ Anatomy e Healing sono la tua rete di sicurezza. Le bende curano senza spendere 
 
 ## 🛡️ Equipaggiamento consigliato
 
-- **Armatura**: cuoio o Mage Armor, per evitare penalità alla meditazione
+- **Armatura**: nessuna, perché in armatura non si lanciano incantesimi (vedi [Sistema di casting](/wiki/sistema-di-casting#niente-magia-in-armatura)); porta una veste e dei gioielli
 - **Arma**: spellbook con bonus (Faster Casting, Mana Regen, Lower Mana Cost)
 - **Accessori**: anelli e bracciali con bonus INT, Mana Regeneration, Lower Reagent Cost (vedi [Gioielli](/wiki/gioielli))
 - **Reagenti**: porta sempre scorte abbondanti di tutti i reagenti

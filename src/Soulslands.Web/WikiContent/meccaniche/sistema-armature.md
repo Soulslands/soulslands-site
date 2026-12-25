@@ -60,17 +60,17 @@ Soulslands ha **8 tipi di armatura**, ognuno con un profilo unico.
 #### Cuoio — l'archetipo dell'esploratore
 - **Pro**: meditazione piena, buone resistenze elementali (fuoco forte), leggero.
 - **Contro**: Armor Rating basso, fisica debole.
-- **Ideale per**: ladri, esploratori, arcieri, chi ha bisogno di mobilità e di lanciare incantesimi.
+- **Ideale per**: ladri, esploratori, arcieri, chi ha bisogno di mobilità. Chi la indossa non lancia incantesimi di Magery o Necromancy, come con ogni armatura (vedi [Sistema di casting](/wiki/sistema-di-casting#niente-magia-in-armatura)).
 
 #### Cuoio borchiato — l'archetipo ibrido
 - **Pro**: buon compromesso tra protezione e mobilità.
 - **Contro**: meditazione dimezzata, non eccelle in nulla.
-- **Ideale per**: guerrieri-maghi, bardi.
+- **Ideale per**: bardi, combattenti leggeri.
 
-#### Osso — l'archetipo del necromante
+#### Osso — l'archetipo tribale
 - **Pro**: freddo e veleno alti, aspetto unico.
 - **Contro**: niente meditazione, energia debole, -7 DEX col set completo.
-- **Ideale per**: necromanti, personaggi tribali. **Resistenze fisse**: non riceve bonus dal materiale.
+- **Ideale per**: personaggi tribali. **Resistenze fisse**: non riceve bonus dal materiale.
 
 #### Anelli — l'archetipo del ranger pesante
 - **Pro**: ottima resistenza al veleno, buona fisica.

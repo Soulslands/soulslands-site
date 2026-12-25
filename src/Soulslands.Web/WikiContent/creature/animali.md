@@ -27,7 +27,7 @@ visibility: Pubblica
 
 ## 📜 Panoramica
 
-Gli animali sono le creature naturali del mondo: compaiono soprattutto in superficie e di giorno, sono la prima fonte di carne, [cuoio](/wiki/cuoio), lana e piume, e molti possono essere domati con [Animal Taming](/wiki/skill-animal-taming): si parte da 0.0 e la skill accorcia solo il tempo. HP e quantità di materiali sono valori fissi, e gli attacchi degli animali aggressivi sono telegrafati. Sono tutti gli animali di Ultima Online, riportati in Soulslands e distribuiti nei [biomi](/wiki/biomi).
+Gli animali sono le creature naturali del mondo: vivono soprattutto in superficie, e l'ora non li fa mai comparire né sparire: cambia solo quello che fanno (vedi [Spawn delle creature](/wiki/spawn-creature)). Sono la prima fonte di carne, [cuoio](/wiki/cuoio), lana e piume, e molti possono essere domati con [Animal Taming](/wiki/skill-animal-taming): si parte da 0.0 e la skill accorcia solo il tempo. HP e quantità di materiali sono valori fissi, e gli attacchi degli animali aggressivi sono telegrafati. Sono tutti gli animali di Ultima Online, riportati in Soulslands e distribuiti nei [biomi](/wiki/biomi).
 
 Per smembrare un animale serve un coltello: vedi [Scuoiare e smembrare](/wiki/scuoiare-e-smembrare). Per le creature ostili più forti vedi [Mostri](/wiki/mostri).
 
