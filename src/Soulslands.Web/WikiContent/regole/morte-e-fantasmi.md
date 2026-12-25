@@ -7,7 +7,7 @@ visibility: Pubblica
 # 👻 Morte e fantasmi
 *La morte non è la fine, ma ti costa tutto ciò che avevi addosso*
 
-> ⚠️ **Stato del lavoro.** Questa pagina descrive le regole complete della morte. Nei mondi sopravvivenza ci sono già: le cause di morte (vedi [Come si muore](#come-si-muore)); il corpo con tutto ciò che portavi, che diventa ossa dopo 20 minuti e sparisce dopo 30 lasciando a terra quello che resta; la morte nella lava che distrugge tutto; il fantasma che i vivi non vedono, che non può agire e i cui messaggi arrivano ai vivi solo come lamenti; la vista grigia del fantasma con il conto alla rovescia e il pulsante per tornare in vita allo spawn (vedi [Come tornare in vita](#come-tornare-in-vita)); lo spettatore dei mondi hardcore; la regola del mondo che fa tenere l'inventario alla morte. Guaritori, chierici, santuari, Spirit Speak, il fantasma che si manifesta, la veste grigia, la bussola verso il corpo, gli oggetti benedetti, mostri e penalità arrivano più avanti.
+> ⚠️ **Stato del lavoro.** Questa pagina descrive le regole complete della morte. Nei mondi sopravvivenza ci sono già: le cause di morte (vedi [Come si muore](#come-si-muore)); il corpo con tutto ciò che portavi, che diventa ossa dopo 20 minuti e sparisce dopo 30 lasciando a terra quello che resta; la morte nella lava che distrugge tutto; il fantasma che i vivi non vedono, che non può agire e i cui messaggi arrivano ai vivi solo come lamenti; la vista grigia del fantasma con il conto alla rovescia e il pulsante per tornare in vita allo spawn (vedi [Come tornare in vita](#come-tornare-in-vita)); lo spettatore dei mondi hardcore; la regola del mondo che fa tenere l'inventario alla morte. Guaritori, chierici, santuari, Spirit Speak, il fantasma che si manifesta, la veste grigia, gli oggetti benedetti, mostri e penalità arrivano più avanti.
 
 ---
 
@@ -75,7 +75,7 @@ I valori di fame, sete e aria sono in [Fame, sete e aria](/wiki/fame-sete-e-aria
 | **Parlare** | Gli altri fantasmi ti sentono; ai vivi vicini arriva solo la riga "You hear a ghostly moan.", senza il tuo nome né le tue parole. Più avanti chi ha [Spirit Speak](/wiki/skill-spirit-speak) capirà le tue parole |
 | **Visibilità** | I vivi non ti vedono; gli altri fantasmi sì. Più avanti potrai manifestarti |
 | **Mostri** | I mostri ignorano i fantasmi |
-| **Corpo** | Il gioco ricorda dove sei morto; più avanti il corpo ti verrà indicato sulla bussola finché esiste |
+| **Corpo** | Il gioco **non ti dice** dove si trova né quanto resta: devi ricordartelo tu (**deciso da Aruto, 25/12/2026**) |
 | **Hardcore** | In un mondo hardcore il fantasma resta per sempre uno **spettatore**: vola, i blocchi lo fermano, vede quello che vedrebbe un personaggio lì e non torna mai in vita. La schermata di morte dice "This was a hardcore world: you cannot return to life." e offre "Spectate" (guardare) o "Quit to title" (uscire al titolo). Uno spettatore **chiuso dentro** (dietro una porta, o in un buco senza uscita) si ritrova entro 10 secondi all'aria aperta sopra quel punto. Se lì dentro con lui c'è un giocatore vivo, resta finché quello non esce |
 
 > 💡 Usa il minuto da fantasma per guardare chi ti ha ucciso, dove sono i nemici e chi sta saccheggiando il tuo corpo: puoi dirlo al tuo party o alla tua gilda.
