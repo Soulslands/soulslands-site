@@ -30,7 +30,7 @@ Nella versione 0.1.4 si poteva esplorare il mondo, scavare e costruire. Con la 0
 
 ## Un difetto che conosciamo
 
-In un mondo nuovo gli animali di un branco possono nascere uno dentro l'altro: si separano da soli in qualche secondo, i branchi fitti di cavalli entro due minuti circa. La prossima versione lo corregge.
+In un mondo nuovo gli animali di un branco possono nascere uno dentro l'altro: di solito si separano da soli entro mezzo minuto, i branchi fitti di cavalli entro due minuti circa. La prossima versione lo corregge.
 
 ## Come si aggiorna
 
