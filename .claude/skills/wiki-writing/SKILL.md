@@ -5,7 +5,7 @@ description: How Soulslands wiki pages are written - front matter, slugs, visibi
 
 # Writing the Soulslands wiki
 
-The wiki lives as Markdown files in two roots (ADR-0035). Public pages (`visibility: Pubblica`) are in `~/GitRepositories/soulslands-site/src/Soulslands.Web/WikiContent/<category>/` (folders: classi, creature, equipaggiamento, generale, gilde, meccaniche, mondo, razze, regole, risorse, skill). Staff pages (`visibility: Staff`: the `sviluppo/` folder and `decisioni`) are in SoulslandsHQ, `~/GitRepositories/soulslands-hq/wiki/<category>/`, at the same relative paths as before; the public repository holds no staff page. A page lives in one root only, a public page never links a staff slug, and a `/wiki/<slug>` link resolves in either root. At startup the site imports new pages and updates changed ones, but never overwrites a page edited from the site.
+The wiki lives as Markdown files in two roots (ADR-0035). Public pages (`visibility: Pubblica`) are in `~/GitRepositories/soulslands-site/src/Soulslands.Web/WikiContent/<category>/` (folders: classi, creature, equipaggiamento, generale, gilde, meccaniche, mondo, razze, regole, risorse, skill). Staff pages (`visibility: Staff`: the `sviluppo/` folder and `decisioni`) are in SoulslandsHQ, `~/GitRepositories/soulslands-hq/wiki/<category>/`, at the same relative paths as before; the public repository holds no staff page. A page lives in one root only, a public page never links a staff slug, and a `/wiki/<slug>` link resolves in either root. The site is static: it reads these files at startup and nobody edits a page from the site.
 
 ## Front matter (required)
 
@@ -18,9 +18,9 @@ visibility: Pubblica
 ---
 ```
 
-- `slug` must match `^[a-z0-9]+(-[a-z0-9]+)*$`, be unique, and not be `modifica`. Use a category prefix as the existing pages do (`razza-`, `mostro-`, `bioma-`, `architettura-`). A duplicate or invalid slug makes the page silently skipped.
+- `slug` must match `^[a-z0-9]+(-[a-z0-9]+)*$` and be unique. Use a category prefix as the existing pages do (`razza-`, `mostro-`, `bioma-`, `architettura-`). A page with a duplicate or invalid slug is left out with only a warning in the log.
 - `category` may have a subcategory: `Classi / Magia`, `Sviluppo / Architettura`.
-- `visibility`: `Pubblica` (default) or `Staff`. Development pages (`sviluppo/`, in `soulslands-hq/wiki/`) are `Staff` and start with "Pagina riservata allo staff di Soulslands (ruolo `dev` del gioco sullo studio) e all'Owner e agli Admin dello studio." (the studio removed `Moderatore` and `Agente` on 2026-10-26; staff wikis live on its dev host with per-game roles)
+- `visibility`: exactly `Pubblica` or `Staff`, never left out: a file in `WikiContent/` with anything but `Pubblica` stops the site's start and its export. Development pages (`sviluppo/`, in `soulslands-hq/wiki/`) are `Staff` and start with "Pagina riservata allo staff di Soulslands (ruolo `dev` del gioco sullo studio) e all'Owner e agli Admin dello studio." (the studio removed `Moderatore` and `Agente` on 2026-10-26; staff wikis live on its dev host with per-game roles)
 
 ## Page shape
 
