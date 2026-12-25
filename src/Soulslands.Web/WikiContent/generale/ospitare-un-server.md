@@ -12,7 +12,7 @@ visibility: Pubblica
 
 Ogni versione del gioco installata dal [launcher](/wiki/installare-il-launcher) contiene, accanto al gioco, il **server dedicato** (`dedicated-server`): il programma che tiene acceso un mondo online. Non esiste un server ufficiale: i mondi online li ospitano i giocatori. Questa pagina spiega come avviarlo con un doppio clic dal computer su cui giochi.
 
-> ⚠️ **Stato del lavoro.** La finestra del server descritta qui arriva con la prima versione del gioco che richiede il **launcher 0.2.0**. Le versioni del gioco uscite fino alla 0.1.2 non hanno la finestra: un doppio clic su quel server lo avvia senza niente sullo schermo, quindi avviale da un terminale. Il server per Windows, con la sua finestra, c'è dalla versione 0.1.4 del gioco.
+> 📌 **Versioni.** Questa pagina descrive il server della versione **0.2.0** del gioco. La finestra del server c'è dalla 0.1.3: nelle versioni 0.1.0 e 0.1.1 un doppio clic avvia il server senza niente sullo schermo, quindi avviale da un terminale. Il server per Windows, con la sua finestra, c'è dalla 0.1.4.
 
 **Deciso da Aruto (08/12/2026):** il server avviato senza terminale (con un doppio clic) apre una finestra con il log, l'indirizzo per entrare, i giocatori online e un pulsante **Stop** che salva ed esce; avviato da un terminale si comporta come sempre. Il server della finestra è aperto agli amici: il suo primo `server.toml` ascolta su tutte le reti IPv4 del computer (`0.0.0.0`), in modalità online, e la finestra mostra sempre chi può raggiungerlo.
 
@@ -87,6 +87,7 @@ Con il doppio clic il server tiene tutto nella **cartella del server**, cioè la
 | `server.toml` | le impostazioni del server, che puoi modificare con un editor di testo a server fermo |
 | `server-key.pem` | la chiave del server, con cui il gioco dei tuoi amici riconosce questo server |
 | `bans.toml` | gli account banditi |
+| `server-icon.png` | l'immagine del server nella lista dei server, se la metti tu: un PNG di 64 × 64 pixel, letto all'avvio (dalla versione 0.2.0) |
 | `ops.toml` | gli operatori; nasce al primo `op` (sotto, [Gli operatori](#gli-operatori)) |
 | `world/` | il mondo |
 | `logs/` | i log del server |
@@ -107,11 +108,16 @@ Per continuare a giocare quel mondo con la versione nuova, a server fermo copia 
 - la cartella del mondo (`world/`)
 - e `mods/` e `packs/`, se li usi.
 
+**Se il `server.toml` viene dalla 0.1.4**, prima di avviare la 0.2.0 aprilo con un editor di testo:
+
+- **cancella la sezione `[admin]`**, anche se non ci hai mai scritto niente: con quella il server non parte. Gli operatori si nominano dalla console (vedi [Gli operatori](#gli-operatori));
+- **guarda `drops_need_tool`** nella sezione `[items]`: lì vale `false`, e così pietra e minerali si raccolgono anche a mani nude. Scrivi `true` per la regola della 0.2.0, in cui serve il [piccone](/wiki/attrezzi).
+
 È lo stesso gesto con cui in Minecraft si sposta il mondo accanto al server più nuovo.
 
 ### ⬆️ Aggiornare un mondo di una versione più vecchia
 
-Nelle versioni del gioco uscite dopo la 0.1.4, il server guarda con quale versione è stato giocato il mondo l'ultima volta, prima di scriverci qualsiasi cosa. Se la versione nuova salva i mondi in un formato più nuovo, il primo avvio con il mondo copiato si ferma senza cambiare niente, con un messaggio in inglese che comincia con `cannot start the world <cartella>: it was last played with game version` e chiede di avviare il server **una volta** con l'opzione `--upgrade-world`. Succede anche con ogni mondo giocato fino alla 0.1.4, che non porta ancora la sua versione. Con il doppio clic la finestra mostra il messaggio nel log.
+Dalla versione 0.2.0 del gioco il server guarda con quale versione è stato giocato il mondo l'ultima volta, prima di scriverci qualsiasi cosa. Se la versione nuova salva i mondi in un formato più nuovo, il primo avvio con il mondo copiato si ferma senza cambiare niente, con un messaggio in inglese che comincia con `cannot start the world <cartella>: it was last played with game version` e chiede di avviare il server **una volta** con l'opzione `--upgrade-world`. Succede anche con ogni mondo giocato fino alla 0.1.4, che non porta ancora la sua versione. Con il doppio clic la finestra mostra il messaggio nel log.
 
 Il doppio clic non passa opzioni: quell'avvio si fa da un terminale, nella cartella del server (su Windows, `.\dedicated-server.exe --upgrade-world`):
 
@@ -122,6 +128,7 @@ Il doppio clic non passa opzioni: quell'avvio si fa da un terminale, nella carte
 - Prima di aggiornare, il server copia il mondo in `backups/world/`, accanto alla cartella `world/` (in generale `backups/<nome della cartella del mondo>/`), e tiene le 3 copie più recenti. Se sul disco non c'è posto per la copia, l'aggiornamento si rifiuta e il mondo resta com'era.
 - L'opzione vale solo per quell'avvio e non si scrive in `server.toml`. Dopo, il mondo aggiornato si apre come sempre, anche con il doppio clic: puoi fermare il server nel terminale (`stop` o Ctrl+C) e riavviarlo con la finestra.
 - Se l'aggiornamento si interrompe (un crash, il PC spento), l'avvio seguente lo riprende da solo, senza l'opzione.
+- Il terreno già esplorato resta com'era, quello nuovo nasce con le regole della versione nuova. Tra la 0.1.4 e la 0.2.0 i due non combaciano: dove si incontrano ci sono scogliere e coste tagliate dritte.
 - Al contrario, un server più vecchio della versione che ha giocato il mondo per ultima si rifiuta di aprirlo e non cambia niente (`newer than this server's`): aggiorna il server, oppure rimetti al posto di `world/` una copia fatta prima.
 
 ### 🛡️ Il launcher tiene i file del tuo server
@@ -131,7 +138,7 @@ Il launcher non cancella mai i file di un server ospitato dentro `versions/`:
 - quando ripara una versione, li sposta da parte e poi li rimette al loro posto;
 - quando svuota le versioni installate (o, più avanti, quando ne rimuove una), prima li sposta in `hosted-servers/<versione>-<numero>/` nella sua cartella dati, e poi ti avvisa una volta sola con un messaggio che nomina la cartella e il pulsante **Open folder**;
 - se in quel momento il server di quella cartella è acceso, rifiuta e ti chiede di fermarlo prima;
-- il **reset pulito** nelle impostazioni del launcher (con la prossima versione del gioco, vedi [Il reset pulito](/wiki/installare-il-launcher#il-reset-pulito)) cancella i server ospitati solo se spunti la loro voce, **Hosted servers**, che parte non spuntata.
+- il **reset pulito** nelle impostazioni del launcher (vedi [Il reset pulito](/wiki/installare-il-launcher#il-reset-pulito)) cancella i server ospitati solo se spunti la loro voce, **Hosted servers**, che parte non spuntata.
 
 ### 🧹 Togli i launcher 0.1.x
 
@@ -142,6 +149,7 @@ Dopo aver installato il launcher nuovo (0.2.0 o successivo), cancella ogni copia
 - **Sulla stessa rete** (casa tua): il server compare da solo nella schermata **Multiplayer** del loro gioco. Se non compare, danno l'indirizzo che la finestra mostra in **On this network**, per esempio `192.168.1.20:24800`.
 - **Da internet**: nel router devi inoltrare la **porta UDP 24800** (quella di `port` in `server.toml`) verso l'indirizzo di questo computer sulla rete di casa. Poi dai agli amici il tuo **indirizzo pubblico** con la porta. La finestra non lo chiede a nessun servizio esterno e non apre porte nel router: l'indirizzo pubblico lo trovi nella pagina del router.
 - **Modalità online**: ogni amico entra con il suo account dello studio Mahoroba, e l'account deve **possedere il gioco**. Il server lo controlla con lo studio a ogni accesso.
+- **Stessa versione**: chi entra deve avere la stessa versione del server. Con la 0.1.4 non si entra in un server della 0.2.0, e viceversa.
 - **Il firewall chiede il permesso** la prima volta: su Windows il Windows Defender Firewall (rete privata o pubblica), su macOS solo se il firewall è acceso. Consenti l'accesso, altrimenti nessuno da fuori raggiunge il server.
 - **macOS e la Rete locale** (macOS 15 e successivi): se la finestra mostra la riga `macOS may be blocking the local network for this server`, apri **Impostazioni di Sistema > Privacy e sicurezza > Rete locale** e consenti l'accesso al server.
 
@@ -173,7 +181,7 @@ Le righe esistono già nel file: cambia solo il valore. La finestra mostra il ri
 
 ## 🛡️ Gli operatori
 
-> ⚠️ **Stato del lavoro.** Gli operatori arrivano con la prima versione del gioco **dopo la 0.1.4**. Fino alla 0.1.4 gli admin di un server si scrivono a mano nella sezione `[admin]` di `server.toml`.
+> 📌 **Versioni.** Gli operatori ci sono dalla versione **0.2.0** del gioco. Fino alla 0.1.4 gli admin di un server si scrivevano a mano nella sezione `[admin]` di `server.toml`.
 
 **Deciso da Aruto (10/12/2026):** come in Minecraft, la console del server dà ogni comando in ogni mondo, anche sopravvivenza e hardcore; in chat danno i comandi da amministratore solo gli **operatori**, che la console nomina con `op` e toglie con `deop`, in una lista accanto a `server.toml`. Fonte tecnica: [ADR-0061](https://github.com/Soulslands/soulslands-game/blob/main/docs/adr/0061-operators-and-chat-commands.md), sezioni 1-3.
 

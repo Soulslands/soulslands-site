@@ -68,7 +68,7 @@ Le asce partono da usi diversi, e gli stessi quattro metalli aggiungono gli stes
 - **In combattimento** un colpo o una parata con un'ascia, un'accetta o un piccone consuma **8 usi**. Così reggono gli stessi colpi di prima: l'ascia doppia di ferro ha 560 usi, cioè 70 colpi, il piccone e l'accetta 50. In Steel ne reggono 80 in più.
 - Esempio: con un piccone di ferro scavi 400 blocchi di pietra, con uno di Steel 1.040.
 
-> 🚧 **Non ancora nel gioco:** oggi scavare non consuma l'attrezzo. Gli usi delle asce e quelli aggiunti dai metalli sono valori di partenza, da bilanciare.
+> 📌 **Nel gioco oggi (versione 0.2.0):** scavare, abbattere alberi e combattere consumano l'attrezzo. A mani nude si fanno il piccone, l'accetta, la pala, il coltello da scuoiare, il martello da fabbro e il mortaio **di pietra**; alla forgia i primi attrezzi da inventore, e con quelli gli attrezzi di metallo, le tenaglie e la sega. Gli altri attrezzi di questa pagina non si possono ancora fabbricare. Gli usi delle asce e quelli aggiunti dai metalli sono valori di partenza, da bilanciare.
 
 ### Velocità di scavo
 
@@ -80,7 +80,7 @@ Regole di scavo (decisione del PM per delega di Aruto, 18/10/2026; il tempo base
 | Attrezzo sbagliato | **3 volte** il tempo base |
 | Mani nude su un blocco senza attrezzo associato (`tool = "none"`) | Il tempo base del blocco, cioè la sua durezza |
 | Mani nude su un blocco che ha un attrezzo associato | **3 volte** il tempo base, come con l'attrezzo sbagliato |
-| Cambi quello che hai in mano mentre scavi *(in arrivo)* | Lo scavo si ferma: il blocco resta intero e l'attrezzo non si consuma. Se tieni premuto il tasto, riparte da capo con quello che hai in mano adesso (**regola generale decisa da Aruto, 23/12/2026**: un'azione che ha bisogno di un oggetto in mano finisce senza effetto quando l'oggetto lascia la mano) |
+| Cambi quello che hai in mano mentre scavi | Lo scavo si ferma: il blocco resta intero e l'attrezzo non si consuma. Se tieni premuto il tasto, riparte da capo con quello che hai in mano adesso (**regola generale decisa da Aruto, 23/12/2026**: un'azione che ha bisogno di un oggetto in mano finisce senza effetto quando l'oggetto lascia la mano) |
 | Pietra, minerali e altri blocchi che senza l'attrezzo giusto non lasciano nulla | Senza l'attrezzo giusto non lasciano nulla (come in Minecraft) |
 | Tronchi, terra, sabbia | Si rompono anche a mani nude, a 3 volte il tempo, e lasciano comunque i loro materiali |
 | Portata | 5 blocchi, per scavare e per piazzare |
@@ -172,9 +172,9 @@ Nel mondo a voxel le stazioni di lavoro sono **blocchi** che si piazzano nella p
 
 | Stazione | Usata per | Come si ottiene |
 |----------|-----------|-----------------|
-| **Forgia** | Fondere minerale in lingotti, Blacksmithy | [Blacksmithy](/wiki/skill-blacksmithy): 75 lingotti di ferro e 8 pietrisco |
-| **Incudine** | Blacksmithy | [Blacksmithy](/wiki/skill-blacksmithy), vicino a una forgia: 150 lingotti di ferro |
-| **Banco da lavoro** *(nuovo)* | Carpentry | Carpentry, assi |
+| **Forgia** | Fondere minerale in lingotti, Blacksmithy | [Blacksmithy](/wiki/skill-blacksmithy), senza altre stazioni: 32 pietrisco e 8 argilla |
+| **Incudine** | Blacksmithy | [Blacksmithy](/wiki/skill-blacksmithy), vicino a una forgia: 50 lingotti di ferro |
+| **Banco da lavoro** *(nuovo)* | Carpentry | Carpentry, a mani nude: 8 tronchi |
 | **Filatoio** | Filare cotone, lino, lana | Carpentry |
 | **Telaio** | Tessere la stoffa | Carpentry |
 | **Forno** | Cooking (pane, torte) | Carpentry, pietra |
@@ -185,7 +185,7 @@ Nel mondo a voxel le stazioni di lavoro sono **blocchi** che si piazzano nella p
 ## ⭐ Qualità e materiali degli attrezzi
 
 - Non esiste la [qualità eccezionale](/wiki/qualita-eccezionale): un attrezzo ha gli stessi usi chiunque lo fabbrichi.
-- Un attrezzo spezzato dall'usura lascia indietro **un quinto** dei materiali con cui era fatto (arrotondato per difetto); un attrezzo piazzato (una forgia, un banco) si recupera intero con l'azione di raccolta (tenendo premuto `I` di partenza, in arrivo).
+- Un attrezzo spezzato dall'usura lascia indietro **un quinto** dei materiali con cui era fatto (arrotondato per difetto); un attrezzo piazzato (una forgia, un banco) si recupera intero con l'azione di raccolta (tenendo premuto `I` di partenza).
 - Gli attrezzi in metallo forgiati con metalli rari **lavorano più in fretta**: un piccone in un metallo raro scava con meno colpi. Altri lo fanno **durare di più**: un piccone in [Steel](/wiki/minerale-steel) scava 1.040 blocchi invece di 400 (vedi la tabella in "Quanto durano"). Nessun minerale richiede una skill: il materiale e la skill sommano i loro effetti sul tempo.
 
 ---

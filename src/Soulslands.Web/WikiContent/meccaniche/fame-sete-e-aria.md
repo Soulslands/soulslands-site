@@ -32,8 +32,8 @@ Nei mondi sopravvivenza ogni personaggio vivo ha **vita**, **stamina**, **fame**
 
 | Valore | Quanto | Si vede sull'HUD |
 |--------|--------|------------------|
-| ❤️ **Vita** | 100 per tutti, finché le [statistiche](/wiki/statistiche) non la calcoleranno dalla Forza | Barra della vita |
-| ⚡ **Stamina** | 100 per tutti, finché le statistiche non la calcoleranno dalla Destrezza | Barra della stamina |
+| ❤️ **Vita** | 70 + Forza / 2 (vedi [Statistiche](/wiki/statistiche)): 100 per un personaggio nuovo | Barra della vita |
+| ⚡ **Stamina** | Uguale alla Destrezza: 60 per un personaggio nuovo | Barra della stamina |
 | 🍖 **Fame** | Da 0 a 20; un personaggio nuovo parte da 20 | Fila di 10 icone in basso a destra (ogni icona vale 2 punti, mezza icona 1) |
 | 💧 **Sete** | Da 0 a 20; parte da 20 | Fila di 10 icone in basso a destra, sotto la fame |
 | 🫧 **Aria** | 30 secondi | Fila di bolle sopra la barra rapida, solo quando non è piena |
@@ -64,8 +64,9 @@ Esempi (calcolo nostro, difficoltà normale): da fermo perdi 1 punto di sete ogn
 | Correre | 5 al secondo |
 | Nuotare | 1 al secondo |
 | Saltare | 2 |
+| Muoversi portando troppo peso | 5 al secondo |
 
-Una spesa di stamina non viene mai rifiutata: se non ne hai abbastanza, quello che manca diventa un **debito**. Finché hai un debito cammini piano (circa 1,3 blocchi al secondo) e non puoi correre, così non spendi niente e il debito si ripaga da solo. La barra della stamina mostra il debito come numero negativo (per esempio `-25/100`). Nuotare e saltare non rallentano mai, così un debito non fa annegare nessuno. Nelle prossime versioni costeranno stamina anche colpi, parate e schivate (vedi [Statistiche](/wiki/statistiche)).
+Una spesa di stamina non viene mai rifiutata: se non ne hai abbastanza, quello che manca diventa un **debito**. Finché hai un debito cammini piano (circa 1,3 blocchi al secondo) e non puoi correre, così non spendi niente e il debito si ripaga da solo. La barra della stamina mostra il debito come numero negativo (per esempio `-25/60`). Nuotare e saltare non rallentano mai, così un debito non fa annegare nessuno. Costano stamina anche colpi, parate, schivate e il lavoro con gli attrezzi (vedi [Combattimento](/wiki/skill-combattimento)).
 
 ---
 
@@ -95,7 +96,7 @@ La vita e la stamina tornano da sole, a un punto alla volta. Conta il **più bas
 - Ogni punto di vita recuperato costa fatica (vedi sopra): guarire fa venire fame e sete.
 - Mentre corri la stamina non torna. Se hai un debito, la stamina che torna lo ripaga prima.
 - Con la regola del mondo **rigenerazione naturale** spenta la vita non torna mai da sola; la stamina sì.
-- Più avanti l'equipaggiamento con **Rigenerazione HP** aggiungerà i suoi punti ogni 10 secondi, ma solo finché la vita torna da sola: quando fame e sete la fermano (Basso e Vuoto), si ferma anche il bonus (**deciso da Aruto, 20/12/2026**; vedi [Statistiche](/wiki/statistiche#rigenerazione)).
+- L'equipaggiamento con **Rigenerazione HP** aggiunge i suoi punti ogni 10 secondi, ma solo finché la vita torna da sola: quando fame e sete la fermano (Basso e Vuoto), si ferma anche il bonus (**deciso da Aruto, 20/12/2026**; vedi [Statistiche](/wiki/statistiche#rigenerazione)).
 - Quando arriverà la magia, chi è **avvelenato** non recupererà vita da solo finché il veleno agisce, bonus dell'equipaggiamento compreso; cure, pozioni e incantesimi funzioneranno lo stesso, e la stamina tornerà come sempre (scelta del team, 24/12/2026).
 
 ---
@@ -125,7 +126,7 @@ Per ora si mangiano i cibi vegetali crudi. Mangiare è **istantaneo**: un'unità
 - **L'acqua di mare non si beve.** Il mare, le spiagge e le mangrovie hanno un blocco a parte, l'acqua di mare (`sea_water`), salata: provando a berla il gioco risponde "You cannot drink that." (vedi [Oceani](/wiki/oceani) e [Laghi e fiumi](/wiki/laghi-e-fiumi)).
 - **La borraccia** (`waterskin`) tiene **4 sorsi**, e ogni sorso dà la sete dell'acqua dolce (4 punti). Con la borraccia sulla barra rapida, il tasto d'uso mirando l'acqua dolce la **riempie**; senza mirare l'acqua **bevi** un sorso. Da piena a vuota resta nello zaino: si svuota, non si consuma.
 - **Quanti sorsi restano.** Sull'icona della borraccia una **barra blu** mostra quanto è piena; una borraccia vuota ha la barra senza parte blu, una piena non ha barra. Fermando il puntatore sulla borraccia, la sua descrizione dice i sorsi esatti, per esempio `Drinks: 3 / 4`. Sulla barra rapida e sugli slot rapidi la casella della borraccia mostra la barra e i sorsi della borraccia che il tasto userebbe per bere (vedi [Descrizione degli oggetti](/wiki/descrizione-oggetti)).
-- **Ogni personaggio nuovo** di un mondo sopravvivenza riceve una **borraccia vuota** nello zaino.
+- **Un personaggio nuovo non ha niente**, nemmeno la borraccia (**deciso da Aruto, 23/12/2026**): beve dall'acqua dolce con le mani. La borraccia si cucirà con il cuoio, che non c'è ancora: nella versione 0.2.0 la dà solo il catalogo creativo o il comando `give`.
 - Se la sete è già a 20 il gioco rifiuta: "You are not thirsty.". Una borraccia vuota risponde "There is nothing left to drink in it.".
 
 ---
@@ -175,7 +176,7 @@ R: Da solo sì: il menu di pausa ferma il mondo, quindi fame, sete, aria e danni
 R: No. In creativa fame, sete e aria non cambiano e mangiare risponde che sei sazio; la borraccia però si riempie.
 
 **D: Perché la sete scende più della fame?**
-R: Perché servono meno punti di fatica per togliere un punto di sete (2,4 contro 4). Tieni la borraccia piena e una fonte d'acqua dolce vicino a casa.
+R: Perché servono meno punti di fatica per togliere un punto di sete (2,4 contro 4). Tieni una fonte d'acqua dolce vicino a casa.
 
 ---
 

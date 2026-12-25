@@ -26,7 +26,7 @@ visibility: Pubblica
 
 **Deciso da Aruto (29/11/2026):** ogni oggetto dell'interfaccia ha una **descrizione** (in inglese *tooltip*) come in Ultima Online: un foglietto con il nome dell'oggetto e, sotto, una riga per ogni informazione che lo riguarda, solo quando serve. Sull'**icona** dell'oggetto c'è poi una piccola **barra**, come in Minecraft, che mostra a colpo d'occhio quanto liquido o quanta durabilità resta; il numero preciso si legge nella descrizione.
 
-Oggi la descrizione mostra il **nome**, la **quantità**, il **peso** e i **sorsi** di una borraccia, e la barra blu dei sorsi compare sulla [borraccia](/wiki/fame-sete-e-aria#bere-e-la-borraccia). Le righe del materiale, della durabilità e di chi ha fabbricato l'oggetto arrivano con l'equipaggiamento e l'artigianato (vedi [Cosa arriva dopo](#cosa-arriva-dopo)).
+Oggi la descrizione mostra il **nome**, la **quantità**, il **peso** e i **sorsi** di una borraccia, e la barra blu dei sorsi compare sulla [borraccia](/wiki/fame-sete-e-aria#bere-e-la-borraccia). Attrezzi, armi e armature mostrano sull'icona la barra dell'usura. Le righe del materiale, della durabilità e di chi ha fabbricato l'oggetto non ci sono ancora (vedi [Cosa arriva dopo](#cosa-arriva-dopo)).
 
 ---
 
@@ -58,10 +58,10 @@ Le righe compaiono dall'alto in basso in quest'ordine, ciascuna **solo quando va
 | 1 | **Nome** | `Waterskin` | Sempre | Sì |
 | 2 | **Quantità** | `Amount: 12` | Per una pila di 2 o più in un contenitore | Sì |
 | 3 | **Peso** | `Weight: 1 stone` | Quando l'oggetto pesa qualcosa: il peso della pila intera in un contenitore, di un solo pezzo sulla barra rapida e nel catalogo; con un decimale quando serve (`0.5 stones`) | Sì |
-| 4 | **Materiale** | `Material: …` | Quando l'oggetto ha un materiale | Con l'equipaggiamento |
-| 5 | **Durabilità** | `Durability: … / …` | Quando l'oggetto si consuma (attrezzi, armi, armature) | Con l'equipaggiamento |
+| 4 | **Materiale** | `Material: …` | Quando l'oggetto ha un materiale | Non ancora |
+| 5 | **Durabilità** | `Durability: … / …` | Quando l'oggetto si consuma (attrezzi, armi, armature) | Non ancora |
 | 6 | **Sorsi** | `Drinks: 3 / 4` | Su una borraccia: i sorsi rimasti e quelli che tiene da piena | Sì |
-| 7 | **Chi l'ha fabbricato** | `Crafted by …` | Quando l'oggetto porta il nome di chi l'ha fabbricato | Con l'artigianato |
+| 7 | **Chi l'ha fabbricato** | `Crafted by …` | Quando l'oggetto porta il nome di chi l'ha fabbricato | Non ancora |
 | 8 | **Proprietà magiche** | | Quando esisteranno gli oggetti magici | Più avanti |
 | 9 | **Suggerimento del posto** | `Double-click it, or drag it into the backpack` | Nel catalogo creativo, sulle voci che sono oggetti senza un blocco | Sì |
 
@@ -79,12 +79,12 @@ Una barra sottile sul fondo dell'icona dice quanto resta senza aprire la descriz
 | Barra | Su cosa | Colore | Nascosta quando |
 |-------|---------|--------|-----------------|
 | **Riempimento** | Borraccia (ogni oggetto che tiene sorsi) | **Blu** | La borraccia è piena |
-| **Usura** | Attrezzi, armi e armature, quando avranno la durabilità | Dal **verde** (nuovo) al **giallo** (a metà) al **rosso** (quasi rotto) | L'oggetto è nuovo |
+| **Usura** | Attrezzi, armi, armature e scudi | Dal **verde** (nuovo) al **giallo** (a metà) al **rosso** (quasi rotto) | L'oggetto è nuovo |
 
 - **Una borraccia vuota mostra la barra**, senza parte piena: così una borraccia vuota e una piena non si confondono. Una borraccia piena non ha barra.
 - **La barra sulla barra rapida.** **Deciso da Aruto (29/11/2026):** la casella di una borraccia, sulla barra rapida e sugli slot rapidi, mostra la barra della borraccia che il tasto userebbe per bere: la prima dello zaino che ha ancora sorsi, altrimenti la prima. Mirando l'acqua il tasto riempie la prima non piena, ma la barra non cambia mentre guardi l'acqua. Il numero sulla casella resta quello delle borracce che hai, e la descrizione della casella dice i sorsi di quella stessa borraccia. Senza borracce nello zaino la casella non ha barra.
 - **Dove non c'è.** Mai sulle voci del catalogo creativo, sull'oggetto che stai trascinando o sugli oggetti a terra.
-- **L'usura oggi non si vede ancora**: nessun oggetto del gioco ha durabilità finché non arrivano attrezzi, armi e armature. La regola e i colori sono già pronti, come quelli della barra di Minecraft.
+- **L'usura si vede dalla versione 0.2.0**, su attrezzi, armi, armature e scudi. Le regole e i colori sono quelli della barra di Minecraft.
 - **Le barre sono immagini.** **Deciso da Aruto (29/11/2026):** il fondo nero, la parte blu e la parte dell'usura sono tre immagini dell'interfaccia (`item_bar_track`, `item_bar_fill`, `item_bar_wear`), che un pacchetto di risorse può sostituire; l'immagine dell'usura prende il colore verde, giallo o rosso secondo quanto resta.
 
 ---
@@ -104,8 +104,8 @@ Una barra sottile sul fondo dell'icona dice quanto resta senza aprire la descriz
 
 Senza date, nell'ordine in cui servono:
 
-- **Materiale, durabilità e chi l'ha fabbricato**: le righe 4, 5 e 7 e la barra dell'usura su un oggetto vero, quando gli oggetti avranno materiale, usura e firma dell'artigiano.
-- **Il paperdoll, le mani, la banca e le borse annidate**: anche lì gli oggetti avranno descrizione e barra, quando arriveranno quelle finestre.
+- **Materiale, durabilità e chi l'ha fabbricato**: le righe 4, 5 e 7.
+- **La banca**: anche lì gli oggetti avranno descrizione e barra, quando arriverà la sua finestra. Nel paperdoll, mani comprese, ci sono già.
 - **L'aspetto della rarità**: il colore del nome, la cornice della descrizione e il luccichio degli oggetti mitici. Fino ad allora tutto è comune.
 - **Le proprietà magiche**: quando esisteranno gli oggetti magici.
 

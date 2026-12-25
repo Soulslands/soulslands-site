@@ -351,9 +351,9 @@ Le stazioni sono i blocchi accanto ai quali si lavora (vedi [Attrezzi](/wiki/att
 
 | Id | Nome | Serve a | Come si ottiene |
 |----|------|---------|-----------------|
-| `station_forge` | Forgia | Fondere il minerale in lingotti, [Blacksmithy](/wiki/skill-blacksmithy) | Blacksmithy: 75 lingotti di ferro e 8 pietrisco |
-| `station_anvil` | Incudine | Blacksmithy, insieme alla forgia | Blacksmithy, vicino a una forgia: 150 lingotti di ferro |
-| `station_workbench` | Banco da lavoro | [Carpentry](/wiki/skill-carpentry): assi, mobili, blocchi di legno | Carpentry, assi |
+| `station_forge` | Forgia | Fondere il minerale in lingotti, [Blacksmithy](/wiki/skill-blacksmithy) | Blacksmithy: 32 pietrisco e 8 argilla |
+| `station_anvil` | Incudine | Blacksmithy, insieme alla forgia | Blacksmithy, vicino a una forgia: 50 lingotti di ferro |
+| `station_workbench` | Banco da lavoro | [Carpentry](/wiki/skill-carpentry): assi, mobili, blocchi di legno | Carpentry: 8 tronchi |
 | `station_construction_bench` | Banco da costruzione | Architecture: le strutture rinforzate del [Sistema di costruzioni](/wiki/sistema-costruzioni) | Tinkering o Carpentry |
 | `station_stonecutter` | Banco da scalpellino | Mining: pietra lavorata, tegole di ardesia, statue | Tinkering, lingotti e pietra |
 | `station_kiln` | Fornace | Cuocere argilla in mattoni, coppi e terracotta (Architecture); fondere la sabbia in vetro (Tinkering, Alchemy) | Mining, pietra e argilla |
@@ -368,7 +368,7 @@ Le stazioni sono i blocchi accanto ai quali si lavora (vedi [Attrezzi](/wiki/att
 | `station_fletcher_bench` | Banco da arcaio | Banco di [Bowcraft/Fletching](/wiki/skill-bowcraft-fletching) | Carpentry |
 | `station_tanning_rack` | Telaio per pelli | Decorazione di concerie e capanne di cacciatori | Carpentry |
 
-> 🚧 **In arrivo: stazioni con un davanti.** Oggi forgia, incudine, banco da lavoro, forno, filatoio, telaio e vasca da tintore sono cubi pieni. Avranno una forma propria e, tranne la vasca, un davanti che si gira verso chi li piazza. Forgia e forno continueranno a occupare la cella intera. Le stazioni già piazzate guarderanno a nord finché non si piazzano di nuovo.
+> 🧭 **Stazioni con un davanti.** Dalla versione 0.2.0 forgia, incudine, banco da lavoro, forno, filatoio, telaio e vasca da tintore hanno una forma propria e, tranne la vasca, un davanti che si gira verso chi li piazza. Forgia e forno occupano la cella intera. Le stazioni piazzate prima della 0.2.0 guardano a nord finché non si piazzano di nuovo.
 
 > 💡 Alchemy, Inscription e Bowcraft non chiedono una stazione: i loro banchi sono facoltativi e servono ad arredare laboratori e botteghe. Il banco da costruzione si consuma con l'uso (~500 utilizzi, vedi [Sistema di costruzioni](/wiki/sistema-costruzioni#banco-da-costruzione)).
 
@@ -410,7 +410,7 @@ Un contenitore piazzato si può **raccogliere** con tutto il suo contenuto, come
 | `coffin` | Bara | Carpentry | Cimiteri, cripte; dentro c'è il corredo del morto (profanarlo abbassa il [karma](/wiki/karma-e-fama)) |
 | `sarcophagus` | Sarcofago | Mining | Di pietra, 1 × 2; piramidi, tombe del deserto, mausolei |
 
-> 🚧 **In arrivo: forzieri con un davanti.** Oggi il forziere di legno, la botte e la cassa sono cubi pieni. Avranno una forma propria, più piccola della cella, e il forziere un davanti che si gira verso chi lo piazza; botte e cassa non hanno un davanti. I forzieri già piazzati tengono il loro contenuto e guarderanno a nord finché non si piazzano di nuovo.
+> 🧭 **Forzieri con un davanti.** Dalla versione 0.2.0 il forziere di legno, la botte e la cassa hanno una forma propria, più piccola della cella, e il forziere un davanti che si gira verso chi lo piazza; botte e cassa non hanno un davanti. I forzieri piazzati prima tengono il loro contenuto e guardano a nord finché non si piazzano di nuovo.
 
 ### Mobili contenitori
 

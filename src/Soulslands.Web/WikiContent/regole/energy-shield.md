@@ -17,7 +17,7 @@ visibility: Pubblica
 
 **Deciso da Aruto (30/11/2026):** le regole e i valori di questa pagina: cosa assorbe lo scudo, come si ricarica, chi lo dà, il tetto di 50 punti, nessuna skill, e un colpo fisico preso tutto dallo scudo interrompe comunque un incantesimo.
 
-> ⚠️ **Stato del lavoro.** Lo scudo non è ancora nel gioco: finché non viene costruito, l'anello dell'HUD resta vuoto e mostra `0/0`.
+> ⚠️ **Stato del lavoro.** Nel gioco non c'è ancora niente che dia lo scudo: vesti, gioielli e *Reactive Armor* arrivano più avanti. Fino ad allora l'anello dell'HUD resta vuoto, senza numero.
 
 Lo scudo segue le [Regole deterministiche](/wiki/regole-deterministiche):
 
@@ -73,7 +73,7 @@ Senza fonti il massimo dello scudo è **0**. Ogni fonte aggiunge un numero fisso
 
 ## 🧮 Esempio
 
-Un mago [Elfo Oscuro](/wiki/razza-elfo-oscuro) ha **100 di vita** (il valore di oggi per tutti) e **30 di scudo** (veste +10 e quattro gioielli +5). Con i vestiti di stoffa ha **2 punti di armatura fisica**. Un orco con STR 160 lo colpisce due volte con una katana: 12 di danno dell'arma + 16 di Forza = 28, meno 2 di armatura = **26** a colpo.
+Un mago [Elfo Oscuro](/wiki/razza-elfo-oscuro) ha **100 di vita** (quanta ne ha un personaggio nuovo) e **30 di scudo** (veste +10 e quattro gioielli +5). Con i vestiti di stoffa ha **2 punti di armatura fisica**. Un orco con STR 160 lo colpisce due volte con una katana: 12 di danno dell'arma + 16 di Forza = 28, meno 2 di armatura = **26** a colpo.
 
 | Momento | Danno | Scudo | Vita |
 |---------|-------|-------|------|

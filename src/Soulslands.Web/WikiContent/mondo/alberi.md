@@ -71,7 +71,7 @@ Un albero dà i suoi germogli **una volta sola**, comunque lo tagli: arrivano co
 - **Alberi che si toccano.** Se i tronchi o le radici di due alberi della stessa specie si toccano, contano come **un albero solo**: i colpi da dare sono quelli di tutti e due, cadono insieme e lasciano i germogli di uno. È raro, meno di 3 alberi su 100 (misurato da noi). Capita più spesso nella giungla, dove gli alberi piccoli crescono tra le radici dei giganti.
 - **Pezzi rimasti in aria.** Un'esplosione o un incendio può lasciare un pezzo di tronco sospeso, che non poggia a terra. Se lo abbatti dà i suoi tronchi, ma **nessun germoglio**.
 
-> 🚧 **Non ancora nel gioco:** oggi gli alberi non cadono e i tronchi si rompono uno per uno.
+> 🚧 **Nel gioco dalla versione 0.2.0:** colpendo il tronco (tieni premuto il tasto sinistro) l'albero viene giù intero, con qualsiasi attrezzo e anche a mani nude, e lascia a terra tronchi, germogli, bastoncini e frutto; resta il ceppo. **Non ancora:** la caduta che si vede, il danno a chi sta sotto, gli alberi e le chiome abbattuti da un altro albero, e la crescita dei germogli.
 
 ### Taglie e alberi giganti
 

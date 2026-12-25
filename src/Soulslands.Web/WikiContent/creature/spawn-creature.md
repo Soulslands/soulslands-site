@@ -31,7 +31,7 @@ In Ultima Online i mostri comparivano da "spawner" piazzati a mano su una mappa 
 
 **Gli animali seguono una regola diversa dai mostri** (**deciso da Aruto, 24/12/2026**): **l'ora non fa mai comparire né sparire un animale**. Un animale che esiste resta, di giorno e di notte; l'ora cambia solo **quello che fa**, per esempio se riposa o caccia. Animali nuovi arrivano soltanto al posto di quelli morti.
 
-> 🚧 **Non ancora nel gioco:** le abitudini degli animali secondo l'ora e gli animali nuovi al posto di quelli morti.
+> 🚧 **Nel gioco oggi (versione 0.2.0)** ci sono i primi **19 animali**, che nascono insieme al terreno: orso nero, orso bruno, cinghiale, toro, mucca, gallina, puma, ratto gigante, capra, cervo, cerva, lupo grigio, lupo dei boschi, cavallo, lepre, coniglio, lama, maiale e pecora. Per ora sono scatole colorate, e quando muoiono non lasciano né carne né pelli. **Non ancora:** i mostri, gli altri animali, le abitudini degli animali secondo l'ora e gli animali nuovi al posto di quelli morti.
 
 > 📌 I numeri di spawn di questa pagina sono nostre stime e possono cambiare con il bilanciamento. Il caso decide solo quando e dove compare una creatura, mai cosa porta con sé: il bottino è fisso per creatura ([Regole deterministiche](/wiki/regole-deterministiche)).
 

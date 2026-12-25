@@ -47,7 +47,7 @@ I blocchi costruiti (assi, mattoni, pietra lavorata, vetro, porte, mobili, luci,
 |-----------|-------------|
 | **Durezza** | Quanto tempo serve per romperlo. I tempi di questa pagina sono con l'attrezzo giusto e la skill a 0; a skill 100.0 si scava circa il doppio più veloce (vedi [Attrezzi](/wiki/attrezzi)) |
 | **Attrezzo** | Pala, piccone, accetta, forbici o mani. Con l'attrezzo sbagliato si scava molto più piano, e i blocchi che chiedono un attrezzo non lasciano nulla (vedi sotto) |
-| **Skill** | Solo i [minerali](/wiki/minerali) e i legni pregiati chiedono una skill minima ([Mining](/wiki/skill-mining), [Lumberjacking](/wiki/skill-lumberjacking)). Sotto la soglia un minerale si rompe ma non rende nulla, mentre sul tronco di un legno pregiato l'ascia rimbalza |
+| **Skill** | Nessun blocco chiede una skill minima: da 0.0 si scava qualsiasi [minerale](/wiki/minerali) e si abbatte qualsiasi [legno](/wiki/legni) (**deciso da Aruto, 27/10/2026 e 28/10/2026**). [Mining](/wiki/skill-mining) e [Lumberjacking](/wiki/skill-lumberjacking) fanno solo lavorare più in fretta |
 | **Cosa lascia** | L'oggetto che finisce nello zaino. Spesso non è il blocco stesso: la pietra lascia pietrisco, il minerale lascia minerale grezzo |
 | **Gravità** | Sabbia, ghiaia, neve fresca e cenere (`volcanic_ash`, `grave_ash`) cadono se sotto non c'è nulla. La terra di cenere (`ash_soil`) no |
 | **Luce** | Alcuni blocchi emettono luce (lava, cristalli, funghi luminosi) da 0 a 15, la stessa scala di [Giorno e notte](/wiki/giorno-e-notte) |

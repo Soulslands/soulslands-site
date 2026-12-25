@@ -13,7 +13,7 @@ visibility: Pubblica
 
 Ogni mondo di Soulslands nasce **creativo** o **sopravvivenza** e resta così per sempre. Ogni personaggio, dentro il mondo, ha la sua modalità: creativa o sopravvivenza.
 
-> ⚠️ **Stato del lavoro.** Questa pagina descrive le regole decise per le prime versioni giocabili del gioco. In sopravvivenza ci sono già vita, fame, sete e stamina, il fiato sott'acqua, i danni (cadute, lava, magma, annegamento, gas ed esplosioni), la morte con il corpo e il fantasma, la difficoltà e i mondi hardcore; si mangia, si beve e si riempie la borraccia (vedi [Fame, sete e aria](/wiki/fame-sete-e-aria), [Morte e fantasmi](/wiki/morte-e-fantasmi) e [Gas](/wiki/gas)). Da solo la schermata "Create world" offre la sopravvivenza con difficoltà, hardcore e regole del mondo, la durata del giorno e il seme del cielo, e il menu di pausa ferma il mondo. Ci sono anche i comandi da solo ("Consenti comandi", `give`, `time`, `gamemode`; vedi [Comandi da solo](#comandi-da-solo)). Attrezzi, abilità e combattimento arrivano più avanti. La chat con il tasto `/`, `/help` per tutti, i suggerimenti dei comandi e gli operatori dei server dedicati arrivano con la prima versione del gioco dopo la 0.1.4 (vedi [La chat e i comandi](#la-chat-e-i-comandi)).
+> ⚠️ **Stato del lavoro.** Questa pagina descrive le regole decise per le prime versioni giocabili del gioco. In sopravvivenza ci sono già vita, fame, sete e stamina, il fiato sott'acqua, i danni (cadute, lava, magma, annegamento, gas ed esplosioni), la morte con il corpo e il fantasma, la difficoltà e i mondi hardcore; si mangia, si beve e si riempie la borraccia (vedi [Fame, sete e aria](/wiki/fame-sete-e-aria), [Morte e fantasmi](/wiki/morte-e-fantasmi) e [Gas](/wiki/gas)). Da solo la schermata "Create world" offre la sopravvivenza con difficoltà, hardcore e regole del mondo, la durata del giorno e il seme del cielo, e il menu di pausa ferma il mondo. Ci sono anche i comandi da solo ("Consenti comandi", `give`, `time`, `gamemode`; vedi [Comandi da solo](#comandi-da-solo)). Dalla versione 0.2.0 ci sono anche gli [attrezzi](/wiki/attrezzi), la fabbricazione degli oggetti, le [abilità](/wiki/skill) e le [statistiche](/wiki/statistiche), le armature, il combattimento in mischia e i primi animali, la [chat](#la-chat-e-i-comandi) con il tasto `/` e gli operatori dei server dedicati. Magia, archi, mostri, suoni e musica non ci sono ancora; gli animali sono scatole colorate e quando muoiono non lasciano niente.
 
 **Deciso da Aruto (25/10/2026):** il volo è permesso in creativa; la tavolozza creativa contiene ogni blocco, illimitato e gratis; rompere è istantaneo in creativa; in creativa niente danni e niente fame; F5 cambia visuale come in Minecraft; il mondo si salva da solo e con un pulsante, e si salva anche quando esci. Fonte tecnica: [ADR-0025](https://github.com/Soulslands/soulslands-game/blob/main/docs/adr/0025-creative-exploration-rules.md).
 
@@ -45,7 +45,7 @@ La schermata **Create world** offre, oltre a nome, personaggio e seme:
 | **Durata del giorno** (`Day length`) | 2 ore | Un cursore da 20 minuti a 4 ore, a passi di 10 minuti (vedi [Durata del giorno sul server](/wiki/giorno-e-notte#durata-del-giorno-sul-server)) |
 | **Seme del cielo** (`Sky seed`) e pulsante **Genera** (`Generate`) | A caso | Decide le nuvole del mondo. Vuoto vuol dire a caso; puoi scrivere un testo, o premere Genera per un seme nuovo da annotare. Un seme nella forma `0x` e 16 cifre esadecimali, quella che l'elenco dei mondi mostra, dà lo stesso cielo di quel mondo. Se è uguale al seme del mondo la schermata avvisa che chi entra può scoprire il seme del mondo (vedi [Il seme del cielo](/wiki/giorno-e-notte#il-seme-del-cielo)) |
 | **Altre opzioni** (`More world options...`) | | Le regole del mondo: **tieni l'inventario alla morte** (spenta), **fame e sete** (accesa), **rigenerazione naturale** (accesa) e **il proprietario può rinominare i personaggi** (spenta) e **Consenti comandi** (accesa in creativa, spenta in sopravvivenza e hardcore; vedi [Comandi da solo](#comandi-da-solo)) |
-| **Mod** (`Mods`) | Tutte quelle utilizzabili spuntate | L'elenco delle mod della cartella `mods/` dell'istanza: il mondo usa quelle spuntate, e per quelle a cui togli la spunta il mondo segna un "no" e non chiede più. Una mod che aggiungi o accendi dopo, il mondo la chiede all'apertura successiva, una domanda per mod (**Yes**, **No** o **Never for this world**); dalla schermata **Edit** del mondo puoi riprendere anche una mod a cui avevi risposto **Never for this world**. Tutto in [Le mod e i mondi](/wiki/installare-il-launcher#le-mod-e-i-mondi). **Non ancora uscito:** arriva con la prossima versione del gioco, dopo la 0.1.4, insieme al launcher 0.2.1 |
+| **Mod** (`Mods`) | Tutte quelle utilizzabili spuntate | L'elenco delle mod della cartella `mods/` dell'istanza: il mondo usa quelle spuntate, e per quelle a cui togli la spunta il mondo segna un "no" e non chiede più. Una mod che aggiungi o accendi dopo, il mondo la chiede all'apertura successiva, una domanda per mod (**Yes**, **No** o **Never for this world**); dalla schermata **Edit** del mondo puoi riprendere anche una mod a cui avevi risposto **Never for this world**. Tutto in [Le mod e i mondi](/wiki/installare-il-launcher#le-mod-e-i-mondi). C'è dalla versione 0.2.0 del gioco |
 
 Le scelte finiscono nel file `server.toml` del mondo, che il gioco rilegge a ogni avvio: la difficoltà, la durata del giorno e le regole si possono cambiare più tardi in quel file, la modalità, l'hardcore e il seme del cielo no. Se il file ha un valore che il gioco non conosce, o non si legge, il mondo resta chiuso e il gioco dice quale file correggere (e, per un errore di scrittura, la riga): non lo riapre mai da solo con valori diversi da quelli che hai scelto. Se invece cancelli il file di un mondo già giocato, il mondo si riapre con la difficoltà e le regole di partenza. Su un server dedicato le stesse scelte sono nelle impostazioni del server, e un server senza mondo ne crea uno sopravvivenza in difficoltà normale.
 
@@ -56,7 +56,7 @@ Dal menu di pausa si cambia modalità **solo in un mondo creativo**. In un mondo
 | Dove giochi | Chi cambia modalità (mondo creativo) e salva con il pulsante |
 |-------------|---------------------------------------------|
 | **Da solo** (mondo locale) | Tu, sempre. In un mondo sopravvivenza resta solo il pulsante Salva |
-| **Server dedicato** | **Solo gli operatori** del server, che chi lo ospita nomina dalla console del server con `op <nome>` (vedi [Gli operatori](/wiki/ospitare-un-server#gli-operatori)). Non esiste un'impostazione per lasciar cambiare a tutti. Fino alla versione 0.1.4 del gioco erano gli admin scritti a mano nelle impostazioni del server |
+| **Server dedicato** | **Solo gli operatori** del server, che chi lo ospita nomina dalla console del server con `op <nome>` (vedi [Gli operatori](/wiki/ospitare-un-server#gli-operatori)). Non esiste un'impostazione per lasciar cambiare a tutti. Prima della versione 0.2.0 erano gli admin scritti a mano nelle impostazioni del server |
 
 Chi non ha il permesso non vede il comando nel menu. Se prova lo stesso (client modificato), il server rifiuta con un avviso. Su un server dedicato il menu si decide quando entri: chi diventa operatore vede il comando dall'accesso successivo, mentre a chi smette di esserlo il server rifiuta subito il cambio e il salvataggio, anche se il pulsante resta fino a quando esce. Passando da creativa a sopravvivenza il volo finisce e il personaggio cade; nel verso opposto il volo diventa possibile.
 
@@ -70,9 +70,10 @@ Chi non ha il permesso non vede il comando nel menu. Se prova lo stesso (client 
 | `give <nome> <oggetto> [quantità]` | Mette una pila nuova di quell'oggetto nello zaino del giocatore (1 se non scrivi la quantità). Se lo zaino non ha posto, il comando non fa niente: non nasce nulla e nulla cade a terra |
 | `gamemode <survival o creative> [nome]` | Cambia la modalità del giocatore, o la tua se non scrivi un nome, come in Minecraft. Cambia la modalità del personaggio, **mai quella del mondo**, e funziona anche in un mondo sopravvivenza |
 | `time set <dawn, day, dusk o night>` | Porta l'ora del mondo all'inizio dell'alba, del giorno, del tramonto o della notte, sempre in avanti: il giorno e la luna non tornano mai indietro |
+| `seed` | Mostra, solo a te, il seme del mondo e quello del cielo |
 | `announce`, `save`, `list`, `stop`, `unban` | Un avviso a tutti, salvare subito, l'elenco dei giocatori, chiudere il mondo salvando, togliere un bando |
 
-- **`/help`** fino alla versione 0.1.4 è uno dei comandi da amministratore. Dalla versione successiva lo può scrivere chiunque, anche con "Consenti comandi" spenta, e mostra solo i comandi che chi lo scrive può dare (vedi [La chat e i comandi](#la-chat-e-i-comandi)).
+- **`/help`** lo può scrivere chiunque, anche con "Consenti comandi" spenta, e mostra solo i comandi che chi lo scrive può dare (vedi [La chat e i comandi](#la-chat-e-i-comandi)).
 
 - **Rinominare** un personaggio resta una regola del mondo a parte, spenta se non la accendi quando crei il mondo (vedi [Persistenza del mondo](/wiki/persistenza-del-mondo)): "Consenti comandi" non la accende.
 - **Espellere e bandire** (`kick`, `ban`) valgono solo sugli ospiti di un mondo aperto in LAN, mai sul tuo personaggio.
@@ -81,7 +82,7 @@ Chi non ha il permesso non vede il comando nel menu. Se prova lo stesso (client 
 
 **Il segno "con comandi".** Un mondo sopravvivenza, anche hardcore, in cui hai usato `tp`, `give`, `gamemode` o `time set` resta segnato per sempre come mondo **"con comandi"**: non conta per i record hardcore né per le classifiche, quando ci saranno (**deciso da Aruto, 29/11/2026**). Per il resto si gioca come prima: un mondo hardcore segnato resta hardcore. Il gioco te lo dice una volta in chat, la prima volta. I dettagli sono una **decisione del PM per delega di Aruto (29/11/2026)**: il segno si scrive appena il comando è accettato, anche se poi non riesce (per esempio con lo zaino pieno); i comandi dati dalla console di un server o dagli operatori di un server dedicato non segnano il mondo; per ora l'elenco dei mondi non mostra il segno.
 
-**Deciso da Aruto (24/11/2026):** un mondo sopravvivenza aperto in LAN dà a chi lo ospita solo tre comandi sugli ospiti: espellerli (`kick`), bandirli (`ban`) e togliere il bando (`unban`). Niente creativa e niente comandi che aiutino a giocare. Con "Consenti comandi" accesa (dal 29/11/2026) chi ospita ha i comandi per sé e per il mondo, ma sugli ospiti restano solo quei tre: `tp`, `give` e `gamemode` non agiscono mai su un ospite. Aprire un mondo in LAN arriverà con un aggiornamento successivo.
+**Deciso da Aruto (24/11/2026):** un mondo sopravvivenza aperto in LAN dà a chi lo ospita solo tre comandi sugli ospiti: espellerli (`kick`), bandirli (`ban`) e togliere il bando (`unban`). Niente creativa e niente comandi che aiutino a giocare. Con "Consenti comandi" accesa (dal 29/11/2026) chi ospita ha i comandi per sé e per il mondo, ma sugli ospiti restano solo quei tre: `tp`, `give` e `gamemode` non agiscono mai su un ospite. Un mondo si apre in LAN dal menu di pausa, con **Open to LAN**.
 
 ---
 
@@ -90,15 +91,15 @@ Chi non ha il permesso non vede il comando nel menu. Se prova lo stesso (client 
 | | Creativa | Sopravvivenza (prime versioni) |
 |---|---|---|
 | **Volo** | Sì | No |
-| **Rompere un blocco** | Istantaneo | Secondo la durezza del blocco; a mani nude si impiega il triplo dove serve un attrezzo |
-| **Oggetti che cadono** | Nessuno: scavare non lascia niente | Il blocco scavato lascia i suoi oggetti a terra, sempre gli stessi (vedi la sezione "Oggetti a terra") |
+| **Rompere un blocco** | Istantaneo | Secondo la durezza del blocco; a mani nude si impiega il triplo dove serve un attrezzo, e più sei bravo più fai in fretta (vedi [Attrezzi](/wiki/attrezzi)) |
+| **Oggetti che cadono** | Nessuno: scavare non lascia niente | Il blocco scavato lascia i suoi oggetti a terra, sempre gli stessi; pietra e minerali solo con il piccone (vedi la sezione "Oggetti a terra") |
 | **Piazzare un blocco** | Qualsiasi blocco della tavolozza, gratis e illimitato | Prende dallo zaino un oggetto di quel blocco; se non ce l'hai, il blocco non si piazza |
 | **Tasto `E`** | Apre la tavolozza e, accanto, lo zaino | Apre lo zaino |
 | **Zaino** | Sì, si riempie dalla tavolozza | Sì, si riempie raccogliendo gli oggetti a terra; si riordina e si sposta da e verso i contenitori |
 | **Casse** | Si aprono col tasto destro; vi si prende dalla tavolozza | Si aprono col tasto destro; si riordina e si sposta da e verso lo zaino |
 | **Danni, fame e sete** | Mai | Sì: fame e sete scendono, i danni tolgono vita e a zero vita si muore (vedi [Fame, sete e aria](/wiki/fame-sete-e-aria) e [Morte e fantasmi](/wiki/morte-e-fantasmi)) |
 | **Cadute** | Succedono, senza danni | I primi 3 blocchi di caduta non fanno niente, ogni blocco in più toglie 6 punti vita (4 blocchi: 6; 10 blocchi: 42; 20 blocchi: 102). L'acqua profonda almeno 2 blocchi ferma la caduta |
-| **Combattimento** (più avanti) | I tuoi colpi feriscono anche chi gioca in sopravvivenza, ma non consumano l'arma e non allenano nessuna skill (**deciso da Aruto, 18/12/2026 e 20/12/2026**) | I colpi consumano l'arma e allenano la sua skill |
+| **Combattimento** | I tuoi colpi feriscono anche chi gioca in sopravvivenza, ma non consumano l'arma e non allenano nessuna skill (**deciso da Aruto, 18/12/2026 e 20/12/2026**) | I colpi consumano l'arma e allenano la sua skill |
 | **Lava e magma** | Niente | La lava toglie 10 punti vita al secondo, il blocco di magma 1 al secondo a chi ci sta sopra (**deciso da Aruto, 17/11/2026**) |
 
 Raggio d'azione e linea di vista valgono in entrambe: **5 blocchi** per scavare e piazzare, **3 blocchi** per aprire una cassa e per lasciare o raccogliere oggetti a terra. Il blocco `world_rock`, il fondo del mondo, resta indistruttibile anche in creativa *(proposta, da confermare)*.
@@ -107,7 +108,7 @@ Raggio d'azione e linea di vista valgono in entrambe: **5 blocchi** per scavare 
 
 ## 🎒 Zaino e contenitori
 
-**Deciso da Aruto (08/11/2026):** lo zaino arriva ora. Contiene **125 oggetti** e **non ha un limite di peso**. Gli oggetti restano nello zaino quando cambia la modalità di gioco, come in Minecraft.
+**Deciso da Aruto (08/11/2026):** lo zaino arriva ora. Contiene **125 oggetti** e **non ha un limite di peso** suo: conta quanto regge il personaggio. Chi porta più del suo [peso trasportabile](/wiki/statistiche#valori-derivati) cammina piano, e oltre 50 pietre in più non si muove finché non lascia qualcosa. Gli oggetti restano nello zaino quando cambia la modalità di gioco, come in Minecraft.
 
 - **Aprire lo zaino.** Il tasto `E` (inventario) lo apre in sopravvivenza; in creativa apre la tavolozza **e** lo zaino affiancati. Premuto di nuovo chiude (in creativa chiude entrambi), come `Esc`. Passando alla sopravvivenza la tavolozza si chiude e lo zaino resta aperto. In sopravvivenza il gioco tiene lo zaino sempre aperto dietro le quinte, perché la barra rapida conta quello che c'è dentro: `E`, `Esc` e il tasto destro sulla finestra lo mostrano e lo nascondono soltanto.
 - **Senza griglia.** Come in Ultima Online, lo zaino non ha caselle: ogni oggetto sta dove lo posi, anche sopra altri. Il gioco tiene sempre **l'intera icona dentro l'area** del contenitore (vale per ogni contenitore), così nessun oggetto sporge dal bordo dell'apertura disegnata.
@@ -119,7 +120,7 @@ Raggio d'azione e linea di vista valgono in entrambe: **5 blocchi** per scavare 
 - **Nella cassa, in sopravvivenza.** Puoi guardare, riordinare e spostare gli oggetti tra la cassa e lo zaino, nei due versi. Non puoi prenderne dalla tavolozza né buttarli via.
 - **Rompere una cassa piena.** **Deciso da Aruto (11/11/2026):** una cassa che contiene ancora oggetti **si rompe**, in entrambe le modalità, anche in creativa: il contenuto vola fuori e si sparge a terra **fino a 1 blocco intorno** alla cassa. Sostituisce la regola del 03/11/2026, per cui una cassa piena non si poteva rompere finché non esistevano gli oggetti a terra.
 - **Grandezza delle finestre.** Le finestre dei contenitori sono più grandi di prima: lo zaino occupa il **23 %** della larghezza dello schermo 16:9. Gli oggetti dentro restano della dimensione che avevano, quindi in una finestra più grande ne entrano a vista più di prima. La finestra si ingrandisce ancora con la scala dell'interfaccia (Opzioni, Video). Le finestre si aprono da sole nel **posto libero**: la tavolozza a sinistra, lo zaino a destra, gli altri contenitori in fila verso sinistra a partire dallo zaino. Se in fila non c'è spazio (finestra piccola o scala dell'interfaccia alta) la finestra prova una cascata libera in alto a sinistra e solo senza altro posto si apre sopra qualcosa. Le finestre non si sovrappongono da sole all'HUD (globo, barre, barra rapida) né alla tavolozza, e le trascini dove vuoi, anche sopra altre cose; la finestra spostata si riapre lì, per tipo di contenitore e finché giochi. Cambiando la dimensione della finestra o la scala dell'interfaccia (Opzioni, Video) il posto si ricalcola, ma una finestra che hai spostato resta dov'è (rientra solo nello schermo). Fonte: [ADR-0041](https://github.com/Soulslands/soulslands-game/blob/main/docs/adr/0041-screen-layout.md), scelte dell'architetto che Aruto rivede.
-- **Cosa arriva dopo.** La banca e le borse annidate.
+- **Cosa arriva dopo.** La banca e le borse: le finestre per aprire un contenitore dentro lo zaino ci sono già, ma nel gioco base non c'è ancora nessuna borsa.
 
 ### Pile: dividere e unire
 
@@ -151,12 +152,12 @@ Fonte tecnica: ADR-0039, emendamento dell'08/11/2026; per le pile [ADR-0040](htt
 - **Il numero.** Ogni casella mostra quanti oggetti di quel tipo ci sono nello zaino, anche 1 e 0 (oltre 999 scrive `999+`). A 0 la casella diventa grigia e non si può usare, ma tiene il suo oggetto: si riaccende appena ne hai di nuovo uno. Vale per tutte le barre.
 - **Il tasto d'uso** (tasto destro), nell'ordine: usa il blocco mirato se si apre o si accende (una cassa, una porta, una lampada), a meno che tu non tenga premuto Maiusc; altrimenti, con la casella scelta, **piazza** il blocco di quel tipo spendendone uno dallo zaino, **mangia** un cibo, **riempie** la borraccia mirando l'acqua dolce o **beve** un sorso; con il libro degli incantesimi in mano lo **apre** *(in arrivo)*. Con una casella vuota, o che non ha niente da fare, mirando l'acqua dolce bevi dalle mani (vedi [Fame, sete e aria](/wiki/fame-sete-e-aria)).
 - **Gli slot rapidi** usano il loro tipo con il loro tasto, senza cambiare la casella scelta della barra rapida.
-- **La mano sinistra** *(in arrivo)*. **Deciso da Aruto (23/12/2026):** tre slot in più, sopra l'inizio della barra rapida, per quello che si tiene nella mano sinistra: scudi, torce, lanterne. Li riempi trascinando, come gli altri. Con `Maiusc` + rotella passi dall'uno all'altro e, dopo il terzo, alla mano vuota; gli slot vuoti o grigi si saltano. Un'arma a due mani e il libro degli incantesimi svuotano la mano sinistra; riprendendo la spada, lo scudo lo riprendi tu. Anche la barra rapida e gli slot rapidi continuano a prendere scudi e torce. Se i tre slot sono vuoti, `Maiusc` + rotella è la rotella di sempre.
-- **La rotella** *(in arrivo)*. **Deciso da Aruto (23/12/2026):** cambia l'oggetto in **ogni visuale**, anche in quella dall'alto. Lo zoom della visuale dall'alto passa ad `Alt` + rotella. Senza rotella: i numeri `1`-`9`, il tasto accanto all'`1` per la mano sinistra, `Pag su` e `Pag giù` per lo zoom; questi tre si cambiano nelle opzioni, e se avevi già dato uno di quei tasti a un'altra azione resta tuo. `Maiusc` fa anche accovacciare: chi costruisce sul bordo di un muro e usa gli slot della mano sinistra sceglie il blocco con i numeri.
+- **La mano sinistra.** **Deciso da Aruto (23/12/2026):** tre slot in più, sopra l'inizio della barra rapida, per quello che si tiene nella mano sinistra: scudi, torce, lanterne. Li riempi trascinando, come gli altri. Con `Maiusc` + rotella passi dall'uno all'altro e, dopo il terzo, alla mano vuota; gli slot vuoti o grigi si saltano. Un'arma a due mani e il libro degli incantesimi svuotano la mano sinistra; riprendendo la spada, lo scudo lo riprendi tu. Anche la barra rapida e gli slot rapidi continuano a prendere scudi e torce. Se i tre slot sono vuoti, `Maiusc` + rotella è la rotella di sempre.
+- **La rotella.** **Deciso da Aruto (23/12/2026):** cambia l'oggetto in **ogni visuale**, anche in quella dall'alto. Lo zoom della visuale dall'alto è `Alt` + rotella. È così dalla versione 0.2.0; prima, nella visuale dall'alto, la rotella faceva lo zoom. Senza rotella: i numeri `1`-`9`, il tasto accanto all'`1` per la mano sinistra, `Pag su` e `Pag giù` per lo zoom; questi tre si cambiano nelle opzioni, e se avevi già dato uno di quei tasti a un'altra azione resta tuo. `Maiusc` fa anche accovacciare: chi costruisce sul bordo di un muro e usa gli slot della mano sinistra sceglie il blocco con i numeri.
 - **La descrizione di una casella.** Fermando il puntatore su una casella della barra rapida o di uno slot rapido compare la sua descrizione: il nome del tipo e il peso di un pezzo; per una borraccia anche i sorsi della borraccia che il tasto userebbe per bere. **Deciso da Aruto (29/11/2026):** la casella di una borraccia mostra anche la **barra blu** di quella stessa borraccia (la prima dello zaino con sorsi rimasti, altrimenti la prima), mentre il numero resta quello delle borracce che hai. Vedi [Descrizione degli oggetti](/wiki/descrizione-oggetti).
 - **In creativa** la barra rapida tiene i blocchi del catalogo, senza numero, e gli slot rapidi restano vuoti.
 
-**Deciso da Aruto (28/11/2026 e 23/12/2026): la mano.** In sopravvivenza scegliere sulla barra rapida un'arma, un attrezzo o uno scudo lo prende dallo zaino e te lo mette in mano, come in Minecraft; quello che avevi in mano torna nello zaino, e così succede se scegli un blocco, un cibo o una casella vuota. Il [libro degli incantesimi](/wiki/sistema-di-casting#le-mani-di-chi-lancia) si prende come un'arma a due mani *(in arrivo)*. Il paperdoll funziona ancora. **Un'azione che ha bisogno di un oggetto in mano finisce senza effetto quando l'oggetto lascia la mano** *(in arrivo)*: vale per lo scavo e per gli incantesimi. **Gli incantesimi non vanno sulla barra rapida.**
+**Deciso da Aruto (28/11/2026 e 23/12/2026): la mano.** In sopravvivenza scegliere sulla barra rapida un'arma, un attrezzo o uno scudo lo prende dallo zaino e te lo mette in mano, come in Minecraft; quello che avevi in mano torna nello zaino, e così succede se scegli un blocco, un cibo o una casella vuota. Il [libro degli incantesimi](/wiki/sistema-di-casting#le-mani-di-chi-lancia) si prende come un'arma a due mani *(in arrivo)*. Il paperdoll funziona ancora. **Un'azione che ha bisogno di un oggetto in mano finisce senza effetto quando l'oggetto lascia la mano**: vale per lo scavo e, quando arriveranno, per gli incantesimi. **Gli incantesimi non vanno sulla barra rapida.**
 
 ---
 
@@ -198,7 +199,7 @@ Un oggetto a terra è la sua **icona in rilievo**, larga **mezzo blocco**, diste
 ### Scavare
 
 - **In sopravvivenza** un blocco scavato lascia i suoi oggetti, **sempre gli stessi** e nella stessa quantità, senza nessun caso. Gli oggetti fanno un piccolo salto e restano nella cella scavata; in una buca scavata verso il basso ci cadono dentro. Così una colonna o un pozzo scavati lasciano una pila sola.
-- **Finché non esistono gli attrezzi**, ogni blocco lascia i suoi oggetti come se fosse scavato con l'attrezzo giusto: anche la pietra scavata a mani nude dà il suo oggetto.
+- **Pietra, minerali e coralli vogliono il piccone**: a mani nude o con un altro attrezzo il blocco si rompe ma non lascia niente. Le ragnatele vogliono una spada o le forbici. Terra, sabbia, ghiaia, tronchi e piante lasciano i loro oggetti anche a mani nude (vedi [Attrezzi](/wiki/attrezzi)). Chi ospita un server può spegnere questa regola con `drops_need_tool = false`.
 - Una **vena** di minerale dà il suo minerale (una Iron Vein dà Iron Ore).
 - Una cella con più **candele** ne dà tante quante ne teneva.
 - **In creativa** scavare non lascia niente, come in Minecraft.
@@ -233,11 +234,14 @@ Rompendo una cassa che contiene oggetti, **anche in creativa**, il contenuto vol
 |--------|-----------------------------------------------|
 | **Natural blocks** (`natural`) | Soils and clays; Snow and ice; Sands and gravels; Layer rocks; Other rocks; Raw ores; Trees and wood; Plants; Herbs, mosses and roots; Wild flowers; Fruits and special plants; Corals and water plants |
 | **Building blocks** (`building`) | Worked stone; Stairs, slabs and walls; Bricks, clay and ice; Worked wood; Roofs; Glass; Doors, windows and passages; Roads and fields |
-| **Furnishing** (`furnishing`) | Lights; Beds; Seats; Tables and counters; Training and display; Workstations; Containers |
+| **Furnishing** (`furnishing`) | Lights; Beds; Seats; Tables and counters; Training and display; Decorations; Workstations; Containers |
 | **Materials** (`materials`) | Ores and ingots; Gems; Wood materials; Stones and shards; Fibres; Fuel; Plant produce; Animal products |
 | **Magic** (`magic`) | Reagents |
+| **Tools** (`tools`) | Tools |
+| **Combat** (`combat`) | Swords; Axes; Maces and staves; Fencing weapons; Polearms; Bows, crossbows and ammunition; Armor; Shields |
+| **Food and drinks** (`food`) | Food and drinks |
 
-L'albero è nel file `creative/tree.toml` del pacchetto base del gioco e questa tabella lo copia. Le schede Strumenti, Combattimento, Vestiti e Cibo non ci sono ancora: le aggiungerà il primo contenuto che porta i loro oggetti. Un mod può aggiungere schede, gruppi e voci con un suo file dello stesso tipo.
+L'albero è nel file `creative/tree.toml` del pacchetto base del gioco e questa tabella lo copia. La scheda dei vestiti non c'è ancora: la aggiungerà il primo contenuto che porta i suoi oggetti. Un mod può aggiungere schede, gruppi e voci con un suo file dello stesso tipo.
 
 - **Cerca.** Il campo in alto cerca mentre scrivi (scrivere dove capita apre il campo da solo). Trova una voce se il testo è contenuto nel suo nome nella tua lingua, nel suo id (`soulslands:oak_planks`) o nel nome di una sua variante; maiuscole e accenti non contano. I risultati sono senza intestazioni, nell'ordine del catalogo.
 - **Blocchi.** Trascini una casella su una casella della barra rapida, oppure premi un numero `1`-`9` con il mouse sopra la casella: quel posto prende il blocco (la variante scelta, se c'è il selettore sotto la griglia). Poi il tasto destro lo piazza. Il tasto centrale continua a copiare il blocco che stai mirando.
@@ -248,7 +252,7 @@ L'albero è nel file `creative/tree.toml` del pacchetto base del gioco e questa 
 
 ## ⌨️ La chat e i comandi
 
-> ⚠️ **Stato del lavoro.** Questa sezione descrive la chat della prima versione del gioco **dopo la 0.1.4**. Nella 0.1.4 ci sono già i tre canali con `/l`, `/w` e `/y`; il tasto `/`, la riga di aiuto, `/help` per tutti e i suggerimenti con Tab arrivano con la versione successiva.
+> 📌 **Versioni.** Questa sezione descrive la chat della versione **0.2.0** del gioco. Nella 0.1.4 c'erano solo i tre canali con `/l`, `/w` e `/y`.
 
 **Deciso da Aruto (10/12/2026):** i comandi in chat funzionano come in Minecraft: un tasto `/` che apre la chat, `/help` per tutti che mostra solo i comandi che puoi dare, una riga che insegna i canali e i suggerimenti per completare i comandi e i loro argomenti (nomi, oggetti, modalità), presi dall'elenco che il server manda a ogni giocatore. Fonte tecnica: [ADR-0061](https://github.com/Soulslands/soulslands-game/blob/main/docs/adr/0061-operators-and-chat-commands.md), sezioni 4-7.
 
@@ -326,7 +330,7 @@ Velocità di partenza, prese da Minecraft Java e *da confermare* (le misurerà c
 - **Rompere è istantaneo.** Tenendo premuto il tasto, il blocco successivo che stai mirando si rompe ogni quarto di secondo circa *(proposta, come Minecraft)*.
 - Rompere in creativa non lascia oggetti.
 - **Il catalogo** (tasto `E`, vedi la sezione "L'inventario creativo"; nel resto della pagina "tavolozza") mostra ogni blocco che si può piazzare: niente aria, niente liquidi (arriveranno con le regole del loro scorrere), niente blocchi indistruttibili. Una barra rapida da 9 posti, scelta con i tasti 1-9 e la rotella, decide cosa piazza il tasto destro; il tasto centrale copia il blocco mirato *(proposta)*.
-- Nelle prime versioni esistono solo blocchi **cubici**; le forme (scale, lastre) seguono subito dopo.
+- Oltre ai blocchi cubici ci sono le forme (scale, lastre, muretti, porte, mobili): vedi [Blocchi da costruzione](/wiki/blocchi-costruzione).
 
 ---
 
