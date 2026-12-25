@@ -88,4 +88,4 @@ Si ottengono smembrando il corpo (vedi [Scuoiare e smembrare](/wiki/scuoiare-e-s
 
 ---
 
-*Vedi anche: [Animali](/wiki/animali) | [Lama](/wiki/animale-lama) | [Ostard della foresta](/wiki/animale-ostard-della-foresta) | [Materiali delle creature](/wiki/materiali-creature) | [Attrezzi](/wiki/attrezzi)*
+*Vedi anche: [Animali](/wiki/animali) | [Lama](/wiki/animale-lama) | [Ostard](/wiki/animale-ostard) | [Materiali delle creature](/wiki/materiali-creature) | [Attrezzi](/wiki/attrezzi)*

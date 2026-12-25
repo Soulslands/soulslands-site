@@ -40,6 +40,20 @@ Il cinghiale è il maiale selvatico dei boschi: setole scure e ispide, muso lung
 
 ---
 
+## 🐗 La carica
+
+**Deciso da Aruto (24/12/2026):** un cinghiale che si difende non morde soltanto, **carica**.
+
+1. Abbassa la testa e raspa il terreno: lo vedono tutti.
+2. Corre **dritto** e colpisce chi trova ancora sulla sua linea. Chi si sposta di lato o rotola viene mancato; uno scudo alzato ferma la carica come un colpo.
+3. Se finisce contro un muro o un albero resta **stordito** per un momento: è il tuo turno.
+
+Lo stesso faranno il [toro](/wiki/animale-toro) e il [grande cervo](/wiki/animale-cervo).
+
+> 🚧 **Non ancora nel gioco:** oggi il cinghiale morde soltanto.
+
+---
+
 ## 🔪 Da morto
 
 Si ottengono smembrando il corpo (vedi [Scuoiare e smembrare](/wiki/scuoiare-e-smembrare)). Le quantità sono fisse: la skill non le cambia.
@@ -71,7 +85,7 @@ Si ottengono smembrando il corpo (vedi [Scuoiare e smembrare](/wiki/scuoiare-e-s
 
 ## 💡 Consigli
 
-- Non voltare le spalle a un cinghiale ferito: la carica fa poco danno ma ti interrompe se stai lanciando un incantesimo.
+- Non voltare le spalle a un cinghiale ferito: la [carica](#la-carica) fa poco danno ma ti interrompe se stai lanciando un incantesimo.
 - Le setole sono richieste dagli scribi: tienile da parte invece di buttarle.
 
 ---

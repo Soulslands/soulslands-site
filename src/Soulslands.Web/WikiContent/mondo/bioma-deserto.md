@@ -62,7 +62,7 @@ Nessuna foresta: solo **palme** nelle oasi (legno [Regular](/wiki/legno-regular)
 | Serpenti, cobra | Giorno | Sì |
 | Mummia | Tombe, notte in superficie | Sì |
 | Scheletri, lich | Tombe | Sì |
-| Ostard del deserto | Oasi | No |
+| [Ostard](/wiki/animale-ostard) | Oasi | No |
 | Elementale della sabbia (variante dell'elementale di terra) | Tempeste di sabbia | Sì |
 | Formiche giganti (Solen) | Formicai sotto la sabbia | Sì |
 | Gargoyle selvaggi | Rovine antiche | Sì |

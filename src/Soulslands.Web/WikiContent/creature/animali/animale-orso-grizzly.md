@@ -12,7 +12,7 @@ visibility: Pubblica
 
 ## 📜 Descrizione
 
-Il grizzly è un orso bruno gigantesco, con la gobba muscolosa sulle spalle e il pelo dalle punte argentate. A differenza dei suoi cugini **attacca a vista** chi entra nel suo territorio, e i suoi colpi possono abbattere un avventuriero poco protetto. Vive nelle foreste più fitte e sui pendii delle montagne. Chi lo uccide ottiene molta pelle, tanta carne e soprattutto i suoi **artigli lunghi come pugnali**, simbolo di coraggio per ogni cacciatore.
+Il grizzly è un orso gigantesco, con la gobba muscolosa sulle spalle e il pelo dalle punte argentate. A differenza dell'[orso](/wiki/animale-orso) dei boschi **attacca a vista** chi entra nel suo territorio, e i suoi colpi possono abbattere un avventuriero poco protetto. Vive nelle foreste più fitte e sui pendii delle montagne. Chi lo uccide ottiene molta pelle, tanta carne e soprattutto i suoi **artigli lunghi come pugnali**, simbolo di coraggio per ogni cacciatore.
 
 ---
 
@@ -36,7 +36,7 @@ Il grizzly è un orso bruno gigantesco, con la gobba muscolosa sulle spalle e il
 | **Pericolo** | ⭐⭐⭐ |
 | **HP** | 105 |
 | **Domabile** | Sì, da 0.0 (1 slot); la skill accorcia solo il tempo |
-| **Varianti** | [Orso bruno](/wiki/animale-orso-bruno), [Orso nero](/wiki/animale-orso-nero), [Orso polare](/wiki/animale-orso-polare) |
+| **Altri orsi** | [Orso](/wiki/animale-orso), che si difende soltanto; [Orso polare](/wiki/animale-orso-polare) |
 
 ---
 
@@ -77,4 +77,4 @@ Si ottengono smembrando il corpo (vedi [Scuoiare e smembrare](/wiki/scuoiare-e-s
 
 ---
 
-*Vedi anche: [Animali](/wiki/animali) | [Orso bruno](/wiki/animale-orso-bruno) | [Materiali delle creature](/wiki/materiali-creature) | [Scuoiare e smembrare](/wiki/scuoiare-e-smembrare) | [Attrezzi](/wiki/attrezzi)*
+*Vedi anche: [Animali](/wiki/animali) | [Orso](/wiki/animale-orso) | [Materiali delle creature](/wiki/materiali-creature) | [Scuoiare e smembrare](/wiki/scuoiare-e-smembrare) | [Attrezzi](/wiki/attrezzi)*

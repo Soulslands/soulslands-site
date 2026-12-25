@@ -66,12 +66,11 @@ Le specie sono descritte in [Alberi](/wiki/alberi), i legni in [Legni](/wiki/leg
 |----------|--------|--------|
 | Cavalli, mucche, tori, pecore, capre, maiali, galline | Giorno | Solo i tori se provocati |
 | Lama | Colline | No |
-| Ostard della foresta | Giorno | No |
-| Ostard del deserto | Alba e tramonto | No |
+| [Ostard](/wiki/animale-ostard) | Giorno | No |
 | Conigli | Alba e tramonto | No |
 | Jack rabbit (lepre) | Crepuscolo e notte | No |
 | Uccelli | Giorno | No |
-| Lupi grigi | Notte | Sì |
+| [Lupi](/wiki/animale-lupo) | Notte | Sì |
 | Cougar (puma) | Alba e tramonto | Sì |
 | Banditi, ladri di strada | Lungo le strade | Sì |
 | Harpy | Colline rocciose | Sì |

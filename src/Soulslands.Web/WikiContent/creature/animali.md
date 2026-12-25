@@ -13,6 +13,7 @@ visibility: Pubblica
 
 - [Panoramica](#panoramica)
 - [Legenda](#legenda)
+- [Una specie, molti aspetti](#una-specie-molti-aspetti)
 - [Cavalcature e animali da soma](#cavalcature-e-animali-da-soma)
 - [Animali da fattoria](#animali-da-fattoria)
 - [Selvaggina](#selvaggina)
@@ -46,6 +47,24 @@ Per smembrare un animale serve un coltello: vedi [Scuoiare e smembrare](/wiki/sc
 
 ---
 
+## 🎨 Una specie, molti aspetti
+
+**Deciso da Aruto (25/12/2026).** Animali che cambiano solo di aspetto sono **la stessa creatura con un mantello diverso**, e il mantello lo decide la terra dove nascono: quasi tutti hanno quello del posto, ogni tanto ne nasce uno di un altro colore, circa due su cento (valore di partenza). Il mantello è per sempre, ovunque portino l'animale, e cambia solo l'aspetto e la pelliccia o la piuma che lascia: mai la forza, il comportamento o il nome.
+
+Animali che **si comportano** in modo diverso restano creature diverse: l'orso polare attacca a vista, l'orso dei boschi si difende soltanto.
+
+| Animale | Mantelli |
+|---------|----------|
+| [Lupo](/wiki/animale-lupo) | Grigio, bruno, nero, fulvo, bianco |
+| [Orso](/wiki/animale-orso) | Nero nelle foreste, bruno altrove |
+| [Ostard](/wiki/animale-ostard) | Verde nei boschi, color sabbia nelle terre aride |
+
+La stessa regola varrà per i mostri e per le persone, che avranno il colore della pelle della terra in cui nascono: la grande maggioranza quello del posto, pochi un altro.
+
+> 🚧 **Non ancora nel gioco:** nella versione 0.2.0 i mantelli non ci sono.
+
+---
+
 ## 🐎 Cavalcature e animali da soma
 
 | Animale (UO) | Bioma | Aggressività | Domabile | Slot | Materiali |
@@ -54,8 +73,7 @@ Per smembrare un animale serve un coltello: vedi [Scuoiare e smembrare](/wiki/sc
 | Cavallo da soma (Pack Horse) | Pianure, stalle | 🟢 | Sì | 1 | 10 hides, carne |
 | Lama (Llama) | Pianure collinari, [montagne](/wiki/bioma-montagne) | 🟢 | Sì | 1 | 12 hides, lana, carne |
 | Lama da soma (Pack Llama) | Stalle | 🟢 | Sì | 1 | 12 hides, lana, carne |
-| Ostard del deserto (Desert Ostard) | [Deserto](/wiki/bioma-deserto), pianure | 🟢 | Sì | 1 | 8 hides, carne, piume |
-| Ostard della foresta (Forest Ostard) | Foresta temperata e [profonda](/wiki/bioma-foresta-profonda) | 🟢 | Sì | 1 | 8 hides, carne, piume |
+| [Ostard](/wiki/animale-ostard) | Foresta temperata e [profonda](/wiki/bioma-foresta-profonda), pianure, savana, steppa, [deserto](/wiki/bioma-deserto) | 🟢 | Sì | 1 | 8 hides, carne, piume del suo colore |
 | Ostard frenetico (Frenzied Ostard) | Giungla, foresta profonda | 🔴 | Sì | 1 | 8 hides, carne, piume |
 | Ridgeback | Giungla, pianure lontane | 🟡 | Sì | 1 | 12 hides, carne |
 | Cavalluccio marino (Sea Horse) | Acque basse tropicali | 🟢 | Sì | 1 | Scaglie, carne di pesce |
@@ -100,12 +118,8 @@ Per smembrare un animale serve un coltello: vedi [Scuoiare e smembrare](/wiki/sc
 
 | Animale (UO) | Bioma | Aggressività | Domabile | Slot | Materiali |
 |--------------|-------|--------------|--------|------|-----------|
-| Lupo dei boschi (Timber Wolf) | Foresta temperata | 🔴 | Sì | 1 | 5 hides, carne |
-| Lupo grigio (Grey Wolf) | Foreste, pianure | 🔴 | Sì | 1 | 6 hides, carne |
-| Lupo bianco (White Wolf) | [Tundra](/wiki/bioma-tundra) | 🔴 | Sì | 1 | 6 hides, carne |
-| Lupo feroce (Dire Wolf) | Foresta profonda | 🔴 | Sì | 1 | 7 hides, carne |
-| Orso nero (Black Bear) | Foreste | 🟡 | Sì | 1 | 12 hides, carne |
-| Orso bruno (Brown Bear) | Foreste, montagne | 🟡 | Sì | 1 | 12 hides, carne |
+| [Lupo](/wiki/animale-lupo) (Wolf) | Foreste, pianure, steppa, brughiera, savana, [taiga](/wiki/bioma-taiga), [tundra](/wiki/bioma-tundra) | 🔴 | Sì | 1 | 6 hides, carne, pelliccia del suo colore |
+| [Orso](/wiki/animale-orso) (Bear) | Foreste, [taiga](/wiki/bioma-taiga), rive dei fiumi, montagne | 🟡 | Sì | 1 | 12 hides, carne, pelliccia del suo colore |
 | Orso grizzly (Grizzly Bear) | Foresta profonda, montagne | 🔴 | Sì | 1 | 14 hides, carne |
 | Orso polare (Polar Bear) | Tundra | 🔴 | Sì | 1 | 14 hides, carne |
 | Puma (Cougar) | Pianure, montagne | 🔴 | Sì | 1 | 10 hides, carne |
@@ -178,7 +192,7 @@ Per smembrare un animale serve un coltello: vedi [Scuoiare e smembrare](/wiki/sc
 
 Ogni scheda descrive mitologia, habitat e tutti i materiali che la creatura dà, da viva e da morta, con lo strumento necessario (vedi [Materiali delle creature](/wiki/materiali-creature)).
 
-[Alligatore](/wiki/animale-alligatore) · [Aquila](/wiki/animale-aquila) · [Cane](/wiki/animale-cane) · [Capra](/wiki/animale-capra) · [Capra di montagna](/wiki/animale-capra-di-montagna) · [Cavallo](/wiki/animale-cavallo) · [Cervo](/wiki/animale-cervo) · [Cervo rosso](/wiki/animale-cervo-rosso) · [Cinghiale](/wiki/animale-cinghiale) · [Coniglio](/wiki/animale-coniglio) · [Corvo](/wiki/animale-corvo) · [Delfino](/wiki/animale-delfino) · [Gallina](/wiki/animale-gallina) · [Gatto](/wiki/animale-gatto) · [Gorilla](/wiki/animale-gorilla) · [Lama](/wiki/animale-lama) · [Leopardo delle nevi](/wiki/animale-leopardo-delle-nevi) · [Lepre](/wiki/animale-lepre) · [Lontra](/wiki/animale-lontra) · [Lucertola di lava](/wiki/animale-lucertola-di-lava) · [Lupo bianco](/wiki/animale-lupo-bianco) · [Lupo grigio](/wiki/animale-lupo-grigio) · [Maiale](/wiki/animale-maiale) · [Marmotta](/wiki/animale-marmotta) · [Mucca](/wiki/animale-mucca) · [Orso bruno](/wiki/animale-orso-bruno) · [Orso grizzly](/wiki/animale-orso-grizzly) · [Orso nero](/wiki/animale-orso-nero) · [Orso polare](/wiki/animale-orso-polare) · [Ostard del deserto](/wiki/animale-ostard-del-deserto) · [Ostard della foresta](/wiki/animale-ostard-della-foresta) · [Ostard frenetico](/wiki/animale-ostard-frenetico) · [Pantera](/wiki/animale-pantera) · [Pecora](/wiki/animale-pecora) · [Puma](/wiki/animale-puma) · [Rana toro](/wiki/animale-rana-toro) · [Ratto](/wiki/animale-ratto) · [Ratto gigante](/wiki/animale-ratto-gigante) · [Rospo gigante](/wiki/animale-rospo-gigante) · [Saiga](/wiki/animale-saiga) · [Serpente](/wiki/animale-serpente) · [Serpente del ghiaccio](/wiki/animale-serpente-del-ghiaccio) · [Serpente gigante](/wiki/animale-serpente-gigante) · [Serpente gigante del ghiaccio](/wiki/animale-serpente-gigante-del-ghiaccio) · [Toro](/wiki/animale-toro) · [Tricheco](/wiki/animale-tricheco) · [Uccello](/wiki/animale-uccello)
+[Alligatore](/wiki/animale-alligatore) · [Aquila](/wiki/animale-aquila) · [Cane](/wiki/animale-cane) · [Capra](/wiki/animale-capra) · [Capra di montagna](/wiki/animale-capra-di-montagna) · [Cavallo](/wiki/animale-cavallo) · [Cervo](/wiki/animale-cervo) · [Cervo rosso](/wiki/animale-cervo-rosso) · [Cinghiale](/wiki/animale-cinghiale) · [Coniglio](/wiki/animale-coniglio) · [Corvo](/wiki/animale-corvo) · [Delfino](/wiki/animale-delfino) · [Gallina](/wiki/animale-gallina) · [Gatto](/wiki/animale-gatto) · [Gorilla](/wiki/animale-gorilla) · [Lama](/wiki/animale-lama) · [Leopardo delle nevi](/wiki/animale-leopardo-delle-nevi) · [Lepre](/wiki/animale-lepre) · [Lontra](/wiki/animale-lontra) · [Lucertola di lava](/wiki/animale-lucertola-di-lava) · [Lupo](/wiki/animale-lupo) · [Maiale](/wiki/animale-maiale) · [Marmotta](/wiki/animale-marmotta) · [Mucca](/wiki/animale-mucca) · [Orso](/wiki/animale-orso) · [Orso grizzly](/wiki/animale-orso-grizzly) · [Orso polare](/wiki/animale-orso-polare) · [Ostard](/wiki/animale-ostard) · [Ostard frenetico](/wiki/animale-ostard-frenetico) · [Pantera](/wiki/animale-pantera) · [Pecora](/wiki/animale-pecora) · [Puma](/wiki/animale-puma) · [Rana toro](/wiki/animale-rana-toro) · [Ratto](/wiki/animale-ratto) · [Ratto gigante](/wiki/animale-ratto-gigante) · [Rospo gigante](/wiki/animale-rospo-gigante) · [Saiga](/wiki/animale-saiga) · [Serpente](/wiki/animale-serpente) · [Serpente del ghiaccio](/wiki/animale-serpente-del-ghiaccio) · [Serpente gigante](/wiki/animale-serpente-gigante) · [Serpente gigante del ghiaccio](/wiki/animale-serpente-gigante-del-ghiaccio) · [Toro](/wiki/animale-toro) · [Tricheco](/wiki/animale-tricheco) · [Uccello](/wiki/animale-uccello)
 
 ---
 

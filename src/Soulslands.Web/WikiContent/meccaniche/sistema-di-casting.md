@@ -16,9 +16,10 @@ Il sistema di lancio degli incantesimi di Soulslands, ereditato da Cursed Souls,
 
 Vale per [Magery](/wiki/skill-magery), [Necromancy](/wiki/skill-necromancy) e le altre scuole di magia.
 
-Gli incantesimi sono di due tipi, e la pagina di ogni incantesimo dice quale:
+Gli incantesimi sono di tre tipi, e la pagina di ogni incantesimo dice quale:
 - **A bersaglio**: seguono le quattro fasi qui sotto. Il colpo parte contro il bersaglio scelto, con un proiettile che lo insegue oppure con un effetto che lo raggiunge subito.
 - **Liberi**: si mirano come un arco in Minecraft (vedi [Archery](/wiki/skill-archery)). Dopo la concentrazione il proiettile parte verso il punto in cui guardi e colpisce la prima cosa che incontra, oppure si perde nel vuoto. Senza bersaglio non c'è la verifica della fase 4.
+- **Su un punto**: non agiscono su qualcuno ma in un posto, e lo scegli tu: quello che guardi, dove sei tu o dove si trova il tuo bersaglio. Conta il momento in cui l'incantesimo parte, non quello del clic. Il primo sarà [Teleport](/wiki/skill-magery#teleport), poi verranno [muri, campi e aree](#muri-campi-e-aree).
 
 ---
 
@@ -31,15 +32,21 @@ Il lancio segue 4 fasi. Come tutto il combattimento è deterministico ([Regole d
 
 | Comando | Cosa fa |
 |---------|---------|
-| **Tasto destro** | Apre e chiude il libro. Una porta, una cassa o una lampada che stai mirando vengono prima |
-| **Rotella**, a libro aperto | Sfoglia: la scelta passa dall'incantesimo della pagina sinistra a quello della destra, poi alle pagine dopo |
+| **Tasto destro** | Apre e chiude il libro. Se miri qualcosa che si usa (una porta, una cassa, una lampada, una stazione, una borsa o un cadavere a terra) quella viene prima. Una persona o un animale davanti a te invece non contano: il libro si apre lo stesso |
+| **Rotella**, a libro aperto | Sfoglia: la scelta passa dall'incantesimo della pagina sinistra a quello della destra, poi alle pagine dopo. All'ultima pagina si ferma, non ricomincia da capo |
 | **Numeri da `1` a `8`**, a libro aperto | Vanno al cerchio con quel numero; premuto di nuovo, lo stesso numero passa all'incantesimo dopo dello stesso cerchio |
 | **Tasto sinistro**, a libro aperto o chiuso | Lancia l'incantesimo scelto su chi miri |
 | **`G` tenuto premuto + tasto sinistro** | Lo lancia su te stesso |
+| **`Alt`**, a libro aperto | Mostra il puntatore: con un clic scegli una pagina o un incantesimo. Un clic nel libro non lancia mai |
+| **`Esc`**, a libro aperto | Chiude il libro |
 
-A libro aperto cammini, corri e miri come sempre. Quando lo chiudi, la rotella e i numeri tornano alla barra rapida e l'incantesimo scelto resta scelto. Con il libro in mano il tasto sinistro non scava e non dà pugni. In alternativa lanci da una [macro](/wiki/macro). Gli incantesimi non vanno mai sulla barra rapida.
+**Ogni pagina è un incantesimo.** Ci leggi quanto mana costa, che livello chiede, quanti reagenti hai e, se adesso non partirebbe, il motivo: per esempio che indossi un pezzo di armatura o che ti manca un reagente. La pagina scelta ha il **segnalibro**.
 
-> 🚧 **Non ancora nel gioco:** il libro aperto e i tasti di questa pagina arrivano con la magia.
+A libro aperto cammini, corri e miri come sempre, e nessun colpo ricevuto lo chiude o volta pagina: si chiude da solo soltanto quando lascia la tua mano. Quando lo chiudi, la rotella e i numeri tornano alla barra rapida e l'incantesimo scelto resta scelto: lo leggi accanto al globo del mana. Con il libro in mano il tasto sinistro non scava e non dà pugni. In alternativa lanci da una [macro](/wiki/macro). Gli incantesimi non vanno mai sulla barra rapida.
+
+**Un clic è un lancio solo**, anche se tieni premuto. Se è presto, perché un altro incantesimo sta finendo o il bersaglio è un passo troppo lontano, tenendo premuto il lancio aspetta il suo momento. Il tasto sinistro non interrompe mai un incantesimo in corso.
+
+> 🚧 **Non ancora nel gioco (versione 0.2.0):** il libro aperto, i tasti di questa pagina e i [primi diciannove incantesimi](/wiki/skill-magery#i-primi-incantesimi) sono pronti e arrivano con una versione successiva. Vengono dopo: lanciare da una pergamena, le macro e gli incantesimi su un punto.
 
 Quando lanci, il gioco controlla che:
 - tu sia vivo e in grado di lanciare;
@@ -76,20 +83,25 @@ Il bersaglio lo scegli con il tasto che premi (**deciso da Aruto, 23/12/2026 e 2
 | `G` tenuto premuto, con uno dei due qui sopra | **Te stesso**. Prima del clic un segno ti avverte che è su di te |
 | `J` | **L'ultimo bersaglio** |
 
+Prima del clic vedi su chi va: un **contorno** segna chi verrebbe colpito, con una forma diversa per gli incantesimi che aiutano. Mentre tieni premuto `G` il contorno passa a te.
+
+Un incantesimo **su un punto** non ha bisogno di nessuno nel mirino: senza bersaglio va dove guardi. Con `G` va dove sei tu, con `J` dove si trova l'ultimo che hai colpito.
+
 Una pergamena si lancia con `Y` o con `J`, non con il tasto sinistro. Chi vuole un tasto solo per lanciare su di sé lo può scegliere nelle opzioni: di partenza quell'azione non ne ha.
 
-**Su chi lanciare lo decidi tu** (**deciso da Aruto, 24/12/2026**): un amico, un nemico, un mostro, un animale o te stesso. Vale anche per *Protection* e *Reactive Armor*, che in Ultima Online sono solo per chi li lancia. Il bersaglio resta lo stesso fino alla fine del lancio. Se lì non c'è nessuno, l'incantesimo non parte e **non costa nulla**, anche se è una cura: nessun incantesimo sceglie il bersaglio da solo.
+**Su chi lanciare lo decidi tu** (**deciso da Aruto, 24/12/2026**): un amico, un nemico, un mostro, un animale o te stesso. Vale anche per *Protection* e *Reactive Armor*, che in Ultima Online sono solo per chi li lancia. Il bersaglio resta lo stesso fino alla fine del lancio. Se lì non c'è nessuno, un incantesimo a bersaglio non parte e **non costa nulla**, anche se è una cura: nessun incantesimo sceglie il bersaglio da solo.
 
 **Ogni incantesimo che agisce su qualcuno si può lanciare su sé stessi, anche uno che fa male** (**deciso da Aruto, 24/12/2026**): contro gli errori ci sono il tasto da tenere premuto e il segno che vedi prima del clic, non un divieto. Quelli **liberi** partono verso il punto in cui guardi; con `G` colpiscono te, e `J` con loro non fa nulla. Al contrario, *Polymorph* e *Incognito*, che arriveranno più avanti, funzioneranno **solo su chi li lancia**.
 
 **L'ultimo bersaglio** sono in realtà due, che il gioco ricorda separati: l'ultimo che hai **colpito**, per gli incantesimi che fanno male, e l'ultimo che hai **aiutato**, per le cure e gli altri aiuti. Così curare un amico non lo rende mai il bersaglio del colpo dopo. Il gioco dimentica ognuno dei due quando muore, quando muori tu o lasci il mondo, e dopo 10 secondi in cui non lo vedi. Se non lo vedi l'incantesimo non parte, e il gioco non ti dice mai dove si trova.
 
-Puoi bersagliare solo ciò che **vedi**: ciò che è fuori dal campo visivo del personaggio (le zone in grigio) o dietro blocchi solidi non è selezionabile. Muri, campi e incantesimi ad area hanno regole proprie: vedi [Muri, campi e aree](#muri-campi-e-aree).
+Puoi bersagliare solo ciò che **vedi**: ciò che è fuori dal campo visivo del personaggio (le zone in grigio) o dietro blocchi solidi non è selezionabile. Un incantesimo passa attraverso sbarre, saracinesche e recinzioni, come un colpo o una freccia; un vetro, le foglie e una porta chiusa lo fermano. Muri, campi e incantesimi ad area hanno regole proprie: vedi [Muri, campi e aree](#muri-campi-e-aree).
 
 ### Fase 3 — Concentrazione
 Dopo la scelta del bersaglio il personaggio si concentra:
 - pronuncia il **mantra** dell'incantesimo;
 - le mani mostrano l'**animazione** di lancio;
+- una **barra** sotto il mirino mostra quanto manca;
 - la durata dipende dal **cerchio** e dal tuo **Faster Casting**.
 
 **Puoi muoverti liberamente** durante questa fase: non sei bloccato come nel lancio tradizionale.
@@ -118,6 +130,8 @@ Se **tutto è valido**: l'incantesimo colpisce, mana e reagenti vengono consumat
 Un incantesimo a bersaglio che è partito **non si schiva**: né una capriola né un muro lo fermano (**deciso da Aruto, 23/12/2026**). Chi è attaccato deve colpire il mago in tempo, o essere fuori vista quando la concentrazione finisce. Gli incantesimi liberi, mirati come un arco, possono invece mancare.
 
 Se il **bersaglio non è più valido**: l'incantesimo fallisce. Perdi **metà del mana**; i **reagenti restano** nello zaino, perché si consumano solo quando l'incantesimo parte.
+
+Un incantesimo **su un punto** cerca il suo posto in questo momento, da dove sei e da dove guardi adesso (vedi [Teleport](/wiki/skill-magery#teleport)).
 
 **Nessun tempo di ricarica**: subito dopo puoi lanciarne un altro.
 
@@ -174,7 +188,7 @@ Una pergamena ha **due usi**, e tutti e due la consumano:
 | Uso | Come | Cosa costa |
 |-----|------|-----------|
 | **Lanciarla** | La lanci una volta, senza libro, senza reagenti, **senza armatura** e **con tutte e due le mani vuote**: mentre la leggi la tieni in mano, e prende il posto dei reagenti. Con il libro in mano il lancio viene rifiutato, e il gioco ti dice cosa mettere via | Mana, skill, bersaglio e tempi sono quelli di un lancio dal libro. La pergamena si consuma solo quando l'incantesimo parte: se il lancio è interrotto, annullato o il bersaglio non è più valido, la pergamena resta tua e perdi metà del mana come sempre |
-| **Scriverla nel libro** | La usi su un libro degli incantesimi della sua skill (una pergamena di Magery su un libro di Magery) | La pergamena sparisce e il suo incantesimo resta nel libro: da quel momento lo lanci dal libro, con i reagenti |
+| **Scriverla nel libro** | La trascini su un libro degli incantesimi della sua skill (una pergamena di Magery su un libro di Magery), nello zaino o aperto | La pergamena sparisce e il suo incantesimo resta nel libro: da quel momento lo lanci dal libro, con i reagenti |
 
 Dal libro lanci solo gli incantesimi che contiene, e solo se lo hai in mano. Le pergamene si scrivono con [Inscription](/wiki/skill-inscription), se hai l'incantesimo nel tuo libro e il livello per lanciarlo, o si trovano nel bottino di alcune creature.
 
@@ -269,6 +283,7 @@ Contro altri maghi ti rende più sicuro ma più lento; contro i guerrieri non se
 - **Usa il terreno**: lancia da dietro una copertura, sali su un rialzo, metti un blocco tra te e un guerriero che ti carica.
 - Sotto pressione puoi **annullare** il lancio: perdi metà del mana, come se ti interrompessero, ma scegli tu quando e puoi subito spostarti o lanciarne un altro.
 - Niente tempo di ricarica: se non vieni interrotto puoi lanciare in rapida successione.
+- Una freccia arriva più lontano di qualsiasi incantesimo, e resta così (**deciso da Aruto, 25/12/2026**): un mago ha tanti incantesimi, e sta a te usarli. Contro un arciere la risposta sarà [Teleport](/wiki/skill-magery#teleport), per fuggire o per arrivargli davanti.
 
 ### Per i guerrieri
 - **Resta addosso** ai maghi: ogni colpo fisico li interrompe.
@@ -306,7 +321,7 @@ R: Cambiando modalità guerra/pace, lanciando un altro incantesimo con `Y` o `J`
 R: No. Il danno che arriva nel tempo (veleno, fiamme che bruciano addosso, fame e sete) non interrompe mai. Il danno fisico (colpi, frecce, cadute, esplosioni) interrompe sempre, anche con *Protection*; il danno diretto di un incantesimo nemico interrompe, a meno che tu abbia *Protection* attivo.
 
 **D: Posso lanciare un incantesimo che non è nel mio libro?**
-R: Solo da una pergamena di quell'incantesimo, se hai il livello del suo cerchio; si consuma quando l'incantesimo parte. Per averlo nel libro usa la pergamena sul libro (vedi [Libro e pergamene](#libro-e-pergamene)).
+R: Solo da una pergamena di quell'incantesimo, se hai il livello del suo cerchio; si consuma quando l'incantesimo parte. Per averlo nel libro trascina la pergamena sul libro (vedi [Libro e pergamene](#libro-e-pergamene)).
 
 **D: Posso lanciare con l'armatura addosso?**
 R: No, né dal libro né da una pergamena (vedi [Niente magia in armatura](#niente-magia-in-armatura)). Vesti, vestiti e gioielli vanno bene.

@@ -66,7 +66,7 @@ Le specie sono descritte in [Alberi](/wiki/alberi), i legni in [Legni](/wiki/leg
 | Orc Captain, Orc Lord | Fortezze orchesche | Sì |
 | Ettin | Sempre, raro | Sì |
 | Reaper (albero mietitore), Corpser | Sempre | Sì |
-| Lupi dei boschi, dire wolf | Sempre | Sì |
+| [Lupi](/wiki/animale-lupo), in branco e solitari | Sempre | Sì |
 | Orso grizzly | Sempre | Sì |
 | Ragno gigante | Notte e zone buie | Sì |
 | Wisp | Notte, raro | Variabile |

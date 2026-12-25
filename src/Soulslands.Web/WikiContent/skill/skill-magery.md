@@ -26,7 +26,7 @@ visibility: Pubblica
 
 **Magery** è la magia arcana classica: otto **cerchi** di incantesimi, scritti in un libro e lanciati consumando **mana** e **reagenti**. Più è alta, più cerchi puoi lanciare e meno mana spendi per ogni incantesimo.
 
-Un libro degli incantesimi nuovo è **vuoto**: ogni incantesimo ci entra da una **pergamena magica** di Magery, che usi sul libro e che si consuma. Una pergamena si può anche lanciare una volta, senza libro e senza reagenti. Tutti i dettagli in [Sistema di casting](/wiki/sistema-di-casting#libro-e-pergamene) (**deciso da Aruto, 20/12/2026**).
+Un libro degli incantesimi nuovo è **vuoto**: ogni incantesimo ci entra da una **pergamena magica** di Magery, che trascini sul libro e che si consuma. Una pergamena si può anche lanciare una volta, senza libro e senza reagenti. Tutti i dettagli in [Sistema di casting](/wiki/sistema-di-casting#libro-e-pergamene) (**deciso da Aruto, 20/12/2026**).
 
 | Cerchio | Magery richiesta | Esempi | Costo in mana | Potenza |
 |---------|------------------|--------|---------------|---------|
@@ -54,9 +54,9 @@ Il lancio degli incantesimi segue il [Sistema di casting](/wiki/sistema-di-casti
 
 ## 📖 I primi incantesimi
 
-> 🚧 **Non ancora nel gioco:** la magia arriva con questi diciannove incantesimi dei primi quattro cerchi. Gli altri vengono dopo. I numeri sono valori di partenza, da bilanciare.
+> 🚧 **Non ancora nel gioco (versione 0.2.0):** la magia arriva con diciannove incantesimi dei primi quattro cerchi, già pronti: tutti quelli della tabella tranne *Teleport*, che viene dopo. Poi verranno gli altri. I numeri sono valori di partenza, da bilanciare.
 
-Sono gli incantesimi di Ultima Online come li aveva Cursed Souls (**deciso da Aruto, 24/12/2026**). Ognuno si può lanciare su un amico, un nemico, una creatura o te stesso, fino a 10 blocchi, e consuma uno di ogni reagente. Al danno va tolta l'armatura del bersaglio.
+Sono gli incantesimi di Ultima Online come li aveva Cursed Souls (**deciso da Aruto, 24/12/2026**). Ognuno si può lanciare su un amico, un nemico, una creatura o te stesso, fino a 10 blocchi (*Teleport* ha regole sue, vedi [sotto](#teleport)), e consuma uno di ogni reagente. Al danno va tolta l'armatura del bersaglio.
 
 | Incantesimo | Cerchio | Reagenti | Effetto |
 |-------------|---------|----------|---------|
@@ -76,16 +76,37 @@ Sono gli incantesimi di Ultima Online come li aveva Cursed Souls (**deciso da Ar
 | **Bless** | 3 | Aglio, mandragora | +10 STR, DEX e INT per 2 minuti |
 | **Fireball** | 3 | Perla nera | 22 + INT/10 danni da fuoco, con un proiettile che insegue |
 | **Poison** | 3 | Belladonna | Veleno: 30 danni in 30 secondi |
+| **Teleport** | 3 | Muschio sanguigno, mandragora | Ti porta fino a 11 blocchi, dove guardi quando l'incantesimo parte |
 | **Curse** | 4 | Aglio, belladonna, cenere sulfurea | -10 STR, DEX e INT per 2 minuti |
 | **Greater Heal** | 4 | Aglio, ginseng, mandragora, seta di ragno | Cura 38 + INT/10 |
 | **Lightning** | 4 | Mandragora, cenere sulfurea | 25 + INT/10 danni da energia, subito |
 
-Dove si trovano i reagenti: [Reagenti nel mondo](/wiki/blocchi#reagenti-nel-mondo).
+Dove si trovano i reagenti: [Reagenti nel mondo](/wiki/blocchi#reagenti-nel-mondo). Come si lanciano, tasto per tasto: [Sistema di casting](/wiki/sistema-di-casting#come-funziona).
+
+### Teleport
+
+> 🚧 **Non ancora nel gioco:** arriva dopo i primi diciannove incantesimi. I numeri sono valori di partenza.
+
+È la risposta del mago all'arciere (**deciso da Aruto, 25/12/2026**): per fuggire, o per arrivargli davanti. Costa 9 mana (7 a Magery 40.0, 6 a 100.0) e si lancia in un secondo e mezzo, anche camminando o correndo.
+
+| Come lo lanci | Dove arrivi |
+|---------------|-------------|
+| Senza nessuno nel mirino | **Dove guardi**: sul blocco che guardi se c'è posto, altrimenti a terra sotto il punto in cui finisce il tuo sguardo, fino a 11 blocchi |
+| Su qualcuno | **Davanti a lui**, dove si trova quando l'incantesimo parte. Se intanto si è allontanato, lo segui fin dove l'incantesimo arriva |
+| Su te stesso (`G`) | Resti dove sei. Se stavi cadendo, la caduta ricomincia da lì |
+
+- **Conta il momento in cui l'incantesimo parte**, non quello del clic: mentre ti concentri puoi girarti e scegliere ancora. Un segno a terra ti mostra dove arriveresti.
+- **Passa tra le sbarre**: inferriate, recinzioni e la saracinesca di un castello non lo fermano; vetri, muri, foglie, tetti e porte chiuse sì (**deciso da Aruto, 25/12/2026**).
+- Non arrivi mai dentro un blocco o dentro qualcuno. Se lì non c'è posto ti fermi prima.
+- Se sotto non c'è terra entro 11 blocchi arrivi **in aria e cadi**; se guardi la lava, arrivi nella lava. Il segno te lo mostra prima, ma la scelta è tua.
+- Una caduta finisce: chi parte prima di toccare terra non si fa male. Il fuoco e il veleno che hai addosso restano.
+- **Chi porta tanto peso da non poter camminare non si teletrasporta** (**deciso da Aruto, 25/12/2026**). Nessuno viene con te, nemmeno i tuoi servitori.
+- **Una freccia già in volo ti manca, un incantesimo già partito no**: ti trova anche nel posto nuovo.
 
 ## 🧱 Nel mondo a voxel
 
 Nel mondo a voxel la magia rispetta il terreno: ogni incantesimo mirato richiede **linea di vista** sul bersaglio, e i blocchi solidi la interrompono. Alcuni incantesimi interagiscono con il mondo:
-- **Teletrasporto e Recall** ti spostano su blocchi liberi e calpestabili; non puoi comparire dentro un muro.
+- **Teleport** ti porta dove guardi, mai dentro un blocco (non ancora nel gioco, vedi [Teleport](#teleport)); **Recall** ti sposterà su blocchi liberi e calpestabili (non ancora nel gioco).
 - I **campi** (Wall of Stone, Fire Field, Energy Field) si appoggiano al terreno e sono perfetti per chiudere un corridoio scavato. Li lanci sul punto che guardi, su di te o sul bersaglio (non ancora nel gioco, vedi [Muri, campi e aree](/wiki/sistema-di-casting#muri-campi-e-aree)).
 - **Earthquake** scuote l'area attorno al mago e colpisce tutti tranne lui, amici compresi, ma **non rompe nessun blocco** (non ancora nel gioco).
 - **Night Sight** è preziosissimo nelle [grotte e nel sottosuolo](/wiki/grotte-e-sottosuolo), dove la luce del sole non arriva.
@@ -95,6 +116,8 @@ I reagenti si raccolgono nei biomi (vedi [Biomi](/wiki/biomi)) o si comprano dai
 ## 📈 Come sale
 
 Magery sale **usandola**, fino a un massimo di **100.0**. Tutto quello che finisci insegna, e insegna quanto il lavoro che ti è costato; solo ciò che ha piazzato un giocatore non insegna nulla (**deciso da Aruto, 23/12/2026**). Non ci sono attese tra un guadagno e l'altro né limiti per chi si allena sempre nello stesso posto: da 0.0 a 100.0 servono circa **40 ore** di lavoro, pause escluse. La skill deve essere impostata su **Su** (freccia in alto); se hai raggiunto il cap totale, perché salga deve scenderne un'altra impostata su **Giù**. Regole generali nella [panoramica delle skill](/wiki/skill).
+
+**Aiutare un animale insegna quanto aiutare un amico** (**deciso da Aruto, 25/12/2026**): un mago da solo può allenarsi anche su una mucca.
 
 | Livello | Come allenarla |
 |---------|----------------|

@@ -96,8 +96,8 @@ Un'isola coperta di neve nei mari del nord, circondata da lastre di ghiaccio e i
 | **Dove** | Oceani freddi e ghiacciati (`cold_ocean`, `frozen_ocean`) |
 | **Blocchi** | Neve (`snow`, `snow_layer`), ghiaccio (`ice`) sulle pozze e lungo la riva, ghiaccio compatto (`packed_ice`) e ghiaccio di ghiacciaio (`glacier_ice`) nei ghiacciai, ghiaia (`gravel`) e pietra (`stone`) sulle coste |
 | **Alberi** | Pini di brina (`frost_pine`), rari; abeti rossi (`spruce`) nelle valli riparate |
-| **Di giorno** | [Orsi polari](/wiki/animale-orso-polare), [trichechi](/wiki/animale-tricheco) e foche sulla riva, [lupi bianchi](/wiki/animale-lupo-bianco); [leopardi delle nevi](/wiki/animale-leopardo-delle-nevi) all'alba e al tramonto |
-| **Di notte** | Lupi bianchi, [troll del gelo](/wiki/mostro-troll-del-gelo), [elementali della neve](/wiki/mostro-elementale-della-neve) durante le bufere; i trichechi tornano in acqua |
+| **Di giorno** | [Orsi polari](/wiki/animale-orso-polare), [trichechi](/wiki/animale-tricheco) e foche sulla riva, [lupi](/wiki/animale-lupo); [leopardi delle nevi](/wiki/animale-leopardo-delle-nevi) all'alba e al tramonto |
+| **Di notte** | Lupi, [troll del gelo](/wiki/mostro-troll-del-gelo), [elementali della neve](/wiki/mostro-elementale-della-neve) durante le bufere; i trichechi tornano in acqua |
 | **Risorse** | [Frostwood](/wiki/legno-frostwood), avorio e grasso di tricheco, pelli; nel sottosuolo [Bronze](/wiki/minerale-bronze) e [Silver](/wiki/minerale-silver) più frequenti, come nella tundra |
 | **Strutture tipiche** | Caverne di ghiaccio (dungeon), villaggi abbandonati, relitti imprigionati nel ghiaccio |
 
@@ -236,7 +236,7 @@ Le isole dei funghi non hanno alberi: i funghi giganti non danno legno. Tutte le
 | Serpente marino, kraken | Acque intorno alle isole | Sì |
 | Wyvern, Hiryu | Isole rocciose e faraglioni | Sì |
 | Lucertole di lava, elementali del fuoco, drake | Isole vulcaniche | Sì |
-| Orsi polari, lupi bianchi, troll del gelo | Isole ghiacciate | Sì |
+| Orsi polari, lupi, troll del gelo | Isole ghiacciate | Sì |
 | Trichechi, foche | Isole ghiacciate, scogli dei mari freddi | No |
 | Wisp | Isole dei funghi, di notte | Variabile |
 | Cavallucci marini, delfini | Lagune e canali degli arcipelaghi | No |

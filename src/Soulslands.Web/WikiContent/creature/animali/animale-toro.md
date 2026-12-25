@@ -81,7 +81,7 @@ Si ottengono smembrando il corpo (vedi [Scuoiare e smembrare](/wiki/scuoiare-e-s
 
 ## 💡 Consigli
 
-- Non attaccare un toro se hai pochi punti vita: carica forte e insegue a lungo.
+- Non attaccare un toro se hai pochi punti vita: colpisce forte e insegue a lungo. Più avanti caricherà come il [cinghiale](/wiki/animale-cinghiale#la-carica).
 - Il cuore di toro è raro: gli alchimisti lo pagano bene, conviene tenerlo anche se non pratichi [Alchemy](/wiki/skill-alchemy).
 
 ---

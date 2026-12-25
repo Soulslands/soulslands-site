@@ -75,7 +75,7 @@ Il legno scarseggia: nella brughiera si scalda la casa con la torba. Vedi [Alber
 | [Arpia](/wiki/mostro-arpia) (Harpy) | Giorno, sugli spuntoni rocciosi | Sì |
 | [Brigante](/wiki/mostro-brigante) | Sempre, più di notte; negli accampamenti lungo i sentieri | Sì |
 | [Elementale dell'aria](/wiki/mostro-elementale-dell-aria) | Solo durante i temporali | Sì |
-| [Lupo grigio](/wiki/animale-lupo-grigio) | Notte | Sì |
+| [Lupo](/wiki/animale-lupo) | Notte | Sì |
 | [Wisp](/wiki/mostro-wisp) | Notte, e anche di giorno con la nebbia; soprattutto intorno ai cerchi di pietre | Variabile |
 | [Spettro](/wiki/mostro-spettro) (Spectre) | Notte, e anche di giorno con la nebbia | Sì |
 | [Senza testa](/wiki/mostro-headless-one) (Headless One) | Notte | Sì |

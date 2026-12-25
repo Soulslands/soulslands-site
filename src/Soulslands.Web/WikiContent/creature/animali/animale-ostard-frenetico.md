@@ -12,7 +12,7 @@ visibility: Pubblica
 
 ## 📜 Descrizione
 
-L'ostard frenetico è la variante selvaggia e aggressiva degli ostard: più grande, con una cresta di piume rosse e artigli lunghi e affilati. Vive nelle giungle e nelle foreste più fitte e **attacca a vista** chiunque entri nel suo territorio, mordendo e graffiando con furia. Domarlo è difficile, ma chi ci riesce ottiene una cavalcatura che combatte al suo fianco e un trofeo che pochi possono esibire.
+L'ostard frenetico è il parente selvaggio e aggressivo dell'[ostard](/wiki/animale-ostard): più grande, con una cresta di piume rosse e artigli lunghi e affilati. Vive nelle giungle e nelle foreste più fitte e **attacca a vista** chiunque entri nel suo territorio, mordendo e graffiando con furia. Domarlo è difficile, ma chi ci riesce ottiene una cavalcatura che combatte al suo fianco e un trofeo che pochi possono esibire.
 
 ---
 
@@ -34,7 +34,7 @@ L'ostard frenetico è la variante selvaggia e aggressiva degli ostard: più gran
 | **Pericolo** | ⭐⭐ |
 | **HP** | 105 |
 | **Domabile** | Sì, da 0.0 (1 slot); la skill accorcia solo il tempo |
-| **Varianti** | [Ostard della foresta](/wiki/animale-ostard-della-foresta), [Ostard del deserto](/wiki/animale-ostard-del-deserto) |
+| **Parente** | L'[ostard](/wiki/animale-ostard), che è pacifico |
 
 ---
 
@@ -79,8 +79,8 @@ Si ottengono smembrando il corpo (vedi [Scuoiare e smembrare](/wiki/scuoiare-e-s
 ## 💡 Consigli
 
 - Non entrare in giungla senza armatura: gli ostard frenetici attaccano in coppia e inseguono a lungo.
-- Per domarlo servono 77.1 di [Animal Taming](/wiki/skill-animal-taming): un [tamer](/wiki/classe-tamer) principiante deve prima allenarsi sugli ostard della foresta e del deserto.
+- Si doma da 0.0 come gli altri, ma attacca a vista: un [tamer](/wiki/classe-tamer) principiante fa meglio ad allenare prima [Animal Taming](/wiki/skill-animal-taming) sugli ostard pacifici.
 
 ---
 
-*Vedi anche: [Animali](/wiki/animali) | [Ostard della foresta](/wiki/animale-ostard-della-foresta) | [Ostard del deserto](/wiki/animale-ostard-del-deserto) | [Materiali delle creature](/wiki/materiali-creature) | [Attrezzi](/wiki/attrezzi)*
+*Vedi anche: [Animali](/wiki/animali) | [Ostard](/wiki/animale-ostard) | [Materiali delle creature](/wiki/materiali-creature) | [Attrezzi](/wiki/attrezzi)*

@@ -57,9 +57,14 @@ Ogni ricetta ha un tempo base. Il tempo di lavoro è **tempo base × (1 − skil
 | 100.0 | metà del tempo base |
 
 - **Nessun fallimento**: se hai materiali, attrezzo e postazione il lavoro finisce, sempre. Non si spreca materiale e non esistono più i "lavori falliti".
+- **Costa pochissima stamina** (**deciso da Aruto, 24/12/2026**; non ancora nel gioco): 1 punto per ogni oggetto finito, come un blocco scavato. Se la stamina non basta il lavoro si fa lo stesso e il punto resta un debito. Un lavoro rifiutato o interrotto e smontare un oggetto non costano nulla.
 - **Nessuna ricetta bloccata**: puoi preparare qualsiasi ricetta da 0.0; sarà solo lenta. Ogni ricetta insegna a qualsiasi livello, e una lunga insegna più di una breve (vedi [Skill](/wiki/skill)).
 - **Nessuna qualità eccezionale**: un oggetto è identico chiunque lo fabbrichi (vedi [Qualità eccezionale](/wiki/qualita-eccezionale)).
 - Il bonus del Grand Master (+20.0) vale solo nelle sfide tra giocatori, non nel crafting.
+
+### Fabbricare a mano
+
+**Deciso da Aruto (24/12/2026); non ancora nel gioco, viene dopo l'alpha chiusa.** Chi vuole potrà lavorare con le sue mani: all'incudine ogni clic sarà un colpo di martello che dà forma al metallo, e alla fornace si terrà d'occhio la temperatura con il mantice. A mano si fa prima, ma è **sempre facoltativo**: chi preferisce preme e aspetta, come oggi. Sbagliare il ritmo non fa perdere niente, e con più skill bastano meno colpi.
 
 ---
 

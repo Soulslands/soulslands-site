@@ -99,6 +99,7 @@ Le città che genera il mondo si chiamano **feudi**: grandi città murate in sti
 - **Dentro le mura.** Il castello, una chiesa o cattedrale (i guaritori resuscitano lì), la piazza del mercato con la fontana, la taverna e la locanda (logout sicuro), le case degli NPC con piccoli giardini e qualche villa, le botteghe (fabbro, sarto, falegname, alchimista, costruttore di archi), la banca, la caserma, l'armeria e le scuderie, le sale delle gilde e delle scuole con gli istruttori di skill. C'è il santuario delle virtù (con virtù, colore e mantra) e le guardie con la zona protetta: vedi [Guardie cittadine](/wiki/guardie-cittadine). Niente moongate e niente colonne di confine.
 - **Stile.** Cambia con il bioma. Sulle coste e sulle isole grandi c'è il porto con il cantiere navale; sulle vette innevate il feudo è una fortezza su un altopiano, con mura lungo le creste e strade a tornanti, oppure una città in parte scavata nella roccia.
 - **Fuori dalle mura.** Ogni feudo pesca a caso tra campi e fattorie, mulini, un piccolo borgo e un fossato; alcuni non hanno nulla.
+- **Cosa gli sta vicino.** Villaggi, cimiteri, santuari del crocevia e, sulla costa, un faro acceso appartengono a una città, quindi nascono più spesso accanto a una (**deciso da Aruto, 24/12/2026**): in media qualche villaggio, uno o due cimiteri e un paio di santuari, a volte di più e a volte niente. Lontano dalle città sono più rari. Mostri e dungeon non seguono questa regola: vicino a una città non sono di meno.
 - **Nome.** Ogni feudo ha un nome medievale generato: compare quando ci entri, sui cartelli delle strade e sulle mappe disegnate con [Cartography](/wiki/skill-cartography). Il gioco non ha una mappa automatica del mondo.
 - **Rovine.** I feudi in rovina hanno le mura cadute, mostri e tesori. Intorno ci sono villaggi abbandonati e tratti di strada spezzati e invasi dalla vegetazione.
 - **Il signore.** Il feudo è governato da un signore NPC. Che una gilda possa conquistarlo è un'idea per più avanti, non ancora progettata (vedi [Città di gilda](/wiki/citta-di-gilda)).
@@ -249,14 +250,14 @@ Prima le strutture che compaiono in molti biomi, poi quelle tipiche di ciascun b
 |----------------|------|--------------------|-----------------|---------|---------|
 | **Piramide** `soulslands:pyramid` | Tra le dune, mezza sepolta | Rara; grande | Mummie, scheletri, scheletri maghi; boss: il Signore dei lich (Lich Lord), nella cripta sotto la piramide | Camera del tesoro sotto una botola, protetta da una trappola esplosiva: oro, gioielli antichi, gemme | 🧱 |
 | **Tomba del deserto** `soulslands:desert_tomb` | 5–15 blocchi sotto la sabbia: spesso la si scopre cadendoci dentro | Non comune; media | [Mummie](/wiki/mostro-mummia), scheletri, scorpioni | Gioielli antichi, bende antiche, oro | 🧱 |
-| **Oasi** `soulslands:oasis` | Avvallamenti tra le dune | Non comune; media | Ostard del deserto, serpenti | Acqua dolce, palme (`palm_log` e noci di cocco) | ⛏️ |
+| **Oasi** `soulslands:oasis` | Avvallamenti tra le dune | Non comune; media | Ostard, serpenti | Acqua dolce, palme (`palm_log` e noci di cocco) | ⛏️ |
 | **Carovaniera** `soulslands:caravanserai` | Nelle oasi più grandi | Rara; media | Mercante nomade, stalliere e poche guardie | Nessun bottino: pozzo, stalla e locanda, l'unico riparo sicuro del deserto | 🔒 |
 
 ### 🌅 Savana
 
 | Struttura e id | Dove | Rarità, dimensione | Abitanti e boss | Bottino | Blocchi |
 |----------------|------|--------------------|-----------------|---------|---------|
-| **Accampamento nomade** `soulslands:nomad_camp` | Lungo le piste della savana e del [deserto](/wiki/bioma-deserto), vicino a un pozzo o a un baobab | Non comune; media | Tende di pelle con 5–10 predoni nomadi ([briganti](/wiki/mostro-brigante)), [cavalli](/wiki/animale-cavallo) e [ostard del deserto](/wiki/animale-ostard-del-deserto) legati ai pali; capo: un predone con nome | Oro, merci rubate alle carovane, selle, otri d'acqua, mappe del tesoro di livello 1–2 | ⛏️ |
+| **Accampamento nomade** `soulslands:nomad_camp` | Lungo le piste della savana e del [deserto](/wiki/bioma-deserto), vicino a un pozzo o a un baobab | Non comune; media | Tende di pelle con 5–10 predoni nomadi ([briganti](/wiki/mostro-brigante)), [cavalli](/wiki/animale-cavallo) e [ostard](/wiki/animale-ostard) legati ai pali; capo: un predone con nome | Oro, merci rubate alle carovane, selle, otri d'acqua, mappe del tesoro di livello 1–2 | ⛏️ |
 | **Formicaio** (dei Solen) `soulslands:solen_hive` | Prati aridi: l'ingresso è un alto cumulo di `red_clay`, simile a un termitaio | Non comune; piccola in superficie | Formiche operaie e guerriere (Solen) | È l'ingresso di un formicaio: la regina custodisce la gelatina reale | 🧱 |
 
 ### 🏞️ Canyon rossi
@@ -279,7 +280,7 @@ Prima le strutture che compaiono in molti biomi, poi quelle tipiche di ciascun b
 
 | Struttura e id | Dove | Rarità, dimensione | Abitanti e boss | Bottino | Blocchi |
 |----------------|------|--------------------|-----------------|---------|---------|
-| **Capanna del cacciatore** `soulslands:trapper_cabin` | Rive di laghi e fiumi | Comune; piccola | Nessuno, è abbandonata; orsi e lupi grigi intorno | Pellicce, trappole, carne secca, un arco | ⛏️ |
+| **Capanna del cacciatore** `soulslands:trapper_cabin` | Rive di laghi e fiumi | Comune; piccola | Nessuno, è abbandonata; orsi e lupi intorno | Pellicce, trappole, carne secca, un arco | ⛏️ |
 | **Campo dei taglialegna** `soulslands:logging_camp` | Pendii di abeti e pini | Non comune; media | Nessuno di giorno; lupi di notte | Cataste di `spruce_log` e `pine_log`, assi, barili di resina, accette | ⛏️ |
 
 ### ❄️ Tundra

@@ -36,7 +36,7 @@ Il cane vive nelle città e nelle fattorie, dove gironzola tra le case e segue c
 | **Pericolo** | Nessuno |
 | **HP** | 20 |
 | **Domabile** | Sì, da 0.0 (1 slot); la skill accorcia solo il tempo |
-| **Variante** | [Lupo grigio](/wiki/animale-lupo-grigio), il suo antenato selvatico |
+| **Parente** | Il [lupo](/wiki/animale-lupo), il suo antenato selvatico |
 
 ---
 
@@ -82,4 +82,4 @@ Si ottengono smembrando il corpo (vedi [Scuoiare e smembrare](/wiki/scuoiare-e-s
 
 ---
 
-*Vedi anche: [Animali](/wiki/animali) | [Gatto](/wiki/animale-gatto) | [Lupo grigio](/wiki/animale-lupo-grigio) | [Materiali delle creature](/wiki/materiali-creature) | [Attrezzi](/wiki/attrezzi)*
+*Vedi anche: [Animali](/wiki/animali) | [Gatto](/wiki/animale-gatto) | [Lupo](/wiki/animale-lupo) | [Materiali delle creature](/wiki/materiali-creature) | [Attrezzi](/wiki/attrezzi)*

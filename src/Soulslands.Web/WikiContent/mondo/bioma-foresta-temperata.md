@@ -66,8 +66,8 @@ Le specie sono descritte in [Alberi](/wiki/alberi), i legni in [Legni](/wiki/leg
 | Creatura | Quando | Ostile |
 |----------|--------|--------|
 | Cervo (Hind), Grande cervo (Great Hart), coniglio, scoiattolo, uccelli | Giorno | No |
-| Lupo grigio, lupo dei boschi (Timber Wolf) | Sempre, più di notte | Sì |
-| Orso nero, orso bruno | Giorno | Se provocato |
+| [Lupo](/wiki/animale-lupo) | Sempre, più di notte | Sì |
+| [Orso](/wiki/animale-orso) | Giorno | Se provocato |
 | Maiale selvatico | Giorno | No |
 | Cinghiale | Notte e crepuscolo | No |
 | Mongbat | Notte | Sì |

@@ -26,7 +26,7 @@ La Regular Leather è la pelle standard che si ricava dalla maggior parte degli 
 | Mucca (Cow) | 10 | ⭐ | [Pianure](/wiki/bioma-pianure) |
 | Grande cervo (Great Hart) | 15 | ⭐ | Foreste, [foresta incantata](/wiki/bioma-foresta-incantata) |
 | Cerva (Hind) | 6 | ⭐ | [Foresta temperata](/wiki/bioma-foresta-temperata) |
-| Orso bruno (Bear) | 12 | ⭐⭐ | Foreste, [montagne](/wiki/bioma-montagne) |
+| Orso (Bear) | 12 | ⭐ | Foreste, [taiga](/wiki/bioma-taiga), [montagne](/wiki/bioma-montagne) |
 | Orso grizzly (Grizzly Bear) | 14 | ⭐⭐ | [Foresta profonda](/wiki/bioma-foresta-profonda), montagne |
 | Orso polare (Polar Bear) | 14 | ⭐⭐ | [Tundra](/wiki/bioma-tundra) |
 

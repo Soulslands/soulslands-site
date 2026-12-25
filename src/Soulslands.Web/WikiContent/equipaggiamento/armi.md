@@ -161,10 +161,9 @@ In Soulslands le distanze si misurano in **blocchi** (1 blocco = 1 metro circa).
 | Armi corte (pugnali, coltelli, bacchette) | 1 blocco |
 | Armi normali a una o due mani | 1,5 blocchi |
 | Armi in asta, lance, picche, falci | 2 blocchi (colpiscono anche oltre un nemico in prima fila) |
-| Archi | 10-12 blocchi |
-| Balestre | 7-8 blocchi |
+| Archi e balestre | Nessun limite: la freccia vola finché non cade (vedi [Archery](/wiki/skill-archery#tendere-mirare-scoccare)) |
 
-Il bersaglio deve essere **in linea di vista**: non si può colpire attraverso un muro di pietra o di legno, mentre il vetro lascia vedere ma ferma i proiettili e le foglie possono deviare le frecce. Ciò che il tuo personaggio non vede appare in grigio e non può essere bersagliato.
+Il bersaglio deve essere **in linea di vista**: non si può colpire attraverso un muro di pietra o di legno, mentre il vetro lascia vedere ma ferma colpi e frecce, e le foglie fermano le frecce. Tra sbarre e recinzioni invece colpi e frecce passano, nei due sensi. Ciò che il tuo personaggio non vede appare in grigio e non può essere bersagliato.
 
 ---
 
