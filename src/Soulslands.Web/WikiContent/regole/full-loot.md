@@ -15,7 +15,7 @@ Soulslands è un gioco **full loot**, come il vecchio Ultima Online: quando un p
 
 > ⚠️ Non portare mai con te ciò che non puoi permetterti di perdere. La [banca](/wiki/persistenza-del-mondo) e la tua casa sono i soli posti sicuri.
 
-> ⚠️ **Stato del lavoro.** Nei mondi sopravvivenza il full loot c'è già: alla morte quello che porti nello zaino va nel corpo, che chiunque può aprire e svuotare (vedi [Morte e fantasmi](/wiki/morte-e-fantasmi#il-corpo-e-il-bottino)); valgono già la regola del mondo "tieni l'inventario" e la morte nella lava (vedi sotto). Oggetti indossati, borse, banca, case, cavalcature, oggetti benedetti e le conseguenze del saccheggio per la notorietà arrivano più avanti: per ora aprire un corpo non rende criminale nessuno.
+> ⚠️ **Stato del lavoro.** Nei mondi sopravvivenza il full loot c'è già: alla morte quello che porti nello zaino, indossi e tieni in mano va nel corpo, che chiunque può aprire e svuotare (vedi [Morte e fantasmi](/wiki/morte-e-fantasmi#il-corpo-e-il-bottino)); valgono già la regola del mondo "tieni l'inventario" e la morte nella lava (vedi sotto). Borse, banca, case, cavalcature, oggetti benedetti e le conseguenze del saccheggio per la notorietà arrivano più avanti: per ora aprire un corpo non rende criminale nessuno.
 
 ---
 

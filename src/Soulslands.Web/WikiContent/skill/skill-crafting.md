@@ -16,6 +16,8 @@ Il crafting in Soulslands parte dal sistema classico di Ultima Online, ma è det
 
 In un mondo a voxel tutto ciò che crei esiste davvero nel mondo: le armi stanno nello zaino di chi le impugna, i mobili e i blocchi lavorati restano dove li piazzi, le case e le fortezze sono fatte dei blocchi che hai prodotto. Le materie prime si raccolgono scavando, abbattendo alberi, pescando, coltivando e [scuoiando e smembrando](/wiki/scuoiare-e-smembrare) le creature.
 
+> 📌 **Nel gioco oggi (versione 0.2.0).** La finestra della fabbricazione si apre con il tasto `L` di partenza, o usando un attrezzo o una stazione, e dice cosa puoi fare adesso, cosa ti manca e quanto tempo ci vuole. Ci sono 113 ricette: attrezzi di pietra e di metallo, clava, torce, fuoco da campo, banco da lavoro, forgia, incudine, i lingotti dei 21 metalli e armi, armature e scudi di metallo. Cuoio, legno lavorato, archi, pozioni, cucina e le altre skill di questa pagina non hanno ancora ricette.
+
 ---
 
 ## 🛠️ Skill di crafting
@@ -171,7 +173,7 @@ Quando apri il menu di uno strumento (martello, kit da cucito, ecc.) puoi scegli
 - Nessun materiale richiede una skill minima: puoi usare qualsiasi materiale da skill 0.0.
 - Il materiale **cambia i bonus** dell'oggetto (resistenze, danni, attributi), sempre per valori fissi.
 - Se il materiale non basta, il lavoro non parte.
-- **Se non scegli**, il gioco usa prima il materiale più comune, così quelli rari restano nello zaino. Per i metalli va dal livello più basso al più alto e, nello stesso livello, dalla vena più comune alla più rara (vedi [Minerali](/wiki/minerali)); prende il primo che basta per tutto l'oggetto (**deciso dal PM per delega di Aruto, 23/12/2026**). Esempio: hai Shadow Iron e Rose, tutti e due di livello 2, e ne basta uno qualsiasi: usa lo Shadow Iron, che è più comune. Lo stesso vale per i tronchi: prima la quercia, poi il cuoredilegno. In arrivo insieme alla fabbricazione.
+- **Se non scegli**, il gioco usa prima il materiale più comune, così quelli rari restano nello zaino. Per i metalli va dal livello più basso al più alto e, nello stesso livello, dalla vena più comune alla più rara (vedi [Minerali](/wiki/minerali)); prende il primo che basta per tutto l'oggetto (**deciso dal PM per delega di Aruto, 23/12/2026**). Esempio: hai Shadow Iron e Rose, tutti e due di livello 2, e ne basta uno qualsiasi: usa lo Shadow Iron, che è più comune. Lo stesso vale per i tronchi: prima la quercia, poi il cuoredilegno.
 - Puoi cambiare materiale in qualsiasi momento senza chiudere il menu.
 
 ---

@@ -12,7 +12,7 @@ visibility: Pubblica
 
 ## 📜 Panoramica
 
-Lo scudo si porta nella mano libera insieme a un'arma **a una mano**. Lo prendi con uno dei tre **slot della mano sinistra** (`Maiusc` + rotella, in arrivo), oppure dalla barra rapida, da uno slot rapido o dal paperdoll. Un'arma a due mani o il libro degli incantesimi (in arrivo) lo rimandano nello zaino, e prendere lo scudo rimanda nello zaino loro. Quando torni alla spada lo scudo **non** torna da solo: lo riprendi tu (**deciso da Aruto, 23/12/2026**).
+Lo scudo si porta nella mano libera insieme a un'arma **a una mano**. Lo prendi con uno dei tre **slot della mano sinistra** (`Maiusc` + rotella), oppure dalla barra rapida, da uno slot rapido o dal paperdoll. Un'arma a due mani o il libro degli incantesimi (in arrivo) lo rimandano nello zaino, e prendere lo scudo rimanda nello zaino loro. Quando torni alla spada lo scudo **non** torna da solo: lo riprendi tu (**deciso da Aruto, 23/12/2026**).
 
 Ha due funzioni:
 
@@ -48,7 +48,7 @@ Gli scudi grandi parano meglio (costano meno stamina per colpo) ma pesano, richi
 
 ## 🎯 Come funziona la parata
 
-Tutto si decide con il tasto di guardia (`F` di partenza, in arrivo) e il tempismo, non con un tiro.
+Tutto si decide con il tasto di guardia (`F` di partenza) e il tempismo, non con un tiro.
 
 - **Guardia.** Finché tieni lo scudo alzato, sei in guardia: ogni colpo in mischia o freccia che arriva da davanti a te (entro 75° dalla direzione in cui guardi) è **parato** e non toglie PV. In guardia non puoi attaccare, lanciare o schivare, e cammini piano.
 - **Costo.** Ogni colpo parato ti costa stamina: il danno che avrebbe fatto dopo l'armatura meno il blocco dello scudo, almeno 1, ridotto dalla tua skill Parrying (70% a 100.0). Alzare lo scudo costa anche 2 punti di stamina ogni volta.

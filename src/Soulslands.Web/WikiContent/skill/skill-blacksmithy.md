@@ -38,17 +38,17 @@ In Soulslands **forgia** e **incudine** sono blocchi da costruire e piazzare: pe
 
 | Cosa | Materiali | Dove si fa |
 |------|-----------|------------|
-| **Forgia** | 75 lingotti di ferro e 8 pietrisco (`cobblestone`) | Ovunque, basta l'attrezzo |
-| **Incudine** | 150 lingotti di ferro | Vicino a una forgia |
+| **Forgia** | 32 pietrisco (`cobblestone` o un altro pietrisco) e 8 argilla | Ovunque, basta l'attrezzo |
+| **Incudine** | 50 lingotti di ferro | Vicino a una forgia |
 
 Per tutti e due serve un attrezzo da fabbro (martello da fabbro, mazza da forgia o tenaglie) e nessun livello di skill: a 0.0 il lavoro dura 12 secondi. Le quantità sono valori di partenza.
 
-**La prima forgia.** I lingotti si fondono in una forgia, quindi per la prima usa quella di qualcun altro, oppure compra i lingotti:
+**La prima forgia** si fa senza lingotti: basta un martello da fabbro di pietra, che si fa a mani nude (vedi [Attrezzi](/wiki/attrezzi)). Calcare, granito, ardesia e arenaria non vanno bene: serve il pietrisco, quello che lascia la pietra grigia. Oppure usa una forgia che c'è già:
 
 - **Nella fucina di un feudo o di un villaggio** forgia e incudine sono di tutti: le usi quando vuoi, ma non puoi portarle via, e se le rompi non lasciano ferro (**deciso dal PM per delega di Aruto, 23/12/2026**).
 - **Nelle rovine lontane**, cioè la forgia abbandonata e la rocca dei nani (vedi [Strutture](/wiki/strutture)), le usi sul posto oppure le riprendi intere e te le porti a casa.
 
-> 🚧 **Non ancora nel gioco:** la fabbricazione degli oggetti e le fucine dei villaggi con forgia e incudine.
+> 🚧 **Non ancora nel gioco:** le fucine dei villaggi con forgia e incudine. La fabbricazione c'è dalla versione 0.2.0: 69 tra armi, armature e scudi di metallo.
 
 I minerali si estraggono con [Mining](/wiki/skill-mining) scavando i blocchi di minerale nel sottosuolo, e si fondono nella forgia per ottenere i lingotti (vedi [Minerali](/wiki/minerali)). Con Blacksmithy si forgiano anche i **blocchi metallici** da costruzione (grate, porte e cancelli in metallo) usati da [Architecture](/wiki/skill-architecture).
 

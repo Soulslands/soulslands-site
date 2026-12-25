@@ -88,9 +88,19 @@ Al primo avvio il launcher propone una **cartella dati**, dove mette le versioni
 - La cartella `soulslands` (Linux) o `Soulslands` (macOS) senza la parola "launcher" appartiene al gioco avviato da solo, senza launcher: se contiene solo i file del gioco, il launcher non la propone come cartella dati. Su Windows il gioco avviato da solo usa `%APPDATA%\Soulslands` (in `AppData\Roaming`), una cartella diversa da quella dati del launcher (in `AppData\Local`), anche se hanno lo stesso nome.
 - Se usavi già il launcher in una delle cartelle precedenti, `~/.local/share/soulslands` su Linux o `~/Library/Application Support/Soulslands` su macOS, il launcher la ritrova da solo e continua a usarla: non sposta e non copia niente.
 
+## 🔄 Passare alla versione 0.2.0
+
+La versione del gioco uscita il 25/12/2026 è la **0.2.0**, e richiede il launcher **0.2.1**.
+
+1. **Scarica il launcher nuovo** dalla [pagina Download](https://account.mahoroba.studio/download/soulslands): il launcher non si aggiorna da solo. Quello vecchio ti avvisa che ce n'è uno più recente.
+2. **Cambia la versione dell'istanza**: scegli l'istanza, premi **Edit**, in **Game version** scegli **Newest release (0.2.0)** e premi **Save**. Senza questo passo l'istanza continua ad avviare la versione di prima. Impostazioni, tasti ed elenco dei server restano.
+3. **Comincia un mondo nuovo.** Un mondo della 0.1.4 si apre solo se accetti di convertirlo: il gioco ne fa prima una copia, e dopo la 0.1.4 non lo apre più. Il terreno generato dalla 0.2.0 è un altro, quindi dove finisce quello vecchio trovi scogliere e coste tagliate dritte.
+
+Per giocare insieme serve la stessa versione: con la 0.1.4 non si entra in un server della 0.2.0, e viceversa. Le novità sono nel [post del devlog](/devlog/soulslands-0-2-0).
+
 ## 🧩 Pacchetti di risorse e mod
 
-> ⚠️ **Stato del lavoro.** La sezione **Resource packs** c'è dal launcher 0.2.0, uscito con il gioco 0.1.4. La sezione **Mods** (launcher 0.2.1), le domande dei mondi sulle mod e la schermata per modificare un mondo arrivano con la prossima versione del gioco.
+> 📌 **Versioni.** La sezione **Mods** c'è dal launcher **0.2.1**, uscito con il gioco 0.2.0; il launcher 0.2.0 ha solo **Resource packs**. Le domande dei mondi sulle mod e la schermata per modificare un mondo ci sono dalla versione **0.2.0 del gioco**.
 
 Ogni istanza ha i suoi **pacchetti di risorse** (texture, suoni e testi che cambiano l'aspetto del gioco) e le sue **mod** (che aggiungono blocchi, oggetti e regole). Si gestiscono dal launcher: scegli l'istanza, premi **Edit** e apri la sezione **Resource packs** o **Mods**.
 
@@ -114,7 +124,7 @@ Ogni istanza ha i suoi **pacchetti di risorse** (texture, suoni e testi che camb
 
 ## 🧽 Il reset pulito
 
-> ⚠️ **Stato del lavoro.** Il reset pulito e il [controllo della connessione](#controllo-della-connessione) arrivano con la prossima versione del gioco: il launcher 0.2.0, uscito con il gioco 0.1.4, non li ha ancora.
+> 📌 **Versioni.** Il reset pulito e il [controllo della connessione](#controllo-della-connessione) ci sono dal launcher **0.2.1**, uscito con il gioco 0.2.0.
 
 Il **reset pulito** cancella quello che il launcher ha creato su questo computer, così il suo avvio seguente è come il primo, tranne quello che scegli di tenere. Si apre da **Settings > Folders and network**, con il pulsante **Clean reset…**. Non è una disinstallazione: il programma del launcher (il file AppImage su Linux, l'app su macOS, il file `.exe` su Windows) resta dov'è, e lo togli tu se vuoi.
 

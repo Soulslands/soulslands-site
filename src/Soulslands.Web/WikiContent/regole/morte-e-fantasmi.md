@@ -7,7 +7,7 @@ visibility: Pubblica
 # 👻 Morte e fantasmi
 *La morte non è la fine, ma ti costa tutto ciò che avevi addosso*
 
-> ⚠️ **Stato del lavoro.** Questa pagina descrive le regole complete della morte. Nei mondi sopravvivenza ci sono già: le cause di morte (vedi [Come si muore](#come-si-muore)); il corpo con tutto ciò che portavi, che diventa ossa dopo 20 minuti e sparisce dopo 30 lasciando a terra quello che resta; la morte nella lava che distrugge tutto; il fantasma che i vivi non vedono, che non può agire e i cui messaggi arrivano ai vivi solo come lamenti; la vista grigia del fantasma con il conto alla rovescia e il pulsante per tornare in vita allo spawn (vedi [Come tornare in vita](#come-tornare-in-vita)); lo spettatore dei mondi hardcore; la regola del mondo che fa tenere l'inventario alla morte. Guaritori, chierici, santuari, Spirit Speak, il fantasma che si manifesta, la veste grigia, gli oggetti benedetti, mostri e penalità arrivano più avanti.
+> ⚠️ **Stato del lavoro.** Questa pagina descrive le regole complete della morte. Nei mondi sopravvivenza ci sono già: le cause di morte, combattimento compreso (vedi [Come si muore](#come-si-muore)); il corpo con tutto ciò che portavi, che diventa ossa dopo 20 minuti e sparisce dopo 30 lasciando a terra quello che resta; la morte nella lava che distrugge tutto; il fantasma che i vivi non vedono, che non può agire e i cui messaggi arrivano ai vivi solo come lamenti; la vista grigia del fantasma con il conto alla rovescia e il pulsante per tornare in vita allo spawn (vedi [Come tornare in vita](#come-tornare-in-vita)); lo spettatore dei mondi hardcore; la regola del mondo che fa tenere l'inventario alla morte. Guaritori, chierici, santuari, Spirit Speak, il fantasma che si manifesta, la veste grigia, gli oggetti benedetti, mostri e penalità arrivano più avanti.
 
 ---
 
@@ -49,7 +49,7 @@ Si muore in sopravvivenza quando la vita arriva a zero. In creativa non si muore
 | **Sete** | Sete a zero | "You died of thirst." |
 | **Combattimento** | Un colpo in mischia o un proiettile (freccia, arma da lancio) che porta la vita a zero; il gioco la registra con la causa `soulslands:combat` | "You were slain." |
 
-La morte in combattimento arriva più avanti con il combattimento: finché non c'è, una morte per colpi mostra "You died.".
+La morte in combattimento c'è dalla versione 0.2.0 del gioco, per mano di un giocatore o di un animale.
 
 I valori di fame, sete e aria sono in [Fame, sete e aria](/wiki/fame-sete-e-aria), i gas e le esplosioni in [Gas](/wiki/gas). Cadute, lava, magma, annegamento, gas ed esplosioni fanno lo stesso danno in ogni difficoltà. Tutti i valori sono quelli di partenza accettati da Aruto il 17/11/2026, da tarare dopo la prima prova.
 

@@ -98,7 +98,7 @@ Un mondo può essere condiviso da moltissimi giocatori, ma i blocchi e le costru
 
 - Il mondo viene salvato continuamente e con copie di sicurezza regolari.
 - **Salvataggio automatico:** il server chiude un'epoca di salvataggio ogni 5-10 secondi (5 per impostazione predefinita), quindi un guasto improvviso costa al massimo gli ultimi 10 secondi di gioco.
-- **Pulsante Salva:** nel menu di pausa chiede un salvataggio subito, e sotto il pulsante compare l'ora dell'ultimo salvataggio confermato ("Non ancora salvato" prima del primo). Su un server dedicato lo vedono solo gli admin del server, cioè gli operatori dalla prima versione dopo la 0.1.4 (vedi [Gli operatori](/wiki/ospitare-un-server#gli-operatori)).
+- **Pulsante Salva:** nel menu di pausa chiede un salvataggio subito, e sotto il pulsante compare l'ora dell'ultimo salvataggio confermato ("Non ancora salvato" prima del primo). Su un server dedicato lo vedono solo gli operatori del server (vedi [Gli operatori](/wiki/ospitare-un-server#gli-operatori)).
 - **Uscendo:** "Salva ed esci al titolo" e la chiusura della finestra salvano prima di chiudere, con una schermata "Salvataggio del mondo".
 - Il personaggio salva anche modalità di gioco e stato di volo (vedi [Modalità di gioco](/wiki/modalita-di-gioco)).
 - Fonte: [ADR-0025](https://github.com/Soulslands/soulslands-game/blob/main/docs/adr/0025-creative-exploration-rules.md).

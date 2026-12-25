@@ -122,7 +122,7 @@ Una skill a 100.0 conta come **120.0**: il bonus è un **+20.0 fisso** (non una 
 La stamina si spende ad ogni colpo e ad ogni parata con armi, scudi e attrezzi (piccone, ascia, martello, coltello...), nelle schivate e correndo. Una skill di combattimento alta abbassa quel costo: **costo pieno a 0.0, 70% a 100.0** (50.0 costa l'85%). Per le magie vale la stessa curva con Magery sul mana.
 
 - **Nessun costo viene mai rifiutato.** Se non hai abbastanza stamina l'azione avviene lo stesso e la differenza si paga dopo: una parata la paga con i PV, un attacco speciale con il danno ridotto, tutto il resto (colpi, schivate, corsa, attrezzi) diventa un **debito di stamina** che ti fa muovere lentamente finché non lo hai recuperato.
-- Esempio: una schivata (rotoli via con il tasto `N` di partenza, in arrivo) costa 10 di stamina; con 4 di stamina la fai lo stesso, la stamina va a 0 e restano 6 di debito; cammini lento finché non hai recuperato quei 6 punti.
+- Esempio: una schivata (rotoli via con il tasto `N` di partenza) costa 10 di stamina; con 4 di stamina la fai lo stesso, la stamina va a 0 e restano 6 di debito; cammini lento finché non hai recuperato quei 6 punti.
 - Il debito non può superare la tua stamina massima e viene salvato con il personaggio.
 
 *Fonte: ADR-0030 di soulslands-game, sezione 3.7; decisioni di Aruto del 28/10 e 31/10/2026.*

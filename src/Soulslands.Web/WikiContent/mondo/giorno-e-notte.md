@@ -30,7 +30,7 @@ visibility: Pubblica
 
 ## 📜 Panoramica
 
-> ⚠️ **Stato del lavoro.** Nel gioco ci sono già il ciclo del giorno e della notte, il cielo con sole, luna e stelle, le [nuvole](#le-nuvole) con la loro ombra, la **luce colorata** (ogni fonte di luce ha il suo colore, il fuoco arancione, le lanterne magiche blu..., e i colori si mescolano), la durata del giorno scelta quando si crea il mondo e il comando `time set`. Arrivano più avanti le regole che leggono l'ora e la luce (gli spawn, i non-morti al sole, gli effetti della luna sulle creature, le piante), il meteo, le stagioni, il letto e la luce in mano. Le ombre vere del sole arrivano con la grafica definitiva.
+> ⚠️ **Stato del lavoro.** Nel gioco ci sono già il ciclo del giorno e della notte, il cielo con sole, luna e stelle, le [nuvole](#le-nuvole) con la loro ombra, la **luce colorata** (ogni fonte di luce ha il suo colore, il fuoco arancione, le lanterne magiche blu..., e i colori si mescolano), la durata del giorno scelta quando si crea il mondo, il comando `time set` e, dalla versione 0.2.0, la **luce in mano** di torce e lanterne. Arrivano più avanti le regole che leggono l'ora e la luce (gli spawn, i non-morti al sole, gli effetti della luna sulle creature, le piante), il meteo, le stagioni e il letto. Le ombre vere del sole arrivano con la grafica definitiva.
 
 Come in Minecraft, il mondo di Soulslands ha un ciclo di giorno e notte: il sole sorge, attraversa il cielo e tramonta, poi tocca alla luna. Il cielo però è **uno solo per tutti**: ogni giocatore del server vede la stessa ora, la stessa luce, la stessa fase della luna e le stesse nuvole nello stesso istante, ovunque si trovi.
 

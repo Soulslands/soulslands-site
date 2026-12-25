@@ -35,9 +35,9 @@ Le stat **crescono con l'uso delle skill**, fino ai cap della tua [razza](/wiki/
 
 I bonus da equipaggiamento, incantesimi e pozioni si **sommano** oltre il cap della razza e aumentano anche i valori derivati: un Orco con STR 160 e +15 STR da equipaggiamento arriva a 175 STR, cioè 157 HP.
 
-> ⚠️ **Stato del lavoro.** Le statistiche e le formule qui sopra arrivano più avanti. Nei mondi sopravvivenza di oggi ogni personaggio ha **100 punti vita e 100 di stamina**, uguali per tutti (**deciso da Aruto, 17/11/2026**); quando arriveranno le statistiche, vita e stamina massime seguiranno queste formule. Fame, sete, aria e come si rigenerano vita e stamina oggi sono in [Fame, sete e aria](/wiki/fame-sete-e-aria).
+> 📌 **Nel gioco oggi (versione 0.2.0).** Statistiche e formule valgono già nei mondi sopravvivenza. Un personaggio nuovo è Umano e parte con **60 in ogni stat** (valore di partenza): 100 punti vita, 60 di stamina, 60 di mana e 250 pietre di peso. Le vedi nella finestra **Status** (tasto `O`), le abilità nella finestra **Skills** (tasto `K`). Le altre razze e la magia arrivano più avanti. Fame, sete, aria e come si rigenerano vita e stamina sono in [Fame, sete e aria](/wiki/fame-sete-e-aria).
 
-💠 **Scudo di energia.** Oltre a vita, stamina e mana il personaggio può avere uno [scudo di energia](/wiki/energy-shield): una riserva di punti che si consuma prima della vita e si ricarica da sola (**deciso da Aruto, 27/10/2026**). Non viene dalle stat: lo danno equipaggiamento e magia, con punti fissi. Valori e regole sono **decisi da Aruto (30/11/2026)**; nel gioco lo scudo non c'è ancora e l'anello dell'HUD resta vuoto finché non viene costruito.
+💠 **Scudo di energia.** Oltre a vita, stamina e mana il personaggio può avere uno [scudo di energia](/wiki/energy-shield): una riserva di punti che si consuma prima della vita e si ricarica da sola (**deciso da Aruto, 27/10/2026**). Non viene dalle stat: lo danno equipaggiamento e magia, con punti fissi. Valori e regole sono **decisi da Aruto (30/11/2026)**; nel gioco non c'è ancora niente che dia lo scudo, quindi l'anello dell'HUD resta vuoto.
 
 ---
 
@@ -51,7 +51,7 @@ I bonus da equipaggiamento, incantesimi e pozioni si **sommano** oltre il cap de
 
 ## ⚡ DEX — Destrezza
 
-- **Stamina**: uguale alla DEX. Nel mondo a voxel la stamina si consuma **combattendo, correndo, saltando, nuotando e arrampicandosi**. Senza stamina non attacchi e ti muovi a fatica. Oggi la spendono la corsa, il salto e il nuoto: puoi andare sotto zero, e finché sei in debito cammini piano e non puoi correre (vedi [Fame, sete e aria](/wiki/fame-sete-e-aria#cosa-costa-stamina)).
+- **Stamina**: uguale alla DEX. Nel mondo a voxel la stamina si consuma **combattendo, correndo, saltando, nuotando e arrampicandosi**. Oggi la spendono la corsa, il salto, il nuoto, i colpi, le parate, le schivate, il lavoro con gli attrezzi e il peso eccessivo: puoi andare sotto zero, e finché sei in debito cammini piano e non puoi correre (vedi [Fame, sete e aria](/wiki/fame-sete-e-aria#cosa-costa-stamina)).
 - **Colpi**: ogni colpo, parata e attacco speciale costa stamina, quindi più DEX vuol dire più colpi prima di dover riposare.
 - **Velocità delle bende**: con DEX alta una benda si applica più in fretta.
 - **Malus delle armature**: le armature pesanti riducono la DEX (fino a -33 con le piastre complete, vedi [Sistema armature](/wiki/sistema-armature)).
