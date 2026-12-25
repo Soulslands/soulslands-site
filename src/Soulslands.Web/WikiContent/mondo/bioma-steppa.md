@@ -66,10 +66,10 @@ Si forma dove il clima è più secco delle pianure ma non abbastanza caldo e ari
 | Creatura | Quando | Ostile |
 |----------|--------|--------|
 | [Cavallo](/wiki/animale-cavallo) (mandrie selvatiche), [toro](/wiki/animale-toro) | Giorno | Solo i tori se provocati |
-| [Ostard del deserto](/wiki/animale-ostard-del-deserto) | Alba e tramonto, verso il deserto | No |
+| [Ostard](/wiki/animale-ostard) | Alba e tramonto, verso il deserto | No |
 | [Uccelli](/wiki/animale-uccello) | Giorno | No |
 | [Lepre](/wiki/animale-lepre) (Jack Rabbit) | Crepuscolo e notte | No |
-| [Lupo grigio](/wiki/animale-lupo-grigio) | Notte | Sì |
+| [Lupo](/wiki/animale-lupo) | Notte | Sì |
 | [Puma](/wiki/animale-puma) | Alba e tramonto | Sì |
 | [Serpente](/wiki/animale-serpente) | Giorno, nelle ore calde | Sì |
 | [Brigante](/wiki/mostro-brigante) | Lungo le piste lontane | Sì |

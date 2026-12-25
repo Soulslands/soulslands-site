@@ -68,7 +68,7 @@ Sotto la savana le prime grotte sono [grotte di stalattiti](/wiki/grotte-e-sotto
 | Creatura | Quando | Ostile |
 |----------|--------|--------|
 | [Cavallo](/wiki/animale-cavallo) (mandrie selvatiche), [toro](/wiki/animale-toro) | Giorno | Solo i tori se provocati |
-| [Ostard del deserto](/wiki/animale-ostard-del-deserto) | Alba e tramonto; nelle ore più calde riposa | No |
+| [Ostard](/wiki/animale-ostard) | Alba e tramonto; nelle ore più calde riposa | No |
 | [Lama](/wiki/animale-lama) | Giorno, sugli altipiani | No |
 | Ridgeback, [uccelli](/wiki/animale-uccello) | Giorno | Il ridgeback se provocato |
 | [Serpente](/wiki/animale-serpente) | Giorno, nelle ore calde | Sì |
@@ -78,7 +78,7 @@ Sotto la savana le prime grotte sono [grotte di stalattiti](/wiki/grotte-e-sotto
 | [Brigante](/wiki/mostro-brigante) (predoni nomadi) | Sempre, più di notte; negli accampamenti nomadi e lungo le piste | Sì |
 | [Elementale dell'aria](/wiki/mostro-elementale-dell-aria) | Sempre, solo durante i temporali | Sì |
 | [Lepre](/wiki/animale-lepre) (Jack Rabbit) | Notte e crepuscolo | No |
-| [Lupo grigio](/wiki/animale-lupo-grigio) | Notte, al confine con le pianure | Sì |
+| [Lupo](/wiki/animale-lupo) | Notte, al confine con le pianure | Sì |
 | [Scheletro](/wiki/mostro-scheletro), [zombie](/wiki/mostro-zombie) | Notte | Sì |
 
 Dettagli in [Animali](/wiki/animali), [Insetti e aracnidi](/wiki/mostri-insetti-e-aracnidi) e [Mostri](/wiki/mostri); il riepilogo di tutti i biomi è in [Creature per bioma](/wiki/creature-per-bioma).

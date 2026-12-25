@@ -61,7 +61,7 @@ Totale:        700
 
 ## ⚔️ Stile di gioco
 
-L'Arciere domina il campo di battaglia mantenendo la massima distanza possibile dal nemico. Il tuo mantra è semplice: muovi, tira, muovi, tira. Il kiting è la tua arte principale: corri in cerchio attorno al bersaglio senza mai fermarti, scaricando frecce a ogni passo.
+L'Arciere domina il campo di battaglia mantenendo la massima distanza possibile dal nemico. Il tuo mantra è semplice: muovi, tira, muovi, tira. Il kiting è la tua arte principale: gira attorno al bersaglio senza mai fermarti. Mentre tendi la corda cammini ma non corri, quindi chi ti insegue guadagna terreno a ogni tiro: tendi, tira, poi corri (vedi [Archery](/wiki/skill-archery#tendere-mirare-scoccare)).
 
 Con Chivalry hai accesso a buff potenti come **Divine Fury** (più velocità d'attacco e danni) ed **Enemy of One** (danni aumentati contro un tipo di creatura). Questi buff trasformano il tuo danno da buono a devastante. **Sacred Journey** ti permette di viaggiare rapidamente tra i luoghi.
 

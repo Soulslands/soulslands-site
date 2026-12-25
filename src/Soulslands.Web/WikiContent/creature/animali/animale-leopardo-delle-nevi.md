@@ -22,7 +22,7 @@ Il leopardo delle nevi è un felino elegante dal mantello grigio chiaro coperto 
 - A differenza di leoni, tigri e leopardi, il leopardo delle nevi **non sa ruggire**: emette soffi, miagolii e un verso sbuffante.
 - Usa la lunga coda come bilanciere nei salti e come sciarpa, avvolgendola intorno al muso quando dorme al gelo.
 - Nei popoli turchi dell'Asia centrale è un simbolo di forza e nobiltà: un leopardo bianco alato, l'**Ak Bars**, compare nello stemma del Tatarstan.
-- In Ultima Online i leopardi delle nevi vivono sull'Isola dei Ghiacci (Ice Island) e nelle terre gelate, insieme a lupi bianchi e orsi polari.
+- In Ultima Online i leopardi delle nevi vivono sull'Isola dei Ghiacci (Ice Island) e nelle terre gelate, insieme a lupi e orsi polari.
 
 ---
 
@@ -76,4 +76,4 @@ Si ottengono smembrando il corpo (vedi [Scuoiare e smembrare](/wiki/scuoiare-e-s
 
 ---
 
-*Vedi anche: [Animali](/wiki/animali) | [Lupo bianco](/wiki/animale-lupo-bianco) | [Orso polare](/wiki/animale-orso-polare) | [Materiali delle creature](/wiki/materiali-creature) | [Attrezzi](/wiki/attrezzi)*
+*Vedi anche: [Animali](/wiki/animali) | [Lupo](/wiki/animale-lupo) | [Orso polare](/wiki/animale-orso-polare) | [Materiali delle creature](/wiki/materiali-creature) | [Attrezzi](/wiki/attrezzi)*

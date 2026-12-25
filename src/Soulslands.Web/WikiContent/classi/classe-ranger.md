@@ -63,7 +63,7 @@ Il Ranger non combatte mai da solo: il tuo animale è la tua arma migliore. Mand
 
 Animal Taming è la skill più importante della build. Investi tempo nel domare le creature più forti disponibili e addestrale. Un animale ben addestrato è più pericoloso di qualsiasi arma. Animal Lore ti permette di vederne le statistiche e guidarne lo sviluppo.
 
-Archery richiede distanza per rendere al meglio. Non puoi tirare con l'arco se il nemico è troppo vicino: usa l'animale come barriera fisica e muoviti di continuo per mantenere la distanza ottimale. La stamina alta dell'Elfo ti permette di correre e tirare senza fermarti.
+Archery richiede distanza per rendere al meglio. Mentre tendi la corda cammini ma non corri, quindi un nemico vicino ti raggiunge: usa l'animale come barriera fisica e muoviti di continuo per mantenere la distanza ottimale. La stamina alta dell'Elfo ti permette di tirare e poi correre via, più a lungo degli altri.
 
 Veterinary è essenziale per tenere in vita l'animale durante i combattimenti. Le bende veterinarie sono gratuite (sono le stesse bende normali) e con Anatomy + Veterinary a 100 curano parecchio. Alterna tra curare te stesso (Healing) e l'animale (Veterinary) in base alla situazione.
 
@@ -99,7 +99,7 @@ R: Dipende dalla situazione. Le creature forti in mischia (come il nightmare o i
 R: Puoi giocare da arciere puro, ma perdi metà della build. Senza animale non hai un tank in prima linea e diventi molto più vulnerabile. Se non vuoi domare, considera l'[Arciere](/wiki/classe-arciere).
 
 **D: Come gestisco i combattimenti in spazi chiusi?**
-R: Nei dungeon stretti usa archi a corto raggio e tieni l'animale davanti a te come scudo. Se lo spazio è troppo stretto per l'arco, porta un'arma da mischia di riserva.
+R: Nei dungeon stretti usa un arco con la corda corta, che tira più spesso, e tieni l'animale davanti a te come scudo. Se lo spazio è troppo stretto per l'arco, porta un'arma da mischia di riserva.
 
 **D: Elfo o Umano per il Ranger?**
 R: Elfo per il massimo danno con l'arco (DEX 140 = stamina massima per tirare a lungo) e l'autosufficienza. Umano se vuoi versatilità con la skill extra e statistiche più bilanciate. L'Elfo è il Ranger canonico, l'Umano è il Ranger versatile.

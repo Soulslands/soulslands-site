@@ -22,7 +22,7 @@ L'orso polare vive nella tundra e lungo le coste ghiacciate. Il suo mantello bia
 - Nel 1252 il re di Norvegia Haakon IV regalò un orso polare a Enrico III d'Inghilterra: l'animale, legato a una catena, pescava salmoni nel Tamigi.
 - Una saga islandese, il *Racconto di Auðun dei Fiordi occidentali*, narra di un povero islandese che portò un orso polare dalla Groenlandia in dono al re di Danimarca.
 - Il fegato dell'orso polare contiene così tanta vitamina A da essere tossico: già gli esploratori olandesi della spedizione di Barents, nel 1596, si ammalarono dopo averlo mangiato.
-- In Ultima Online gli orsi polari vivono sull'Isola dei Ghiacci (Ice Island) insieme a trichechi, lupi bianchi e leopardi delle nevi.
+- In Ultima Online gli orsi polari vivono sull'Isola dei Ghiacci (Ice Island) insieme a trichechi, lupi e leopardi delle nevi.
 
 ---
 
@@ -36,7 +36,7 @@ L'orso polare vive nella tundra e lungo le coste ghiacciate. Il suo mantello bia
 | **Pericolo** | ⭐⭐⭐ |
 | **HP** | 80 |
 | **Domabile** | Sì, da 0.0 (1 slot); la skill accorcia solo il tempo |
-| **Varianti** | [Orso bruno](/wiki/animale-orso-bruno), [Orso grizzly](/wiki/animale-orso-grizzly) |
+| **Altri orsi** | [Orso](/wiki/animale-orso), che si difende soltanto; [Orso grizzly](/wiki/animale-orso-grizzly) |
 
 ---
 

@@ -127,10 +127,10 @@ Scuoiare **non richiede skill** e nessuna skill cambia cosa ottieni: le quantit�
 | Toro | 15 | Carne |
 | Grande cervo (Great Hart) | 15 | Carne di cervo, corna |
 | Cerva (Hind) | 6 | Carne di cervo |
-| Orso nero, orso bruno | 12 | Carne |
+| Orso | 12 | Carne, pelliccia del colore del suo mantello |
 | Orso grizzly, orso polare | 14 | Carne |
 | Cavallo, lama | 10 – 12 | Carne |
-| Lupi | 5 – 7 | Carne |
+| Lupo | 6 | Carne, pelliccia del colore del suo mantello |
 | Puma, pantera | 10 | Carne |
 | Capre, pecore, maiali | 4 – 12 | Carne, lana (pecore) |
 | Ratman, segugio infernale, gatto infernale, centauro | 4 – 8 | — |

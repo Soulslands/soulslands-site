@@ -46,6 +46,8 @@ In Ultima Online i mostri comparivano da "spawner" piazzati a mano su una mappa 
 | **Animali nuovi** | Prendono solo il posto di quelli **morti**, poco alla volta e mai sotto gli occhi di un giocatore, a qualsiasi ora. Più avanti ci penserà la riproduzione. |
 | **Scomparsa** | Le creature ostili comuni scompaiono, per lasciare spazio a nuovi spawn, quando per alcuni minuti tutti i giocatori sono lontani (oltre 128 blocchi), e anche vicino a un giocatore quando per 5 minuti nessuno si avvicina a meno di 24 blocchi; mai sotto gli occhi di qualcuno, né mentre combattono o appena ferite. Gli animali, selvatici o domati, le creature con nome, i boss e gli abitanti delle strutture non scompaiono mai. |
 
+**Il mantello viene da dove nasce** la creatura e non cambia più: il lupo della tundra è bianco, quello della foresta profonda è nero (non ancora nel gioco, vedi [Animali](/wiki/animali#una-specie-molti-aspetti)).
+
 ---
 
 ## 🗺️ Bioma e profondità

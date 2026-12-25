@@ -82,7 +82,7 @@ Le vene si piazzano per quota, non per bioma: dove una parete a picco taglia una
 | Creatura | Quando | Ostile |
 |----------|--------|--------|
 | [Capra di montagna](/wiki/animale-capra-di-montagna), [aquila](/wiki/animale-aquila), [corvo](/wiki/animale-corvo) | Giorno | No |
-| [Orso bruno](/wiki/animale-orso-bruno) | Giorno, vicino all'acqua | Se provocato |
+| [Orso](/wiki/animale-orso) | Giorno, vicino all'acqua | Se provocato |
 | [Arpia](/wiki/mostro-arpia) | Sulle pareti | Sì |
 | [Puma](/wiki/animale-puma) | Alba e tramonto | Sì |
 | [Lontra](/wiki/animale-lontra) | Giorno, sulle rive del fiume | No |

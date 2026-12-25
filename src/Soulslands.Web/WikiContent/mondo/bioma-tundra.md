@@ -61,7 +61,7 @@ La tundra è spoglia: il legno comune si porta dalla [taiga](/wiki/bioma-taiga).
 
 | Creatura | Quando | Ostile |
 |----------|--------|--------|
-| Orso polare, lupo bianco | Sempre | Sì |
+| Orso polare, [lupo](/wiki/animale-lupo) | Sempre | Sì |
 | Leopardo delle nevi | Alba e tramonto | Sì |
 | Tricheco | Coste ghiacciate | No |
 | Frost Troll | Sempre | Sì |

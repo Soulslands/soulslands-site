@@ -119,7 +119,7 @@ Nei [prati alpini](/wiki/bioma-prati-alpini) ci sono anche i **laghetti glaciali
 
 ### 🌴 Oasi
 
-Nel deserto l'oasi è l'unica acqua potabile per giorni di cammino: una pozza limpida circondata da palme, canne ed erba, dove i viaggiatori riempiono le borracce e gli [ostard del deserto](/wiki/animale-ostard-del-deserto) vengono a bere. Nella savana e nei canyon rossi le oasi sono più piccole e d'estate si restringono. Le oasi abbandonate, di notte, attirano i [ghoul](/wiki/mostro-ghoul).
+Nel deserto l'oasi è l'unica acqua potabile per giorni di cammino: una pozza limpida circondata da palme, canne ed erba, dove i viaggiatori riempiono le borracce e gli [ostard](/wiki/animale-ostard) vengono a bere. Nella savana e nei canyon rossi le oasi sono più piccole e d'estate si restringono. Le oasi abbandonate, di notte, attirano i [ghoul](/wiki/mostro-ghoul).
 
 ### 🌋 Laghi di cratere
 
@@ -243,12 +243,12 @@ Fiumi e laghi attirano animali che vengono a bere e predatori che li aspettano. 
 
 | Acqua | ☀️ Di giorno | 🌑 Di notte |
 |-------|--------------|-------------|
-| **Fiumi** | Gru (Crane), uccelli, [cervi](/wiki/animale-cervo) che bevono all'alba e al tramonto, [orsi bruni](/wiki/animale-orso-bruno) che pescano nei torrenti | [Rane toro](/wiki/animale-rana-toro) sulle rive; [lizardman](/wiki/mostro-lizardman) lungo i fiumi vicino alle paludi |
+| **Fiumi** | Gru (Crane), uccelli, [cervi](/wiki/animale-cervo) che bevono all'alba e al tramonto, [orsi](/wiki/animale-orso) che pescano nei torrenti | [Rane toro](/wiki/animale-rana-toro) sulle rive; [lizardman](/wiki/mostro-lizardman) lungo i fiumi vicino alle paludi |
 | **Fiumi lenti dei biomi caldi** | [Alligatori](/wiki/animale-alligatore) sulle rive; nella giungla [serpenti giganti](/wiki/animale-serpente-gigante) e serpenti d'argento (Silver Serpent) | Alligatori, lizardman, [rospi giganti](/wiki/animale-rospo-gigante), serpenti giganti |
-| **Fiumi e laghi ghiacciati** | [Orsi polari](/wiki/animale-orso-polare), [lupi bianchi](/wiki/animale-lupo-bianco), [troll del gelo](/wiki/mostro-troll-del-gelo), [leopardi delle nevi](/wiki/animale-leopardo-delle-nevi) all'alba e al tramonto | Orsi polari, lupi bianchi, [troll del gelo](/wiki/mostro-troll-del-gelo), [elementali della neve](/wiki/mostro-elementale-della-neve) durante le bufere, [elementali del ghiaccio](/wiki/mostro-elementale-del-ghiaccio), più forti di notte e d'inverno |
-| **Stagni di foresta** | Cervi, conigli, uccelli, [orsi neri](/wiki/animale-orso-nero) | Rane toro, [mongbat](/wiki/mostro-mongbat), [lupi grigi](/wiki/animale-lupo-grigio) |
-| **Laghi di montagna** | [Capre di montagna](/wiki/animale-capra-di-montagna), [aquile](/wiki/animale-aquila), orsi bruni, [puma](/wiki/animale-puma) all'alba e al tramonto | [Elementale dell'acqua](/wiki/mostro-elementale-dell-acqua) nei laghi più profondi |
-| **Oasi** | [Ostard del deserto](/wiki/animale-ostard-del-deserto), [lepri](/wiki/animale-lepre) all'alba, [serpenti](/wiki/animale-serpente) | [Scorpioni](/wiki/mostro-scorpione-gigante), [ghoul](/wiki/mostro-ghoul) nelle oasi abbandonate |
+| **Fiumi e laghi ghiacciati** | [Orsi polari](/wiki/animale-orso-polare), [lupi](/wiki/animale-lupo), [troll del gelo](/wiki/mostro-troll-del-gelo), [leopardi delle nevi](/wiki/animale-leopardo-delle-nevi) all'alba e al tramonto | Orsi polari, lupi, [troll del gelo](/wiki/mostro-troll-del-gelo), [elementali della neve](/wiki/mostro-elementale-della-neve) durante le bufere, [elementali del ghiaccio](/wiki/mostro-elementale-del-ghiaccio), più forti di notte e d'inverno |
+| **Stagni di foresta** | Cervi, conigli, uccelli, [orsi](/wiki/animale-orso) | Rane toro, [mongbat](/wiki/mostro-mongbat), [lupi](/wiki/animale-lupo) |
+| **Laghi di montagna** | [Capre di montagna](/wiki/animale-capra-di-montagna), [aquile](/wiki/animale-aquila), orsi, [puma](/wiki/animale-puma) all'alba e al tramonto | [Elementale dell'acqua](/wiki/mostro-elementale-dell-acqua) nei laghi più profondi |
+| **Oasi** | [Ostard](/wiki/animale-ostard), [lepri](/wiki/animale-lepre) all'alba, [serpenti](/wiki/animale-serpente) | [Scorpioni](/wiki/mostro-scorpione-gigante), [ghoul](/wiki/mostro-ghoul) nelle oasi abbandonate |
 | **Laghi di cratere** | Aquile, [drake](/wiki/mostro-drake) in volo | Elementale dell'acqua nelle acque profonde |
 | **Pozze della palude** | Alligatori, rane toro, rospi giganti, gru, [tentacolo di palude](/wiki/mostro-tentacolo-di-palude) (sempre, più attivo al crepuscolo) | Bogling, cosa della palude (Bog Thing), [wisp](/wiki/mostro-wisp) nella nebbia, lizardman, zombie |
 | **Laghi di lava** | [Lucertole di lava](/wiki/animale-lucertola-di-lava), [elementali del fuoco](/wiki/mostro-elementale-del-fuoco), coleotteri di fuoco (Fire Beetle) | Gli stessi, più [segugi infernali](/wiki/mostro-segugio-infernale) e [gatti infernali](/wiki/mostro-gatto-infernale) |

@@ -49,7 +49,7 @@ Più la creatura è pericolosa, più la pelle è preziosa. Nessuna pelle richied
 
 | Pelle | Creature (pelli per creatura) | Difficoltà massima |
 |-------|-------------------------------|--------------------|
-| [Regular Leather](/wiki/cuoio-regular) | Mucca (10), Grande cervo (15), Cerva (6), Orso bruno (12), Orso grizzly (14), Orso polare (14) | ⭐⭐ |
+| [Regular Leather](/wiki/cuoio-regular) | Mucca (10), Grande cervo (15), Cerva (6), Orso (12), Orso grizzly (14), Orso polare (14) | ⭐⭐ |
 | [Lizard Leather](/wiki/cuoio-lizard) | Lizardman (4), Lucertola di lava (3), Alligatore (4) | ⭐⭐ |
 | [Ogre Leather](/wiki/cuoio-ogre) | Ogre (8), Signore degli ogre (10) | ⭐⭐⭐ |
 | [Troll Leather](/wiki/cuoio-troll) | Troll (8) | ⭐⭐ |
