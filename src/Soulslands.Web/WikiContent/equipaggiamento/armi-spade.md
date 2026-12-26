@@ -37,13 +37,12 @@ Classi che usano le spade: [Spadaccino](/wiki/classe-spadaccino), [Templare](/wi
 | **Wakizashi** | Wakizashi | 12 | 44 | 20 | 1 | Swordsmanship | Fabbro — Blacksmithy |
 | **Machete elfico** | Elven Machete | 14 | 41 | 20 | 1 | Swordsmanship | Fabbro — Blacksmithy |
 | **Scimitarra radiosa** | Radiant Scimitar | 13 | 43 | 20 | 1 | Swordsmanship | Fabbro — Blacksmithy |
-| **Mannaia** | Cleaver | 12 | 46 | 10 | 1 | Swordsmanship | Inventore — Tinkering |
-| **Coltello da macellaio** | Butcher Knife | 10 | 49 | 5 | 1 | Swordsmanship | Inventore — Tinkering |
+| **Mannaia** | Cleaver, Butcher Knife | 12 | 46 | 10 | 1 | Swordsmanship | Inventore — Tinkering |
 | **Coltello da scuoiare** | Skinning Knife | 10 | 49 | 5 | 1 | Swordsmanship | Inventore — Tinkering |
 
 > La **Falce da guerra** tecnicamente è un'arma in asta: ha portata di 2 blocchi. Vedi anche [Armi in asta](/wiki/armi-armi-in-asta).
 
-> Mannaia e coltelli sono soprattutto **attrezzi** per [scuoiare e smembrare](/wiki/scuoiare-e-smembrare) le creature, ma in caso di emergenza si possono usare come armi.
+> Mannaia e coltello da scuoiare sono soprattutto **attrezzi** per [scuoiare e smembrare](/wiki/scuoiare-e-smembrare) le creature, ma in caso di emergenza si possono usare come armi.
 
 ---
 
@@ -65,7 +64,6 @@ Classi che usano le spade: [Spadaccino](/wiki/classe-spadaccino), [Templare](/wi
 | Machete elfico | Disarm | Bleed Attack | 6 | 50 |
 | Scimitarra radiosa | Whirlwind Attack | Bleed Attack | 9 | 50 |
 | Mannaia | Bleed Attack | Infectious Strike | 2 | 40 |
-| Coltello da macellaio | Infectious Strike | Disarm | 1 | 35 |
 | Coltello da scuoiare | Shadow Strike | Bleed Attack | 1 | 35 |
 
 Le mosse sono spiegate nella pagina [Armi](/wiki/armi).
@@ -89,7 +87,7 @@ Le mosse sono spiegate nella pagina [Armi](/wiki/armi).
 
 ## 🔨 Crafting
 
-- **Skill**: [Blacksmithy](/wiki/skill-blacksmithy) (mannaia e coltelli: [Tinkering](/wiki/skill-tinkering))
+- **Skill**: [Blacksmithy](/wiki/skill-blacksmithy) (mannaia e coltello da scuoiare: [Tinkering](/wiki/skill-tinkering))
 - **Strumenti**: martello da fabbro, forgia e incudine nelle vicinanze (vedi [Attrezzi](/wiki/attrezzi))
 - **Materiale**: lingotti di metallo (da 6 per una sciabola a 14 per una nodachi)
 - **Qualità**: nessuna [qualità eccezionale](/wiki/qualita-eccezionale): un'arma è uguale chiunque la forgi, la differenza la fa il materiale

@@ -25,26 +25,36 @@ Le skill crescono nel mondo a voxel con azioni concrete, quando le porti a termi
 ### Cap per singola skill
 Ogni skill parte da 0.0 e può arrivare al massimo a **100.0** (**Grand Master**). In Soulslands non esistono pergamene o oggetti che permettano di superare 100.0.
 
-### Cap totale
+### Nessun cap totale
+
+**Di base la somma delle tue skill non ha un cap** (**deciso da Aruto, 25/12/2026**): puoi portarle tutte a 100.0, e nessuna scende per fare posto a un'altra. Restano il cap di 100.0 per ogni skill e i cap di STR, DEX e INT (vedi [Statistiche](/wiki/statistiche)).
+
+> 🚧 **Non ancora nel gioco:** nella versione 0.2.0 il cap totale descritto qui sotto è sempre acceso.
+
+### Il cap totale, se il server lo accende
+
+Chi gestisce un server può accendere un **cap totale** con la riga `skill_cap_total = true` nella sezione `[rules]` di `server.toml`. La schermata *Crea mondo* non ha un interruttore per questa regola: chi la vuole in un mondo suo scrive la riga nel `server.toml` di quel mondo.
 
 | Razza | Cap totale | Cosa significa |
 |-------|-----------|----------------|
 | Tutte tranne l'Umano | **700.0** | 7 skill a 100.0 |
 | [Umano](/wiki/razza-umano) (passiva *Versatility*) | **750.0** | 7 skill a 100.0 più 50 punti per una skill di supporto |
 
-Il cap totale è la somma di **tutte** le tue skill. Con 700.0 puoi avere 7 skill a Grand Master, oppure distribuire i punti come preferisci (ad esempio 5 skill a 100.0 e 4 a 50.0).
+Il cap vale per la somma di **tutte** le tue skill. Con 700.0 puoi avere 7 skill a Grand Master, oppure distribuire i punti come preferisci (ad esempio 5 skill a 100.0 e 4 a 50.0). Se il server lo accende quando sei già sopra, non perdi nessun punto.
 
-> ℹ️ Su Cursed Souls la passiva Versatility dell'Umano permetteva anche di portare ogni skill a 105.0. In Soulslands il cap per skill è 100.0 per tutti, e il vantaggio dell'Umano è il cap totale più alto.
+> ℹ️ Su Cursed Souls la passiva Versatility dell'Umano permetteva anche di portare ogni skill a 105.0. In Soulslands il cap per skill è 100.0 per tutti, e il vantaggio dell'Umano è il cap totale più alto: conta quindi solo sui server che lo accendono.
 
 ### Blocco delle skill
-Ogni skill ha tre stati, che imposti dalla finestra delle skill:
+Dalla finestra delle skill scegli lo stato di ognuna:
 - ⬆️ **Su**: la skill può salire.
-- ⬇️ **Giù**: la skill può scendere, per fare spazio ad altre.
 - 🔒 **Bloccata**: la skill resta ferma.
 
-Quando sei al cap totale e una skill sale, un'altra impostata su **Giù** scende di 0.1.
+Solo su un server con il **cap totale** acceso c'è anche un terzo stato:
+- ⬇️ **Giù**: la skill può scendere, per fare spazio ad altre. Quando sei al cap totale e una skill sale, un'altra impostata su **Giù** scende di 0.1.
 
-Chi era Umano e cambia razza può trovarsi **sopra** il nuovo cap: non perde punti, ma nessuna skill sale finché il totale non è sotto il cap (**deciso da Aruto, 23/12/2026**); in arrivo insieme alle altre razze. Finché sei sopra il cap, ogni uso che avrebbe fatto salire una skill fa invece scendere, dello stesso passo, una skill impostata su **Giù**; se non ne hai nessuna su Giù non cambia nulla, e la finestra delle skill ti dice perché (**deciso dal PM per delega di Aruto, 23/12/2026**). Vedi [Razze](/wiki/razze).
+Senza cap totale la freccia Giù non c'è, perché farebbe la stessa cosa di Bloccata (**deciso da Aruto, 26/12/2026**). Una skill che avevi messo su Giù si vede come Bloccata, e torna su Giù se il server riaccende il cap.
+
+Su un server con il cap totale, chi era Umano e cambia razza può trovarsi **sopra** il nuovo cap: non perde punti, ma nessuna skill sale finché il totale non è sotto il cap (**deciso da Aruto, 23/12/2026**); in arrivo insieme alle altre razze. Finché sei sopra il cap, ogni uso che avrebbe fatto salire una skill fa invece scendere, dello stesso passo, una skill impostata su **Giù**; se non ne hai nessuna su Giù non cambia nulla, e la finestra delle skill ti dice perché (**deciso dal PM per delega di Aruto, 23/12/2026**). Vedi [Razze](/wiki/razze).
 
 ---
 
@@ -71,7 +81,7 @@ Una skill a 100.0 conta come **120.0**: il bonus è un **+20.0 fisso** (non una 
 2. **Quanto insegna**: quanto il tempo che il lavoro richiede. Un blocco duro insegna più di uno tenero, un'armatura più di un pugnale, il colpo di un'arma pesante più di quello di una leggera; un incantesimo vale il tempo che il suo mana impiega a tornare.
 3. **Nessuna attesa e nessun limite**: due guadagni possono seguirsi subito, e puoi allenarti quanto vuoi nello stesso posto.
 4. **Niente va perso**: quello che avanza dopo un guadagno conta per il prossimo 0.1.
-5. **Le frecce**: la skill sale solo se è su **Su**. Su **Giù** o **Bloccata** resta ferma e mette da parte al massimo il lavoro di un guadagno: quando la rimetti su **Su** sale subito di 0.1, non di più. Le statistiche si allenano in ogni caso (vedi sotto).
+5. **Le frecce**: la skill sale solo se è su **Su**. Se è **Bloccata** (o su **Giù**, dove c'è) resta ferma e mette da parte al massimo il lavoro di un guadagno: quando la rimetti su **Su** sale subito di 0.1, non di più. Le statistiche si allenano in ogni caso (vedi sotto).
 
 Da 0.0 a 100.0 servono circa **40 ore di lavoro**, uguali per tutte le skill e senza contare le pause: circa 6 ore per arrivare a 50.0, 15 per 70.0 e 30 per 90.0. Un attrezzo migliore fa salire un po' più in fretta. Contro le creature il lavoro di un combattimento conta **una volta e mezza**, perché tra una e l'altra bisogna cercarle e curarsi.
 
@@ -81,7 +91,7 @@ Tutto insegna a ogni livello; con le cose difficili sali prima, perché perdi me
 Alcuni NPC dei feudi insegnano le basi di una skill: parla con l'insegnante giusto (ad esempio un mago per Magery), paga in oro e la skill sale subito fino a un livello di base.
 
 ### Crescita delle statistiche
-Il lavoro di una skill, anche su **Giù** o **Bloccata**, allena le sue due stat: **tre parti** alla primaria e **una** alla secondaria. La primaria sale di 1 circa ogni 200 secondi di lavoro, la secondaria circa ogni 10 minuti, sempre entro i cap della tua razza. Tutti i dettagli in [Statistiche](/wiki/statistiche).
+Il lavoro di una skill, anche quando non è su **Su**, allena le sue due stat: **tre parti** alla primaria e **una** alla secondaria. La primaria sale di 1 circa ogni 200 secondi di lavoro, la secondaria circa ogni 10 minuti, sempre entro i cap della tua razza. Tutti i dettagli in [Statistiche](/wiki/statistiche).
 
 ---
 
@@ -180,6 +190,8 @@ Il lavoro di una skill, anche su **Giù** o **Bloccata**, allena le sue due stat
 
 ## 🏗️ Build consigliate
 
+Ogni build è fatta di sette skill da allenare per prime: di base puoi poi aggiungerne quante vuoi. Su un server con il cap totale acceso sette skill a 100.0 sono anche il massimo.
+
 ### ⚔️ Guerriero
 ```
 Swordsmanship     100.0
@@ -235,7 +247,7 @@ Carpentry      100.0
 Lumberjacking  100.0
 ```
 
-> 💡 **Artigiano umano**: con il cap totale di 750 l'[Umano](/wiki/razza-umano) può aggiungere 50 punti in una skill di utilità, ad esempio [Architecture](/wiki/skill-architecture) o [Cooking](/wiki/skill-cooking).
+> 💡 **Artigiano umano**: su un server con il cap totale acceso l'[Umano](/wiki/razza-umano) arriva a 750 e può aggiungere 50 punti in una skill di utilità, ad esempio [Architecture](/wiki/skill-architecture) o [Cooking](/wiki/skill-cooking).
 
 ---
 
@@ -291,10 +303,10 @@ Alcune skill appartengono a più classi (ad esempio Tactics è nel Guerriero, ne
 ## ❓ FAQ
 
 **D: Posso avere tutte le skill a 100.0?**
-R: No. Con 700.0 di cap totale (750.0 per l'Umano) puoi avere al massimo 7 skill a Grand Master. Devi scegliere quelle importanti per il tuo stile.
+R: Sì, di base: la somma delle skill non ha un cap, e conta solo il lavoro che ci metti. Su un server che accende il cap totale no: con 700.0 punti (750.0 per l'Umano) arrivi al massimo a 7 skill a Grand Master, e devi scegliere quelle importanti per il tuo stile.
 
 **D: Le skill scendono da sole?**
-R: Solo se un'altra skill su "Su" sale e sei al cap totale: allora scende di 0.1 una skill su "Giù". Blocca le skill che non vuoi perdere. Fanno eccezione le skill di classe, che decadono se un'altra skill della stessa classe scende sotto la soglia del tier.
+R: Per fare posto ad altre no. Succede solo su un server con il cap totale acceso: quando sei al cap e una skill su "Su" sale, scende di 0.1 una skill su "Giù". Lì blocca le skill che non vuoi perdere. Fanno eccezione le skill di classe, che decadono se un'altra skill della stessa classe scende sotto la soglia del tier.
 
 **D: Serve molto tempo per arrivare a Grand Master?**
 R: Circa 40 ore di lavoro, uguali per tutte le skill; le pause non contano.

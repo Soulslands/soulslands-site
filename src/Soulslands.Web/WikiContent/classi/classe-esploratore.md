@@ -27,7 +27,7 @@ Le tre skill che definiscono l'Esploratore. Devono progredire insieme: tutte a 6
 
 | Razza | Perché |
 |-------|--------|
-| 🧑 [**Umano**](/wiki/razza-umano) | Statistiche bilanciate per un ruolo versatile e Versatility (skill cap 750) per qualche skill in più. STR fino a 115 per trasportare il bottino |
+| 🧑 [**Umano**](/wiki/razza-umano) | Statistiche bilanciate per un ruolo versatile; sui server con il cap totale delle skill la Versatility (750) dà qualche skill in più. STR fino a 115 per trasportare il bottino |
 | 🧝 [**Elfo**](/wiki/razza-elfo) | INT 130 per una Magery efficiente, DEX alta per l'agilità nell'esplorazione e nel nuoto. Elven Meditation per il sustain di mana |
 
 ## 📊 Template skill

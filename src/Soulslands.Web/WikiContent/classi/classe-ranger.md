@@ -29,7 +29,7 @@ Le tre skill che definiscono il Ranger. Devono progredire insieme: tutte a 60 pe
 | Razza | Perché |
 |-------|--------|
 | 🧝 [**Elfo**](/wiki/razza-elfo) | DEX cap 140: massima stamina per tirare a lungo con l'arco. Elven Meditation per il sustain. Il Ranger per eccellenza |
-| 🧑 [**Umano**](/wiki/razza-umano) | Statistiche bilanciate (115/115/115) e skill cap 750. Puoi aggiungere una skill extra come Tracking o Magery per versatilità |
+| 🧑 [**Umano**](/wiki/razza-umano) | Statistiche bilanciate (115/115/115). Sui server con il cap totale delle skill ne ha uno di 750 e può aggiungere una skill extra come Tracking o Magery |
 
 ## 📊 Template skill
 
@@ -88,7 +88,7 @@ Veterinary è essenziale per tenere in vita l'animale durante i combattimenti. L
 - Doma e addestra più creature: se l'animale muore in combattimento devi averne un altro pronto
 - Da **Elfo**, sfrutta la DEX 140 per la massima stamina: più frecce prima di restare senza fiato, e ogni freccia conta quando il nemico sta chiudendo la distanza
 - Usa il comando **All Guard Me** per richiamare l'animale a difenderti se un nemico ti raggiunge in mischia
-- Da **Umano**, valuta di usare i 50 punti skill extra per **Tracking** (trovi i nemici) o **Magery** (spell di utilità come Recall)
+- Da **Umano**, su un server con il cap totale delle skill, valuta di usare i 50 punti extra per **Tracking** (trovi i nemici) o **Magery** (spell di utilità come Recall)
 
 ## ❓ FAQ
 
@@ -102,7 +102,7 @@ R: Puoi giocare da arciere puro, ma perdi metà della build. Senza animale non h
 R: Nei dungeon stretti usa un arco con la corda corta, che tira più spesso, e tieni l'animale davanti a te come scudo. Se lo spazio è troppo stretto per l'arco, porta un'arma da mischia di riserva.
 
 **D: Elfo o Umano per il Ranger?**
-R: Elfo per il massimo danno con l'arco (DEX 140 = stamina massima per tirare a lungo) e l'autosufficienza. Umano se vuoi versatilità con la skill extra e statistiche più bilanciate. L'Elfo è il Ranger canonico, l'Umano è il Ranger versatile.
+R: Elfo per il massimo danno con l'arco (DEX 140 = stamina massima per tirare a lungo) e l'autosufficienza. Umano se vuoi statistiche più bilanciate (e, sui server con il cap totale delle skill, una skill in più). L'Elfo è il Ranger canonico, l'Umano è il Ranger versatile.
 
 ---
 

@@ -109,7 +109,7 @@ Tutte le statistiche consigliate nelle guide rispettano i cap della razza e uno 
 R: No. Puoi allenare le skill che vuoi; la classe descrive solo le 3 skill legate dalla progressione a tier. Le guide sono build consigliate, non obblighi.
 
 **D: Posso avere skill di più classi?**
-R: Sì, rispettando lo skill cap totale (700, o 750 per gli Umani). Ogni skill di classe però è vincolata ai tier della sua classe: per superare 60 o 80 servono anche le altre due skill di quella classe.
+R: Sì: di base la somma delle skill non ha un cap (sui server che lo accendono è 700, o 750 per gli Umani; vedi [Skill](/wiki/skill)). Ogni skill di classe però è vincolata ai tier della sua classe: per superare 60 o 80 servono anche le altre due skill di quella classe.
 
 **D: Cosa succede se abbasso una skill di classe?**
 R: Se scende sotto la soglia del tier, le altre due skill della classe decadono di 0.1 al minuto fino a riallinearsi.

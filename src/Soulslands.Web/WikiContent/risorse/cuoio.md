@@ -49,7 +49,7 @@ Più la creatura è pericolosa, più la pelle è preziosa. Nessuna pelle richied
 
 | Pelle | Creature (pelli per creatura) | Difficoltà massima |
 |-------|-------------------------------|--------------------|
-| [Regular Leather](/wiki/cuoio-regular) | Mucca (10), Grande cervo (15), Cerva (6), Orso (12), Orso grizzly (14), Orso polare (14) | ⭐⭐ |
+| [Regular Leather](/wiki/cuoio-regular) | Mucca (12), Grande cervo (15), Cerva (6), Orso (12), Orso grizzly (14), Orso polare (14) | ⭐⭐ |
 | [Lizard Leather](/wiki/cuoio-lizard) | Lizardman (4), Lucertola di lava (3), Alligatore (4) | ⭐⭐ |
 | [Ogre Leather](/wiki/cuoio-ogre) | Ogre (8), Signore degli ogre (10) | ⭐⭐⭐ |
 | [Troll Leather](/wiki/cuoio-troll) | Troll (8) | ⭐⭐ |
@@ -142,7 +142,7 @@ Vedi [Materiali delle armature: cuoio](/wiki/materiali-armature-cuoio) e [Sistem
 R: Quasi tutti gli animali con pelliccia o pelle danno Regular Leather; solo le creature elencate qui danno pelli speciali. Pesci, insetti minori e non-morti scheletrici non danno pelle (ma possono dare altri materiali: vedi [Scuoiare e smembrare](/wiki/scuoiare-e-smembrare)).
 
 **D: Posso scuoiare il cadavere di un mostro ucciso da un altro giocatore?**
-R: Sì, ma è un gesto che spesso viene preso male: il cadavere non è protetto, e chi l'ha ucciso potrebbe non gradire.
+R: Non subito: per qualche minuto il corpo è di chi gli ha fatto più danno (e del suo party), e nessun altro può scuoiarlo. Dopo è di tutti (vedi [Regole e diritti sul corpo](/wiki/scuoiare-e-smembrare#regole-e-diritti-sul-corpo)).
 
 **D: Qual è la pelle migliore?**
 R: Dipende da cosa ti serve: contro il fuoco **Balron** o **Dragon**; contro il veleno **Serpent** o **Lizard**; per la rigenerazione di HP **Troll** o **Gargoyle**; per il mana **Horned** o **Wyrm**. I bonus sono piccoli: nessuna pelle apre un divario reale.

@@ -35,8 +35,8 @@ Un libro degli incantesimi nuovo è **vuoto**: ogni incantesimo ci entra da una 
 | 3 | 40.0 | Fireball, Bless | 9 | Debole |
 | 4 | 50.0 | Lightning, Greater Heal | 11 | Medio |
 | 5 | 60.0 | Paralyze | Medio | Medio |
-| 6 | 70.0 | Energy Bolt, Explosion | Alto | Forte |
-| 7 | 80.0 | Flamestrike, Chain Lightning | Molto alto | Molto forte |
+| 6 | 70.0 | Energy Bolt, Explosion | 20 | Forte |
+| 7 | 80.0 | Flamestrike, Chain Lightning | 40 | Molto forte |
 | 8 | 90.0 | Resurrection, Earthquake | Altissimo | Devastante |
 
 ### Nessun incantesimo fallisce
@@ -54,38 +54,61 @@ Il lancio degli incantesimi segue il [Sistema di casting](/wiki/sistema-di-casti
 
 ## 📖 I primi incantesimi
 
-> 🚧 **Non ancora nel gioco (versione 0.2.0):** la magia arriva con diciannove incantesimi dei primi quattro cerchi, già pronti: tutti quelli della tabella tranne *Teleport*, che viene dopo. Poi verranno gli altri. I numeri sono valori di partenza, da bilanciare.
+> 🚧 **Non ancora nel gioco (versione 0.2.0):** i ventidue incantesimi della tabella sono pronti, venti dei primi quattro cerchi, uno del sesto e uno del settimo; gli altri verranno dopo. I numeri sono valori di partenza, da bilanciare.
 
-Sono gli incantesimi di Ultima Online come li aveva Cursed Souls (**deciso da Aruto, 24/12/2026**). Ognuno si può lanciare su un amico, un nemico, una creatura o te stesso, fino a 10 blocchi (*Teleport* ha regole sue, vedi [sotto](#teleport)), e consuma uno di ogni reagente. Al danno va tolta l'armatura del bersaglio.
+Sono gli incantesimi di Ultima Online come li aveva Cursed Souls (**deciso da Aruto, 24/12/2026**). Ognuno si può lanciare su un amico, un nemico, una creatura o te stesso, fino a 10 blocchi (*Teleport* ha regole sue, vedi [sotto](#teleport)), e consuma uno di ogni reagente. Il mana della tabella è quello a Magery 0.0: a 100.0 ne spendi il 70%. Al danno va tolta l'armatura del bersaglio.
 
-| Incantesimo | Cerchio | Reagenti | Effetto |
-|-------------|---------|----------|---------|
-| **Clumsy** | 1 | Muschio sanguigno, belladonna | -10 DEX per 2 minuti |
-| **Feeblemind** | 1 | Ginseng, belladonna | -10 INT per 2 minuti |
-| **Heal** | 1 | Aglio, ginseng, seta di ragno | Cura 14 + INT/10 |
-| **Magic Arrow** | 1 | Cenere sulfurea | 12 + INT/10 danni da fuoco, con un proiettile che insegue |
-| **Night Sight** | 1 | Seta di ragno, cenere sulfurea | Vista al buio per 20 minuti |
-| **Reactive Armor** | 1 | Aglio, seta di ragno, cenere sulfurea | +15 di [scudo di energia](/wiki/energy-shield) per 2 minuti |
-| **Weaken** | 1 | Aglio, belladonna | -10 STR per 2 minuti |
-| **Agility** | 2 | Muschio sanguigno, mandragora | +10 DEX per 2 minuti |
-| **Cunning** | 2 | Mandragora, belladonna | +10 INT per 2 minuti |
-| **Cure** | 2 | Aglio, ginseng | Toglie un veleno di livello 1 o 2 |
-| **Harm** | 2 | Belladonna, seta di ragno | 20 + INT/10 danni da freddo, subito: pieno fino a 2 blocchi, metà fino a 4, un quarto oltre |
-| **Protection** | 2 | Aglio, ginseng, cenere sulfurea | Per 60 secondi gli incantesimi non interrompono chi ce l'ha, ma ogni suo lancio dura mezzo secondo in più (vedi [Il ruolo di Protection](/wiki/sistema-di-casting#il-ruolo-di-protection)) |
-| **Strength** | 2 | Mandragora, belladonna | +10 STR per 2 minuti |
-| **Bless** | 3 | Aglio, mandragora | +10 STR, DEX e INT per 2 minuti |
-| **Fireball** | 3 | Perla nera | 22 + INT/10 danni da fuoco, con un proiettile che insegue |
-| **Poison** | 3 | Belladonna | Veleno: 30 danni in 30 secondi |
-| **Teleport** | 3 | Muschio sanguigno, mandragora | Ti porta fino a 11 blocchi, dove guardi quando l'incantesimo parte |
-| **Curse** | 4 | Aglio, belladonna, cenere sulfurea | -10 STR, DEX e INT per 2 minuti |
-| **Greater Heal** | 4 | Aglio, ginseng, mandragora, seta di ragno | Cura 38 + INT/10 |
-| **Lightning** | 4 | Mandragora, cenere sulfurea | 25 + INT/10 danni da energia, subito |
+| Incantesimo | Cerchio | Mana | Reagenti | Effetto |
+|-------------|---------|------|----------|---------|
+| **Clumsy** | 1 | 4 | Muschio sanguigno, belladonna | -10 DEX per 2 minuti |
+| **Feeblemind** | 1 | 4 | Ginseng, belladonna | -10 INT per 2 minuti |
+| **Heal** | 1 | 4 | Aglio, ginseng, seta di ragno | Cura 14 + INT/10 |
+| **Magic Arrow** | 1 | 4 | Cenere sulfurea | 12 + INT/10 danni da fuoco, con un proiettile che insegue |
+| **Night Sight** | 1 | 4 | Seta di ragno, cenere sulfurea | Vista al buio per 20 minuti |
+| **Reactive Armor** | 1 | 4 | Aglio, seta di ragno, cenere sulfurea | +15 di [scudo di energia](/wiki/energy-shield) per 2 minuti |
+| **Weaken** | 1 | 4 | Aglio, belladonna | -10 STR per 2 minuti |
+| **Agility** | 2 | 6 | Muschio sanguigno, mandragora | +10 DEX per 2 minuti |
+| **Cunning** | 2 | 6 | Mandragora, belladonna | +10 INT per 2 minuti |
+| **Cure** | 2 | 6 | Aglio, ginseng | Toglie un veleno di livello 1 o 2 |
+| **Harm** | 2 | 6 | Belladonna, seta di ragno | 20 + INT/10 danni da freddo, subito: pieno fino a 2 blocchi, metà fino a 4, un quarto oltre |
+| **Protection** | 2 | 6 | Aglio, ginseng, cenere sulfurea | Per 60 secondi gli incantesimi non interrompono chi ce l'ha, ma ogni suo lancio dura mezzo secondo in più (vedi [Il ruolo di Protection](/wiki/sistema-di-casting#il-ruolo-di-protection)) |
+| **Strength** | 2 | 6 | Mandragora, belladonna | +10 STR per 2 minuti |
+| **Bless** | 3 | 9 | Aglio, mandragora | +10 STR, DEX e INT per 2 minuti |
+| **Fireball** | 3 | 9 | Perla nera | 22 + INT/10 danni da fuoco, con un proiettile che insegue |
+| **Poison** | 3 | 9 | Belladonna | Veleno: 30 danni in 30 secondi |
+| **Teleport** | 3 | 9 | Muschio sanguigno, mandragora | Ti porta fino a 11 blocchi, dove guardi quando l'incantesimo parte |
+| **Curse** | 4 | 11 | Aglio, belladonna, cenere sulfurea | -10 STR, DEX e INT per 2 minuti |
+| **Greater Heal** | 4 | 11 | Aglio, ginseng, mandragora, seta di ragno | Cura 38 + INT/10 |
+| **Lightning** | 4 | 11 | Mandragora, cenere sulfurea | 25 + INT/10 danni da energia, subito |
+| **Energy Bolt** | 6 | 20 | Perla nera, belladonna | 43 + INT/10 danni da energia, con un proiettile che insegue |
+| **Flamestrike** | 7 | 40 | Seta di ragno, cenere sulfurea | 51 + INT/10 danni da fuoco, subito |
 
 Dove si trovano i reagenti: [Reagenti nel mondo](/wiki/blocchi#reagenti-nel-mondo). Come si lanciano, tasto per tasto: [Sistema di casting](/wiki/sistema-di-casting#come-funziona).
 
+### Dove trovi le prime pergamene
+
+Nessun mercante vende ancora pergamene, e per scriverne una devi già avere l'incantesimo nel tuo libro: le prime si trovano nelle **casse delle strutture** (vedi [Strutture](/wiki/strutture)). Una cassa si riempie una volta sola, quando qualcuno la apre per la prima volta, e ogni struttura ha sempre la stessa lista. Come gli incantesimi, anche questo non è ancora nella versione 0.2.0.
+
+| Dove | Pergamene | Libro vuoto |
+|------|-----------|-------------|
+| **Miniera abbandonata** | Magic Arrow, Weaken, Night Sight | Sì |
+| **Capanna della strega** | Clumsy, Feeblemind, Weaken, Cunning, Cure | Sì |
+| **Accampamento orchesco** | Heal, Magic Arrow, Harm, Strength | — |
+| **Accampamento di briganti** | Night Sight, Agility, Cure, Harm | — |
+| **Tana dei troll** | Clumsy, Reactive Armor, Agility, Protection, Strength | — |
+| **Tumulo funerario** | Feeblemind, Heal, Reactive Armor, Cunning, Harm, Protection | — |
+| **Abbazia in rovina** | Bless, Greater Heal | Sì |
+| **Covo dei ragni** | Fireball, Poison | — |
+| **Cripta** | Bless, Poison, Teleport, Curse | — |
+| **Cerchio di pietre** | Teleport, Greater Heal, Lightning | — |
+| **Campo di battaglia antico** | Fireball, Curse, Lightning | — |
+| **Torre del mago** | Energy Bolt | — |
+| **Roccaforte antica**, nelle biblioteche | Energy Bolt, Flamestrike | — |
+| **Torre del lich** | Flamestrike | — |
+
 ### Teleport
 
-> 🚧 **Non ancora nel gioco:** arriva dopo i primi diciannove incantesimi. I numeri sono valori di partenza.
+> 🚧 **Non ancora nel gioco (versione 0.2.0):** è pronto come gli altri della tabella. I numeri sono valori di partenza.
 
 È la risposta del mago all'arciere (**deciso da Aruto, 25/12/2026**): per fuggire, o per arrivargli davanti. Costa 9 mana (7 a Magery 40.0, 6 a 100.0) e si lancia in un secondo e mezzo, anche camminando o correndo.
 
@@ -115,7 +138,7 @@ I reagenti si raccolgono nei biomi (vedi [Biomi](/wiki/biomi)) o si comprano dai
 
 ## 📈 Come sale
 
-Magery sale **usandola**, fino a un massimo di **100.0**. Tutto quello che finisci insegna, e insegna quanto il lavoro che ti è costato; solo ciò che ha piazzato un giocatore non insegna nulla (**deciso da Aruto, 23/12/2026**). Non ci sono attese tra un guadagno e l'altro né limiti per chi si allena sempre nello stesso posto: da 0.0 a 100.0 servono circa **40 ore** di lavoro, pause escluse. La skill deve essere impostata su **Su** (freccia in alto); se hai raggiunto il cap totale, perché salga deve scenderne un'altra impostata su **Giù**. Regole generali nella [panoramica delle skill](/wiki/skill).
+Magery sale **usandola**, fino a un massimo di **100.0**. Tutto quello che finisci insegna, e insegna quanto il lavoro che ti è costato; solo ciò che ha piazzato un giocatore non insegna nulla (**deciso da Aruto, 23/12/2026**). Non ci sono attese tra un guadagno e l'altro né limiti per chi si allena sempre nello stesso posto: da 0.0 a 100.0 servono circa **40 ore** di lavoro, pause escluse. La skill deve essere impostata su **Su** (freccia in alto). Di base la somma delle skill non ha un cap; sui server che lo accendono, una volta al cap una skill sale solo se ne scende un'altra impostata su **Giù**. Regole generali nella [panoramica delle skill](/wiki/skill).
 
 **Aiutare un animale insegna quanto aiutare un amico** (**deciso da Aruto, 25/12/2026**): un mago da solo può allenarsi anche su una mucca.
 
