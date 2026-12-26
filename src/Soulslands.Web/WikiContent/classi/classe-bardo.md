@@ -28,7 +28,7 @@ Le tre skill che definiscono il Bardo. Devono progredire insieme: tutte a 60 per
 
 | Razza | Perché |
 |-------|--------|
-| 🧑 [**Umano**](/wiki/razza-umano) | Statistiche bilanciate (115/115/115) e skill cap 750. I 50 punti skill extra sono perfetti per il Bardo, che ha bisogno di tutto |
+| 🧑 [**Umano**](/wiki/razza-umano) | Statistiche bilanciate (115/115/115). Sui server con il cap totale delle skill i suoi 50 punti extra sono perfetti per il Bardo, che ha bisogno di tutto |
 | 🧝 [**Elfo**](/wiki/razza-elfo) | INT cap 130 per un buon pool di mana, DEX 140 per la mobilità. Elven Meditation per il sustain di mana tra una canzone e l'altra |
 
 ## 📊 Template skill
@@ -87,7 +87,7 @@ Provocation, Peacemaking e Discordance funzionano su qualsiasi creatura da skill
 
 - **Porta sempre 3-4 strumenti musicali**: se lo strumento si rompe nel mezzo di un combattimento devi poter continuare subito
 - Impara l'ordine giusto: **Discordance → Provocation → Magery**. Discordance per prima riduce le resistenze e rende tutto più efficace
-- Da **Umano**, usa i 50 punti skill extra per aggiungere **Healing** o **Inscription**: il Bardo è la build che beneficia di più della versatilità extra
+- Da **Umano**, su un server con il cap totale delle skill, usa i 50 punti extra per aggiungere **Healing** o **Inscription**: il Bardo è la build che beneficia di più della versatilità extra
 - **Non provocare i mostri contro di te**: Provocation deve far combattere DUE mostri tra loro. Controlla sempre i bersagli
 - Il Bardo è il miglior personaggio per **guadagnare facendo farming nei dungeon**: Provocation è gratis, i mostri si eliminano a vicenda e tu raccogli il bottino
 
@@ -100,7 +100,7 @@ R: In parte. Provocation non funziona sui giocatori, ma Discordance può ridurne
 R: Ogni skill bardica ha un ruolo diverso: Provocation crea danni gratis, Discordance indebolisce, Peacemaking controlla. Senza una delle tre perdi un'intera dimensione della build. Insieme valgono più della somma delle parti.
 
 **D: Umano o Elfo per il Bardo?**
-R: Umano nella maggior parte dei casi: il Bardo è la build che sfrutta di più lo skill cap 750 grazie alla sua natura versatile. Elfo se preferisci più mana e mobilità a scapito della versatilità.
+R: Umano nella maggior parte dei casi, per le statistiche bilanciate; sui server con il cap totale delle skill il Bardo è anche la build che sfrutta di più i 750 punti dell'Umano. Elfo se preferisci più mana e mobilità a scapito della versatilità.
 
 **D: Il Bardo può fare i dungeon da solo?**
 R: Assolutamente sì: è una delle build migliori per il PvE in solitaria. Con Provocation fai combattere i mostri tra loro senza spendere risorse. È più lento di un damage dealer puro, ma infinitamente più sicuro.

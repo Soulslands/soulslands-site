@@ -27,7 +27,7 @@ Le tre skill che definiscono il Tamer. Devono progredire insieme: tutte a 60 per
 
 | Razza | Perché |
 |-------|--------|
-| 🧑 [**Umano**](/wiki/razza-umano) | Statistiche bilanciate e Versatility (skill cap 750) per avere qualche skill di supporto in più. STR fino a 115 per portare equipaggiamento e reagenti |
+| 🧑 [**Umano**](/wiki/razza-umano) | Statistiche bilanciate; sui server con il cap totale delle skill la Versatility (750) dà qualche skill di supporto in più. STR fino a 115 per portare equipaggiamento e reagenti |
 | 🧝 [**Elfo**](/wiki/razza-elfo) | INT 130 con Elven Meditation (Mana Regen +3 sotto il 30% di mana). DEX alta per curare velocemente gli animali con le bende |
 
 ## 📊 Template skill

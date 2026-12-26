@@ -19,7 +19,7 @@ Vale per [Magery](/wiki/skill-magery), [Necromancy](/wiki/skill-necromancy) e le
 Gli incantesimi sono di tre tipi, e la pagina di ogni incantesimo dice quale:
 - **A bersaglio**: seguono le quattro fasi qui sotto. Il colpo parte contro il bersaglio scelto, con un proiettile che lo insegue oppure con un effetto che lo raggiunge subito.
 - **Liberi**: si mirano come un arco in Minecraft (vedi [Archery](/wiki/skill-archery)). Dopo la concentrazione il proiettile parte verso il punto in cui guardi e colpisce la prima cosa che incontra, oppure si perde nel vuoto. Senza bersaglio non c'è la verifica della fase 4.
-- **Su un punto**: non agiscono su qualcuno ma in un posto, e lo scegli tu: quello che guardi, dove sei tu o dove si trova il tuo bersaglio. Conta il momento in cui l'incantesimo parte, non quello del clic. Il primo sarà [Teleport](/wiki/skill-magery#teleport), poi verranno [muri, campi e aree](#muri-campi-e-aree).
+- **Su un punto**: non agiscono su qualcuno ma in un posto, e lo scegli tu: quello che guardi, dove sei tu o dove si trova il tuo bersaglio. Conta il momento in cui l'incantesimo parte, non quello del clic. Il primo è [Teleport](/wiki/skill-magery#teleport), poi verranno [muri, campi e aree](#muri-campi-e-aree).
 
 ---
 
@@ -46,7 +46,7 @@ A libro aperto cammini, corri e miri come sempre, e nessun colpo ricevuto lo chi
 
 **Un clic è un lancio solo**, anche se tieni premuto. Se è presto, perché un altro incantesimo sta finendo o il bersaglio è un passo troppo lontano, tenendo premuto il lancio aspetta il suo momento. Il tasto sinistro non interrompe mai un incantesimo in corso.
 
-> 🚧 **Non ancora nel gioco (versione 0.2.0):** il libro aperto, i tasti di questa pagina e i [primi diciannove incantesimi](/wiki/skill-magery#i-primi-incantesimi) sono pronti e arrivano con una versione successiva. Vengono dopo: lanciare da una pergamena, le macro e gli incantesimi su un punto.
+> 🚧 **Non ancora nel gioco (versione 0.2.0):** il libro aperto, i tasti di questa pagina e i [primi venti incantesimi](/wiki/skill-magery#i-primi-incantesimi), *Teleport* compreso, sono pronti. Vengono dopo: lanciare da una pergamena, le macro e gli altri incantesimi su un punto.
 
 Quando lanci, il gioco controlla che:
 - tu sia vivo e in grado di lanciare;
@@ -190,7 +190,7 @@ Una pergamena ha **due usi**, e tutti e due la consumano:
 | **Lanciarla** | La lanci una volta, senza libro, senza reagenti, **senza armatura** e **con tutte e due le mani vuote**: mentre la leggi la tieni in mano, e prende il posto dei reagenti. Con il libro in mano il lancio viene rifiutato, e il gioco ti dice cosa mettere via | Mana, skill, bersaglio e tempi sono quelli di un lancio dal libro. La pergamena si consuma solo quando l'incantesimo parte: se il lancio è interrotto, annullato o il bersaglio non è più valido, la pergamena resta tua e perdi metà del mana come sempre |
 | **Scriverla nel libro** | La trascini su un libro degli incantesimi della sua skill (una pergamena di Magery su un libro di Magery), nello zaino o aperto | La pergamena sparisce e il suo incantesimo resta nel libro: da quel momento lo lanci dal libro, con i reagenti |
 
-Dal libro lanci solo gli incantesimi che contiene, e solo se lo hai in mano. Le pergamene si scrivono con [Inscription](/wiki/skill-inscription), se hai l'incantesimo nel tuo libro e il livello per lanciarlo, o si trovano nel bottino di alcune creature.
+Dal libro lanci solo gli incantesimi che contiene, e solo se lo hai in mano. Le pergamene si scrivono con [Inscription](/wiki/skill-inscription), se hai l'incantesimo nel tuo libro e il livello per lanciarlo, o si trovano nelle casse di alcune strutture (vedi [Dove trovi le prime pergamene](/wiki/skill-magery#dove-trovi-le-prime-pergamene)) e nel bottino di alcuni mostri.
 
 Un [mercante](/wiki/strutture#le-botteghe-e-i-mercanti) **non compra** un libro che contiene incantesimi, nemmeno uno solo: compra solo quelli vuoti (**deciso dal PM per delega di Aruto, 23/12/2026**). I mercanti non sono ancora nel gioco.
 

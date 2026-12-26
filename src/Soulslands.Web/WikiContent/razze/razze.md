@@ -46,7 +46,7 @@ La scelta della razza influenza profondamente il tuo stile di gioco:
 | **Formula HP** | 70 + (STR / 2) |
 | **Formula Mana** | = INT |
 | **Formula Stamina** | = DEX |
-| **Skill Cap** | 700 totali, **750** per gli Umani; 100.0 per singola skill per tutti |
+| **Skill Cap** | 100.0 per singola skill per tutti; di base la somma delle skill non ha un cap. Sui server che lo accendono: 700 totali, **750** per gli Umani (vedi [Skill](/wiki/skill#il-cap-totale-se-il-server-lo-accende)) |
 
 Ogni razza ha **cap individuali per statistica**: non puoi superare il cap della tua razza anche se hai ancora punti disponibili nello Stat Cap totale. Per i dettagli sulle statistiche vedi [Statistiche](/wiki/statistiche); per le skill vedi [Skill](/wiki/skill).
 
@@ -58,7 +58,7 @@ Ogni razza ha **cap individuali per statistica**: non puoi superare il cap della
 
 | Razza | Passiva | Condizione | Effetto |
 |-------|---------|-----------|---------|
-| 🧑 **Umano** | *Versatility* | Sempre attiva | Skill cap totale **750** invece di 700 |
+| 🧑 **Umano** | *Versatility* | Solo dove il server accende il cap totale delle skill | Cap totale **750** invece di 700 |
 | 🧝 **Elfo** | *Elven Meditation* | Mana < 30% | Mana Regeneration +3 |
 | 🗿 **Gargoyle** | *Stone Skin* | HP < 40% | Resistenza fisica +4 punti |
 | 🌙 **Elfo Oscuro** | *Arcane Mastery* | INT ≥ 170 | Faster Casting +2 |
@@ -100,7 +100,7 @@ Ogni razza ha **cap individuali per statistica**: non puoi superare il cap della
 
 | Razza | STR cap | DEX cap | INT cap | HP max | Mana max | Stam max | Passiva |
 |-------|---------|---------|---------|--------|----------|----------|---------|
-| 🧑 [Umano](/wiki/razza-umano) | 115 | 115 | 115 | 127 | 115 | 115 | Skill cap totale +50 |
+| 🧑 [Umano](/wiki/razza-umano) | 115 | 115 | 115 | 127 | 115 | 115 | Cap totale delle skill +50, dove c'è |
 | 🧝 [Elfo](/wiki/razza-elfo) | 85 | 140 | 130 | 112 | 130 | 140 | Mana regen a mana basso |
 | 🗿 [Gargoyle](/wiki/razza-gargoyle) | 135 | 105 | 95 | 137 | 95 | 105 | Resistenza quando ferito |
 | 🌙 [Elfo Oscuro](/wiki/razza-elfo-oscuro) | 95 | 70 | 160 | 117 | 160 | 70 | Faster Casting +2 |
@@ -139,7 +139,7 @@ Ricorda che in Soulslands ciò che il personaggio non vede viene mostrato in gri
 |-----|-----|-----|----|------|------|
 | 115 | 115 | 55 | 127 | 55 | 115 |
 
-*Versatile. I 50 punti skill in più permettono di diversificare le skill.*
+*Equilibrato. Sui server con il cap totale delle skill ha 50 punti in più per diversificarle.*
 
 ### 🧝 Elfo — Arciere veloce
 | STR | DEX | INT | HP | Mana | Stam |
@@ -197,7 +197,7 @@ Ogni personaggio **inizia come Umano**, al centro del mondo, nelle terre selvagg
 
 > ⚠️ **Attenzione**: cambiare razza resetta le statistiche base! Dovrai riallenarle. Lo Stat Cap e i bonus di progressione invece restano.
 
-**Se eri Umano e hai più di 700 punti di skill**, non ne perdi nessuno: tieni tutto, ma nessuna skill sale finché il tuo totale non è sotto il cap della nuova razza (**deciso da Aruto, 23/12/2026**). Esempio: un Umano con 740.0 punti diventa Elfo, che ha un cap di 700.0. Resta a 740.0, e finché ci resta le sue skill non salgono. Finché sei sopra il cap, ogni uso che avrebbe fatto salire una skill fa invece scendere, dello stesso passo, una skill impostata su **Giù**; se non ne hai nessuna su Giù non cambia nulla, e la finestra delle skill ti dice perché (**deciso dal PM per delega di Aruto, 23/12/2026**). In arrivo insieme alle altre razze.
+**Se eri Umano e hai più di 700 punti di skill**, su un server con il [cap totale](/wiki/skill#il-cap-totale-se-il-server-lo-accende) acceso (di base è spento) non ne perdi nessuno: tieni tutto, ma nessuna skill sale finché il tuo totale non è sotto il cap della nuova razza (**deciso da Aruto, 23/12/2026**). Esempio: un Umano con 740.0 punti diventa Elfo, che ha un cap di 700.0. Resta a 740.0, e finché ci resta le sue skill non salgono. Finché sei sopra il cap, ogni uso che avrebbe fatto salire una skill fa invece scendere, dello stesso passo, una skill impostata su **Giù**; se non ne hai nessuna su Giù non cambia nulla, e la finestra delle skill ti dice perché (**deciso dal PM per delega di Aruto, 23/12/2026**). In arrivo insieme alle altre razze.
 
 **Il cambio di razza non si paga mai**: né oro né oggetti né acquisti sul sito (**deciso da Aruto, 26/10/2026**).
 
@@ -222,7 +222,7 @@ R: No. Può mangiare solo se Fame < 20 e bere solo se Sete < 20. Quando è sazio
 R: Sì. Solo con il nome rosso i mostri lo ignorano. Se non è Murderer, la passiva non funziona.
 
 **D: L'Umano è debole perché non ha estremi?**
-R: L'Umano ha lo skill cap totale più alto (750 contro 700). Ogni skill arriva comunque a 100.0 come per le altre razze, ma l'Umano può tenere una skill in più. Questo permette build più versatili.
+R: No: è equilibrato, senza statistiche deboli. Sui server che accendono il cap totale delle skill ha anche quello più alto (750 contro 700) e può tenere una skill in più. Dove quel cap non c'è, cioè di base, la sua passiva non dà nulla; quale altro dono avrà è ancora da decidere.
 
 **D: Le statistiche iniziali sono fisse?**
 R: Sì. Si comincia sempre come Umano, e quando cambi razza con la Pedana delle Razze (da fantasma, anche la prima volta e mai a pagamento) le statistiche vengono resettate ai valori iniziali della razza; dovrai allenarle fino ai cap. Il tuo **Stat Cap** resta invariato.

@@ -23,7 +23,7 @@ La Regular Leather è la pelle standard che si ricava dalla maggior parte degli 
 
 | Creatura | Pelli per creatura | Difficoltà | Dove vive |
 |----------|-------------------|-----------|-----------|
-| Mucca (Cow) | 10 | ⭐ | [Pianure](/wiki/bioma-pianure) |
+| Mucca (Cow) | 12 | ⭐ | [Pianure](/wiki/bioma-pianure) |
 | Grande cervo (Great Hart) | 15 | ⭐ | Foreste, [foresta incantata](/wiki/bioma-foresta-incantata) |
 | Cerva (Hind) | 6 | ⭐ | [Foresta temperata](/wiki/bioma-foresta-temperata) |
 | Orso (Bear) | 12 | ⭐ | Foreste, [taiga](/wiki/bioma-taiga), [montagne](/wiki/bioma-montagne) |

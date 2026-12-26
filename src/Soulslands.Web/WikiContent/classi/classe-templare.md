@@ -28,7 +28,7 @@ Le tre skill che definiscono il Templare. Devono progredire insieme: tutte a 60 
 | Razza | Perché |
 |-------|--------|
 | 🗿 [**Gargoyle**](/wiki/razza-gargoyle) | STR cap 135 con Stone Skin (+4 di resistenza fisica sotto il 40% di HP). Il tank definitivo: sotto il 40% di HP resisti di più |
-| 🧑 [**Umano**](/wiki/razza-umano) | Statistiche bilanciate (115/115/115) e skill cap 750: puoi aggiungere una skill extra o portarne una a 105 |
+| 🧑 [**Umano**](/wiki/razza-umano) | Statistiche bilanciate (115/115/115). Sui server con il cap totale delle skill ne ha uno di 750 e può aggiungere una skill extra |
 | ⛏️ [**Nano**](/wiki/razza-nano) | STR cap 145 per HP altissimi (142). Mastersmith (+10.0 alla velocità di ogni skill di crafting) per forgiarsi l'equipaggiamento più in fretta |
 
 ## 📊 Template skill
@@ -88,7 +88,7 @@ Healing con le bende è la tua cura principale: gratuita, affidabile e non inter
 - Alterna **bende e Chivalry** per curarti: bende come cura principale (gratis), Close Wounds per le emergenze
 - Da **Gargoyle**, gioca aggressivo quando Stone Skin si attiva sotto il 40% di HP: il +4 di resistenza fisica ti rende molto più duro da abbattere in mischia
 - Usa **Consecrate Weapon** prima di ingaggiare: il bonus al danno fa la differenza nei combattimenti lunghi
-- Da **Umano**, usa i 50 punti skill in più per una skill di supporto (ad esempio Anatomy a 50)
+- Da **Umano**, su un server con il cap totale delle skill, usa i 50 punti in più per una skill di supporto (ad esempio Anatomy a 50)
 
 ## ❓ FAQ
 

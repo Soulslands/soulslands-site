@@ -30,7 +30,7 @@ Le tre skill che definiscono il Chierico. Devono progredire insieme: tutte a 60 
 
 | Razza | Perché |
 |-------|--------|
-| 🧑 [**Umano**](/wiki/razza-umano) | Statistiche bilanciate perfette per un supporto: STR fino a 115 per l'armatura pesante, INT fino a 115 per la Magery. Versatility (skill cap 750) per avere qualche skill in più |
+| 🧑 [**Umano**](/wiki/razza-umano) | Statistiche bilanciate perfette per un supporto: STR fino a 115 per l'armatura pesante, INT fino a 115 per la Magery. Sui server con il cap totale delle skill la Versatility (750) dà qualche skill in più |
 | 🗿 [**Gargoyle**](/wiki/razza-gargoyle) | STR cap 135 e Stone Skin (+4 di resistenza fisica sotto il 40% di HP) ti salvano nei momenti critici. Robusto e difficile da abbattere |
 
 ## 📊 Template skill
