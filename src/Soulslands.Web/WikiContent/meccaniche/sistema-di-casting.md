@@ -46,7 +46,7 @@ A libro aperto cammini, corri e miri come sempre, e nessun colpo ricevuto lo chi
 
 **Un clic è un lancio solo**, anche se tieni premuto. Se è presto, perché un altro incantesimo sta finendo o il bersaglio è un passo troppo lontano, tenendo premuto il lancio aspetta il suo momento. Il tasto sinistro non interrompe mai un incantesimo in corso.
 
-> 🚧 **Non ancora nel gioco (versione 0.2.0):** il libro aperto, i tasti di questa pagina e i [primi venti incantesimi](/wiki/skill-magery#i-primi-incantesimi), *Teleport* compreso, sono pronti. Vengono dopo: lanciare da una pergamena, le macro e gli altri incantesimi su un punto.
+> 🚧 **Non ancora nel gioco (versione 0.2.0):** il libro aperto, i tasti di questa pagina e i [primi ventidue incantesimi](/wiki/skill-magery#i-primi-incantesimi), *Teleport* compreso, sono pronti. Vengono dopo: lanciare da una pergamena, le macro e gli altri incantesimi su un punto.
 
 Quando lanci, il gioco controlla che:
 - tu sia vivo e in grado di lanciare;

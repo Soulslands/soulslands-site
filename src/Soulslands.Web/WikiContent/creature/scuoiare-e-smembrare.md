@@ -34,7 +34,7 @@ L'elenco completo di **tutti i materiali di ogni creatura**, compresi quelli che
 
 1. **Uccidi** la creatura.
 2. **Svuota** il corpo dal bottino, se vuoi (vedi [Full loot](/wiki/full-loot)).
-3. **Usa lo strumento giusto** sul corpo: un coltello per le parti molli, una mannaia per quelle dure (vedi la tabella qui sotto). I materiali finiscono **nel corpo**, insieme al bottino, e da lì li prendi. Quello che nel corpo non ci sta resta a terra lì accanto.
+3. **Prendi in mano lo strumento giusto** e usalo sul corpo con il **tasto destro**: un coltello per le parti molli, una mannaia per quelle dure (vedi la tabella qui sotto). I materiali finiscono **nel corpo**, insieme al bottino: la finestra del corpo si apre da sola, e da lì li prendi. Quello che nel corpo non ci sta resta a terra lì accanto. Per farlo a mani nude servono tutte e due le mani vuote e il tasto per abbassarti tenuto premuto mentre fai clic destro. Il **tasto sinistro** apre il corpo e basta, qualunque cosa tu abbia in mano.
 4. **Lavora le pelli**: le **hides** grezze si tagliano con le **forbici** per ottenere il cuoio, pronto per il [Tailoring](/wiki/skill-tailoring).
 5. **Cucina** la carne, **conserva** ossa, piume e reagenti.
 

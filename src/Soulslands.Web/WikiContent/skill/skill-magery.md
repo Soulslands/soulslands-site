@@ -35,8 +35,8 @@ Un libro degli incantesimi nuovo è **vuoto**: ogni incantesimo ci entra da una 
 | 3 | 40.0 | Fireball, Bless | 9 | Debole |
 | 4 | 50.0 | Lightning, Greater Heal | 11 | Medio |
 | 5 | 60.0 | Paralyze | Medio | Medio |
-| 6 | 70.0 | Energy Bolt, Explosion | Alto | Forte |
-| 7 | 80.0 | Flamestrike, Chain Lightning | Molto alto | Molto forte |
+| 6 | 70.0 | Energy Bolt, Explosion | 20 | Forte |
+| 7 | 80.0 | Flamestrike, Chain Lightning | 40 | Molto forte |
 | 8 | 90.0 | Resurrection, Earthquake | Altissimo | Devastante |
 
 ### Nessun incantesimo fallisce
@@ -54,7 +54,7 @@ Il lancio degli incantesimi segue il [Sistema di casting](/wiki/sistema-di-casti
 
 ## 📖 I primi incantesimi
 
-> 🚧 **Non ancora nel gioco (versione 0.2.0):** i venti incantesimi della tabella, tutti dei primi quattro cerchi, sono pronti; gli altri verranno dopo. I numeri sono valori di partenza, da bilanciare.
+> 🚧 **Non ancora nel gioco (versione 0.2.0):** i ventidue incantesimi della tabella sono pronti, venti dei primi quattro cerchi, uno del sesto e uno del settimo; gli altri verranno dopo. I numeri sono valori di partenza, da bilanciare.
 
 Sono gli incantesimi di Ultima Online come li aveva Cursed Souls (**deciso da Aruto, 24/12/2026**). Ognuno si può lanciare su un amico, un nemico, una creatura o te stesso, fino a 10 blocchi (*Teleport* ha regole sue, vedi [sotto](#teleport)), e consuma uno di ogni reagente. Il mana della tabella è quello a Magery 0.0: a 100.0 ne spendi il 70%. Al danno va tolta l'armatura del bersaglio.
 
@@ -80,6 +80,8 @@ Sono gli incantesimi di Ultima Online come li aveva Cursed Souls (**deciso da Ar
 | **Curse** | 4 | 11 | Aglio, belladonna, cenere sulfurea | -10 STR, DEX e INT per 2 minuti |
 | **Greater Heal** | 4 | 11 | Aglio, ginseng, mandragora, seta di ragno | Cura 38 + INT/10 |
 | **Lightning** | 4 | 11 | Mandragora, cenere sulfurea | 25 + INT/10 danni da energia, subito |
+| **Energy Bolt** | 6 | 20 | Perla nera, belladonna | 43 + INT/10 danni da energia, con un proiettile che insegue |
+| **Flamestrike** | 7 | 40 | Seta di ragno, cenere sulfurea | 51 + INT/10 danni da fuoco, subito |
 
 Dove si trovano i reagenti: [Reagenti nel mondo](/wiki/blocchi#reagenti-nel-mondo). Come si lanciano, tasto per tasto: [Sistema di casting](/wiki/sistema-di-casting#come-funziona).
 
@@ -100,6 +102,9 @@ Nessun mercante vende ancora pergamene, e per scriverne una devi già avere l'in
 | **Cripta** | Bless, Poison, Teleport, Curse | — |
 | **Cerchio di pietre** | Teleport, Greater Heal, Lightning | — |
 | **Campo di battaglia antico** | Fireball, Curse, Lightning | — |
+| **Torre del mago** | Energy Bolt | — |
+| **Roccaforte antica**, nelle biblioteche | Energy Bolt, Flamestrike | — |
+| **Torre del lich** | Flamestrike | — |
 
 ### Teleport
 
