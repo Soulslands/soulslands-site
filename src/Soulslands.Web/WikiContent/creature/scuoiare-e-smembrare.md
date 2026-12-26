@@ -48,8 +48,7 @@ Strumenti utilizzabili:
 |-----------|------|
 | Coltello da scuoio (Skinning Knife) | Lo strumento dedicato |
 | Pugnale (Dagger) | Funziona |
-| Coltello da macellaio (Butcher Knife) | Funziona |
-| Mannaia (Cleaver) | Dà le righe "Mannaia" delle schede (ossa, corna, zanne, artigli) |
+| Mannaia (Cleaver, Butcher Knife) | Dà le righe "Mannaia" delle schede (ossa, corna, zanne, artigli) |
 | Fiala vuota (Empty Vial) | Sangue, veleno, icore ed ectoplasma; ogni volta si consuma una fiala |
 | Sacchetto per reagenti (Reagent Pouch) | Polveri e ceneri |
 | Secchio (Bucket) | Melma e altri liquidi |
