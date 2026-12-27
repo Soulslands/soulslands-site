@@ -24,7 +24,7 @@ visibility: Pubblica
 
 ## 📜 Cosa fa
 
-**Bowcraft/Fletching** fabbrica **archi, balestre, frecce e dardi**. Con legni migliori ottieni armi a distanza con bonus diversi (vedi [Legni](/wiki/legni)). 
+**Bowcraft/Fletching** fabbrica **archi, balestre, frecce e dardi**. Con legni migliori ottieni armi a distanza con bonus diversi (vedi [Legni](/wiki/legni)).
 
 | Cosa | Con che cosa | Quante |
 |------|--------------|--------|

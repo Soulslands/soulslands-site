@@ -47,7 +47,7 @@ Preghiere tipiche:
 | **Close Wounds** | 1 | **8** | Cura 12 + INT/10 |
 | **Cleanse by Fire** | 1 | 4 | Toglie un veleno di livello 1 o 2 |
 
-- Close Wounds costa il doppio delle altre magie del primo cerchio (**deciso da Aruto, 26/12/2026**): a 4 mana nessun guerriero da solo avrebbe battuto un chierico in piastre che prega per sé.
+- Close Wounds costa il doppio delle altre magie del primo cerchio (**deciso da Aruto, 26/12/2026**): a 4 mana quasi nessun guerriero da solo avrebbe battuto un chierico in piastre che prega per sé.
 - Si pregano da Chivalry 0.0, su sé stessi o su un altro fino a 10 blocchi, **con qualsiasi armatura addosso** e senza reagenti.
 - **Il libro sta in una mano e l'arma nell'altra, senza scudo** (**deciso da Aruto, 26/12/2026**; vedi [Il libro delle preghiere](/wiki/sistema-di-casting#il-libro-delle-preghiere)).
 - Il libro vuoto e le due pergamene si trovano nella [cassa migliore](/wiki/strutture#la-cassa-migliore-sta-in-fondo) di miniere abbandonate e tumuli.
