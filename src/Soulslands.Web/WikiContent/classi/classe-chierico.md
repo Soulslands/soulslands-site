@@ -66,7 +66,7 @@ Il Chierico opera sempre dalla seconda linea, concentrato sulla sopravvivenza de
 
 Healing e Anatomy ti forniscono le cure con le bende: gratuite, senza mana, e funzionano anche sotto Mortal Strike. Impara a fasciare rapidamente e ad alternare le cure tra più alleati. Un buon Chierico tiene sotto controllo i tempi delle bende di tutto il party.
 
-La Magery ti dà accesso a **Greater Heal** per le cure d'emergenza istantanee, **Cure** per rimuovere i veleni e **Resurrection** per riportare in vita i caduti. Queste spell consumano mana, quindi alternale con le bende per non restare a secco. In Soulslands puoi lanciare qualsiasi spell, Resurrection compresa, da Magery 0.0: la skill ne abbassa solo il costo in mana (vedi [Sistema di casting](/wiki/sistema-di-casting)).
+La Magery ti dà accesso a **Greater Heal** per le cure d'emergenza istantanee, **Cure** per rimuovere i veleni e **Resurrection** per riportare in vita i caduti. Queste spell consumano mana, quindi alternale con le bende per non restare a secco. Resurrection è dell'ottavo cerchio e chiede **Magery 90.0** (vedi [Magery](/wiki/skill-magery#nessun-incantesimo-fallisce)).
 
 Chivalry aggiunge buff difensivi sacri. **Close Wounds** è una cura aggiuntiva da 8 mana, **Remove Curse** rimuove le maledizioni e **Cleanse by Fire** elimina il veleno. Si sommano alle tue altre cure, dandoti una profondità di guarigione che nessun'altra build può eguagliare.
 
@@ -81,11 +81,12 @@ In Soulslands, quando un personaggio muore diventa un **fantasma** e resta tale 
 Il Chierico è il resuscitatore per eccellenza:
 
 - **Spirit Speak** ti permette di percepire i fantasmi e di comunicare con loro, così sai chi è caduto e dove si trova;
-- **Resurrection** (Magery) riporta in vita il fantasma una volta trascorso il tempo minimo da spirito;
-- puoi resuscitare gli alleati direttamente sul campo, senza costringerli a vagare fino a un santuario, risparmiando al gruppo il viaggio e la perdita di tempo;
+- **Resurrection** (Magery) e **Noble Sacrifice** ([Chivalry](/wiki/skill-chivalry)) riportano in vita il fantasma una volta trascorso il tempo minimo da spirito. **Le bende no** (**deciso da Aruto, 27/12/2026**), a meno che il mondo abbia acceso la regola apposita;
+- **richiamalo quando sta sopra il suo corpo**: si rialza con le sue cose addosso. Altrove torna nudo (**deciso da Aruto, 27/12/2026**; non ancora nel gioco, vedi [Sopra il tuo corpo](/wiki/morte-e-fantasmi#sopra-il-tuo-corpo));
+- puoi resuscitare gli alleati direttamente sul campo: un fantasma raggiunge un santuario solo fino a circa 400 blocchi dal suo corpo;
 - conserva sempre mana e reagenti per le resurrezioni: in un dungeon il Chierico è spesso l'unica via di ritorno per chi è caduto.
 
-> 💡 Con il [full loot](/wiki/full-loot) il corpo del caduto resta dov'è: resuscitarlo in fretta, mentre il gruppo controlla la zona, gli dà la possibilità di recuperare il proprio equipaggiamento prima che lo faccia qualcun altro.
+> 💡 Con il [full loot](/wiki/full-loot) ciò che qualcuno ha già preso dal corpo è perso: resuscita il caduto in fretta, mentre il gruppo tiene lontani gli altri dal suo corpo.
 
 ---
 

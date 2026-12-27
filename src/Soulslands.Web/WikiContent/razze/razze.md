@@ -189,7 +189,7 @@ Ricorda che in Soulslands ciò che il personaggio non vede viene mostrato in gri
 
 Ogni personaggio **inizia come Umano**, al centro del mondo, nelle terre selvagge (vedi [Il Mondo](/wiki/mondo)), e non c'è nessuna schermata per scegliere la razza (**deciso da Aruto, 26/10/2026**). Per cambiare razza, **sempre, anche la prima volta**, devi usare la **Pedana delle Razze** (il vecchio *Races Pad*), una struttura presente nel mondo:
 
-1. Il tuo personaggio deve essere un **fantasma** (morto, vedi [Morte e fantasmi](/wiki/morte-e-fantasmi))
+1. Il tuo personaggio deve essere un **fantasma** (morto, vedi [Morte e fantasmi](/wiki/morte-e-fantasmi)). **Muori vicino alla Pedana**: oltre 64 blocchi dal suo corpo un fantasma vede sempre meno e ha poco tempo (**deciso da Aruto, 27/12/2026**; vedi [Lontano dal tuo corpo](/wiki/morte-e-fantasmi#lontano-dal-tuo-corpo))
 2. Cammina sopra la **Pedana delle Razze**
 3. Dopo circa **10 secondi** di trasformazione la nuova razza viene applicata
 4. Le tue statistiche vengono **resettate** ai valori iniziali della nuova razza

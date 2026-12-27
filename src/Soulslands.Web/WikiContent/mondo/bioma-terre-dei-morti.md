@@ -70,7 +70,7 @@ Solo **alberi morti**, contorti e senza foglie: danno legno [Regular](/wiki/legn
 ## ⚠️ Pericoli
 
 - I non-morti non dormono mai: non esiste un momento sicuro.
-- Morire qui è pericoloso: i santuari sono lontani e il fantasma rischia di perdersi nella nebbia (vedi [Morte e fantasmi](/wiki/morte-e-fantasmi)).
+- Morire qui è pericoloso: i santuari sono lontani, e un fantasma ne raggiunge uno solo fino a circa 400 blocchi dal suo corpo (vedi [Lontano dal tuo corpo](/wiki/morte-e-fantasmi#lontano-dal-tuo-corpo)).
 
 > 💡 I non-morti non danno cuoio ma ossa, polveri e reagenti necromantici; i Nightmare danno il [cuoio Horned](/wiki/cuoio-horned).
 

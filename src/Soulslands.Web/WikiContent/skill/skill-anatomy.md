@@ -42,7 +42,7 @@ visibility: Pubblica
 - **Chi studia tra un colpo e l'altro impara più in fretta** (**deciso da Aruto, 27/12/2026**): arriva a 100.0 in 22-25 ore invece di 40, perché si dà più da fare.
 
 ### Interazione con Healing e Veterinary
-- Le bende possono curare il veleno, diagnosticare lo stato di salute del paziente e, insieme a Healing, riportare in vita un fantasma (vedi [Morte e fantasmi](/wiki/morte-e-fantasmi)): è a disposizione di chiunque da skill 0.0, e un'Anatomy alta rende solo più veloce l'azione.
+- Le bende curano ferite e veleno: è a disposizione di chiunque da skill 0.0, e un'Anatomy alta rende solo più veloce l'azione. Di base **non riportano in vita nessuno**, né una persona né un animale (**deciso da Aruto, 27/12/2026**; vedi [Healing](/wiki/skill-healing)).
 
 ## 🧱 Nel mondo a voxel
 

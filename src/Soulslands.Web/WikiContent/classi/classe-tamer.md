@@ -63,7 +63,7 @@ Il Tamer non combatte mai direttamente: i tuoi animali fanno tutto il lavoro spo
 
 Animal Taming ti permette di domare ogni creatura domabile fin da skill 0.0: la skill accorcia solo il tempo della doma. Draghi, wyrm, demoni, lich, elementali e boss sono troppo forti e non si domano, ma bestie come il nightmare sì. Animal Lore ti permette di vedere le statistiche degli animali e capire quanto sono forti.
 
-Veterinary è fondamentale: le bende curano gli animali senza spendere mana, così conservi il mana per le spell offensive e le resurrezioni. Alterna bende e Greater Heal per mantenere gli animali al massimo degli HP.
+Veterinary è fondamentale: le bende curano gli animali senza spendere mana, così conservi il mana per le spell offensive e le resurrezioni. Alterna bende e Greater Heal per mantenere gli animali al massimo degli HP. Le bende però **non riportano in vita** un animale morto (**deciso da Aruto, 27/12/2026**): per quello serve Resurrection, a meno che il mondo abbia acceso la [regola apposita](/wiki/skill-veterinary).
 
 La Magery con Eval Int ti fornisce sia cure magiche (Greater Heal, Resurrection) sia danni di supporto (Energy Bolt, Flamestrike) per aiutare gli animali a finire i nemici più resistenti. Meditation garantisce che il mana non finisca mai.
 

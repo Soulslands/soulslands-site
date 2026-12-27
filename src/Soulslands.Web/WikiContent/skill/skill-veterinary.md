@@ -24,11 +24,13 @@ visibility: Pubblica
 
 ## 📜 Cosa fa
 
-**Veterinary** cura gli **animali** con le bende: ferite, veleni e, da skill 0.0, permette di **resuscitare** i compagni caduti (la skill accorcia il tempo). Funziona come [Healing](/wiki/skill-healing), ma sugli animali, insieme ad [Animal Lore](/wiki/skill-animal-lore).
+**Veterinary** cura gli **animali** con le bende: ferite e veleni, da skill 0.0 (la skill accorcia il tempo). Funziona come [Healing](/wiki/skill-healing), ma sugli animali, insieme ad [Animal Lore](/wiki/skill-animal-lore).
+
+**Una benda non riporta in vita un animale morto** (**deciso da Aruto, 27/12/2026**): lo fa la magia. Chi ha il mondo o il server può permetterlo con la regola `bandages_call_back`, spenta di partenza, la stessa che vale per le persone (vedi [Healing](/wiki/skill-healing)).
 
 ## 🧱 Nel mondo a voxel
 
-Le bende si lavano in qualunque blocco d'acqua, e ogni due sporche ne torna una pulita (vedi [Healing](/wiki/skill-healing#come-si-usa-una-benda)). Nel mondo di Soulslands un compagno morto lascia un corpo che puoi curare e riportare in vita se arrivi in tempo.
+Le bende si lavano in qualunque blocco d'acqua, e ogni due sporche ne torna una pulita (vedi [Healing](/wiki/skill-healing#come-si-usa-una-benda)). Un compagno morto lascia un corpo: per richiamarlo serve la magia.
 
 ## 📈 Come sale
 
@@ -37,7 +39,7 @@ Veterinary sale **usandola**, fino a un massimo di **100.0**. Tutto quello che f
 | Livello | Come allenarla |
 |---------|----------------|
 | **0-50** | Cura i tuoi animali dopo piccoli combattimenti. |
-| **50-100** | Cura i compagni in battaglie impegnative e resuscitali. |
+| **50-100** | Cura i compagni in battaglie impegnative. |
 
 > ⚠️ È una **skill di classe**: oltre 60.0 e 80.0 sale solo se anche le altre due skill della classe hanno raggiunto la stessa soglia (sistema a tier, vedi [Skill](/wiki/skill)).
 

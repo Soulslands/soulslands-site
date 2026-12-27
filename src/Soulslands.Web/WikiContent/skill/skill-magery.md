@@ -148,10 +148,16 @@ Nessun mercante vende ancora pergamene, e per scriverne una devi già avere l'in
 
 **Paralyze** ferma chi colpisce per **4 secondi** al massimo, e il primo danno lo libera. Che cosa può fare intanto è in [Chi è paralizzato](/wiki/sistema-di-casting#chi-e-paralizzato).
 
+### Resurrection
+
+> 🚧 **Non ancora nel gioco.**
+
+Riporta in vita un giocatore morto, dopo il suo minuto da fantasma: lui legge chi lo chiama e deve accettare. **Se in quel momento sta sopra il suo corpo si rialza con le sue cose addosso**, altrove torna nudo (**deciso da Aruto, 27/12/2026**). Conviene quindi lanciarla quando è tornato lì. Tutte le regole sono in [Sopra il tuo corpo](/wiki/morte-e-fantasmi#sopra-il-tuo-corpo).
+
 ## 🧱 Nel mondo a voxel
 
 Nel mondo a voxel la magia rispetta il terreno: ogni incantesimo mirato richiede **linea di vista** sul bersaglio, e i blocchi solidi la interrompono. Alcuni incantesimi interagiscono con il mondo:
-- **Teleport** ti porta dove guardi, mai dentro un blocco (non ancora nel gioco, vedi [Teleport](#teleport)); **Recall** ti porterà **esattamente** nel posto che hai segnato sulla runa, anche se nel frattempo lì è arrivata la lava (**deciso da Aruto, 27/12/2026**; non ancora nel gioco).
+- **Teleport** ti porta dove guardi, mai dentro un blocco (non ancora nel gioco, vedi [Teleport](#teleport)); **Recall** ti porterà **esattamente** nel posto che hai segnato sulla runa, anche se nel frattempo lì è arrivata la lava (**deciso da Aruto, 27/12/2026**; non ancora nel gioco). **Gate Travel** aprirà un varco attraverso cui si vede l'altro posto e si cammina (**deciso da Aruto, 27/12/2026**; pianificato).
 - I **campi** (Wall of Stone, Fire Field, Poison Field, Energy Field) si appoggiano al terreno e sono perfetti per chiudere un corridoio scavato. Li lanci sul punto che guardi, su di te o sul bersaglio (non ancora nel gioco, vedi [Muri, campi e aree](/wiki/sistema-di-casting#muri-campi-e-aree)).
 - **Earthquake** scuote l'area attorno al mago e colpisce tutti tranne lui, amici compresi, ma **non rompe nessun blocco** (pronto per la versione successiva).
 - **Night Sight** è preziosissimo nelle [grotte e nel sottosuolo](/wiki/grotte-e-sottosuolo), dove la luce del sole non arriva.

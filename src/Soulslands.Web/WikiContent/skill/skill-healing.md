@@ -26,7 +26,8 @@ visibility: Pubblica
 
 **Healing** è l'arte di curare con le **bende**. Applicare una benda richiede qualche secondo (meno se hai Healing e [Anatomy](/wiki/skill-anatomy) alte); al termine il paziente recupera punti vita.
 
-- Le bende possono curare il **veleno** e **riportare in vita** un fantasma (vedi [Morte e fantasmi](/wiki/morte-e-fantasmi)): lo può fare chiunque, da skill 0.0. Le skill non sbloccano nulla, rendono solo più veloce l'azione: con [Healing](/wiki/skill-healing) e [Anatomy](/wiki/skill-anatomy) alte la benda si applica in meno tempo.
+- Le bende possono curare il **veleno**: lo può fare chiunque, da skill 0.0. Le skill non sbloccano nulla, rendono solo più veloce l'azione: con [Healing](/wiki/skill-healing) e [Anatomy](/wiki/skill-anatomy) alte la benda si applica in meno tempo.
+- **Una benda non riporta in vita nessuno** (**deciso da Aruto, 27/12/2026**): per un fantasma servono la magia, un santuario o un guaritore (vedi [Come tornare in vita](/wiki/morte-e-fantasmi#come-tornare-in-vita)). Chi ha il mondo o il server può permetterlo con la regola `bandages_call_back`, spenta di partenza e non ancora nel gioco: allora basta una benda con qualsiasi skill, e chi torna è nudo, anche sopra il suo corpo.
 - Le bende funzionano anche quando la magia di cura è bloccata (ad esempio sotto effetti che impediscono le cure magiche).
 - Se tu o il paziente venite colpiti mentre bendi, la benda cura di meno: in combattimento conta il tempismo.
 
@@ -76,7 +77,7 @@ Healing sale **usandola**, fino a un massimo di **100.0**. Tutto quello che fini
 | **0-30** | Curati dopo piccoli combattimenti o compra lezioni da un guaritore NPC. |
 | **30-60** | Cura te stesso e i compagni durante la caccia. |
 | **60-90** | Cura veleni e ferite in combattimenti impegnativi. |
-| **90-100** | Supporta un gruppo in grotte profonde; tenta le resurrezioni con le bende. |
+| **90-100** | Supporta un gruppo in grotte profonde. |
 
 > ⚠️ È una **skill di classe**: oltre 60.0 e 80.0 sale solo se anche le altre due skill della classe hanno raggiunto la stessa soglia (sistema a tier, vedi [Skill](/wiki/skill)).
 

@@ -249,7 +249,7 @@ Chi abita ogni tipo di isola di giorno e di notte è descritto in [Tipi di isola
 ## ⚠️ Pericoli
 
 - Si arriva solo via mare: la nave è indispensabile (vedi [Oceani](/wiki/oceani)).
-- Chi muore su un'isola senza santuario deve tornare da fantasma camminando sul fondale.
+- Chi muore su un'isola senza santuario torna in vita allo spawn, o per mano di un amico. Da fantasma si cammina sul fondale, ma un santuario è alla sua portata solo fino a circa 400 blocchi dal corpo (vedi [Lontano dal tuo corpo](/wiki/morte-e-fantasmi#lontano-dal-tuo-corpo)).
 - Secche, banchi di sabbia e scogli degli arcipelaghi danneggiano le navi grandi: tra gli isolotti conviene la barca a remi.
 - Intorno alle isole ghiacciate gli iceberg sono scogli di ghiaccio, e a terra vale il danno da freddo della [tundra](/wiki/bioma-tundra).
 - Sulle isole vulcaniche la lava distrugge tutto ciò che il corpo porta con sé.
