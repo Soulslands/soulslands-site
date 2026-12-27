@@ -43,6 +43,10 @@ Lancia gli incantesimi secondo il [Sistema di casting](/wiki/sistema-di-casting)
 
 Il libro vuoto, le due pergamene e i primi reagenti si trovano nella [cassa migliore](/wiki/strutture#la-cassa-migliore-sta-in-fondo) di miniere abbandonate e tumuli.
 
+### Nemici e animali in fuga
+
+*Wither* (non ancora nel gioco) colpirà **solo i nemici** intorno al necromante, non chiunque. Nemico è ogni creatura aggressiva e chi combatte con te, anche un animale messo all'angolo che si difende. **Un animale che scappa da te è un nemico solo se l'hai colpito tu**, con un colpo o con un incantesimo: il resto del branco, che fugge e basta, è risparmiato (**deciso da Aruto, 27/12/2026**).
+
 ## 🧱 Nel mondo a voxel
 
 *Animate Dead* rianima i cadaveri delle creature uccise: nel mondo a voxel i tuoi servitori non-morti scavano gallerie con te e combattono nei cunicoli. *Wraith Form* permette di muoversi come uno spettro e succhiare mana; le forme di trasformazione cambiano il modo in cui ti muovi tra i blocchi.

@@ -32,6 +32,7 @@ visibility: Pubblica
 - Il lavoro riesce sempre e non esiste la [Qualità eccezionale](/wiki/qualita-eccezionale): più la skill è alta, più è rapido.
 - Quanto cuoio vuole ogni pezzo è in [Cuoio](/wiki/cuoio#quanto-cuoio-serve).
 - **Stoffa**: al filatoio 1 cotone o 1 lino dà 1 filo, al telaio 2 fili danno 1 stoffa.
+- **Bende**: con le forbici 1 stoffa dà 2 [bende](/wiki/skill-healing#come-si-usa-una-benda).
 
 ## 🧱 Nel mondo a voxel
 

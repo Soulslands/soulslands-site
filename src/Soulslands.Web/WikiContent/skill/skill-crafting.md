@@ -16,7 +16,7 @@ Il crafting in Soulslands parte dal sistema classico di Ultima Online, ma è det
 
 In un mondo a voxel tutto ciò che crei esiste davvero nel mondo: le armi stanno nello zaino di chi le impugna, i mobili e i blocchi lavorati restano dove li piazzi, le case e le fortezze sono fatte dei blocchi che hai prodotto. Le materie prime si raccolgono scavando, abbattendo alberi, pescando, coltivando e [scuoiando e smembrando](/wiki/scuoiare-e-smembrare) le creature.
 
-> 📌 **Nel gioco oggi (versione 0.2.0).** La finestra della fabbricazione si apre con il tasto `L` di partenza, o usando un attrezzo o una stazione, e dice cosa puoi fare adesso, cosa ti manca e quanto tempo ci vuole. Ci sono 113 ricette: attrezzi di pietra e di metallo, clava, torce, fuoco da campo, banco da lavoro, forgia, incudine, i lingotti dei 21 metalli e armi, armature e scudi di metallo. Cuoio, legno lavorato, archi, pozioni, cucina e le altre skill di questa pagina non vi hanno ancora ricette. Per la versione successiva sono pronti [cuoio](/wiki/cuoio#dalla-creatura-allarmatura), [legno lavorato e stoffa](/wiki/skill-carpentry#cosa-si-fa-con-le-assi), [archi e frecce](/wiki/armi-archi#crafting) e [cucina](/wiki/skill-cooking).
+> 📌 **Nel gioco oggi (versione 0.2.0).** La finestra della fabbricazione si apre con il tasto `L` di partenza, o usando un attrezzo o una stazione, e dice cosa puoi fare adesso, cosa ti manca e quanto tempo ci vuole. Ci sono 113 ricette: attrezzi di pietra e di metallo, clava, torce, fuoco da campo, banco da lavoro, forgia, incudine, i lingotti dei 21 metalli e armi, armature e scudi di metallo. Cuoio, legno lavorato, archi, pozioni, cucina e le altre skill di questa pagina non vi hanno ancora ricette. Per la versione successiva sono pronti [cuoio](/wiki/cuoio#dalla-creatura-allarmatura), [legno lavorato e stoffa](/wiki/skill-carpentry#cosa-si-fa-con-le-assi), [archi e frecce](/wiki/armi-archi#crafting), [cucina](/wiki/skill-cooking) e [pergamene e libri](/wiki/skill-inscription#lo-scrittoio-e-gli-strumenti).
 
 ---
 
@@ -32,7 +32,7 @@ In un mondo a voxel tutto ciò che crei esiste davvero nel mondo: le armi stanno
 | [Alchemy](/wiki/skill-alchemy) | INT | Pozioni (cura, veleno, forza, agilità...) | Mortaio e pestello |
 | [Cooking](/wiki/skill-cooking) | INT | Cibo contro fame e sete | Fuoco, forno |
 | [Bowcraft/Fletching](/wiki/skill-bowcraft-fletching) | DEX | Archi, balestre e frecce | Attrezzi da arcaio, senza postazione |
-| [Inscription](/wiki/skill-inscription) | INT | Pergamene magiche, libri, rune | Penna da scriba |
+| [Inscription](/wiki/skill-inscription) | INT | Pergamene magiche, libri, rune | Penna e calamaio, scrittoio |
 | [Cartography](/wiki/skill-cartography) | INT | Mappe e lettura delle mappe del tesoro | Penna da cartografo |
 | [Imbuing](/wiki/skill-imbuing) | INT | Proprietà magiche sugli oggetti | Forgia dell'infusione |
 

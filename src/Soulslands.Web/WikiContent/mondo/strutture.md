@@ -46,6 +46,19 @@ L'idea viene da Minecraft, l'anima da Ultima Online: feudi presidiati dalle guar
 
 ---
 
+### 🚪 Ogni forziere si raggiunge a piedi
+
+**Deciso dal PM per delega di Aruto (27/12/2026):** chi trova un luogo può arrivare a piedi a ogni suo forziere e tornare fuori, **senza scavare**: per porte, scale e scale a pioli, a nuoto, o per una scala dietro una pietra che si vede.
+
+- **Quello che è sepolto apposta resta sepolto**: le tombe di un campo di battaglia, i tesori dei pirati, le monete sotto un ometto di pietra.
+- **Tre luoghi si raggiungono solo scavando**: la roccaforte antica, la città perduta e la tana del wyrm antico. Dalla loro prima stanza in poi si cammina.
+- **Sui pendii** (in arrivo) una casa avrà la porta dove il terreno è alla sua altezza, un corridoio il suo pavimento fino alla stanza e una torre una scala che si sale.
+- **Restano poche eccezioni** (in arrivo con le case sui pendii: 10 forzieri su 6.337, misurato da noi su tre terre): alcuni forzieri dei nidi di draghi chiusi in una grotta, delle fortezze di ghiaccio attraversate da una caverna, delle abbazie in rovina e di qualche capanna della strega.
+
+> 🚧 **Non ancora nel gioco (versione 0.2.0):** gli ingressi di piramidi, tombe del deserto, fortezze orchesche, tane, relitti e covi dei pirati sono pronti per la versione successiva; i pendii vengono dopo. Cambiano solo i luoghi in terre non ancora esplorate.
+
+---
+
 ## 🔖 Come leggere le schede
 
 | Voce | Significato |
@@ -191,7 +204,7 @@ Prima le strutture che compaiono in molti biomi, poi quelle tipiche di ciascun b
 | **Accampamento di briganti** `soulslands:brigand_camp` | Lungo le strade di pianure, foreste, taiga e brughiera; nei canyon rossi è un covo nascosto in una gola. Nella savana e nel deserto al suo posto c'è l'[accampamento nomade](#savana) | Non comune; media | 4–8 [briganti](/wiki/mostro-brigante) (Brigand) e una torre di vedetta in legno; capo: un brigante con nome | Forziere chiuso: oro, armi, mappe del tesoro di livello 1–2; a volte un prigioniero da liberare, che dà [karma](/wiki/karma-e-fama) | ⛏️ |
 | **Villaggio abbandonato** `soulslands:abandoned_village` | Pianure, tundra, brughiera | Non comune; grande | Di notte scheletri, zombie e ghoul; ratti giganti nelle cantine | Attrezzi, semi, piccoli forzieri | ⛏️ |
 | **Torre del mago** `soulslands:wizard_tower` | Colline di pianure, foresta temperata e brughiera; più spesso nella foresta incantata | Rara; media, alta 30–40 blocchi | Maghi rinnegati (Evil Mage) con un elementale dell'aria o di terra al loro servizio, mongbat; boss: un mago rinnegato con nome | Reagenti, pergamene, libri degli incantesimi, rune, `mana_crystal` | 🧱 |
-| **Cimitero** `soulslands:graveyard` | Ai margini di feudi e villaggi; grande e maledetto nelle Terre dei Morti | Comune; media | Di notte scheletri, zombie, ghoul e spettri | Corredi nelle tombe (profanarle abbassa il karma); a volte un mausoleo con le scale per una cripta | ⛏️ |
+| **Cimitero** `soulslands:graveyard` | Ai margini di feudi e villaggi; grande e maledetto nelle Terre dei Morti | Comune; media | Di notte scheletri, zombie, ghoul e spettri | Corredi nelle tombe (in arrivo): chi ne scava una prende quello che c'è e non gli succede niente, nessun morto si alza e il karma non cambia (**deciso da Aruto, 27/12/2026**); a volte un mausoleo con le scale per una cripta | ⛏️ |
 | **Rovine sepolte** `soulslands:buried_ruins` | Pianure, savana, deserto, canyon rossi | Non comune; media o grande | Scheletri; nel deserto e nei canyon rossi, dove sono i resti di intere città antiche, [gargoyle selvaggi](/wiki/mostro-gargoyle) e scorpioni | Scavando la terra e la ghiaia tra i muri: monete antiche, statuette, frammenti di mappe del tesoro | ⛏️ |
 
 ### 🌾 Pianure
@@ -248,8 +261,8 @@ Prima le strutture che compaiono in molti biomi, poi quelle tipiche di ciascun b
 
 | Struttura e id | Dove | Rarità, dimensione | Abitanti e boss | Bottino | Blocchi |
 |----------------|------|--------------------|-----------------|---------|---------|
-| **Piramide** `soulslands:pyramid` | Tra le dune, mezza sepolta | Rara; grande | Mummie, scheletri, scheletri maghi; boss: il Signore dei lich (Lich Lord), nella cripta sotto la piramide | Camera del tesoro sotto una botola, protetta da una trappola esplosiva: oro, gioielli antichi, gemme | 🧱 |
-| **Tomba del deserto** `soulslands:desert_tomb` | 5–15 blocchi sotto la sabbia: spesso la si scopre cadendoci dentro | Non comune; media | [Mummie](/wiki/mostro-mummia), scheletri, scorpioni | Gioielli antichi, bende antiche, oro | 🧱 |
+| **Piramide** `soulslands:pyramid` | Tra le dune, mezza sepolta | Rara; grande | Mummie, scheletri, scheletri maghi; boss: il Signore dei lich (Lich Lord), nella cripta sotto la piramide | Camera del tesoro sotto una botola che si vede nel pavimento e si apre a mano, con una scala per scendere e risalire; il forziere ha una trappola esplosiva: oro, gioielli antichi, gemme | 🧱 |
+| **Tomba del deserto** `soulslands:desert_tomb` | 5–15 blocchi sotto la sabbia: la si trova da un basso blocco di arenaria che spunta tra le dune, con una porta e una scala | Non comune; media | [Mummie](/wiki/mostro-mummia), scheletri, scorpioni | Gioielli antichi, bende antiche, oro | 🧱 |
 | **Oasi** `soulslands:oasis` | Avvallamenti tra le dune | Non comune; media | Ostard, serpenti | Acqua dolce, palme (`palm_log` e noci di cocco) | ⛏️ |
 | **Carovaniera** `soulslands:caravanserai` | Nelle oasi più grandi | Rara; media | Mercante nomade, stalliere e poche guardie | Nessun bottino: pozzo, stalla e locanda, l'unico riparo sicuro del deserto | 🔒 |
 

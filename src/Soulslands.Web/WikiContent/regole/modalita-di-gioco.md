@@ -104,6 +104,12 @@ Chi non ha il permesso non vede il comando nel menu. Se prova lo stesso (client 
 
 Raggio d'azione e linea di vista valgono in entrambe: **5 blocchi** per scavare e piazzare, **3 blocchi** per aprire una cassa e per lasciare o raccogliere oggetti a terra. Il blocco `world_rock`, il fondo del mondo, resta indistruttibile anche in creativa *(proposta, da confermare)*.
 
+**Cosa puoi toccare** (**deciso da Aruto, 27/12/2026**; pronto per la versione successiva):
+
+- **Il contorno** compare su un blocco o su una cosa solo mentre lo guardi **e sei abbastanza vicino** per farci qualcosa, come in Minecraft. Oggi compare a qualsiasi distanza.
+- **Scavare, raccogliere e usare dall'alto**: basta che il tuo personaggio veda il blocco **da un lato qualsiasi**, anche se la visuale dall'alto te ne mostra un altro. Se non lo vede da nessun lato, il gioco te lo dice.
+- **Piazzare** è più severo: un blocco si posa solo contro **un lato che il tuo personaggio vede**, anche nella visuale dall'alto; altrimenti il gioco ti dice perché.
+
 ---
 
 ## 🎒 Zaino e contenitori
@@ -158,6 +164,13 @@ Fonte tecnica: ADR-0039, emendamento dell'08/11/2026; per le pile [ADR-0040](htt
 - **In creativa** la barra rapida tiene i blocchi del catalogo, senza numero, e gli slot rapidi restano vuoti.
 
 **Deciso da Aruto (28/11/2026 e 23/12/2026): la mano.** In sopravvivenza scegliere sulla barra rapida un'arma, un attrezzo o uno scudo lo prende dallo zaino e te lo mette in mano, come in Minecraft; quello che avevi in mano torna nello zaino, e così succede se scegli un blocco, un cibo o una casella vuota. Il [libro degli incantesimi](/wiki/sistema-di-casting#le-mani-di-chi-lancia) si prende come un'arma a due mani *(in arrivo)*. Il paperdoll funziona ancora. **Un'azione che ha bisogno di un oggetto in mano finisce senza effetto quando l'oggetto lascia la mano**: vale per lo scavo e, quando arriveranno, per gli incantesimi. **Gli incantesimi non vanno sulla barra rapida.**
+
+**Indossare con un doppio clic** (**deciso da Aruto, 27/12/2026**; pronto per la versione successiva). Un **doppio clic** su una cosa nello zaino, o in una borsa nello zaino, la indossa o la mette in mano: elmo, spada, scudo, torcia. Quello che avevi al suo posto torna nello zaino. Vale in sopravvivenza e in creativa.
+
+- **Il resto fa quello che faceva**: il cibo si mangia, una borsa si apre, una benda ti cura, e un attrezzo da artigiano, come il martello da fabbro, apre la finestra della fabbricazione (in mano lo prendi dalla barra rapida).
+- Se non hai abbastanza forza, o nello zaino non c'è posto per quello che torna, non cambia niente e il gioco ti dice perché.
+- Se continui a cliccare, lo scambio resta uno solo.
+- In un forziere o a terra il doppio clic non indossa niente.
 
 ---
 

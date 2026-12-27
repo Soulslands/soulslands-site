@@ -364,13 +364,13 @@ Le stazioni sono i blocchi accanto ai quali si lavora (vedi [Attrezzi](/wiki/att
 | `station_millstone` | Macina | Macinare il grano in farina | Carpentry e pietra; nei mulini a vento gira da sola |
 | `station_imbuing_forge` | Forgia dell'infusione | [Imbuing](/wiki/skill-imbuing) | Materiali rari; si trova anche in alcuni luoghi antichi |
 | `station_alchemy_table` | Tavolo da alchimista | Banco del laboratorio di [Alchemy](/wiki/skill-alchemy) | Carpentry |
-| `station_scribe_desk` | Scrittoio dello scriba | Banco di [Inscription](/wiki/skill-inscription) | Carpentry |
+| `station_scribe_desk` | Scrittoio dello scriba | [Inscription](/wiki/skill-inscription): pergamene magiche e libri vuoti | Carpentry: 8 assi e 2 cuoi |
 | `station_fletcher_bench` | Banco da arcaio | Banco di [Bowcraft/Fletching](/wiki/skill-bowcraft-fletching) | Carpentry |
 | `station_tanning_rack` | Telaio per pelli | Decorazione di concerie e capanne di cacciatori | Carpentry |
 
 > 🧭 **Stazioni con un davanti.** Dalla versione 0.2.0 forgia, incudine, banco da lavoro, forno, filatoio, telaio e vasca da tintore hanno una forma propria e, tranne la vasca, un davanti che si gira verso chi li piazza. Forgia e forno occupano la cella intera. Le stazioni piazzate prima della 0.2.0 guardano a nord finché non si piazzano di nuovo.
 
-> 💡 Alchemy, Inscription e Bowcraft non chiedono una stazione: i loro banchi sono facoltativi e servono ad arredare laboratori e botteghe. Il banco da costruzione si consuma con l'uso (~500 utilizzi, vedi [Sistema di costruzioni](/wiki/sistema-costruzioni#banco-da-costruzione)).
+> 💡 Alchemy e Bowcraft non chiedono una stazione: i loro banchi sono facoltativi e servono ad arredare laboratori e botteghe. Inscription invece vuole lo **scrittoio** per le pergamene magiche e i libri; penna, carta e pergamene vuote si fanno ovunque. Il banco da costruzione si consuma con l'uso (~500 utilizzi, vedi [Sistema di costruzioni](/wiki/sistema-costruzioni#banco-da-costruzione)).
 
 ---
 
@@ -407,7 +407,7 @@ Un contenitore piazzato si può **raccogliere** con tutto il suo contenuto, come
 | `keg` | Barilotto | Carpentry | Contiene **liquidi**: bevande o pozioni dello stesso tipo, che si spillano una alla volta |
 | `basket` | Cesto | Carpentry (vimini e canne) | Piccolo; mercati, fattorie |
 | `clay_vase` | Vaso di terracotta | Architecture | Piccolo; nelle abitazioni nella roccia nasconde oro e gemme |
-| `coffin` | Bara | Carpentry | Cimiteri, cripte; dentro c'è il corredo del morto (profanarlo abbassa il [karma](/wiki/karma-e-fama)) |
+| `coffin` | Bara | Carpentry | Cimiteri, cripte; dentro c'è il corredo del morto; chi lo prende non perde [karma](/wiki/karma-e-fama) |
 | `sarcophagus` | Sarcofago | Mining | Di pietra, 1 × 2; piramidi, tombe del deserto, mausolei |
 
 > 🧭 **Forzieri con un davanti.** Dalla versione 0.2.0 il forziere di legno, la botte e la cassa hanno una forma propria, più piccola della cella, e il forziere un davanti che si gira verso chi lo piazza; botte e cassa non hanno un davanti. I forzieri piazzati prima tengono il loro contenuto e guardano a nord finché non si piazzano di nuovo.

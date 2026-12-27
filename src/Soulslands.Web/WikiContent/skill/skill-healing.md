@@ -30,11 +30,24 @@ visibility: Pubblica
 - Le bende funzionano anche quando la magia di cura è bloccata (ad esempio sotto effetti che impediscono le cure magiche).
 - Se tu o il paziente venite colpiti mentre bendi, la benda cura di meno: in combattimento conta il tempismo.
 
-Le bende si ottengono tagliando stoffa e lavandola in acqua (vedi [Tailoring](/wiki/skill-tailoring)). Le bende sporche si possono lavare di nuovo.
+Le bende si tagliano dalla stoffa con le forbici, **2 per ogni stoffa** (vedi [Tailoring](/wiki/skill-tailoring)). Una benda usata diventa sporca, e lavandone **2 sporche ne torna 1 pulita** (**deciso da Aruto, 27/12/2026**).
+
+### Come si usa una benda
+
+| Cosa vuoi fare | Come |
+|----------------|------|
+| **Curare te stesso** | Uno **slot rapido** con le bende, o un **doppio clic** sulle bende nello zaino: la benda va sempre su di te, chiunque tu stia mirando |
+| **Curare un amico** | Scegli le bende sulla barra rapida, miralo e premi il **tasto d'uso** (tasto destro). Prima del clic un segno verde agli angoli ti dice che è lui |
+| **Curare te stesso con le bende scelte** | Il tasto d'uso senza nessuno sotto il mirino, oppure tenendo premuto `G` |
+| **Lavare le bende sporche** | Sceglile e usale mirando l'acqua di un fiume, di un lago o del mare |
+
+- Una **barra** sotto il mirino si riempie finché la benda ha finito. Tutti vedono chi cura chi: una striscia di lino va dall'uno all'altro.
+- Se l'amico è troppo lontano non succede niente, e il gioco te lo dice. Una porta dietro di lui resta chiusa.
+- Un animale sotto il mirino non conta: la benda va su di te.
 
 ### I numeri di una benda
 
-> 🚧 **Non ancora nel gioco (versione 0.2.0):** le regole sono pronte, le bende arrivano con una versione successiva. I numeri sono valori di partenza.
+> 🚧 **Non ancora nel gioco (versione 0.2.0):** le bende sono pronte e arrivano con la versione successiva. I numeri sono valori di partenza; le 2 bende per stoffa e il lavaggio a metà li ha decisi Aruto.
 
 | Voce | Valore |
 |------|--------|
@@ -47,11 +60,12 @@ Le bende si ottengono tagliando stoffa e lavandola in acqua (vedi [Tailoring](/w
 
 - **Non occupa le mani**: intanto cammini, colpisci, tiri, rotoli e pari.
 - Una benda alla volta per chi cura e una per chi è curato; la tua prende il posto di quella di un altro.
-- La benda si consuma quando comincia. Alla fine torna **sporca**: usandola sull'acqua, dolce o di mare, lavi tutta la pila.
+- La benda si consuma quando comincia. Alla fine torna **sporca**.
+- **Lavare**: un uso sull'acqua, dolce o di mare, lava la pila e ti rende **la metà** delle bende, pulite. Se sono dispari una resta sporca; una sola non si può lavare. Due piante di cotone fanno una stoffa, quindi due bende, che lavate curano tre volte in tutto.
 
 ## 🧱 Nel mondo a voxel
 
-Nel mondo a voxel ogni fonte d'acqua (fiumi, laghi, pozzi, secchi pieni) serve a **lavare le bende** sporche. Bendare richiede di essere vicini al paziente: dietro un riparo di blocchi puoi curarti al sicuro dalle frecce.
+Nel mondo a voxel ogni fonte d'acqua (fiumi, laghi, pozzi, secchi pieni) serve a **lavare le bende** sporche: ogni due ne torna una pulita. Bendare richiede di essere vicini al paziente: dietro un riparo di blocchi puoi curarti al sicuro dalle frecce.
 
 ## 📈 Come sale
 

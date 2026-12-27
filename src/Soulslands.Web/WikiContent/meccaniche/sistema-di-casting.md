@@ -46,7 +46,7 @@ A libro aperto cammini, corri e miri come sempre, e nessun colpo ricevuto lo chi
 
 **Un clic è un lancio solo**, anche se tieni premuto. Se è presto, perché un altro incantesimo sta finendo o il bersaglio è un passo troppo lontano, tenendo premuto il lancio aspetta il suo momento. Il tasto sinistro non interrompe mai un incantesimo in corso.
 
-> 🚧 **Non ancora nel gioco (versione 0.2.0):** il libro aperto, i tasti di questa pagina e i [primi ventidue incantesimi](/wiki/skill-magery#i-primi-incantesimi), *Teleport* compreso, sono pronti, e così le pergamene. Vengono dopo: le macro e gli altri incantesimi su un punto.
+> 🚧 **Non ancora nel gioco (versione 0.2.0):** il libro aperto, i tasti di questa pagina e i [primi ventotto incantesimi](/wiki/skill-magery#i-primi-incantesimi), *Teleport* e i primi sei ad area compresi, sono pronti, e così le pergamene. Vengono dopo: le macro, i muri e i campi.
 
 Quando lanci, il gioco controlla che:
 - tu sia vivo e in grado di lanciare;
@@ -139,7 +139,9 @@ Un incantesimo **su un punto** cerca il suo posto in questo momento, da dove sei
 
 ## 🧱 Muri, campi e aree
 
-> 🚧 **Non ancora nel gioco:** gli incantesimi di questa sezione arrivano dopo i primi di Magery.
+> 🚧 **Non ancora nel gioco (versione 0.2.0):** i sei incantesimi ad area della tabella sono pronti; i muri e i campi arrivano dopo.
+
+### Muri e campi
 
 **Deciso da Aruto (24/12/2026).** Un incantesimo che crea un **muro** o un **campo** (*Wall of Stone*, *Fire Field* e gli altri) si lancia su un punto, e scegli tu quale:
 
@@ -154,15 +156,33 @@ Il muro si alza **di traverso** rispetto a dove guardi. Posto e direzione sono q
 | **Si attraversa** (*Fire Field* e simili) | Nasce anche sotto di lui e agisce su chiunque, **anche su chi l'ha lanciato**: il fuoco brucia pure te |
 | **Blocca il passaggio** (*Wall of Stone*) | Lascia un **varco** dove si trova un corpo |
 
-Un incantesimo **ad area** (*Earthquake*, *Meteor Swarm*, *Chain Lightning*) colpisce **tutti quelli che sono nell'area, amici compresi, tranne chi lo lancia**. *Earthquake* parte da chi lo lancia, quindi non chiede un bersaglio. *Meteor Swarm* e *Chain Lightning* si lanciano su un punto come i muri: quello che guardi, dove sei tu o dove si trova il tuo bersaglio (**deciso da Aruto, 25/12/2026**). Un incantesimo ad area che fa male **insegna ogni volta che lo completi**, anche se non colpisce nessuno, come *Teleport* (**deciso da Aruto, 27/12/2026**).
+**Poison Field** (**deciso da Aruto, 27/12/2026**; in arrivo): chi ci passa prende un po' di danno e resta avvelenato. Chi ci ripassa mentre è ancora avvelenato prende di nuovo danno, meno della prima volta, e il tempo del veleno ricomincia da capo.
+
+**Un campo che paralizza prende ognuno una volta sola** (**deciso dal PM per delega di Aruto, 27/12/2026**): chi ci resta dentro non viene bloccato di nuovo quando si libera, e chi ci entra negli 8 secondi in cui [nessuno può paralizzarlo](#chi-e-paralizzato) non viene bloccato nemmeno dopo. Un campo lanciato di nuovo conta come uno nuovo.
 
 **Aprire un varco** (**deciso da Aruto, 26/12/2026**): *Dispel* toglie due blocchi a un muro o a un campo, quello che guardi e quello sotto; se guardi il più basso, quello e quello sopra. *Dispel Field* lo toglie intero.
+
+### Incantesimi ad area
+
+| Incantesimo | Dove | Quanto è larga | Chi prende |
+|-------------|------|----------------|------------|
+| *Chain Lightning*, *Meteor Swarm*, *Mass Curse* | Su un punto | 3 blocchi intorno | Tutti **tranne chi lo lancia**, amici e animali tuoi compresi |
+| *Earthquake* | Intorno a chi lo lancia | 8 blocchi intorno | Tutti **tranne chi lo lancia**, amici e animali tuoi compresi |
+| *Arch Cure*, *Arch Protection* | Su un punto | 3 blocchi intorno | **Tutti, anche chi lo lancia** e anche un nemico |
+
+- **Il punto** lo scegli come per i muri: quello che guardi, dove sei tu o dove si trova il tuo bersaglio (**deciso da Aruto, 25/12/2026**). *Earthquake* non chiede un bersaglio; per ora si lancia con `G`, il tasto per lanciare su te stesso.
+- **Un muro o una porta chiusa riparano**, le sbarre no. Un'area prende al massimo 32 corpi, i più vicini al centro.
+- **Il danno non si divide**: ognuno lo prende tutto, quanti che siano. In cambio, contro uno solo questi incantesimi fanno meno di *Flamestrike*.
+- ***Meteor Swarm* cade un secondo dopo**, su chi è lì in quel momento: chi si sposta in tempo si salva.
+- **Il segno a terra lo vede solo chi lancia** (**deciso da Aruto, 27/12/2026**; in arrivo): mostra dove qualcuno verrebbe colpito. Gli altri non lo vedono.
+- **Insegna ogni volta che lo completi**, anche se non colpisce nessuno, come *Teleport* (**deciso da Aruto, 27/12/2026**). Una lezione per lancio, quanti che siano i colpiti.
+- Alcuni incantesimi di altre scuole, come [*Wither*](/wiki/skill-necromancy#nemici-e-animali-in-fuga), prenderanno solo i **nemici**.
 
 ---
 
 ## ⛓️ Chi è paralizzato
 
-> 🚧 **Non ancora nel gioco:** arriva con *Paralyze*.
+> 🚧 **Non ancora nel gioco:** le regole sono pronte, arriva con *Paralyze*.
 
 **Deciso da Aruto (27/12/2026):** chi è paralizzato non può fare **niente con il corpo né con le mani**.
 
@@ -176,6 +196,7 @@ Un incantesimo **ad area** (*Earthquake*, *Meteor Swarm*, *Chain Lightning*) col
 - Dura **4 secondi** al massimo; [Resisting Spells](/wiki/skill-resisting-spells) li accorcia.
 - **Il primo danno lo libera**, da chiunque venga. Lo libera anche il *Dispel* di un amico.
 - Dopo, per **8 secondi** nessuno può paralizzarlo di nuovo.
+- **Si vede**: intorno a chi è paralizzato, giocatore o creatura, girano tre fasce di luce. Lui legge quanti secondi mancano.
 
 ---
 

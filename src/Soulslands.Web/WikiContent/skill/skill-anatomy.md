@@ -34,7 +34,7 @@ visibility: Pubblica
 
 ### Studiare qualcuno
 
-> 🚧 **Non ancora nel gioco:** arriva con una versione successiva. I numeri sono valori di partenza.
+> 🚧 **Non ancora nel gioco:** le regole sono pronte, il comando per usare la skill arriva dopo. I numeri sono valori di partenza.
 
 - Dura **3 secondi** a 0.0 e la metà a 100.0, su un giocatore o una creatura che **vedi** entro **12 blocchi**. Intanto puoi camminare.
 - Alla fine leggi forza, destrezza e quanta vita gli resta, arrotondate alle decine. Chi viene studiato non lo sa.

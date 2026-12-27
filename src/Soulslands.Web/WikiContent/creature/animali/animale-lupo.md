@@ -100,7 +100,7 @@ Più avanti, con [Imbuing](/wiki/skill-imbuing), il lupo bianco lascerà **zanne
 ## 💡 Consigli
 
 - Combatti con le spalle a un albero o a una roccia: il branco non riesce a circondarti.
-- **Un fuoco da campo acceso tiene lontano il branco** di notte, una torcia in mano lo tiene a 3 blocchi (**deciso da Aruto, 27/12/2026**; non ancora nel gioco).
+- **Un fuoco da campo acceso tiene lontano il branco** di notte, una torcia in mano lo tiene a 3 blocchi. Il lupo che colpisci ti viene addosso lo stesso, gli altri no (**deciso da Aruto, 27/12/2026**; pronto per la versione successiva, vedi [Animali](/wiki/animali#il-fuoco)).
 - Uccidi prima il lupo più ferito: gli altri a volte fuggono quando il branco si riduce.
 - Nella neve, e ancora di più in una bufera, un lupo bianco ti vede prima di quanto tu veda lui.
 - Un lupo domato è veloce e segue bene: ideale per un tamer alle prime armi.
