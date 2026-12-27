@@ -35,7 +35,7 @@ Ogni incantesimo che c'è nel gioco ha la sua ricetta. Per scriverlo ti serve:
 1. l'incantesimo **nel tuo libro**, in mano o nello zaino, anche dentro una borsa. Quindi la prima pagina di un incantesimo non la scrive nessuno: si [trova](/wiki/skill-magery#dove-trovi-le-prime-pergamene);
 2. **il livello per lanciarlo**, nella skill dell'incantesimo (per esempio Magery 40.0 per *Fireball*);
 3. il suo **mana**: pieno a Inscription 0.0, il 70% a 100.0;
-4. i suoi **reagenti**, uno per tipo, e una **pergamena vuota**. Una preghiera, che non ha reagenti, vuole un rametto di lavanda.
+4. i suoi **reagenti**, uno per tipo, e una **pergamena vuota**. Una preghiera, che non ha reagenti, vuole un rametto di lavanda. Per ora aglio, ginseng, mandragora, belladonna, cenere sulfurea e spore si trovano solo nei forzieri: le piante arrivano dopo.
 
 Se manca qualcosa la finestra della fabbricazione ti dice cosa. Mana e materiali si spendono solo quando la pergamena è finita: un lavoro interrotto non costa nulla. Scrivere non è lanciare: insegna Inscription, non la skill dell'incantesimo, e si può fare anche in armatura.
 
