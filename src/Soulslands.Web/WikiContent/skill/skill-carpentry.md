@@ -47,6 +47,7 @@ Un tronco dà **4 assi** del suo legno. Si lavora al **banco da lavoro** con la 
 | Telaio | 24 |
 | Vasca da tintore | 10 |
 | Forno | 8, e 24 ciottoli |
+| [Scrittoio](/wiki/skill-inscription#lo-scrittoio-e-gli-strumenti) | 8, e 2 cuoi |
 | Scudo di legno, scudo a goccia di legno | 8, 12 |
 | Bastone ferrato, bastone nodoso, bastone da pastore, bastone nero | 6, 7, 7, 9 |
 

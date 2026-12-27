@@ -18,13 +18,43 @@ visibility: Pubblica
 | **Stat secondaria** | Destrezza (DEX) |
 | **Difficoltà di allenamento** | Media |
 | **Skill di classe per** | Nessuna classe: sale liberamente fino a 100.0 |
-| **Serve** | Banco da scrittura, penna e calamaio, pergamene vuote, reagenti |
+| **Serve** | Scrittoio, penna e calamaio, pergamene vuote, reagenti |
 
 ---
 
 ## 📜 Cosa fa
 
-**Inscription** scrive **pergamene magiche** (incantesimi pronti da lanciare una volta), **libri degli incantesimi** vuoti, rune per il viaggio e libri. Per scrivere una pergamena devi avere l'incantesimo **nel tuo libro** e **il livello per lanciarlo**, oltre a mana e reagenti. Si scrive con penna e calamaio su una pergamena vuota, a un **banco da scrittura**, una postazione nuova che Ultima Online non aveva (**deciso da Aruto, 23/12/2026**; non ancora nel gioco).
+**Inscription** scrive **pergamene magiche** (incantesimi pronti da lanciare una volta), **libri degli incantesimi** vuoti, rune per il viaggio e libri. Si scrive con penna e calamaio su una pergamena vuota, a uno **scrittoio**, una postazione nuova che Ultima Online non aveva (**deciso da Aruto, 23/12/2026**).
+
+> 🚧 **Non ancora nel gioco (versione 0.2.0):** scrittoio, penna, carta, libri vuoti e pergamene sono pronti e arrivano con la versione successiva. Le rune e il libro delle rune vengono dopo. I tempi e una parte degli ingredienti sono valori di partenza.
+
+### Chi può scrivere una pergamena
+
+Ogni incantesimo che c'è nel gioco ha la sua ricetta. Per scriverlo ti serve:
+
+1. l'incantesimo **nel tuo libro**, in mano o nello zaino, anche dentro una borsa. Quindi la prima pagina di un incantesimo non la scrive nessuno: si [trova](/wiki/skill-magery#dove-trovi-le-prime-pergamene);
+2. **il livello per lanciarlo**, nella skill dell'incantesimo (per esempio Magery 40.0 per *Fireball*);
+3. il suo **mana**: pieno a Inscription 0.0, il 70% a 100.0;
+4. i suoi **reagenti**, uno per tipo, e una **pergamena vuota**. Una preghiera, che non ha reagenti, vuole un rametto di lavanda. Per ora aglio, ginseng, mandragora, belladonna, cenere sulfurea e spore si trovano solo nei forzieri: le piante arrivano dopo.
+
+Se manca qualcosa la finestra della fabbricazione ti dice cosa. Mana e materiali si spendono solo quando la pergamena è finita: un lavoro interrotto non costa nulla. Scrivere non è lanciare: insegna Inscription, non la skill dell'incantesimo, e si può fare anche in armatura.
+
+Il lavoro dura 7,5 secondi per i primi due cerchi, 9 dal terzo al quinto, 12 dal sesto in su; la metà a Inscription 100.0.
+
+### Lo scrittoio e gli strumenti
+
+| Cosa | Materiali | Dove e con che cosa | Tempo |
+|------|-----------|---------------------|-------|
+| **Scrittoio** | 8 assi, 2 cuoi | [Carpentry](/wiki/skill-carpentry), al banco da lavoro | 12 s |
+| **Penna e calamaio** (50 usi) | 1 piuma, 1 argilla, 2 bacche o carboni di legna | Ovunque, con mortaio e pestello | 5 s |
+| **4 fogli di carta** | 1 tronco | Ovunque, con mortaio e pestello | 4 s |
+| **4 pergamene vuote** | 8 bastoncini e 4 fogli, oppure 8 bastoncini e 1 pelle grezza | Ovunque, a mano | 2 s |
+| **Libro degli incantesimi** o **libro delle preghiere**, vuoti | 8 fogli, 2 cuoi | Allo scrittoio, con la penna | 10 s |
+| **Libro dei morti**, vuoto | 8 fogli, 2 cuoi, 4 ossa | Allo scrittoio, con la penna | 10 s |
+
+**Partendo da zero:** con i tronchi fai il banco da lavoro e le assi, con le pelli di un animale e le forbici il cuoio, e in circa 6 minuti hai lo scrittoio; la penna ne chiede circa 3 (stime nostre, attrezzi compresi). Penna, carta e pergamene vuote insegnano già Inscription: si comincia prima di aver trovato una pagina.
+
+### Le pergamene
 
 Una pergamena ha **due usi**, e tutti e due la consumano (**deciso da Aruto, 20/12/2026**):
 - la **lanci** una volta, senza libro e senza reagenti (mana e livello di skill come un lancio normale, e niente armatura; la pergamena si consuma solo quando l'incantesimo parte);
@@ -36,7 +66,7 @@ Inscription non aggiunge danno magico né durata agli incantesimi: il danno di u
 
 ## 🧱 Nel mondo a voxel
 
-Le **rune** in Soulslands memorizzano un punto del mondo (coordinate di un blocco) per gli incantesimi di viaggio. Un **libro delle rune** permette di tenere molti luoghi: la tua casa, la miniera preferita, l'ingresso di una grotta. Le pergamene vuote si fanno con legno e carta o pelle.
+Le **rune** in Soulslands memorizzano un punto del mondo (coordinate di un blocco) per gli incantesimi di viaggio. Un **libro delle rune** permette di tenere molti luoghi: la tua casa, la miniera preferita, l'ingresso di una grotta. Rune e libro delle rune non sono ancora nel gioco.
 
 ## 📈 Come sale
 
@@ -44,7 +74,7 @@ Inscription sale **usandola**, fino a un massimo di **100.0**. Tutto quello che 
 
 | Livello | Come allenarla |
 |---------|----------------|
-| **0-40** | Pergamene del 1° e 2° cerchio. |
+| **0-40** | Carta, penne, pergamene vuote, poi pergamene del 1° e 2° cerchio. |
 | **40-70** | Pergamene del 3°-5° cerchio, libri vuoti. |
 | **70-100** | Pergamene del 6°-8° cerchio. |
 

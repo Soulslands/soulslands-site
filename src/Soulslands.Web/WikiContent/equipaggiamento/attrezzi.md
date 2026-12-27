@@ -80,7 +80,7 @@ Le asce partono da usi diversi, e gli stessi quattro metalli aggiungono gli stes
 - **In combattimento** un colpo o una parata con un'ascia, un'accetta o un piccone consuma **8 usi**. Così reggono gli stessi colpi di prima: l'ascia doppia di ferro ha 560 usi, cioè 70 colpi, il piccone e l'accetta 50. In Steel ne reggono 80 in più.
 - Esempio: con un piccone di ferro scavi 400 blocchi di pietra, con uno di Steel 1.040.
 
-> 📌 **Nel gioco oggi (versione 0.2.0):** scavare, abbattere alberi e combattere consumano l'attrezzo. A mani nude si fanno il piccone, l'accetta, la pala, il coltello da scuoiare, il martello da fabbro e il mortaio **di pietra**; alla forgia i primi attrezzi da inventore, e con quelli gli attrezzi di metallo, le tenaglie e la sega. Gli altri attrezzi di questa pagina non vi si possono ancora fabbricare. Sono pronti per la versione successiva: forbici, kit da sarto, attrezzi da arcaio, mannaia, mazza da forgia, pialla, martello da carpentiere, secchio e sacchetto per reagenti. Gli usi delle asce e quelli aggiunti dai metalli sono valori di partenza, da bilanciare.
+> 📌 **Nel gioco oggi (versione 0.2.0):** scavare, abbattere alberi e combattere consumano l'attrezzo. A mani nude si fanno il piccone, l'accetta, la pala, il coltello da scuoiare, il martello da fabbro e il mortaio **di pietra**; alla forgia i primi attrezzi da inventore, e con quelli gli attrezzi di metallo, le tenaglie e la sega. Gli altri attrezzi di questa pagina non vi si possono ancora fabbricare. Sono pronti per la versione successiva: forbici, kit da sarto, attrezzi da arcaio, mannaia, mazza da forgia, pialla, martello da carpentiere, secchio, sacchetto per reagenti, penna e calamaio, e lo scrittoio. Gli usi delle asce e quelli aggiunti dai metalli sono valori di partenza, da bilanciare.
 
 ### Velocità di scavo
 
@@ -147,7 +147,7 @@ Ogni creatura dà materiali diversi a seconda dello **strumento** che usi: con i
 Questi strumenti aprono il **menu di crafting** della loro skill. Molti richiedono anche un **blocco stazione** vicino (forgia, incudine, telaio...).
 
 | Attrezzo | Nome UO | Skill | Cosa crea | Stazione necessaria | Usi | Peso | Chi lo crea |
-|----------|---------|-------|-----------|--------------------|-----|-------------|
+|----------|---------|-------|-----------|--------------------|-----|------|-------------|
 | **Martello da fabbro** | Smith's Hammer | [Blacksmithy](/wiki/skill-blacksmithy) | Armi e armature in metallo, scudi, ripara il metallo | Forgia + incudine entro 2 blocchi | 50 | 8 | Tinkering |
 | **Mazza da forgia** | Sledge Hammer | [Blacksmithy](/wiki/skill-blacksmithy) | Come il martello da fabbro, più usi | Forgia + incudine | 100 | — | Tinkering |
 | **Tenaglie** | Tongs | [Blacksmithy](/wiki/skill-blacksmithy) | Come il martello da fabbro; ripara senza consumare durabilità extra | Forgia + incudine | 50 | 1 | Tinkering |
@@ -157,12 +157,12 @@ Questi strumenti aprono il **menu di crafting** della loro skill. Molti richiedo
 | **Pialla** | Smoothing Plane / Jointing Plane | [Carpentry](/wiki/skill-carpentry) | Come la sega (strumento alternativo) | Banco da lavoro | 50 | — | Tinkering |
 | **Martello da carpentiere** *(nuovo)* | — | [Carpentry](/wiki/skill-carpentry) | Piazza e ruota blocchi da costruzione nelle case. Vedi [Sistema costruzioni](/wiki/sistema-costruzioni). Al banco da lavoro vale come la sega | Banco da lavoro | 50 | — | Tinkering |
 | **Attrezzi da arcaio** | Fletcher's Tools | [Bowcraft/Fletching](/wiki/skill-bowcraft-fletching) | Archi, balestre, aste di freccia, frecce e dardi | — | 50 | 1 | Tinkering |
-| **Mortaio e pestello** | Mortar and Pestle | [Alchemy](/wiki/skill-alchemy) | Pozioni, usando reagenti e bottiglie vuote. Vedi [Tossicità delle pozioni](/wiki/tossicita-pozioni) | — | 50 | 2 | Tinkering |
+| **Mortaio e pestello** | Mortar and Pestle | [Alchemy](/wiki/skill-alchemy) | Pozioni, usando reagenti e bottiglie vuote; con [Inscription](/wiki/skill-inscription) la carta e l'inchiostro della penna. Vedi [Tossicità delle pozioni](/wiki/tossicita-pozioni) | — | 50 | 2 | Tinkering |
 | **Padella / Mattarello / Setaccio** | Skillet / Rolling Pin / Flour Sifter | [Cooking](/wiki/skill-cooking) | Cibo e bevande | Fuoco o forno | — | — | Tinkering |
-| **Penna da scriba** | Scribe's Pen | [Inscription](/wiki/skill-inscription) | Pergamene magiche e libri | — | — | — | Tinkering |
+| **Penna e calamaio** | Scribe's Pen | [Inscription](/wiki/skill-inscription) | Pergamene magiche e libri vuoti | Scrittoio | 50 | 1 | [Inscription](/wiki/skill-inscription#lo-scrittoio-e-gli-strumenti), con mortaio e pestello |
 | **Penna da cartografo** | Mapmaker's Pen | [Cartography](/wiki/skill-cartography) | Mappe della zona esplorata | — | — | — | Tinkering |
 | **Grimaldello** | Lockpick | [Lockpicking](/wiki/skill-lockpicking) | Apre forzieri e porte chiuse a chiave | — | — | — | Tinkering |
-| **Bende** | Bandage | [Healing](/wiki/skill-healing) | Curano le ferite; si ricavano tagliando la stoffa con le forbici | — | — | — | chiunque, con le forbici |
+| **Bende** | Bandage | [Healing](/wiki/skill-healing) | Curano le ferite; con le forbici se ne tagliano 2 da ogni stoffa. Come si usano e si lavano: [Healing](/wiki/skill-healing#come-si-usa-una-benda) | — | — | — | chiunque, con le forbici |
 
 ### Strumenti musicali
 
@@ -191,6 +191,7 @@ Nel mondo a voxel le stazioni di lavoro sono **blocchi** che si piazzano nella p
 | **Telaio** | Tessere la stoffa | Carpentry: 24 assi |
 | **Forno** | Cooking (pane, torte) | Carpentry: 8 assi e 24 ciottoli |
 | **Vasca da tintore** | Tingere vestiti e cuoio | Carpentry: 10 assi |
+| **Scrittoio** *(nuovo)* | [Inscription](/wiki/skill-inscription): pergamene magiche e libri vuoti | Carpentry, al banco da lavoro: 8 assi e 2 cuoi |
 
 ---
 

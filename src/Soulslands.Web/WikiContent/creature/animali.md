@@ -76,10 +76,12 @@ Per smembrare un animale serve un coltello: vedi [Scuoiare e smembrare](/wiki/sc
 
 - **Chi brucia corre**, verso l'acqua se ce n'è vicino.
 - **Nessun animale si avvicina a un fuoco da campo acceso** o a un incendio: resta a circa 6 blocchi. Di notte un fuoco tiene lontani i lupi dall'accampamento.
-- **Una torcia accesa in mano** li tiene a 3 blocchi.
+- **Una torcia in mano** tiene a 3 blocchi **solo gli animali pericolosi**: quelli che attaccano (lupo, puma, ratto gigante) e quelli che si difendono (orsi, cinghiale, toro, grande cervo). Mucche, pecore, cavalli e galline non ci badano, così di notte puoi mungere con la torcia in mano.
+- **Chi colpisci ti viene addosso**, torcia o no, fino alla fine di quello scontro: con torcia e spada non si vince gratis. Gli altri del branco continuano a starti lontano.
+- **Il tuo lupo obbedisce**: un lupo domato o evocato, mandato contro qualcuno che ha una torcia, lo morde lo stesso. Senza un ordine sta lontano dal fuoco come gli altri lupi. La torcia del suo padrone non lo spaventa mai, e nessuno di loro cammina nelle fiamme.
 - Chi resta chiuso tra il fuoco e un nemico combatte.
 
-> 🚧 **Non ancora nel gioco:** nella versione 0.2.0 un animale all'angolo si lascia uccidere. L'angolo e i dieci secondi sono pronti per la versione successiva; gli animali schivi e la paura del fuoco verranno dopo.
+> 🚧 **Non ancora nel gioco:** nella versione 0.2.0 un animale all'angolo si lascia uccidere. L'angolo, i dieci secondi, gli animali schivi e la paura del fuoco sono pronti per la versione successiva; gli animali domati ed evocati verranno dopo.
 
 ---
 

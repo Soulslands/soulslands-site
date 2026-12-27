@@ -28,7 +28,7 @@ visibility: Pubblica
 
 ## 🧱 Nel mondo a voxel
 
-Le bende si lavano in qualunque blocco d'acqua. Nel mondo di Soulslands un compagno morto lascia un corpo che puoi curare e riportare in vita se arrivi in tempo.
+Le bende si lavano in qualunque blocco d'acqua, e ogni due sporche ne torna una pulita (vedi [Healing](/wiki/skill-healing#come-si-usa-una-benda)). Nel mondo di Soulslands un compagno morto lascia un corpo che puoi curare e riportare in vita se arrivi in tempo.
 
 ## 📈 Come sale
 

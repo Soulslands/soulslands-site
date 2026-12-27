@@ -37,7 +37,7 @@ Un libro degli incantesimi nuovo è **vuoto**: ogni incantesimo ci entra da una 
 | 5 | 60.0 | Paralyze | Medio | Medio |
 | 6 | 70.0 | Energy Bolt, Explosion | 20 | Forte |
 | 7 | 80.0 | Flamestrike, Chain Lightning | 40 | Molto forte |
-| 8 | 90.0 | Resurrection, Earthquake | Altissimo | Devastante |
+| 8 | 90.0 | Resurrection, Earthquake | 50 | Devastante |
 
 ### Nessun incantesimo fallisce
 
@@ -54,9 +54,9 @@ Il lancio degli incantesimi segue il [Sistema di casting](/wiki/sistema-di-casti
 
 ## 📖 I primi incantesimi
 
-> 🚧 **Non ancora nel gioco (versione 0.2.0):** i ventidue incantesimi della tabella sono pronti, venti dei primi quattro cerchi, uno del sesto e uno del settimo; gli altri verranno dopo. I numeri sono valori di partenza, da bilanciare.
+> 🚧 **Non ancora nel gioco (versione 0.2.0):** i ventotto incantesimi della tabella sono pronti, ventidue dei primi quattro cerchi e sei dal sesto all'ottavo; gli altri verranno dopo. I numeri sono valori di partenza, da bilanciare.
 
-Sono gli incantesimi di Ultima Online come li aveva Cursed Souls (**deciso da Aruto, 24/12/2026**). Ognuno si può lanciare su un amico, un nemico, una creatura o te stesso, fino a 10 blocchi (*Teleport* ha regole sue, vedi [sotto](#teleport)), e consuma uno di ogni reagente. Il mana della tabella è quello a Magery 0.0: a 100.0 ne spendi il 70%. Al danno va tolta l'armatura del bersaglio.
+Sono gli incantesimi di Ultima Online come li aveva Cursed Souls (**deciso da Aruto, 24/12/2026**). Ognuno si può lanciare su un amico, un nemico, una creatura o te stesso, fino a 10 blocchi, e consuma uno di ogni reagente. Il mana della tabella è quello a Magery 0.0: a 100.0 ne spendi il 70%. Al danno va tolta l'armatura del bersaglio. *Teleport* ha regole sue (vedi [sotto](#teleport)), e i sei segnati **ad area** prendono tutti quelli che sono lì: chi, e quanto lontano, è in [Incantesimi ad area](/wiki/sistema-di-casting#incantesimi-ad-area).
 
 | Incantesimo | Cerchio | Mana | Reagenti | Effetto |
 |-------------|---------|------|----------|---------|
@@ -77,11 +77,17 @@ Sono gli incantesimi di Ultima Online come li aveva Cursed Souls (**deciso da Ar
 | **Fireball** | 3 | 9 | Perla nera | 22 + INT/10 danni da fuoco, con un proiettile che insegue |
 | **Poison** | 3 | 9 | Belladonna | Veleno: 30 danni in 30 secondi |
 | **Teleport** | 3 | 9 | Muschio sanguigno, mandragora | Ti porta fino a 11 blocchi, dove guardi quando l'incantesimo parte |
+| **Arch Cure** (ad area) | 4 | 11 | Aglio, ginseng, mandragora | Toglie ogni veleno, fino al livello 4, a tutti quelli che sono lì. Si lancia in 1,5 secondi |
+| **Arch Protection** (ad area) | 4 | 11 | Aglio, ginseng, mandragora, cenere sulfurea | *Protection* per 60 secondi su tutti quelli che sono lì |
 | **Curse** | 4 | 11 | Aglio, belladonna, cenere sulfurea | -10 STR, DEX e INT per 2 minuti |
 | **Greater Heal** | 4 | 11 | Aglio, ginseng, mandragora, seta di ragno | Cura 38 + INT/10 |
 | **Lightning** | 4 | 11 | Mandragora, cenere sulfurea | 25 + INT/10 danni da energia, subito |
 | **Energy Bolt** | 6 | 20 | Perla nera, belladonna | 43 + INT/10 danni da energia, con un proiettile che insegue |
+| **Mass Curse** (ad area) | 6 | 20 | Aglio, mandragora, belladonna, cenere sulfurea | -10 STR, DEX e INT per 2 minuti |
+| **Chain Lightning** (ad area) | 7 | 40 | Perla nera, muschio sanguigno, mandragora, cenere sulfurea | 35 + INT/10 danni da energia a ognuno, subito |
 | **Flamestrike** | 7 | 40 | Seta di ragno, cenere sulfurea | 51 + INT/10 danni da fuoco, subito |
+| **Meteor Swarm** (ad area) | 7 | 40 | Muschio sanguigno, mandragora, seta di ragno, cenere sulfurea | 40 + INT/10 danni da fuoco a ognuno, un secondo dopo |
+| **Earthquake** (ad area) | 8 | 50 | Muschio sanguigno, ginseng, mandragora, cenere sulfurea | 45 + INT/10 danni fisici a ognuno intorno a te. Non rompe blocchi |
 
 Dove si trovano i reagenti: [Reagenti nel mondo](/wiki/blocchi#reagenti-nel-mondo). Come si lanciano, tasto per tasto: [Sistema di casting](/wiki/sistema-di-casting#come-funziona).
 
@@ -99,12 +105,13 @@ Nessun mercante vende ancora pergamene, e per scriverne una devi già avere l'in
 | **Tumulo funerario** | Feeblemind, Heal, Reactive Armor, Cunning, Harm, Protection | — |
 | **Abbazia in rovina** | Bless, Greater Heal | Sì |
 | **Covo dei ragni** | Fireball, Poison | — |
-| **Cripta** | Bless, Poison, Teleport, Curse | — |
-| **Cerchio di pietre** | Teleport, Greater Heal, Lightning | — |
+| **Cripta** | Bless, Poison, Teleport, Arch Cure, Arch Protection, Curse | — |
+| **Cerchio di pietre** | Teleport, Arch Cure, Arch Protection, Greater Heal, Lightning | — |
 | **Campo di battaglia antico** | Fireball, Curse, Lightning | — |
-| **Torre del mago** | Energy Bolt | — |
-| **Roccaforte antica**, nelle biblioteche | Energy Bolt, Flamestrike | — |
-| **Torre del lich** | Flamestrike | — |
+| **Torre del mago** | Energy Bolt, Mass Curse | — |
+| **Roccaforte antica**, nelle biblioteche | Energy Bolt, Mass Curse, Chain Lightning, Flamestrike, Meteor Swarm | — |
+| **Torre del lich** | Chain Lightning, Flamestrike, Meteor Swarm, Earthquake | — |
+| **Rocca dei nani in rovina** | Earthquake | — |
 
 ### Teleport
 
@@ -128,7 +135,7 @@ Nessun mercante vende ancora pergamene, e per scriverne una devi già avere l'in
 
 ### Dispel, Mana Drain e Paralyze
 
-> 🚧 **Non ancora nel gioco:** le regole sono decise, gli incantesimi arrivano dopo i primi ventidue.
+> 🚧 **Non ancora nel gioco:** le regole sono pronte, tranne il varco nei muri; gli incantesimi arrivano dopo i primi ventotto.
 
 **Dispel toglie da un corpo tutto quello che ci hanno messo gli incantesimi, buono e cattivo** (**deciso da Aruto, 26/12/2026**): benedizioni e maledizioni, protezioni, una paralisi, anche un veleno lanciato con un incantesimo.
 
@@ -144,9 +151,9 @@ Nessun mercante vende ancora pergamene, e per scriverne una devi già avere l'in
 ## 🧱 Nel mondo a voxel
 
 Nel mondo a voxel la magia rispetta il terreno: ogni incantesimo mirato richiede **linea di vista** sul bersaglio, e i blocchi solidi la interrompono. Alcuni incantesimi interagiscono con il mondo:
-- **Teleport** ti porta dove guardi, mai dentro un blocco (non ancora nel gioco, vedi [Teleport](#teleport)); **Recall** ti sposterà su blocchi liberi e calpestabili (non ancora nel gioco).
-- I **campi** (Wall of Stone, Fire Field, Energy Field) si appoggiano al terreno e sono perfetti per chiudere un corridoio scavato. Li lanci sul punto che guardi, su di te o sul bersaglio (non ancora nel gioco, vedi [Muri, campi e aree](/wiki/sistema-di-casting#muri-campi-e-aree)).
-- **Earthquake** scuote l'area attorno al mago e colpisce tutti tranne lui, amici compresi, ma **non rompe nessun blocco** (non ancora nel gioco).
+- **Teleport** ti porta dove guardi, mai dentro un blocco (non ancora nel gioco, vedi [Teleport](#teleport)); **Recall** ti porterà **esattamente** nel posto che hai segnato sulla runa, anche se nel frattempo lì è arrivata la lava (**deciso da Aruto, 27/12/2026**; non ancora nel gioco).
+- I **campi** (Wall of Stone, Fire Field, Poison Field, Energy Field) si appoggiano al terreno e sono perfetti per chiudere un corridoio scavato. Li lanci sul punto che guardi, su di te o sul bersaglio (non ancora nel gioco, vedi [Muri, campi e aree](/wiki/sistema-di-casting#muri-campi-e-aree)).
+- **Earthquake** scuote l'area attorno al mago e colpisce tutti tranne lui, amici compresi, ma **non rompe nessun blocco** (pronto per la versione successiva).
 - **Night Sight** è preziosissimo nelle [grotte e nel sottosuolo](/wiki/grotte-e-sottosuolo), dove la luce del sole non arriva.
 
 I reagenti si raccolgono nei biomi (vedi [Biomi](/wiki/biomi)) o si comprano dai mercanti.
