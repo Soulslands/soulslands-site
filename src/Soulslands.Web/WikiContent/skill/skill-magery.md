@@ -135,7 +135,7 @@ Nessun mercante vende ancora pergamene, e per scriverne una devi già avere l'in
 
 ### Dispel, Mana Drain e Paralyze
 
-> 🚧 **Non ancora nel gioco:** le regole sono pronte, tranne il varco nei muri; gli incantesimi arrivano dopo i primi ventotto.
+> 🚧 **Non ancora nel gioco:** le regole sono pronte, varco nei muri compreso; gli incantesimi arrivano dopo i primi ventotto.
 
 **Dispel toglie da un corpo tutto quello che ci hanno messo gli incantesimi, buono e cattivo** (**deciso da Aruto, 26/12/2026**): benedizioni e maledizioni, protezioni, una paralisi, anche un veleno lanciato con un incantesimo.
 

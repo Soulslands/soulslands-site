@@ -133,7 +133,7 @@ Ogni creatura dà materiali diversi a seconda dello **strumento** che usi: con i
 | **Mannaia** | `tool_cleaver` | — | Ossa, corna, zanne, denti, artigli, zoccoli, carapaci | 50 | 2 | Tinkering |
 | **Forbici** | `tool_scissors` | Tosano lana, pelo e crine (pecore, lama, cavalli) | — | 50 | 1 | Tinkering |
 | **Secchio** *(nuovo)* | `tool_bucket` | Munge il latte (mucche, capre, pecore) | Raccoglie melma e liquidi in grande quantità | 100 | 2 | Tinkering |
-| **Fiala vuota** | `tool_empty_vial` | Munge il veleno da serpenti e ragni domati o immobilizzati | Sangue, veleno, icore, ectoplasma | 1 (si riempie) | 0,1 | Si compra dagli alchimisti |
+| **Fiala vuota** | `tool_empty_vial` | Munge il veleno da serpenti e ragni domati o immobilizzati | Sangue, veleno, icore, ectoplasma | 1 (si riempie) | 0,1 | Tinkering, alla fornace: 2 fiale da 1 sabbia; si compra anche dagli alchimisti |
 | **Sacchetto per reagenti** *(nuovo)* | `tool_reagent_pouch` | — | Polveri e ceneri (polvere spettrale, polvere di lich, cenere di demone, essenze degli elementali): senza il sacchetto svaniscono | 30 | 1 | Tailoring |
 | **Piccone** | `tool_pickaxe` | — | Minerale, cristalli e pietra dai corpi di elementali e gargoyle | 400 | 11 | Tinkering |
 | **A mani nude** | — | Uova, piume cadute, letame | Oggetti già staccati | — | — | — |
@@ -190,6 +190,7 @@ Nel mondo a voxel le stazioni di lavoro sono **blocchi** che si piazzano nella p
 | **Filatoio** | Filare cotone, lino, lana | Carpentry: 20 assi |
 | **Telaio** | Tessere la stoffa | Carpentry: 24 assi |
 | **Forno** | Cooking (pane, torte) | Carpentry: 8 assi e 24 ciottoli |
+| **Fornace** *(nuova)* | Mattoni, coppi, terracotta, intonaco, vetro e fiale | [Mining](/wiki/skill-mining), con un attrezzo da fabbro: 24 pietrisco e 8 argilla (non ancora nella versione 0.2.0) |
 | **Vasca da tintore** | Tingere vestiti e cuoio | Carpentry: 10 assi |
 | **Scrittoio** *(nuovo)* | [Inscription](/wiki/skill-inscription): pergamene magiche e libri vuoti | Carpentry, al banco da lavoro: 8 assi e 2 cuoi |
 
