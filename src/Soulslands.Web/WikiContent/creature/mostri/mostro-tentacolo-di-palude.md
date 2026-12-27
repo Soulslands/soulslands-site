@@ -57,7 +57,7 @@ Il corpo resta a galla per poco: smembratelo in fretta (vedi [Scuoiare e smembra
 
 | Materiale | Uso | Skill |
 |-----------|-----|-------|
-| Carne di tentacolo | Bollita a lungo diventa commestibile, come il polpo; cruda fa ammalare | [Cooking](/wiki/skill-cooking) |
+| Carne di tentacolo | Bollita a lungo diventa tenera, come il polpo | [Cooking](/wiki/skill-cooking) |
 | Ventose | Impugnature antiscivolo per armi e attrezzi, ventose per congegni | [Tinkering](/wiki/skill-tinkering) |
 | Muco di palude | Impermeabilizza stivali e mantelli; lubrificante per congegni | [Tailoring](/wiki/skill-tailoring), [Tinkering](/wiki/skill-tinkering) |
 | Ghiandola del veleno | Veleni paralizzanti e pozioni di Cura del veleno | [Alchemy](/wiki/skill-alchemy), [Poisoning](/wiki/skill-poisoning) |

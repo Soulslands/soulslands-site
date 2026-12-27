@@ -32,7 +32,7 @@ La lepre è la cugina selvatica del coniglio: più grande, con orecchie lunghiss
 |------|--------|
 | **Biomi** | [Pianure](/wiki/bioma-pianure), [Deserto](/wiki/bioma-deserto) (margini e oasi) |
 | **Quando** | Al crepuscolo e di notte; di giorno resta accucciata e immobile |
-| **Comportamento** | 🟢 Pacifica: fugge molto velocemente |
+| **Comportamento** | 🟢 Pacifica e schiva: scappa velocissima da chi si avvicina (**deciso da Aruto, 27/12/2026**; non ancora nel gioco) |
 | **Pericolo** | Nessuno |
 | **HP** | 10 |
 | **Domabile** | Sì, da 0.0 (1 slot); la skill accorcia solo il tempo |

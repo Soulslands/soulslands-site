@@ -73,7 +73,7 @@ Si ottengono smembrando il corpo (vedi [Scuoiare e smembrare](/wiki/scuoiare-e-s
 |-----------|-----|-------|
 | Tartufo | Piatti di lusso che danno bonus prolungati; reagente raro per pozioni di percezione | [Cooking](/wiki/skill-cooking), [Alchemy](/wiki/skill-alchemy) |
 | Pelle grezza | Tagliata con le forbici diventa [cuoio Regular](/wiki/cuoio-regular) | [Tailoring](/wiki/skill-tailoring) |
-| Pancetta e prosciutto | Pancetta fritta, prosciutto stagionato (cibo da viaggio che non si guasta) | [Cooking](/wiki/skill-cooking) |
+| Pancetta e prosciutto | Pancetta fritta, prosciutto stagionato (cibo da viaggio) | [Cooking](/wiki/skill-cooking) |
 | Strutto | Frittura, pasticceria, unguenti per le bende | [Cooking](/wiki/skill-cooking), [Healing](/wiki/skill-healing) |
 | Setole di maiale | Pennelli per scribi e cartografi, spazzole | [Inscription](/wiki/skill-inscription), [Tinkering](/wiki/skill-tinkering) |
 | Budella | Salsicce; corde per strumenti | [Cooking](/wiki/skill-cooking) |

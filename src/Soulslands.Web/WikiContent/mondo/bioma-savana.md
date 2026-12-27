@@ -87,7 +87,7 @@ Dettagli in [Animali](/wiki/animali), [Insetti e aracnidi](/wiki/mostri-insetti-
 
 ## ⚠️ Pericoli
 
-- D'estate basta un fulmine o un fuoco da campo lasciato acceso per incendiare la prateria, e il vento spinge le fiamme più veloci di un uomo a piedi.
+- D'estate basta un fulmine per incendiare la prateria, e il vento spinge le fiamme più veloci di un uomo a piedi.
 - Pochi ripari: di notte si è visibili da lontano, e il puma attacca al crepuscolo.
 - Intorno ai formicai il terreno è pieno di gallerie: un passo sbagliato e si cade tra le formiche.
 

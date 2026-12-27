@@ -18,17 +18,27 @@ visibility: Pubblica
 | **Stat secondaria** | Forza (STR) |
 | **Difficoltà di allenamento** | Media |
 | **Skill di classe per** | Nessuna classe: sale liberamente fino a 100.0 |
-| **Serve** | Coltello da intaglio o strumenti da arcaio |
+| **Serve** | [Attrezzi da arcaio](/wiki/attrezzi#attrezzi-da-artigiano) |
 
 ---
 
 ## 📜 Cosa fa
 
-**Bowcraft/Fletching** fabbrica **archi, balestre, frecce e dardi**. Con legni migliori ottieni armi a distanza con bonus diversi (vedi [Legni](/wiki/legni)). Le frecce si fanno con aste di legno e piume.
+**Bowcraft/Fletching** fabbrica **archi, balestre, frecce e dardi**. Con legni migliori ottieni armi a distanza con bonus diversi (vedi [Legni](/wiki/legni)).
+
+| Cosa | Con che cosa | Quante |
+|------|--------------|--------|
+| **Aste** | 1 tronco qualsiasi | 4 |
+| **Frecce** o **dardi** | 4 aste e 4 piume, oppure 4 aste, 2 piume e una punta (artiglio, zanna o dente) | 4 |
+| **Archi** e **balestre** | Da 7 a 10 assi del legno che scegli, e una corda | 1 |
+
+Quantità **decise da Aruto (26/12/2026)**. Non serve nessuna postazione, e come sempre nessun livello di skill. Cosa vuole ogni arma è in [Archi e balestre](/wiki/armi-archi#crafting).
+
+> 🚧 **Non ancora nel gioco (versione 0.2.0):** frecce, dardi, archi e balestre arrivano con una versione successiva.
 
 ## 🧱 Nel mondo a voxel
 
-Il legno si ricava abbattendo gli alberi voxel con [Lumberjacking](/wiki/skill-lumberjacking): ogni specie di albero dà un legno diverso. Le **piume** si ottengono da uccelli e polli (vedi [Animali](/wiki/animali)). Un banco da arcaio piazzato in casa permette di lavorare in tranquillità.
+Il legno si ricava abbattendo gli alberi voxel con [Lumberjacking](/wiki/skill-lumberjacking): ogni specie di albero dà un legno diverso. Le **piume** si ottengono da uccelli, corvi e galline (vedi [Animali](/wiki/animali#uccelli)): un uccello ne dà 25, un corvo 15.
 
 ## 📈 Come sale
 
@@ -45,7 +55,7 @@ Bowcraft/Fletching sale **usandola**, fino a un massimo di **100.0**. Tutto quel
 
 Il lavoro fatto con Bowcraft/Fletching allena anche due statistiche, tre parti per **Destrezza (DEX)** e una per **Forza (STR)**: la prima sale di 1 circa ogni 200 secondi di lavoro, la seconda circa ogni 10 minuti, sempre entro i cap della tua razza (vedi [Statistiche](/wiki/statistiche)).
 
-- **DEX**: più stamina (Stamina = DEX), attacchi e bendaggi più rapidi.
+- **DEX**: più stamina (Stamina = DEX), attacchi più rapidi.
 - **STR**: più punti vita (HP = 70 + STR/2), più peso trasportabile e più danno in mischia.
 
 ## 🤝 Skill sinergiche

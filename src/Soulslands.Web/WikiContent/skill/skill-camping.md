@@ -28,9 +28,9 @@ visibility: Pubblica
 
 ## 🧱 Nel mondo a voxel
 
-In Soulslands il personaggio **resta nel mondo** anche quando esci (vedi [Persistenza del mondo](/wiki/persistenza-del-mondo)): un buon accampamento è la differenza tra ritrovarsi vivi e ritrovarsi senza zaino. Il fuoco da campo è un blocco luminoso che tiene lontane alcune creature notturne e permette di cucinare; più è alta la skill, più rapidamente l'accampamento diventa sicuro.
+In Soulslands il personaggio **resta nel mondo** anche quando esci (vedi [Persistenza del mondo](/wiki/persistenza-del-mondo)): un buon accampamento è la differenza tra ritrovarsi vivi e ritrovarsi senza zaino. Il fuoco da campo è un blocco luminoso che permette di cucinare e tiene lontani gli animali, lupi compresi, a circa 6 blocchi (**deciso da Aruto, 27/12/2026**; non ancora nel gioco, vedi [Animali](/wiki/animali#il-fuoco)); più è alta la skill, più rapidamente l'accampamento diventa sicuro.
 
-**Deciso da Aruto (28/11/2026):** per cucinare il fuoco da campo ha bisogno di combustibile (legna o carbone), e il fuoco può propagarsi ai blocchi infiammabili vicini, come legno ed erba (vedi [Cooking](/wiki/skill-cooking)).
+**Deciso da Aruto (28/11/2026):** per cucinare il fuoco da campo ha bisogno di combustibile (legna o carbone), e può incendiare solo il legno e le foglie che lo toccano, mai l'erba (**deciso da Aruto, 25/12/2026**; vedi [Cooking](/wiki/skill-cooking)).
 
 ## 📈 Come sale
 
@@ -45,7 +45,7 @@ Camping sale **usandola**, fino a un massimo di **100.0**. Tutto quello che fini
 
 Il lavoro fatto con Camping allena anche due statistiche, tre parti per **Destrezza (DEX)** e una per **Intelligenza (INT)**: la prima sale di 1 circa ogni 200 secondi di lavoro, la seconda circa ogni 10 minuti, sempre entro i cap della tua razza (vedi [Statistiche](/wiki/statistiche)).
 
-- **DEX**: più stamina (Stamina = DEX), attacchi e bendaggi più rapidi.
+- **DEX**: più stamina (Stamina = DEX), attacchi più rapidi.
 - **INT**: più mana (Mana = INT) e una rigenerazione del mana migliore.
 
 ## 🤝 Skill sinergiche

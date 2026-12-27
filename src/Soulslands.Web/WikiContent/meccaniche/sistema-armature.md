@@ -63,7 +63,7 @@ Soulslands ha **8 tipi di armatura**, ognuno con un profilo unico.
 - **Ideale per**: ladri, esploratori, arcieri, chi ha bisogno di mobilità. Chi la indossa non lancia incantesimi di Magery o Necromancy, come con ogni armatura (vedi [Sistema di casting](/wiki/sistema-di-casting#niente-magia-in-armatura)).
 
 #### Cuoio borchiato — l'archetipo ibrido
-- **Pro**: buon compromesso tra protezione e mobilità.
+- **Pro**: buon compromesso tra protezione e mobilità; contro i colpi fisici un set vale 4 punti, uno più del cuoio (**deciso da Aruto, 26/12/2026**).
 - **Contro**: meditazione dimezzata, non eccelle in nulla.
 - **Ideale per**: bardi, combattenti leggeri.
 

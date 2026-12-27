@@ -12,7 +12,7 @@ visibility: Pubblica
 
 ## 📜 Descrizione
 
-Il ratto gigante è un roditore enorme, grande quanto un cane da caccia, che infesta grotte, fogne profonde e i primi livelli dei dungeon. Si muove in branco, attacca chiunque entri nella sua tana e morde con incisivi capaci di bucare il cuoio. Il suo morso porta spesso **malattie**. È un nemico tipico dei giocatori alle prime esperienze nei sotterranei e, a differenza del ratto comune, dà una buona quantità di pelle.
+Il ratto gigante è un roditore enorme, grande quanto un cane da caccia, che infesta grotte, fogne profonde e i primi livelli dei dungeon. Si muove in branco, attacca chiunque entri nella sua tana e morde con incisivi capaci di bucare il cuoio. Il suo morso porta spesso **malattie**. È un nemico tipico dei giocatori alle prime esperienze nei sotterranei e, a differenza del ratto comune, dà un po' di pelle: 3 pelli grezze (**deciso da Aruto, 26/12/2026**).
 
 ---
 
@@ -45,7 +45,7 @@ Si ottengono smembrando il corpo (vedi [Scuoiare e smembrare](/wiki/scuoiare-e-s
 
 | Materiale | ID oggetto | Quantità | Strumento |
 | ----------- | ------------ | ---------- | ----------- |
-| **Pelle grezza** (hides) | `hides` | 8 | Coltello da scuoiare |
+| **Pelle grezza** (hides) | `hides` | 3 | Coltello da scuoiare |
 | **Carne di ratto** cruda | `rat_meat_raw` | 2 | Coltello da scuoiare |
 | **Incisivi di ratto gigante** | `giant_rat_incisor` | 2 | Mannaia |
 | **Coda di ratto gigante** | `giant_rat_tail` | 1 | Coltello da scuoiare |
@@ -59,7 +59,7 @@ Si ottengono smembrando il corpo (vedi [Scuoiare e smembrare](/wiki/scuoiare-e-s
 | Materiale | Uso | Skill |
 |-----------|-----|-------|
 | Pelle grezza | Tagliata con le forbici diventa [cuoio Regular](/wiki/cuoio-regular) | [Tailoring](/wiki/skill-tailoring) |
-| Carne di ratto | Cibo da emergenza nei dungeon; va cotta bene | [Cooking](/wiki/skill-cooking) |
+| Carne di ratto | Cibo da emergenza nei dungeon; arrostita sfama tre volte tanto | [Cooking](/wiki/skill-cooking) |
 | Incisivi | Scalpelli per intaglio, punte di freccia leggere, grimaldelli | [Tinkering](/wiki/skill-tinkering), [Bowcraft/Fletching](/wiki/skill-bowcraft-fletching) |
 | Coda di ratto gigante | Fruste corte, ingrediente per pozioni di veleno | [Alchemy](/wiki/skill-alchemy) |
 | Sangue infetto | Veleno che provoca malattia, ricerche di [Necromancy](/wiki/skill-necromancy) | [Poisoning](/wiki/skill-poisoning), [Necromancy](/wiki/skill-necromancy) |

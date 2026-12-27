@@ -48,7 +48,7 @@ Tactics sale **usandola**, fino a un massimo di **100.0**. Tutto quello che fini
 Il lavoro fatto con Tactics allena anche due statistiche, tre parti per **Forza (STR)** e una per **Destrezza (DEX)**: la prima sale di 1 circa ogni 200 secondi di lavoro, la seconda circa ogni 10 minuti, sempre entro i cap della tua razza (vedi [Statistiche](/wiki/statistiche)).
 
 - **STR**: più punti vita (HP = 70 + STR/2), più peso trasportabile e più danno in mischia.
-- **DEX**: più stamina (Stamina = DEX), attacchi e bendaggi più rapidi.
+- **DEX**: più stamina (Stamina = DEX), attacchi più rapidi.
 
 ## 🤝 Skill sinergiche
 

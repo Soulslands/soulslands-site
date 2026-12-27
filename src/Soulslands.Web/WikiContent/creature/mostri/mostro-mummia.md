@@ -61,7 +61,7 @@ Vedi [Scuoiare e smembrare](/wiki/scuoiare-e-smembrare). Le quantità sono fisse
 |-----------|-----|-------|
 | Bende antiche | Bende curative migliorate, fodere di vesti resistenti al veleno | [Healing](/wiki/skill-healing), [Tailoring](/wiki/skill-tailoring) |
 | Ossa | Farina d'ossa, frecce, armature in osso | [Bowcraft/Fletching](/wiki/skill-bowcraft-fletching) |
-| Resina d'imbalsamazione | Conserva cibo e pelli senza che marciscano; impermeabilizza archi e scudi | [Cooking](/wiki/skill-cooking), [Bowcraft/Fletching](/wiki/skill-bowcraft-fletching) |
+| Resina d'imbalsamazione | Conserva le pelli; impermeabilizza archi e scudi | [Cooking](/wiki/skill-cooking), [Bowcraft/Fletching](/wiki/skill-bowcraft-fletching) |
 | Polvere di mummia | Pozioni di cura maggiore e di resistenza alla malattia | [Alchemy](/wiki/skill-alchemy) |
 | Vaso canopo | Contenitore rituale: conserva reagenti deperibili; dentro si trovano a volte organi essiccati per la necromanzia | [Necromancy](/wiki/skill-necromancy) |
 | Scarabeo del cuore | Amuleto che, infuso, aumenta la resistenza alle maledizioni | [Imbuing](/wiki/skill-imbuing) |

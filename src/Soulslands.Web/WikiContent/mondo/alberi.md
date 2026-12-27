@@ -107,7 +107,7 @@ Un blocco di foglie rotto da solo **non lascia nulla**: i germogli vengono solo 
 | Resina | `resin` | Pino abbattuto: 1 (proposta) | Pece per calafatare le navi, torce più durature |
 | Bacche di ginepro | `juniper_berries` | Ginepro: si colgono a mano tutto l'anno | Spezia per la carne ([Cooking](/wiki/skill-cooking)) |
 | Noce di cocco | `coconut` | Palma: 2 grappoli sotto la chioma, ricrescono in 3 giorni di gioco | Cibo e acqua: nel deserto conta come una bevuta |
-| Frutto del baobab | `baobab_fruit` | Baobab, in estate | Cibo da viaggio che non si guasta |
+| Frutto del baobab | `baobab_fruit` | Baobab, in estate | Cibo da viaggio |
 | Linfa sanguigna | `bloodwood_sap` | Albero sanguigno vivo, con una fiala vuota: una al giorno di gioco | Tintura rosso sangue che non sbiadisce |
 | Carbone di legna | `charcoal` | Albero carbonizzato: 1 per blocco di tronco | Combustibile per forge e forni; con lo zolfo, polvere nera |
 

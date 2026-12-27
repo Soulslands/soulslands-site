@@ -87,11 +87,11 @@ Dove si trovano i reagenti: [Reagenti nel mondo](/wiki/blocchi#reagenti-nel-mond
 
 ### Dove trovi le prime pergamene
 
-Nessun mercante vende ancora pergamene, e per scriverne una devi già avere l'incantesimo nel tuo libro: le prime si trovano nelle **casse delle strutture** (vedi [Strutture](/wiki/strutture)). Una cassa si riempie una volta sola, quando qualcuno la apre per la prima volta, e ogni struttura ha sempre la stessa lista. Come gli incantesimi, anche questo non è ancora nella versione 0.2.0.
+Nessun mercante vende ancora pergamene, e per scriverne una devi già avere l'incantesimo nel tuo libro: le prime si trovano nelle **casse delle strutture** (vedi [Strutture](/wiki/strutture)). Una cassa si riempie una volta sola, quando qualcuno la apre per la prima volta, e ogni tipo di cassa ha sempre la stessa lista. Come gli incantesimi, anche questo non è ancora nella versione 0.2.0.
 
 | Dove | Pergamene | Libro vuoto |
 |------|-----------|-------------|
-| **Miniera abbandonata** | Magic Arrow, Weaken, Night Sight | Sì |
+| **Miniera abbandonata** | Magic Arrow, Weaken, Night Sight; Clumsy nella [cassa in fondo](/wiki/strutture#la-cassa-migliore-sta-in-fondo) | Sì |
 | **Capanna della strega** | Clumsy, Feeblemind, Weaken, Cunning, Cure | Sì |
 | **Accampamento orchesco** | Heal, Magic Arrow, Harm, Strength | — |
 | **Accampamento di briganti** | Night Sight, Agility, Cure, Harm | — |
@@ -125,6 +125,21 @@ Nessun mercante vende ancora pergamene, e per scriverne una devi già avere l'in
 - Una caduta finisce: chi parte prima di toccare terra non si fa male. Il fuoco e il veleno che hai addosso restano.
 - **Chi porta tanto peso da non poter camminare non si teletrasporta** (**deciso da Aruto, 25/12/2026**). Nessuno viene con te, nemmeno i tuoi servitori.
 - **Una freccia già in volo ti manca, un incantesimo già partito no**: ti trova anche nel posto nuovo.
+
+### Dispel, Mana Drain e Paralyze
+
+> 🚧 **Non ancora nel gioco:** le regole sono decise, gli incantesimi arrivano dopo i primi ventidue.
+
+**Dispel toglie da un corpo tutto quello che ci hanno messo gli incantesimi, buono e cattivo** (**deciso da Aruto, 26/12/2026**): benedizioni e maledizioni, protezioni, una paralisi, anche un veleno lanciato con un incantesimo.
+
+- **Annulla solo le magie.** Restano l'effetto di una pozione e il veleno di un morso o di una lama: contro quelli c'è la cura.
+- **Non ridà il mana** che un *Mana Drain* ha tolto.
+- **Contro una creatura evocata** toglie anche **80 punti vita**: una piccola sparisce subito, un demone al terzo Dispel.
+- **Contro un muro o un campo** fatto da un incantesimo apre un varco: toglie **due blocchi**, quello che guardi e quello sotto. Se guardi il più basso, toglie quello e quello sopra. *Dispel Field* toglie invece il muro intero.
+
+**Mana Drain** toglie mana e basta (**deciso da Aruto, 26/12/2026**). Non c'è una pausa prima che te ne lancino un altro: chi resta a secco fugge, o combatte senza magia. Chi ha *Magic Reflection* lo rimanda a chi l'ha lanciato, e così un Dispel.
+
+**Paralyze** ferma chi colpisce per **4 secondi** al massimo, e il primo danno lo libera. Che cosa può fare intanto è in [Chi è paralizzato](/wiki/sistema-di-casting#chi-e-paralizzato).
 
 ## 🧱 Nel mondo a voxel
 

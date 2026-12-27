@@ -46,11 +46,11 @@ A libro aperto cammini, corri e miri come sempre, e nessun colpo ricevuto lo chi
 
 **Un clic è un lancio solo**, anche se tieni premuto. Se è presto, perché un altro incantesimo sta finendo o il bersaglio è un passo troppo lontano, tenendo premuto il lancio aspetta il suo momento. Il tasto sinistro non interrompe mai un incantesimo in corso.
 
-> 🚧 **Non ancora nel gioco (versione 0.2.0):** il libro aperto, i tasti di questa pagina e i [primi ventidue incantesimi](/wiki/skill-magery#i-primi-incantesimi), *Teleport* compreso, sono pronti. Vengono dopo: lanciare da una pergamena, le macro e gli altri incantesimi su un punto.
+> 🚧 **Non ancora nel gioco (versione 0.2.0):** il libro aperto, i tasti di questa pagina e i [primi ventidue incantesimi](/wiki/skill-magery#i-primi-incantesimi), *Teleport* compreso, sono pronti, e così le pergamene. Vengono dopo: le macro e gli altri incantesimi su un punto.
 
 Quando lanci, il gioco controlla che:
 - tu sia vivo e in grado di lanciare;
-- tu abbia **in mano il libro degli incantesimi** che contiene l'incantesimo, con **l'altra mano vuota**; lanciando da una **pergamena**, invece, che siano **vuote tutte e due** (vedi [Le mani di chi lancia](#le-mani-di-chi-lancia));
+- tu abbia **in mano il libro degli incantesimi** che contiene l'incantesimo, con **l'altra mano vuota** (il [libro delle preghiere](#il-libro-delle-preghiere) fa eccezione); lanciando da una **pergamena**, invece, che siano **vuote tutte e due** (vedi [Le mani di chi lancia](#le-mani-di-chi-lancia));
 - la tua skill arrivi al [livello del cerchio](#il-livello-che-chiede-ogni-cerchio), anche con una pergamena;
 - tu **non indossi armatura**, nemmeno un pezzo solo (vedi [Niente magia in armatura](#niente-magia-in-armatura));
 - tu abbia i **reagenti** dell'incantesimo (lanciando da una pergamena non servono);
@@ -87,7 +87,7 @@ Prima del clic vedi su chi va: un **contorno** segna chi verrebbe colpito, con u
 
 Un incantesimo **su un punto** non ha bisogno di nessuno nel mirino: senza bersaglio va dove guardi. Con `G` va dove sei tu, con `J` dove si trova l'ultimo che hai colpito.
 
-Una pergamena si lancia con `Y` o con `J`, non con il tasto sinistro. Chi vuole un tasto solo per lanciare su di sé lo può scegliere nelle opzioni: di partenza quell'azione non ne ha.
+Una pergamena si prepara con un **doppio clic**, a mani vuote, e si lancia con `Y` o con `J`, non con il tasto sinistro. Un secondo doppio clic la mette via. Chi vuole un tasto solo per lanciare su di sé lo può scegliere nelle opzioni: di partenza quell'azione non ne ha.
 
 **Su chi lanciare lo decidi tu** (**deciso da Aruto, 24/12/2026**): un amico, un nemico, un mostro, un animale o te stesso. Vale anche per *Protection* e *Reactive Armor*, che in Ultima Online sono solo per chi li lancia. Il bersaglio resta lo stesso fino alla fine del lancio. Se lì non c'è nessuno, un incantesimo a bersaglio non parte e **non costa nulla**, anche se è una cura: nessun incantesimo sceglie il bersaglio da solo.
 
@@ -154,7 +154,28 @@ Il muro si alza **di traverso** rispetto a dove guardi. Posto e direzione sono q
 | **Si attraversa** (*Fire Field* e simili) | Nasce anche sotto di lui e agisce su chiunque, **anche su chi l'ha lanciato**: il fuoco brucia pure te |
 | **Blocca il passaggio** (*Wall of Stone*) | Lascia un **varco** dove si trova un corpo |
 
-Un incantesimo **ad area** (*Earthquake*, *Meteor Swarm*, *Chain Lightning*) colpisce **tutti quelli che sono nell'area, amici compresi, tranne chi lo lancia**. *Earthquake* parte da chi lo lancia, quindi non chiede un bersaglio. *Meteor Swarm* e *Chain Lightning* si lanciano su un punto come i muri: quello che guardi, dove sei tu o dove si trova il tuo bersaglio (**deciso da Aruto, 25/12/2026**).
+Un incantesimo **ad area** (*Earthquake*, *Meteor Swarm*, *Chain Lightning*) colpisce **tutti quelli che sono nell'area, amici compresi, tranne chi lo lancia**. *Earthquake* parte da chi lo lancia, quindi non chiede un bersaglio. *Meteor Swarm* e *Chain Lightning* si lanciano su un punto come i muri: quello che guardi, dove sei tu o dove si trova il tuo bersaglio (**deciso da Aruto, 25/12/2026**). Un incantesimo ad area che fa male **insegna ogni volta che lo completi**, anche se non colpisce nessuno, come *Teleport* (**deciso da Aruto, 27/12/2026**).
+
+**Aprire un varco** (**deciso da Aruto, 26/12/2026**): *Dispel* toglie due blocchi a un muro o a un campo, quello che guardi e quello sotto; se guardi il più basso, quello e quello sopra. *Dispel Field* lo toglie intero.
+
+---
+
+## ⛓️ Chi è paralizzato
+
+> 🚧 **Non ancora nel gioco:** arriva con *Paralyze*.
+
+**Deciso da Aruto (27/12/2026):** chi è paralizzato non può fare **niente con il corpo né con le mani**.
+
+| Non può | Può |
+|---------|-----|
+| Camminare, saltare, rotolare, parare | Guardarsi intorno |
+| Colpire, tirare, lanciare incantesimi | Parlare |
+| Aprire borse, mangiare, bere, usare pozioni e bende, cambiare arma | Dare ordini alle sue creature |
+| Scavare, piazzare, fabbricare, usare oggetti e blocchi | Studiare qualcuno con [Anatomy](/wiki/skill-anatomy) o [Evaluating Intelligence](/wiki/skill-evaluating-intelligence): servono solo gli occhi |
+
+- Dura **4 secondi** al massimo; [Resisting Spells](/wiki/skill-resisting-spells) li accorcia.
+- **Il primo danno lo libera**, da chiunque venga. Lo libera anche il *Dispel* di un amico.
+- Dopo, per **8 secondi** nessuno può paralizzarlo di nuovo.
 
 ---
 
@@ -175,7 +196,11 @@ Un incantesimo **ad area** (*Earthquake*, *Meteor Swarm*, *Chain Lightning*) col
 
 Un combattente con spada e scudo che vuole curarsi: una tacca di rotella sul libro, il tasto dell'incantesimo, una tacca indietro sulla spada e `Maiusc` + rotella per lo scudo. Continuare a scambiare spada e libro non fa guadagnare niente: ogni volta che riprendi la spada l'attesa del colpo ricomincia.
 
-> 🚧 **Non ancora nel gioco:** il libro in mano arriva con la magia.
+### Il libro delle preghiere
+
+**Deciso da Aruto (26/12/2026):** il [Chierico](/wiki/classe-chierico) tiene il suo libro in una mano e **un'arma nell'altra**. Il libro delle preghiere sta nella mano sinistra, come uno scudo o una torcia: chi prega non ha quindi un posto per lo scudo, e un'arma a due mani mette via il libro.
+
+> 🚧 **Non ancora nel gioco (versione 0.2.0):** il libro in mano arriva con la magia; il libro delle preghiere nella mano sinistra, con le altre preghiere.
 
 ---
 
@@ -269,7 +294,7 @@ I reagenti, o la pergamena se lanci da una pergamena, si consumano solo quando l
 
 Contro altri maghi ti rende più sicuro ma più lento; contro i guerrieri non serve.
 
-**Lanciarlo su un mago nemico è una tattica valida** (**deciso da Aruto, 24/12/2026**): rallenta i suoi incantesimi, ma li protegge anche dalle interruzioni magiche. Lui non può toglierselo.
+**Lanciarlo su un mago nemico è una tattica valida** (**deciso da Aruto, 24/12/2026**): rallenta i suoi incantesimi, ma li protegge anche dalle interruzioni magiche. Se ne libera solo con un [Dispel](/wiki/skill-magery#dispel-mana-drain-e-paralyze), che toglie anche tutto il resto.
 
 ---
 

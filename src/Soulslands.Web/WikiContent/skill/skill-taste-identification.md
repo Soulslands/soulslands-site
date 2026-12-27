@@ -52,7 +52,7 @@ Il lavoro fatto con Taste Identification allena anche due statistiche, tre parti
 |-------|--------|
 | [Alchemy](/wiki/skill-alchemy) | Pozioni migliori |
 | [Poisoning](/wiki/skill-poisoning) | Conosci i veleni |
-| [Cooking](/wiki/skill-cooking) | Riconosci il cibo avariato |
+| [Cooking](/wiki/skill-cooking) | Riconosci il cibo avvelenato |
 
 ## 🎭 Classi che la usano
 

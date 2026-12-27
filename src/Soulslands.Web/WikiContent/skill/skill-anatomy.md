@@ -28,9 +28,18 @@ visibility: Pubblica
 ### Benefici principali
 - **Bende più rapide**: la durata dell'applicazione di una benda si accorcia con Anatomy e [Healing](/wiki/skill-healing) (si usa la media delle due skill).
 - **Sinergia con le cure**: è indispensabile per usare bene le bende con Healing e con [Veterinary](/wiki/skill-veterinary).
-- **Diagnosi**: usata su un bersaglio (alleato, nemico o creatura) ne valuta forza, agilità e stato di salute.
+- **Diagnosi**: usata su un bersaglio (alleato, nemico o creatura) ne valuta forza, agilità e stato di salute (vedi [Studiare qualcuno](#studiare-qualcuno)).
 
 > 💡 Anatomy **non aggiunge danno** e non cambia se un colpo arriva a bersaglio: un colpo che passa i controlli colpisce sempre, e il danno viene da arma, Forza e materiale ([Armi](/wiki/armi)).
+
+### Studiare qualcuno
+
+> 🚧 **Non ancora nel gioco:** arriva con una versione successiva. I numeri sono valori di partenza.
+
+- Dura **3 secondi** a 0.0 e la metà a 100.0, su un giocatore o una creatura che **vedi** entro **12 blocchi**. Intanto puoi camminare.
+- Alla fine leggi forza, destrezza e quanta vita gli resta, arrotondate alle decine. Chi viene studiato non lo sa.
+- **Che cosa lo interrompe**: un colpo che ti arriva, o un'altra azione che cominci (un attacco, uno scavo, un incantesimo, una fabbricazione). Un colpo che la tua **parata ferma del tutto non lo interrompe**, come per una benda (**deciso da Aruto, 27/12/2026**).
+- **Chi studia tra un colpo e l'altro impara più in fretta** (**deciso da Aruto, 27/12/2026**): arriva a 100.0 in 22-25 ore invece di 40, perché si dà più da fare.
 
 ### Interazione con Healing e Veterinary
 - Le bende possono curare il veleno, diagnosticare lo stato di salute del paziente e, insieme a Healing, riportare in vita un fantasma (vedi [Morte e fantasmi](/wiki/morte-e-fantasmi)): è a disposizione di chiunque da skill 0.0, e un'Anatomy alta rende solo più veloce l'azione.
@@ -92,10 +101,10 @@ Il lavoro fatto con Anatomy allena anche due statistiche, tre parti per **Intell
 | Skill | Perché |
 |-------|--------|
 | [Tactics](/wiki/skill-tactics) | Le due skill salgono negli stessi combattimenti |
-| [Healing](/wiki/skill-healing) | Le bende curano molto di più con Anatomy alta |
+| [Healing](/wiki/skill-healing) | Con le due skill alte una benda dura la metà; quanto cura non cambia |
 | [Swordsmanship](/wiki/skill-swordsmanship) | Ogni skill d'arma sale negli stessi combattimenti |
 | [Archery](/wiki/skill-archery) | Sale anche tirando con archi e balestre |
-| [Veterinary](/wiki/skill-veterinary) | Rende più efficaci le cure sugli animali |
+| [Veterinary](/wiki/skill-veterinary) | Accorcia le cure sugli animali |
 
 ## 🎭 Classi che la usano
 
@@ -107,7 +116,7 @@ Il lavoro fatto con Anatomy allena anche due statistiche, tre parti per **Intell
 ## 💡 Consigli
 
 - Allenala in coppia con Tactics: salgono negli stessi combattimenti.
-- Non trascurare Healing: Anatomy da sola rende di meno.
+- Non trascurare Healing: il tempo di una benda segue la media delle due skill, quindi una sola a 100.0 toglie un quarto, tutte e due la metà.
 - Per il PvP punta ad almeno 90.0.
 - In Soulslands non esistono pergamene per superare 100.0: il massimo è 100.0 (vedi [Skill](/wiki/skill) per il bonus del Grand Master).
 

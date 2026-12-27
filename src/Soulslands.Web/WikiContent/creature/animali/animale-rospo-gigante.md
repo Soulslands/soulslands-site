@@ -66,7 +66,7 @@ Vedi [Scuoiare e smembrare](/wiki/scuoiare-e-smembrare). Le quantità sono fisse
 | Materiale | Uso | Skill |
 |-----------|-----|-------|
 | Pelle grezza | Tagliata con le forbici diventa [cuoio Regular](/wiki/cuoio-regular) | [Tailoring](/wiki/skill-tailoring) |
-| Carne di rospo | Commestibile solo se cucinata bene; cruda avvelena | [Cooking](/wiki/skill-cooking) |
+| Carne di rospo | Si mangia arrostita; cruda sfama poco | [Cooking](/wiki/skill-cooking) |
 | Veleno / ghiandole del veleno | Veleno paralizzante leggero per armi, pozioni allucinogene | [Poisoning](/wiki/skill-poisoning), [Alchemy](/wiki/skill-alchemy) |
 | Ossa | Farina d'ossa, reagenti per rituali | [Necromancy](/wiki/skill-necromancy) |
 | Pietra di rospo | Incastonata in un anello: protegge da un avvelenamento ogni tanto; ricercata da gioiellieri e alchimisti | [Tinkering](/wiki/skill-tinkering), [Imbuing](/wiki/skill-imbuing) |
@@ -75,7 +75,6 @@ Vedi [Scuoiare e smembrare](/wiki/scuoiare-e-smembrare). Le quantità sono fisse
 
 ## 💡 Consigli
 
-- Non mangiare carne di rospo cruda: provoca avvelenamento.
 - La pietra di rospo è una per corpo: vale la pena smembrare ogni rospo.
 
 ---

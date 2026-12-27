@@ -13,6 +13,7 @@ visibility: Pubblica
 
 - [Panoramica](#panoramica)
 - [Legenda](#legenda)
+- [Fuga, angolo e paura](#fuga-angolo-e-paura)
 - [Una specie, molti aspetti](#una-specie-molti-aspetti)
 - [Cavalcature e animali da soma](#cavalcature-e-animali-da-soma)
 - [Animali da fattoria](#animali-da-fattoria)
@@ -38,12 +39,47 @@ Per smembrare un animale serve un coltello: vedi [Scuoiare e smembrare](/wiki/sc
 
 | Simbolo | Significato |
 |---------|-------------|
-| 🟢 **Pacifico** | Non attacca mai, fugge se colpito |
+| 🟢 **Pacifico** | Non attacca per primo e fugge se colpito; se non ha più dove scappare si difende (vedi [Fuga, angolo e paura](#fuga-angolo-e-paura)) |
 | 🟡 **Difensivo** | Attacca solo se provocato o se ti avvicini troppo ai cuccioli |
 | 🔴 **Aggressivo** | Attacca a vista |
 | **Domabile** | Sì = si può domare fin da Animal Taming 0.0 (la skill accorcia solo il tempo); "—" o "No" = non domabile |
 | **Slot** | Slot di seguace occupati una volta domato |
 | **Hides** | Pelli grezze ottenute scuoiando: tutti gli animali danno [cuoio Regular](/wiki/cuoio-regular) |
+
+---
+
+## 🏃 Fuga, angolo e paura
+
+**Se può scappare scappa; messo all'angolo lotta per la sua vita** (**deciso da Aruto, 26/12/2026**). Vale per ogni animale: in un vicolo cieco, in una buca o in un recinto chiuso colpisce chi l'ha messo lì. Appena si apre una via riprende a fuggire. All'aperto fugge come sempre.
+
+| Animale all'angolo | Colpo | Punti vita tolti a chi non ha armatura |
+|--------------------|-------|-----------------------------------------|
+| Coniglio, lepre | Calcio | 1 |
+| Gallina, uccello, corvo | Beccata | 1 |
+| Capra, pecora | Testata | 2 |
+| Maiale | Testata | 3 |
+| Cerva, lama | Calcio | 4 |
+| Mucca | Testata | 4 |
+| Cavallo | Calcio | 7 |
+
+- I danni sono valori di partenza. Cinghiali, orsi, lupi, tori, grandi cervi, puma e ratti giganti combattono già per conto loro.
+- **In un recinto ti viene addosso solo l'animale che hai colpito** (**deciso da Aruto, 26/12/2026**). Gli altri restano nel loro angolo e colpiscono solo chi arriva alla loro portata.
+- **Chi viene ferito e per dieci secondi non riesce ad avvicinarsi rinuncia** e se ne va, anche un lupo colpito una volta e poi seminato (**deciso da Aruto, 26/12/2026**). Se lo colpisci di nuovo, torna.
+
+### Animali schivi
+
+**Deciso da Aruto (27/12/2026):** uccelli, corvi e lepri scappano da chi si avvicina, prima ancora di un colpo. Cerve, grandi cervi e conigli no: aspettano di essere colpiti.
+
+### Il fuoco
+
+**Deciso da Aruto (27/12/2026):** gli animali hanno paura del fuoco.
+
+- **Chi brucia corre**, verso l'acqua se ce n'è vicino.
+- **Nessun animale si avvicina a un fuoco da campo acceso** o a un incendio: resta a circa 6 blocchi. Di notte un fuoco tiene lontani i lupi dall'accampamento.
+- **Una torcia accesa in mano** li tiene a 3 blocchi.
+- Chi resta chiuso tra il fuoco e un nemico combatte.
+
+> 🚧 **Non ancora nel gioco:** nella versione 0.2.0 un animale all'angolo si lascia uccidere. L'angolo e i dieci secondi sono pronti per la versione successiva; gli animali schivi e la paura del fuoco verranno dopo.
 
 ---
 
@@ -126,7 +162,7 @@ La stessa regola varrà per i mostri e per le persone, che avranno il colore del
 | Pantera (Panther) | [Giungla](/wiki/bioma-giungla) | 🔴 | Sì | 1 | 10 hides, carne |
 | Leopardo delle nevi (Snow Leopard) | Tundra, vette | 🔴 | Sì | 1 | 8 hides, carne |
 | Gorilla | Giungla | 🟡 | Sì | 1 | 6 hides, carne |
-| Ratto gigante (Giant Rat) | Grotte, fogne, dungeon | 🔴 | Sì | 1 | 8 hides, carne |
+| Ratto gigante (Giant Rat) | Grotte, fogne, dungeon | 🔴 | Sì | 1 | 3 hides, carne |
 
 ---
 
@@ -157,14 +193,16 @@ La stessa regola varrà per i mostri e per le persone, che avranno il colore del
 
 | Animale (UO) | Bioma | Aggressività | Domabile | Slot | Materiali |
 |--------------|-------|--------------|--------|------|-----------|
-| Uccello (Bird) | Ovunque | 🟢 | Sì | 1 | Piume |
+| [Uccello](/wiki/animale-uccello) (Bird) | Ovunque | 🟢 | Sì | 1 | 25 piume |
 | Aquila (Eagle) | Montagne, coste | 🟢 | Sì | 1 | Piume, carne |
-| Corvo (Crow / Raven) | Foreste, [Terre dei Morti](/wiki/bioma-terre-dei-morti) | 🟢 | Sì | 1 | Piume |
+| [Corvo](/wiki/animale-corvo) (Crow / Raven) | Foreste, [taiga](/wiki/bioma-taiga), [brughiera](/wiki/bioma-brughiera), [Terre dei Morti](/wiki/bioma-terre-dei-morti) | 🟢 | Sì | 1 | 15 piume |
 | Gru (Crane) | Paludi, fiumi | 🟢 | Sì | 1 | Piume, carne |
 | Gabbiano | Coste | 🟢 | Sì | 1 | Piume |
 | Pappagallo tropicale | Giungla, isole | 🟢 | Sì | 1 | Piume colorate |
 
-> 💡 Le piume servono a [Bowcraft/Fletching](/wiki/skill-bowcraft-fletching) per le frecce.
+> 💡 Le piume servono a [Bowcraft/Fletching](/wiki/skill-bowcraft-fletching) per le frecce: una ciascuna. Le lasciano uccelli, corvi e galline.
+
+**Uccelli e corvi camminano finché le creature non sapranno volare** (**deciso da Aruto, 26/12/2026**): saltellano a terra e scappano di corsa. Chi cammina non li raggiunge, chi corre sì.
 
 ---
 

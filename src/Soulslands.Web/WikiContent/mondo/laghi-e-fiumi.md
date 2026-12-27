@@ -174,13 +174,15 @@ Vedi [Grotte e sottosuolo](/wiki/grotte-e-sottosuolo).
 
 Acqua (`water`) e lava (`lava`) sono blocchi liquidi e si comportano come in Minecraft. Vedi anche [Blocchi](/wiki/blocchi).
 
+> 🚧 **Non ancora nel gioco:** oggi acqua e lava **stanno ferme**, e il secchio non le prende ancora. Il [secchio](/wiki/attrezzi#il-secchio) arriva prima dell'alfa chiusa, i liquidi che scorrono dopo l'alfa (**deciso da Aruto, 26/12/2026**).
+
 ### Sorgente e flusso
 
 Ogni liquido esiste in due forme: il **blocco sorgente**, che resta dov'è, e il **flusso**, che parte dalla sorgente, scende verso il basso e si allarga in piano finché ne ha la forza. Se la sorgente sparisce, il flusso si ritira.
 
 | | Acqua (`water`) | Lava (`lava`) |
 |---|-----------------|---------------|
-| **Sorgente** | Si raccoglie con un secchio; il flusso no | Si raccoglie con un secchio; il flusso no |
+| **Sorgente** | Si raccoglie con un secchio; il flusso no | Il secchio di ferro **non** la prende; più avanti lo farà un secchio di un altro materiale (**deciso da Aruto, 26/12/2026**) |
 | **Flusso in piano** | Fino a 7 blocchi dalla sorgente | Fino a 3 blocchi; 7 nelle terre vulcaniche e nel Cuore del mondo |
 | **Velocità** | Veloce | Lenta |
 | **Cadute** | Scende in verticale fino al primo blocco solido, poi si allarga | Lo stesso, più lentamente |

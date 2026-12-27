@@ -17,7 +17,7 @@ Ogni personaggio di Soulslands ha tre **statistiche** (stat), come in Ultima Onl
 | Stat | Nome | Determina |
 |------|------|-----------|
 | **STR** | Forza | Punti vita, peso trasportabile, danno in mischia |
-| **DEX** | Destrezza | Stamina (e quindi quanti colpi puoi dare), velocità delle bende |
+| **DEX** | Destrezza | Stamina (e quindi quanti colpi puoi dare e quanto in fretta) |
 | **INT** | Intelligenza | Mana, rigenerazione del mana |
 
 Le stat **crescono con l'uso delle skill**, fino ai cap della tua [razza](/wiki/razze) e allo **stat cap totale** del personaggio. Non si distribuiscono punti a mano: diventi forte scavando e combattendo, agile tirando con l'arco e muovendoti nell'ombra, intelligente studiando la magia.
@@ -53,7 +53,7 @@ I bonus da equipaggiamento, incantesimi e pozioni si **sommano** oltre il cap de
 
 - **Stamina**: uguale alla DEX. Nel mondo a voxel la stamina si consuma **combattendo, correndo, saltando, nuotando e arrampicandosi**. Oggi la spendono la corsa, il salto, il nuoto, i colpi, le parate, le schivate, il lavoro con gli attrezzi e il peso eccessivo: puoi andare sotto zero, e finché sei in debito cammini piano e non puoi correre (vedi [Fame, sete e aria](/wiki/fame-sete-e-aria#cosa-costa-stamina)).
 - **Colpi**: ogni colpo, parata e attacco speciale costa stamina, quindi più DEX vuol dire più colpi prima di dover riposare.
-- **Velocità delle bende**: con DEX alta una benda si applica più in fretta.
+- **Bende**: la DEX non le accorcia: contano solo [Healing](/wiki/skill-healing) e [Anatomy](/wiki/skill-anatomy).
 - **Malus delle armature**: le armature pesanti riducono la DEX (fino a -33 con le piastre complete, vedi [Sistema armature](/wiki/sistema-armature)).
 - **Skill che la allenano**: [Archery](/wiki/skill-archery), [Fencing](/wiki/skill-fencing), [Parrying](/wiki/skill-parrying), [Healing](/wiki/skill-healing), [Hiding](/wiki/skill-hiding), [Stealth](/wiki/skill-stealth), [Stealing](/wiki/skill-stealing), [Tailoring](/wiki/skill-tailoring), [Tinkering](/wiki/skill-tinkering), [Fishing](/wiki/skill-fishing), [Musicianship](/wiki/skill-musicianship), [Throwing](/wiki/skill-throwing), [Ninjitsu](/wiki/skill-ninjitsu).
 

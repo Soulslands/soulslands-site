@@ -68,7 +68,7 @@ Lumberjacking è la chiave della build. Questa skill, normalmente usata per abba
 
 Parrying con uno [scudo](/wiki/scudi) ti rende un muro. Ogni attacco bloccato è danno che non subisci, e ti permette di restare in mischia più a lungo. Con la STR alta puoi indossare armature pesanti e scudi grandi senza penalità.
 
-Healing è la tua unica fonte di cura: niente magia significa niente Greater Heal. Ma le bende con Anatomy alta curano tantissimo e funzionano anche sotto Mortal Strike. Impara i tempi delle bende e non aspettare di essere troppo basso per curarti.
+Healing è la tua unica fonte di cura: niente magia significa niente Greater Heal. Ma con Healing e Anatomy alte una benda si applica in metà tempo, e le bende funzionano anche sotto Mortal Strike. Impara i tempi delle bende e non aspettare di essere troppo basso per curarti.
 
 Magic Resist è essenziale. Senza magia tua sei vulnerabile ai caster: Magic Resist accorcia Paralyze, Poison e gli altri debuff che fermerebbero la tua avanzata; contro il danno delle magie ti difendono le resistenze dell'armatura.
 
@@ -104,7 +104,7 @@ R: Perché Lumberjacking è una skill di classe del Guerriero e ti dà il legno 
 R: Ascia a due mani per il massimo danno (Executioner's Axe), ascia + scudo per la sopravvivenza (Parrying). Usa l'ascia grande per il farming PvE e ascia + scudo per il PvP o i boss.
 
 **D: Come sopravvivo senza magia?**
-R: Healing + bende + pozioni + Parrying + armatura pesante. Hai più HP di quasi chiunque altro (Orco con STR 160 = 150 HP), blocchi i colpi con lo scudo e le bende curano molto con Anatomy 100. Sei più resistente di quanto pensi.
+R: Healing + bende + pozioni + Parrying + armatura pesante. Hai più HP di quasi chiunque altro (Orco con STR 160 = 150 HP), blocchi i colpi con lo scudo e con Healing e Anatomy a 100 una benda dura la metà. Sei più resistente di quanto pensi.
 
 **D: Orco, Gargoyle o Nano?**
 R: Orco per il danno massimo e l'immunità alla paralisi (STR 160, Brute Force). Nano per il tank e l'equipaggiamento fatto da sé più in fretta (STR 145, Mastersmith). Gargoyle come compromesso (STR 135, Stone Skin, più stamina). L'Orco è il più aggressivo, Gargoyle e Nano i più difensivi.

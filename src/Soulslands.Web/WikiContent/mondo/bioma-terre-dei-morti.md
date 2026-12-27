@@ -61,7 +61,7 @@ Solo **alberi morti**, contorti e senza foglie: danno legno [Regular](/wiki/legn
 | Lich, Lich Lord | Torri e cripte | Sì |
 | Rotting Corpse, Bone Demon | Cripte profonde, raro | Sì |
 | Nightmare | Notte | Sì |
-| Corvi | Giorno e crepuscolo | No |
+| [Corvi](/wiki/animale-corvo), in stormi di 2–5 | Giorno e crepuscolo | No |
 | Pipistrelli vampiro | Sempre | Sì |
 | Ancient Lich, Skeletal Dragon | Luna nuova, boss | Sì |
 

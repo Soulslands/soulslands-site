@@ -201,7 +201,7 @@ Tra uno strato e l'altro c'è una **fascia di passaggio** di qualche blocco dove
 
 | Id | Nome | Luce | Comportamento |
 |----|------|------|---------------|
-| `water` | Acqua | 0 | Acqua dolce di fiumi, laghi, grotte e sorgenti: si beve e riempie la borraccia. Come in Minecraft c'è l'acqua **sorgente** e l'acqua che **scorre** (fino a 7 blocchi in piano). Due sorgenti vicine ne creano una terza. Si raccoglie con il secchio. Nei biomi freddi la superficie gela d'inverno. Spegne il fuoco e trasporta oggetti e creature (non i corpi dei morti) |
+| `water` | Acqua | 0 | Acqua dolce di fiumi, laghi, grotte e sorgenti: si beve e riempie la borraccia. Come in Minecraft c'è l'acqua **sorgente** e l'acqua che **scorre** (fino a 7 blocchi in piano; arriva dopo l'alfa, oggi l'acqua sta ferma). Due sorgenti vicine ne creano una terza. Si raccoglie con il [secchio](/wiki/attrezzi#il-secchio). Nei biomi freddi la superficie gela d'inverno. Spegne il fuoco e trasporta oggetti e creature (non i corpi dei morti) |
 | `sea_water` | Acqua di mare | 0 | L'acqua di oceani, spiagge e mangrovie: si nuota come nell'acqua dolce, ma è salata e **non si beve** né riempie la borraccia (vedi [Oceani](/wiki/oceani#nuotare-e-respirare)) |
 | `lava` | Lava | 15 | Scorre più lenta dell'acqua: 3 blocchi in piano, 7 nelle [terre vulcaniche](/wiki/bioma-terre-vulcaniche) e nel Cuore del mondo. In sopravvivenza toglie 10 punti vita al secondo. Brucia ciò che tocca e distrugge gli oggetti caduti dentro; chi ci muore perde tutto ciò che porta e non lascia un corpo. Incendia il legno vicino e accende il [gas di miniera](/wiki/gas) |
 

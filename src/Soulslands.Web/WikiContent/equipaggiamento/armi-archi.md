@@ -60,11 +60,12 @@ Mosse proprie degli archi: **Double Shot** (due frecce in un colpo), **Force Arr
 
 | Munizione | Nome UO | Usata da | Come si crea |
 |-----------|---------|----------|--------------|
-| **Freccia** | Arrow | Archi | 1 asta di freccia + 1 piuma |
-| **Dardo** | Crossbow Bolt | Balestre | 1 asta di freccia + 1 piuma (più corta e pesante) |
-| **Asta di freccia** | Arrow Shafts | — | Si ricava da tronchi o assi di [legno](/wiki/legni) |
+| **Freccia** | Arrow | Archi | 4 aste e 4 piume danno **4 frecce**; oppure 4 aste, 2 piume e una punta (un artiglio, una zanna o un dente) |
+| **Dardo** | Crossbow Bolt | Balestre | Come le frecce, negli stessi due modi; è più corto e pesante |
+| **Asta di freccia** | Arrow Shafts | — | Un tronco, di qualsiasi [legno](/wiki/legni), dà **4 aste** |
 | **Piuma** | Feather | — | Si ottiene spennando uccelli (polli, aquile, corvi...) con un coltello |
 
+- Le quantità sono **decise da Aruto (26/12/2026)**. I due modi danno la stessa freccia. Uno stormo di quattro uccelli lascia 100 piume, cioè 100 frecce.
 - Le munizioni stanno nello **zaino** e vengono consumate a ogni tiro, per la balestra quando la carichi.
 - Una freccia che **colpisce** una creatura resta nel suo cadavere, da dove puoi recuperarla (deciso da Aruto, 31/10/2026).
 - Una freccia che **manca** si pianta nel blocco colpito e si può raccogliere; dopo 5 minuti si deteriora e scompare.
@@ -100,8 +101,19 @@ Mosse proprie degli archi: **Double Shot** (due frecce in un colpo), **Force Arr
 
 - **Skill**: [Bowcraft/Fletching](/wiki/skill-bowcraft-fletching) (arcaio)
 - **Strumenti**: attrezzi da arcaio (vedi [Attrezzi](/wiki/attrezzi))
-- **Materiale**: assi di [legno](/wiki/legni); il tipo di legno cambia le proprietà dell'arco
+- **Materiale**: da 7 a 10 assi di [legno](/wiki/legni) per ogni arco e balestra, anche i più rari (**deciso da Aruto, 26/12/2026**); il tipo di legno cambia le proprietà dell'arco e resta sull'arma
+- **Postazione**: nessuna
 - **Qualità**: nessuna [qualità eccezionale](/wiki/qualita-eccezionale): un'arma è uguale chiunque la forgi, la differenza la fa il materiale
+
+| Arma | Assi | Oltre alla corda |
+|------|------|------------------|
+| Arco, arco corto magico | 7 | — |
+| Arco composito | 7 | 2 corna e 1 zoccolo (la colla) |
+| Yumi, arco lungo elfico | 10 | — |
+| Balestra | 7 | 2 lingotti di ferro |
+| Balestra pesante, balestra a ripetizione | 10 | 2 lingotti di ferro |
+
+Ogni arma vuole una **corda**: budello, tendine, crine o seta di ragno. Smontandola tornano quattro quinti delle assi e metà del ferro, mai la corda, le corna o la colla. Corda, corna, colla e ferro sono valori di partenza.
 
 ---
 
