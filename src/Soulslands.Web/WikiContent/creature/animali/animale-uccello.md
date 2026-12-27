@@ -12,7 +12,11 @@ visibility: Pubblica
 
 ## 📜 Descrizione
 
-Con "uccello" si indicano tutti i piccoli volatili che popolano Soulslands: passeri, fringuelli, allodole, pettirossi e gazze. Si posano sui rami, sui tetti e nei campi coltivati, e volano via appena qualcuno si avvicina. Valgono poco come carne, ma sono la fonte più facile di **piume** per le frecce.
+Con "uccello" si indicano tutti i piccoli volatili che popolano Soulslands: passeri, fringuelli, allodole, pettirossi e gazze. Stanno nei campi, nei boschi e lungo i fiumi, e scappano appena qualcuno si avvicina. **Per ora camminano**: voleranno e si poseranno su rami e tetti quando le creature sapranno volare (**deciso da Aruto, 26/12/2026**). Valgono poco come carne, ma sono la fonte più facile di **piume** per le frecce.
+
+---
+
+> 🚧 **Non ancora nel gioco:** nella versione 0.2.0 uccelli e corvi non si incontrano. Arrivano con la versione successiva; che scappino da chi si avvicina verrà dopo.
 
 ---
 
@@ -29,9 +33,9 @@ Con "uccello" si indicano tutti i piccoli volatili che popolano Soulslands: pass
 
 | Voce | Valore |
 |------|--------|
-| **Biomi** | Ovunque: [Pianure](/wiki/bioma-pianure), [Foresta temperata](/wiki/bioma-foresta-temperata), città e villaggi |
-| **Quando** | Di giorno; a stormi di 3–10 |
-| **Comportamento** | 🟢 Pacifico: vola via se disturbato |
+| **Biomi** | Quasi ovunque: [Pianure](/wiki/bioma-pianure), foreste, [Taiga](/wiki/bioma-taiga), [Brughiera](/wiki/bioma-brughiera), [Savana](/wiki/bioma-savana), rive dei fiumi, isole tropicali, città e villaggi |
+| **Quando** | Di giorno; a stormi di 3–10, da solo nella [palude](/wiki/bioma-palude) e tra le [mangrovie](/wiki/bioma-mangrovie) |
+| **Comportamento** | 🟢 Pacifico e schivo: scappa da chi si avvicina; se ne colpisci uno scappa tutto lo stormo (vedi [Fuga, angolo e paura](/wiki/animali#fuga-angolo-e-paura)) |
 | **Pericolo** | Nessuno |
 | **HP** | 4 |
 | **Domabile** | Sì, da 0.0 (1 slot); la skill accorcia solo il tempo |

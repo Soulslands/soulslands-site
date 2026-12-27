@@ -18,7 +18,7 @@ visibility: Pubblica
 | **Stat secondaria** | Forza (STR) |
 | **Difficoltà di allenamento** | Media |
 | **Skill di classe per** | [Arciere](/wiki/classe-arciere), [Templare](/wiki/classe-templare), [Chierico](/wiki/classe-chierico) |
-| **Serve** | Libro della cavalleria |
+| **Serve** | Libro delle preghiere, nella mano sinistra |
 
 ---
 
@@ -37,6 +37,20 @@ Preghiere tipiche:
 - **Noble Sacrifice**: riporta in vita gli alleati vicini sacrificando la propria salute.
 - **Remove Curse**: rimuove le maledizioni.
 - **Sacred Journey**: viaggio sacro verso un luogo segnato.
+
+### Le prime due preghiere
+
+> 🚧 **Non ancora nel gioco (versione 0.2.0):** sono pronte e arrivano con la magia. I numeri sono valori di partenza.
+
+| Preghiera | Cerchio | Mana | Effetto |
+|-----------|---------|------|---------|
+| **Close Wounds** | 1 | **8** | Cura 12 + INT/10 |
+| **Cleanse by Fire** | 1 | 4 | Toglie un veleno di livello 1 o 2 |
+
+- Close Wounds costa il doppio delle altre magie del primo cerchio (**deciso da Aruto, 26/12/2026**): a 4 mana nessun guerriero da solo avrebbe battuto un chierico in piastre che prega per sé.
+- Si pregano da Chivalry 0.0, su sé stessi o su un altro fino a 10 blocchi, **con qualsiasi armatura addosso** e senza reagenti.
+- **Il libro sta in una mano e l'arma nell'altra, senza scudo** (**deciso da Aruto, 26/12/2026**; vedi [Il libro delle preghiere](/wiki/sistema-di-casting#il-libro-delle-preghiere)).
+- Il libro vuoto e le due pergamene si trovano nella [cassa migliore](/wiki/strutture#la-cassa-migliore-sta-in-fondo) di miniere abbandonate e tumuli.
 
 ## 🧱 Nel mondo a voxel
 
@@ -69,7 +83,7 @@ Il lavoro fatto con Chivalry allena anche due statistiche, tre parti per **Intel
 | [Healing](/wiki/skill-healing) | Il chierico unisce bende e preghiere |
 | [Spirit Speak](/wiki/skill-spirit-speak) | Comunione con gli spiriti |
 | [Archery](/wiki/skill-archery) | L'arciere sacro benedice le sue frecce |
-| [Parrying](/wiki/skill-parrying) | Scudo e fede |
+| [Parrying](/wiki/skill-parrying) | Per i colpi, tra una preghiera e l'altra: scudo e libro stanno nella stessa mano |
 
 ## 🎭 Classi che la usano
 

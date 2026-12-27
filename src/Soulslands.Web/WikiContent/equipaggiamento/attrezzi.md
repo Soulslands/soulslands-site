@@ -40,8 +40,20 @@ Questi attrezzi agiscono direttamente sui blocchi del mondo.
 | **Coltello da scuoiare** | Skinning Knife | — | Scuoia e smembra i cadaveri per ricavarne cuoio, carne, piume e scaglie. Vedi [Scuoiare e smembrare](/wiki/scuoiare-e-smembrare) e [Attrezzi per le creature](#attrezzi-per-le-creature) | 50 | 1 | Tinkering |
 | **Mannaia / Coltello da macellaio** | Cleaver / Butcher Knife | — | Come il coltello da scuoiare, con più carne e meno cuoio | 50 | 2 | Tinkering |
 | **Forbici** | Scissors | [Tailoring](/wiki/skill-tailoring) | Tagliano il cuoio grezzo in pezzi lavorabili, tosano le pecore e recuperano stoffa dai vestiti vecchi | 50 | 1 | Tinkering |
-| **Zappa** *(nuovo)* | — | — | Ara i blocchi di terra per coltivare cotone, lino, grano e ortaggi | 50 | — | Tinkering |
-| **Secchio** *(nuovo)* | — | — | Raccoglie e versa un blocco d'acqua o di lava; serve anche per mungere | 100 | 2 | Tinkering |
+| **Zappa** *(nuovo)* | — | — | Ara i blocchi di terra per coltivare cotone, lino, grano e ortaggi. Zappa, grano e pane arrivano prima dell'alfa chiusa (**deciso da Aruto, 26/12/2026**) | 50 | — | Tinkering |
+| **Secchio** *(nuovo)* | — | — | Raccoglie un blocco d'acqua, lo porta e lo versa dove vuoi (vedi [Il secchio](#il-secchio)); serve anche per mungere | 100 | 2 | Tinkering |
+
+### Il secchio
+
+**Deciso da Aruto (26/12/2026):** funziona come in Minecraft.
+
+- **Si riempie** all'acqua, si porta e **si versa nel mondo**: così si fanno stagni, si spengono fuochi e si bagna un campo. Si può versare ovunque si può piazzare un blocco, anche dove abita qualcun altro.
+- **Ci si beve**: un secchio pieno d'acqua dolce riempie tutta la sete, e resta vuoto.
+- **Il secchio di ferro non prende la lava.** Più avanti la prenderà un secchio di un altro materiale.
+- **Bagna un campo**: un blocco d'acqua versato e fermo basta per un campo di 9 × 9.
+- L'acqua versata per ora **sta ferma**: quella che scorre arriva dopo l'alfa.
+
+> 🚧 **Non ancora nel gioco (versione 0.2.0):** riempire e versare il secchio, la zappa e i campi.
 
 ### Quanto durano
 
@@ -68,7 +80,7 @@ Le asce partono da usi diversi, e gli stessi quattro metalli aggiungono gli stes
 - **In combattimento** un colpo o una parata con un'ascia, un'accetta o un piccone consuma **8 usi**. Così reggono gli stessi colpi di prima: l'ascia doppia di ferro ha 560 usi, cioè 70 colpi, il piccone e l'accetta 50. In Steel ne reggono 80 in più.
 - Esempio: con un piccone di ferro scavi 400 blocchi di pietra, con uno di Steel 1.040.
 
-> 📌 **Nel gioco oggi (versione 0.2.0):** scavare, abbattere alberi e combattere consumano l'attrezzo. A mani nude si fanno il piccone, l'accetta, la pala, il coltello da scuoiare, il martello da fabbro e il mortaio **di pietra**; alla forgia i primi attrezzi da inventore, e con quelli gli attrezzi di metallo, le tenaglie e la sega. Gli altri attrezzi di questa pagina non si possono ancora fabbricare. Gli usi delle asce e quelli aggiunti dai metalli sono valori di partenza, da bilanciare.
+> 📌 **Nel gioco oggi (versione 0.2.0):** scavare, abbattere alberi e combattere consumano l'attrezzo. A mani nude si fanno il piccone, l'accetta, la pala, il coltello da scuoiare, il martello da fabbro e il mortaio **di pietra**; alla forgia i primi attrezzi da inventore, e con quelli gli attrezzi di metallo, le tenaglie e la sega. Gli altri attrezzi di questa pagina non vi si possono ancora fabbricare. Sono pronti per la versione successiva: forbici, kit da sarto, attrezzi da arcaio, mannaia, mazza da forgia, pialla, martello da carpentiere, secchio e sacchetto per reagenti. Gli usi delle asce e quelli aggiunti dai metalli sono valori di partenza, da bilanciare.
 
 ### Velocità di scavo
 
@@ -137,13 +149,13 @@ Questi strumenti aprono il **menu di crafting** della loro skill. Molti richiedo
 | Attrezzo | Nome UO | Skill | Cosa crea | Stazione necessaria | Usi | Peso | Chi lo crea |
 |----------|---------|-------|-----------|--------------------|-----|-------------|
 | **Martello da fabbro** | Smith's Hammer | [Blacksmithy](/wiki/skill-blacksmithy) | Armi e armature in metallo, scudi, ripara il metallo | Forgia + incudine entro 2 blocchi | 50 | 8 | Tinkering |
-| **Mazza da forgia** | Sledge Hammer | [Blacksmithy](/wiki/skill-blacksmithy) | Come il martello da fabbro, più usi | Forgia + incudine | — | — | Tinkering |
+| **Mazza da forgia** | Sledge Hammer | [Blacksmithy](/wiki/skill-blacksmithy) | Come il martello da fabbro, più usi | Forgia + incudine | 100 | — | Tinkering |
 | **Tenaglie** | Tongs | [Blacksmithy](/wiki/skill-blacksmithy) | Come il martello da fabbro; ripara senza consumare durabilità extra | Forgia + incudine | 50 | 1 | Tinkering |
 | **Kit da sarto** | Sewing Kit | [Tailoring](/wiki/skill-tailoring) | Vestiti, armature di cuoio, borchiate e d'osso, borse | — | 50 | 1 | Tinkering |
 | **Attrezzi da inventore** | Tinker's Tools | [Tinkering](/wiki/skill-tinkering) | Attrezzi, gioielli, serrature, trappole, congegni | — | 50 | 1 | Tinkering |
 | **Sega** | Saw / Dovetail Saw | [Carpentry](/wiki/skill-carpentry) | Mobili, bastoni, scudi di legno, casse, blocchi di legno lavorato | Banco da lavoro *(nuovo)* | 50 | 2 | Tinkering |
-| **Pialla** | Smoothing Plane / Jointing Plane | [Carpentry](/wiki/skill-carpentry) | Come la sega (strumento alternativo) | Banco da lavoro | — | — | Tinkering |
-| **Martello da carpentiere** *(nuovo)* | — | [Carpentry](/wiki/skill-carpentry) | Piazza e ruota blocchi da costruzione nelle case. Vedi [Sistema costruzioni](/wiki/sistema-costruzioni) | — | — | — | Tinkering |
+| **Pialla** | Smoothing Plane / Jointing Plane | [Carpentry](/wiki/skill-carpentry) | Come la sega (strumento alternativo) | Banco da lavoro | 50 | — | Tinkering |
+| **Martello da carpentiere** *(nuovo)* | — | [Carpentry](/wiki/skill-carpentry) | Piazza e ruota blocchi da costruzione nelle case. Vedi [Sistema costruzioni](/wiki/sistema-costruzioni). Al banco da lavoro vale come la sega | Banco da lavoro | 50 | — | Tinkering |
 | **Attrezzi da arcaio** | Fletcher's Tools | [Bowcraft/Fletching](/wiki/skill-bowcraft-fletching) | Archi, balestre, aste di freccia, frecce e dardi | — | 50 | 1 | Tinkering |
 | **Mortaio e pestello** | Mortar and Pestle | [Alchemy](/wiki/skill-alchemy) | Pozioni, usando reagenti e bottiglie vuote. Vedi [Tossicità delle pozioni](/wiki/tossicita-pozioni) | — | 50 | 2 | Tinkering |
 | **Padella / Mattarello / Setaccio** | Skillet / Rolling Pin / Flour Sifter | [Cooking](/wiki/skill-cooking) | Cibo e bevande | Fuoco o forno | — | — | Tinkering |
@@ -175,10 +187,10 @@ Nel mondo a voxel le stazioni di lavoro sono **blocchi** che si piazzano nella p
 | **Forgia** | Fondere minerale in lingotti, Blacksmithy | [Blacksmithy](/wiki/skill-blacksmithy), senza altre stazioni: 32 pietrisco e 8 argilla |
 | **Incudine** | Blacksmithy | [Blacksmithy](/wiki/skill-blacksmithy), vicino a una forgia: 50 lingotti di ferro |
 | **Banco da lavoro** *(nuovo)* | Carpentry | Carpentry, a mani nude: 8 tronchi |
-| **Filatoio** | Filare cotone, lino, lana | Carpentry |
-| **Telaio** | Tessere la stoffa | Carpentry |
-| **Forno** | Cooking (pane, torte) | Carpentry, pietra |
-| **Vasca da tintore** | Tingere vestiti e cuoio | Carpentry |
+| **Filatoio** | Filare cotone, lino, lana | Carpentry: 20 assi |
+| **Telaio** | Tessere la stoffa | Carpentry: 24 assi |
+| **Forno** | Cooking (pane, torte) | Carpentry: 8 assi e 24 ciottoli |
+| **Vasca da tintore** | Tingere vestiti e cuoio | Carpentry: 10 assi |
 
 ---
 

@@ -181,7 +181,7 @@ HP: 150   Mana: 30  Stam: 95
 
 1. **Priorità all'equipaggiamento +STR**: la passiva si attiva a 170 STR. Trova pezzi con almeno +10 STR totali
 2. **Resist Spells al massimo**: con 70 INT la magia ti fa malissimo. Resist è la tua unica difesa
-3. **Healing sempre alto**: con 150 HP le bende curano molto, sfruttalo
+3. **Healing sempre alto**: con 150 HP hai il tempo di finire una benda, e la skill la rende più rapida
 4. **Chiudi la distanza**: il tuo punto forte è la mischia. Usa il terreno e gli ostacoli (anche i blocchi che puoi piazzare) per avvicinarti ai maghi
 5. **PvP**: corri dritto verso il mago. Non può paralizzarti. Colpiscilo forte e veloce prima che si teletrasporti via
 

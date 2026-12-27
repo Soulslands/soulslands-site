@@ -68,7 +68,7 @@ Poisoning trasforma ogni attacco in una doppia minaccia. Il danno fisico della l
 
 Parrying con uno [scudo](/wiki/scudi) ti rende sorprendentemente resistente in mischia. Blocchi i colpi nemici mentre i tuoi passano: la combinazione di colpi rapidi e blocco con lo scudo è devastante in duello.
 
-Healing e Anatomy lavorano insieme per cure potenti. Le bende sono gratuite e con Anatomy alta curano parecchi HP. Impara a fasciarti tra un attacco e l'altro senza perdere il ritmo.
+Healing e Anatomy lavorano insieme per cure rapide. Le bende non costano mana, e con le due skill alte si applicano in metà tempo. Impara a fasciarti tra un attacco e l'altro senza perdere il ritmo.
 
 ## 🌍 Nel mondo di Soulslands
 

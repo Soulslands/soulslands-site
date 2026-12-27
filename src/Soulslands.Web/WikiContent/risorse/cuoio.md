@@ -39,7 +39,29 @@ Più la creatura è pericolosa, più la pelle è preziosa. Nessuna pelle richied
 1. **Uccidi** la creatura (da solo o con il tuo party)
 2. **Scuoia** il cadavere con un coltello: ottieni le pelli grezze
 3. **Taglia** le pelli con le forbici: ottieni il cuoio
-4. **Crafta** con ago e filo, scegliendo il tipo di cuoio dal menu (qualsiasi skill Tailoring, anche 0.0)
+4. **Crafta** con il kit da sarto, scegliendo il tipo di cuoio dal menu (qualsiasi skill Tailoring, anche 0.0)
+
+### Quanto cuoio serve
+
+Una pelle dà **1 cuoio**, tagliata con le forbici dove vuoi. Si cuce senza nessuna postazione.
+
+| Pezzo | Cuoio | Cuoio borchiato |
+|-------|-------|-----------------|
+| Tunica | 12 | 14 e 3 lingotti di ferro |
+| Corsetto | 6 | 8 e 3 lingotti |
+| Armatura femminile | — | 10 e 3 lingotti |
+| Gambali | 10 | 12 e 2 lingotti |
+| Gonna | 6 | — |
+| Calzoncini | 8 | — |
+| Maniche | 4 | 10 e 2 lingotti |
+| Cappuccio | 2 | 4 e 1 lingotto |
+| Guanti | 3 | 8 e 1 lingotto |
+| Gorgiera | 4 | 6 e 1 lingotto |
+| **Set di sei pezzi** | **35**, o 25 con corsetto e gonna | **54** e 10 lingotti |
+
+Con 3 cuoio si cuce una **borraccia** (vuota), con altri 3 un **sacchetto per reagenti**. Smontando un'armatura tornano quattro quinti del cuoio e del ferro.
+
+> 🚧 **Non ancora nel gioco (versione 0.2.0):** pelli, cuoio e ciò che si cuce arrivano con una versione successiva.
 
 > 💡 Le pelli grezze pesano: un drago ne dà 16. Porta con te un animale da soma o una sacca capiente quando vai a caccia grossa.
 

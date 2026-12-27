@@ -28,7 +28,7 @@ Le tre skill che definiscono il Tamer. Devono progredire insieme: tutte a 60 per
 | Razza | Perché |
 |-------|--------|
 | 🧑 [**Umano**](/wiki/razza-umano) | Statistiche bilanciate; sui server con il cap totale delle skill la Versatility (750) dà qualche skill di supporto in più. STR fino a 115 per portare equipaggiamento e reagenti |
-| 🧝 [**Elfo**](/wiki/razza-elfo) | INT 130 con Elven Meditation (Mana Regen +3 sotto il 30% di mana). DEX alta per curare velocemente gli animali con le bende |
+| 🧝 [**Elfo**](/wiki/razza-elfo) | INT 130 con Elven Meditation (Mana Regen +3 sotto il 30% di mana). DEX alta per avere più stamina |
 
 ## 📊 Template skill
 
@@ -98,7 +98,7 @@ R: Inizia con un orso o un grande cervo per fare pratica. Man mano che la skill 
 R: Veterinary cura con le bende, a costo zero di mana. Greater Heal costa mana e ha un tempo di ricarica. Alternando le due cure mantieni in vita gli animali molto più a lungo. Nei combattimenti prolungati il mana finisce, le bende no.
 
 **D: Umano o Elfo?**
-R: Umano per statistiche più bilanciate e STR più alta (porti più oggetti). Elfo per INT 130 (più mana per le spell) e DEX alta (bende più veloci). L'Elfo è più specializzato, l'Umano più robusto.
+R: Umano per statistiche più bilanciate e STR più alta (porti più oggetti). Elfo per INT 130 (più mana per le spell) e DEX alta (più stamina). L'Elfo è più specializzato, l'Umano più robusto.
 
 **D: Posso usare due animali contemporaneamente?**
 R: Sì, il numero di seguaci dipende dal tipo di creatura. Le creature potenti come i draghi occupano da 3 a 5 slot, quelle più piccole ne occupano meno. Gestire due animali richiede molta pratica.

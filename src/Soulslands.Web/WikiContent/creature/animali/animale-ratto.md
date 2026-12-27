@@ -57,7 +57,7 @@ Si ottengono smembrando il corpo (vedi [Scuoiare e smembrare](/wiki/scuoiare-e-s
 
 | Materiale | Uso | Skill |
 |-----------|-----|-------|
-| Carne di ratto | Spiedino di ratto: sfama poco, è cibo da emergenza; cruda fa ammalare | [Cooking](/wiki/skill-cooking) |
+| Carne di ratto | Spiedino di ratto: sfama poco, è cibo da emergenza | [Cooking](/wiki/skill-cooking) |
 | Coda di ratto | Ingrediente comune per pozioni di veleno e per rituali minori | [Alchemy](/wiki/skill-alchemy), [Necromancy](/wiki/skill-necromancy) |
 | Incisivi di ratto | Punte minuscole per trappole e serrature, ami da pesca | [Tinkering](/wiki/skill-tinkering), [Fishing](/wiki/skill-fishing) |
 | Pulci della peste | Veleno che provoca malattia su armi e trappole | [Poisoning](/wiki/skill-poisoning) |

@@ -18,7 +18,7 @@ visibility: Pubblica
 | **Stat secondaria** | Intelligenza (INT) |
 | **Difficoltà di allenamento** | Media |
 | **Skill di classe per** | Nessuna classe: sale liberamente fino a 100.0 |
-| **Serve** | Kit da cucito, forbici |
+| **Serve** | Kit da sarto, forbici |
 
 ---
 
@@ -30,6 +30,8 @@ visibility: Pubblica
 - Nessuna pelle richiede un livello minimo: cuci qualsiasi pelle da skill 0.0.
 - Le **Leather Hooded Robe** prendono il colore della pelle usata e contano come un pezzo dell'armatura di quella pelle; richiedono molta pelle.
 - Il lavoro riesce sempre e non esiste la [Qualità eccezionale](/wiki/qualita-eccezionale): più la skill è alta, più è rapido.
+- Quanto cuoio vuole ogni pezzo è in [Cuoio](/wiki/cuoio#quanto-cuoio-serve).
+- **Stoffa**: al filatoio 1 cotone o 1 lino dà 1 filo, al telaio 2 fili danno 1 stoffa.
 
 ## 🧱 Nel mondo a voxel
 
@@ -50,7 +52,7 @@ Tailoring sale **usandola**, fino a un massimo di **100.0**. Tutto quello che fi
 
 Il lavoro fatto con Tailoring allena anche due statistiche, tre parti per **Destrezza (DEX)** e una per **Intelligenza (INT)**: la prima sale di 1 circa ogni 200 secondi di lavoro, la seconda circa ogni 10 minuti, sempre entro i cap della tua razza (vedi [Statistiche](/wiki/statistiche)).
 
-- **DEX**: più stamina (Stamina = DEX), attacchi e bendaggi più rapidi.
+- **DEX**: più stamina (Stamina = DEX), attacchi più rapidi.
 - **INT**: più mana (Mana = INT) e una rigenerazione del mana migliore.
 
 ## 🤝 Skill sinergiche

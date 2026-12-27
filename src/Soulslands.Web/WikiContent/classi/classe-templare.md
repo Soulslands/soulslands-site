@@ -64,9 +64,9 @@ Il Templare combatte in prima linea, faccia a faccia con il nemico. La tua forza
 
 Swordsmanship e Tactics sono il tuo motore offensivo. Usa [armi](/wiki/armi-spade) con buone proprietà (come Hit Life Leech) per massimizzare il danno. Lo [scudo](/wiki/scudi) tenuto alzato blocca ogni colpo frontale finché hai stamina, e Parrying abbassa la stamina che ogni blocco costa: ogni colpo bloccato è HP che non devi curare.
 
-Chivalry è il tuo asso nella manica. **Close Wounds** ti cura istantaneamente, **Consecrate Weapon** aumenta il danno e **Holy Light** danneggia i non-morti. A differenza della Magery, Chivalry funziona bene anche con INT bassa grazie al sistema dei **Tithing Points** (punti di decima).
+Chivalry è il tuo asso nella manica. **Close Wounds** ti cura per 8 mana, **Consecrate Weapon** aumenta il danno e **Holy Light** danneggia i non-morti. A differenza della Magery, Chivalry funziona bene anche con INT bassa grazie al sistema dei **Tithing Points** (punti di decima). Per pregare serve il libro nella mano sinistra, al posto dello scudo: scegli il momento (vedi [Il libro delle preghiere](/wiki/sistema-di-casting#il-libro-delle-preghiere)).
 
-Healing con le bende è la tua cura principale: gratuita, affidabile e non interrompibile come le spell. Con Anatomy a 100 le bende curano una quantità significativa di HP. Usa Close Wounds per le emergenze quando le bende sono in ricarica.
+Healing con le bende è la tua cura principale: gratuita, affidabile e non interrompibile come le spell. Con Healing e Anatomy a 100 una benda si applica in metà tempo. Usa Close Wounds per le emergenze, mentre la benda è ancora in corso.
 
 ## 🌍 Nel mondo di Soulslands
 

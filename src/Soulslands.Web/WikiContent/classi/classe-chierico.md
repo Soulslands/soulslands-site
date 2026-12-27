@@ -68,7 +68,7 @@ Healing e Anatomy ti forniscono le cure con le bende: gratuite, senza mana, e fu
 
 La Magery ti dà accesso a **Greater Heal** per le cure d'emergenza istantanee, **Cure** per rimuovere i veleni e **Resurrection** per riportare in vita i caduti. Queste spell consumano mana, quindi alternale con le bende per non restare a secco. In Soulslands puoi lanciare qualsiasi spell, Resurrection compresa, da Magery 0.0: la skill ne abbassa solo il costo in mana (vedi [Sistema di casting](/wiki/sistema-di-casting)).
 
-Chivalry aggiunge buff difensivi sacri. **Close Wounds** è una cura aggiuntiva, **Remove Curse** rimuove le maledizioni e **Cleanse by Fire** elimina il veleno. Si sommano alle tue altre cure, dandoti una profondità di guarigione che nessun'altra build può eguagliare.
+Chivalry aggiunge buff difensivi sacri. **Close Wounds** è una cura aggiuntiva da 8 mana, **Remove Curse** rimuove le maledizioni e **Cleanse by Fire** elimina il veleno. Si sommano alle tue altre cure, dandoti una profondità di guarigione che nessun'altra build può eguagliare.
 
 Spirit Speak ti permette di recuperare HP in modo passivo e di interagire con il mondo degli spiriti. È un'altra fonte di cura che non dipende dal mana.
 
@@ -113,9 +113,9 @@ Come funziona per il Chierico:
 
 ## 🛡️ Equipaggiamento consigliato
 
-- **Armatura**: piastre o maglia con Mage Armor: massima protezione e puoi ancora lanciare spell (vedi [Armature](/wiki/armature))
-- **Arma**: spellbook con Faster Casting, Mana Regen, Lower Mana Cost
-- **Scudo**: se non usi lo spellbook, uno [scudo](/wiki/scudi) con resistenze per sopravvivere meglio
+- **Armatura**: piastre o maglia: le preghiere di Chivalry si dicono con qualsiasi armatura, gli incantesimi di Magery invece con nessuna (vedi [Niente magia in armatura](/wiki/sistema-di-casting#niente-magia-in-armatura))
+- **Mani**: il **libro delle preghiere** in una e un'**arma a una mano** nell'altra (**deciso da Aruto, 26/12/2026**)
+- **Scudo**: no. Il libro occupa la mano dello scudo: spada e [scudo](/wiki/scudi) sono di un'altra classe
 - **Accessori**: anelli con Lower Reagent Cost, Mana Regeneration, Hit Points Increase
 - **Bende**: portane centinaia, sono la tua risorsa principale
 - **Reagenti**: scorte abbondanti per Resurrection e Greater Heal

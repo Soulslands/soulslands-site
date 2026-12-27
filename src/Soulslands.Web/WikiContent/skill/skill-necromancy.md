@@ -18,7 +18,7 @@ visibility: Pubblica
 | **Stat secondaria** | Forza (STR) |
 | **Difficoltà di allenamento** | Alta |
 | **Skill di classe per** | [Necromante](/wiki/classe-necromante) |
-| **Serve** | Libro della negromanzia e reagenti necromantici |
+| **Serve** | Libro dei morti e reagenti necromantici |
 
 ---
 
@@ -31,6 +31,17 @@ Incantesimi tipici: *Curse Weapon*, *Blood Oath*, *Corpse Skin*, *Evil Omen*, *P
 Lancia gli incantesimi secondo il [Sistema di casting](/wiki/sistema-di-casting); il cap di Faster Casting è +2 come per Magery.
 
 **Deciso da Aruto (23/12/2026):** gli incantesimi oscuri chiedono gli stessi livelli di quelli del mago, qui di Necromancy: 0.0 per il primo cerchio, 30.0 per il secondo, fino a 90.0 per l'ottavo (vedi [Il livello che chiede ogni cerchio](/wiki/sistema-di-casting#il-livello-che-chiede-ogni-cerchio)). In **armatura** non si lanciano, né dal libro né da una pergamena.
+
+### I primi due incantesimi
+
+> 🚧 **Non ancora nel gioco (versione 0.2.0):** sono pronti e arrivano con la magia. I numeri sono valori di partenza.
+
+| Incantesimo | Cerchio | Mana | Reagenti | Effetto |
+|-------------|---------|------|----------|---------|
+| **Pain Spike** | 1 | 4 | Spore di muffa cadaverica, belladonna | 14 + INT/10 danni fisici, subito |
+| **Poison Strike** | 1 | 4 | Belladonna | Veleno: 20 danni in 30 secondi |
+
+Il libro vuoto, le due pergamene e i primi reagenti si trovano nella [cassa migliore](/wiki/strutture#la-cassa-migliore-sta-in-fondo) di miniere abbandonate e tumuli.
 
 ## 🧱 Nel mondo a voxel
 

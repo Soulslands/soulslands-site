@@ -221,7 +221,7 @@ Porte, botole, staccionate e cancelletti di legno sono nella tabella del [legno]
 | `iron_bars` | Sbarre di ferro | Blacksmithy | Si uniscono ai vicini; finestre di prigioni e celle |
 | `iron_grate` | Grata a pavimento | Blacksmithy | Fogne delle città, ingressi delle tane dei ratman; ci si cammina sopra |
 | `iron_gate` | Cancello di ferro | Blacksmithy | Due ante, 2 × 2 celle; mura e cimiteri |
-| `portcullis` | Saracinesca | Blacksmithy (la grata) e Tinkering (l'argano) | Si alza e si abbassa con una leva; ingressi di castelli e fortezze |
+| `portcullis` | Saracinesca | Blacksmithy (la grata: 4 lingotti di ferro a blocco, **deciso da Aruto, 26/12/2026**; non ancora nel gioco) e Tinkering (l'argano) | Si alza e si abbassa con una leva; ingressi di castelli e fortezze |
 | `chain` | Catena | Blacksmithy | Si appende al soffitto; regge lanterne e lampadari |
 | `secret_stone_door` | Porta segreta di pietra | Tinkering e Mining | Sembra un muro di `stone_bricks`; si scopre con [Detect Hidden](/wiki/skill-detect-hidden) |
 | `window_shutters` | Imposte | Carpentry | Ante di legno che chiudono una finestra |
@@ -249,7 +249,7 @@ Porte, botole, staccionate e cancelletti di legno sono nella tabella del [legno]
 | `wall_torch` | Torcia a muro | 14 | Nessuna | La stessa torcia piazzata su una parete |
 | `lantern` | Lanterna | 15 | Tinkering | A terra o appesa a una catena; non si spegne con la pioggia |
 | `street_lamp` | Lampione | 15 | Tinkering | Palo con lanterna; strade e piazze delle città |
-| `candle` | Candela | 4 | Tinkering (sego o cera) | Fino a 4 candele nella stessa cella, ognuna aggiunge luce: la luce vale 4, 8, 12 e 15 con 1, 2, 3 e 4 candele (**Deciso da Aruto (26/10/2026)**). Si aggiunge una candela piazzandola sulla cella della candela |
+| `candle` | Candela | 4 | Tinkering: 1 pezzo di grasso (sego o strutto) e 1 filo danno 4 candele (**deciso da Aruto, 26/12/2026**; non ancora nel gioco) | Fino a 4 candele nella stessa cella, ognuna aggiunge luce: la luce vale 4, 8, 12 e 15 con 1, 2, 3 e 4 candele (**Deciso da Aruto (26/10/2026)**). Si aggiunge una candela piazzandola sulla cella della candela |
 | `candelabrum` | Candelabro | 12 | Tinkering | Da tavolo o da terra; d'argento nelle abbazie |
 | `chandelier` | Lampadario | 15 | Tinkering | Appeso al soffitto; sale delle taverne e dei castelli |
 | `brazier` | Braciere | 15 | Blacksmithy | Brucia carbone o legna; templi e ingressi |
@@ -357,10 +357,10 @@ Le stazioni sono i blocchi accanto ai quali si lavora (vedi [Attrezzi](/wiki/att
 | `station_construction_bench` | Banco da costruzione | Architecture: le strutture rinforzate del [Sistema di costruzioni](/wiki/sistema-costruzioni) | Tinkering o Carpentry |
 | `station_stonecutter` | Banco da scalpellino | Mining: pietra lavorata, tegole di ardesia, statue | Tinkering, lingotti e pietra |
 | `station_kiln` | Fornace | Cuocere argilla in mattoni, coppi e terracotta (Architecture); fondere la sabbia in vetro (Tinkering, Alchemy) | Mining, pietra e argilla |
-| `station_oven` | Forno | [Cooking](/wiki/skill-cooking): pane, torte | Carpentry, pietra |
-| `station_spinning_wheel` | Filatoio | Filare cotone, lino e lana | Carpentry |
-| `station_loom` | Telaio | Tessere la stoffa per [Tailoring](/wiki/skill-tailoring) | Carpentry |
-| `station_dye_tub` | Vasca da tintore | Tingere vestiti, cuoio e stoffe | Carpentry |
+| `station_oven` | Forno | [Cooking](/wiki/skill-cooking): pane, torte | Carpentry: 8 assi e 24 ciottoli |
+| `station_spinning_wheel` | Filatoio | Filare cotone, lino e lana | Carpentry: 20 assi |
+| `station_loom` | Telaio | Tessere la stoffa per [Tailoring](/wiki/skill-tailoring) | Carpentry: 24 assi |
+| `station_dye_tub` | Vasca da tintore | Tingere vestiti, cuoio e stoffe | Carpentry: 10 assi |
 | `station_millstone` | Macina | Macinare il grano in farina | Carpentry e pietra; nei mulini a vento gira da sola |
 | `station_imbuing_forge` | Forgia dell'infusione | [Imbuing](/wiki/skill-imbuing) | Materiali rari; si trova anche in alcuni luoghi antichi |
 | `station_alchemy_table` | Tavolo da alchimista | Banco del laboratorio di [Alchemy](/wiki/skill-alchemy) | Carpentry |

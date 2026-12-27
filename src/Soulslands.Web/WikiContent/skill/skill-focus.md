@@ -43,7 +43,7 @@ Focus sale da sola ogni volta che la tua stamina o il tuo mana si rigenerano: no
 
 Il lavoro fatto con Focus allena anche due statistiche, tre parti per **Destrezza (DEX)** e una per **Intelligenza (INT)**: la prima sale di 1 circa ogni 200 secondi di lavoro, la seconda circa ogni 10 minuti, sempre entro i cap della tua razza (vedi [Statistiche](/wiki/statistiche)).
 
-- **DEX**: più stamina (Stamina = DEX), attacchi e bendaggi più rapidi.
+- **DEX**: più stamina (Stamina = DEX), attacchi più rapidi.
 - **INT**: più mana (Mana = INT) e una rigenerazione del mana migliore.
 
 ## 🤝 Skill sinergiche

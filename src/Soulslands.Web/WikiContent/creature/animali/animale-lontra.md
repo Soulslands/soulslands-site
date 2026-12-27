@@ -12,7 +12,7 @@ visibility: Pubblica
 
 ## 📜 Descrizione
 
-La lontra è un piccolo predatore dal corpo lungo e snello, con una pelliccia fitta che non si bagna e le zampe palmate. Vive sulle rive dei [fiordi e delle gole](/wiki/bioma-fiordi-e-gole), dove **gioca**: scivola sulle rocce bagnate, si tuffa, rotola nell'acqua. **Nuota molto veloce** e porta a riva i pesci che prende per mangiarli. Non attacca mai: se disturbata si getta in acqua e sparisce. È una creatura nostra: in Ultima Online non esiste.
+La lontra è un piccolo predatore dal corpo lungo e snello, con una pelliccia fitta che non si bagna e le zampe palmate. Vive sulle rive dei [fiordi e delle gole](/wiki/bioma-fiordi-e-gole), dove **gioca**: scivola sulle rocce bagnate, si tuffa, rotola nell'acqua. **Nuota molto veloce** e porta a riva i pesci che prende per mangiarli. Non attacca per prima: se disturbata si getta in acqua e sparisce. È una creatura nostra: in Ultima Online non esiste.
 
 ---
 

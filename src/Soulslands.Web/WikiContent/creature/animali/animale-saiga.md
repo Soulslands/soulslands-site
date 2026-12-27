@@ -12,7 +12,7 @@ visibility: Pubblica
 
 ## 📜 Descrizione
 
-La saiga è un'antilope della steppa, di taglia media, con il manto sabbia e un **muso rigonfio e pendulo** che filtra la polvere e scalda l'aria fredda. Vive in **branchi numerosi** e al primo pericolo scappa tutta insieme, sollevando una nuvola di polvere. Non attacca mai: se ferita corre via. Il maschio porta un paio di **corna** chiare e scanalate, che gli alchimisti usano come reagente. È una creatura nostra: in Ultima Online non esiste.
+La saiga è un'antilope della steppa, di taglia media, con il manto sabbia e un **muso rigonfio e pendulo** che filtra la polvere e scalda l'aria fredda. Vive in **branchi numerosi** e al primo pericolo scappa tutta insieme, sollevando una nuvola di polvere. Non attacca per prima: se ferita corre via. Il maschio porta un paio di **corna** chiare e scanalate, che gli alchimisti usano come reagente. È una creatura nostra: in Ultima Online non esiste.
 
 ---
 

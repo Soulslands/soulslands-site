@@ -18,7 +18,7 @@ visibility: Pubblica
 | **Stat secondaria** | Destrezza (DEX) |
 | **Difficoltà di allenamento** | Media |
 | **Skill di classe per** | Nessuna classe: sale liberamente fino a 100.0 |
-| **Serve** | Sega, martello da carpentiere, pialla |
+| **Serve** | Sega, martello da carpentiere o pialla |
 
 ---
 
@@ -31,6 +31,28 @@ visibility: Pubblica
 In Soulslands Carpentry è una delle skill centrali del costruire. Trasforma i tronchi in **assi** e in **blocchi lavorati**: tavolati, travi, scale, staccionate, porte e botole di legno, finestre con imposte. Chiunque può piazzare i blocchi grezzi, ma solo un carpentiere può produrre i **blocchi rifiniti** e gli oggetti funzionali (mobili con contenitori, letti, banchi da lavoro come il **banco da costruzione** del [Sistema costruzioni](/wiki/sistema-costruzioni)).
 
 Il legno di specie diverse (vedi [Legni](/wiki/legni)) dà blocchi di colore e resistenza diversi.
+
+## 🪚 Cosa si fa con le assi
+
+Un tronco dà **4 assi** del suo legno. Si lavora al **banco da lavoro** con la sega, la pialla o il martello da carpentiere. Prezzi **approvati da Aruto (26/12/2026)**:
+
+| Cosa | Assi |
+|------|------|
+| 4 blocchi di assi da costruzione | 4 |
+| Porta | 2 |
+| Forziere | 20 |
+| Botte | 19 |
+| Cassa | 15 |
+| Filatoio | 20 |
+| Telaio | 24 |
+| Vasca da tintore | 10 |
+| Forno | 8, e 24 ciottoli |
+| Scudo di legno, scudo a goccia di legno | 8, 12 |
+| Bastone ferrato, bastone nodoso, bastone da pastore, bastone nero | 6, 7, 7, 9 |
+
+Smontando o rompendo una di queste cose tornano quattro quinti delle assi, arrotondati per difetto (16 da un forziere, 1 da una porta); i blocchi di assi tornano interi. Un forziere rotto dà quindi assi: per riaverlo intero si **raccoglie**.
+
+> 🚧 **Non ancora nel gioco (versione 0.2.0):** le ricette di questa tabella arrivano con una versione successiva.
 
 ## 📈 Come sale
 
@@ -48,7 +70,7 @@ Carpentry sale **usandola**, fino a un massimo di **100.0**. Tutto quello che fi
 Il lavoro fatto con Carpentry allena anche due statistiche, tre parti per **Forza (STR)** e una per **Destrezza (DEX)**: la prima sale di 1 circa ogni 200 secondi di lavoro, la seconda circa ogni 10 minuti, sempre entro i cap della tua razza (vedi [Statistiche](/wiki/statistiche)).
 
 - **STR**: più punti vita (HP = 70 + STR/2), più peso trasportabile e più danno in mischia.
-- **DEX**: più stamina (Stamina = DEX), attacchi e bendaggi più rapidi.
+- **DEX**: più stamina (Stamina = DEX), attacchi più rapidi.
 
 ## 🤝 Skill sinergiche
 

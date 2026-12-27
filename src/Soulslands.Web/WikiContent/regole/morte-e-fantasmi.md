@@ -7,7 +7,7 @@ visibility: Pubblica
 # 👻 Morte e fantasmi
 *La morte non è la fine, ma ti costa tutto ciò che avevi addosso*
 
-> ⚠️ **Stato del lavoro.** Questa pagina descrive le regole complete della morte. Nei mondi sopravvivenza ci sono già: le cause di morte, combattimento compreso (vedi [Come si muore](#come-si-muore)); il corpo con tutto ciò che portavi, che diventa ossa dopo 20 minuti e sparisce dopo 30 lasciando a terra quello che resta; la morte nella lava che distrugge tutto; il fantasma che i vivi non vedono, che non può agire e i cui messaggi arrivano ai vivi solo come lamenti; la vista grigia del fantasma con il conto alla rovescia e il pulsante per tornare in vita allo spawn (vedi [Come tornare in vita](#come-tornare-in-vita)); lo spettatore dei mondi hardcore; la regola del mondo che fa tenere l'inventario alla morte. Guaritori, chierici, santuari, Spirit Speak, il fantasma che si manifesta, la veste grigia, gli oggetti benedetti, mostri e penalità arrivano più avanti.
+> ⚠️ **Stato del lavoro.** Questa pagina descrive le regole complete della morte. Nei mondi sopravvivenza ci sono già: le cause di morte, combattimento compreso (vedi [Come si muore](#come-si-muore)); il corpo con tutto ciò che portavi, che diventa ossa dopo 20 minuti e sparisce dopo 30 lasciando a terra quello che resta; la morte nella lava che distrugge tutto; il fantasma che i vivi non vedono, che non può agire e i cui messaggi arrivano ai vivi solo come lamenti; la vista grigia del fantasma con il conto alla rovescia e il pulsante per tornare in vita allo spawn (vedi [Come tornare in vita](#come-tornare-in-vita)); lo spettatore dei mondi hardcore; la regola del mondo che fa tenere l'inventario alla morte. Sono pronti, ma non ancora nella versione 0.2.0: il ritorno in vita a un **santuario** o da un **guaritore**, e il fantasma che dopo il minuto continua a camminare. Chierici, Spirit Speak, il fantasma che si manifesta, la veste grigia, gli oggetti benedetti, mostri e penalità arrivano più avanti.
 
 ---
 
@@ -70,9 +70,10 @@ I valori di fame, sete e aria sono in [Fame, sete e aria](/wiki/fame-sete-e-aria
 |--------|-----------|
 | **Durata minima** | Resti fantasma **almeno 1 minuto** di gioco (il tempo passato disconnesso non conta): prima non puoi tornare in vita in nessun modo |
 | **Movimento** | Puoi muoverti liberamente, attraversare l'acqua camminando sul fondale; non puoi attraversare i blocchi solidi |
-| **Interazione** | Non puoi raccogliere, usare, piazzare o scavare nulla, né aprire porte e contenitori, nemmeno il tuo corpo. Più avanti potrai usare solo santuari e guaritori, per chiedere di tornare in vita (vedi [Come tornare in vita](#come-tornare-in-vita)). Non puoi cambiare modalità né scrivere nella chat globale |
+| **Interazione** | Non puoi raccogliere, usare, piazzare o scavare nulla, né aprire porte e contenitori, nemmeno il tuo corpo. Puoi usare solo santuari e guaritori, per tornare in vita (vedi [Come tornare in vita](#come-tornare-in-vita)). Non puoi cambiare modalità né scrivere nella chat globale |
 | **Corpo del fantasma** | Non ti fai male, non ti serve aria e non ostacoli nessuno: chi costruisce può piazzare un blocco dove sei, e tu ne esci camminando |
-| **Parlare** | Gli altri fantasmi ti sentono; ai vivi vicini arriva solo la riga "You hear a ghostly moan.", senza il tuo nome né le tue parole. Più avanti chi ha [Spirit Speak](/wiki/skill-spirit-speak) capirà le tue parole |
+| **Passato il minuto** | Non sei costretto a tornare: continui a camminare e a guardarti intorno finché vuoi. In alto resta un piccolo pannello con il tasto per tornare in vita |
+| **Parlare** | `Invio` apre la chat, come per i vivi, anche passato il minuto (**deciso da Aruto, 26/12/2026**). Gli altri fantasmi ti sentono; ai vivi vicini arriva solo la riga "You hear a ghostly moan.", senza il tuo nome né le tue parole. Più avanti chi ha [Spirit Speak](/wiki/skill-spirit-speak) capirà le tue parole |
 | **Visibilità** | I vivi non ti vedono; gli altri fantasmi sì. Più avanti potrai manifestarti |
 | **Mostri** | I mostri ignorano i fantasmi |
 | **Corpo** | Il gioco **non ti dice** dove si trova né quanto resta: devi ricordartelo tu (**deciso da Aruto, 25/12/2026**) |
@@ -84,11 +85,13 @@ I valori di fame, sete e aria sono in [Fame, sete e aria](/wiki/fame-sete-e-aria
 
 ## ✨ Come tornare in vita
 
-Passato il minuto minimo puoi **tornare in vita da solo** (**deciso da Aruto, 17/11/2026**): la schermata di morte conta i secondi, poi mostra il pulsante **"Return to life"**. Ti rialzi al punto di spawn del mondo con **10 punti vita**, la stamina e l'aria piene e fame e sete ad almeno 10. Torni senza niente addosso: quello che portavi è rimasto nel corpo (a meno che il mondo abbia la regola "tieni l'inventario"). In un mondo hardcore non si torna in vita.
+Passato il minuto minimo puoi **tornare in vita da solo** (**deciso da Aruto, 17/11/2026**): un pannello in alto conta i secondi, poi mostra il pulsante **"Return to life"**. Lo premi con un tasto suo, `Home` di partenza, che si cambia nelle opzioni; oppure con un clic, quando il puntatore è visibile. `Invio` serve per la chat e `Spazio` per saltare: nessuno dei due ti riporta in vita. Ti rialzi al punto di spawn del mondo con **10 punti vita**, la stamina e l'aria piene e fame e sete ad almeno 10. Torni senza niente addosso: quello che portavi è rimasto nel corpo (a meno che il mondo abbia la regola "tieni l'inventario"). In un mondo hardcore non si torna in vita.
+
+> 🚧 **Non ancora nel gioco (versione 0.2.0):** il pannello con il suo tasto. Nella 0.2.0, passato il minuto, la schermata di morte prende il puntatore e il fantasma non cammina più.
 
 - Il minuto conta solo mentre sei collegato e il mondo non è in pausa: da solo, con il menu di pausa aperto, il conto si ferma.
 
-Più avanti arriveranno anche questi tre modi, che ti fanno tornare in vita dove sei. **Il ritorno allo spawn resta anche dopo** (**deciso da Aruto, 28/11/2026**): passato il minuto puoi sempre tornare allo spawn, così non resti mai bloccato, e santuari, guaritori e chierici sono un'alternativa più rapida.
+Ci sono altri tre modi, che ti fanno tornare in vita dove sei. Santuario e guaritore sono pronti e arrivano con una versione dopo la 0.2.0, il chierico verrà più avanti. **Il ritorno allo spawn resta sempre** (**deciso da Aruto, 28/11/2026**): passato il minuto puoi sempre tornare allo spawn, così non resti mai bloccato, e santuari, guaritori e chierici sono un'alternativa più rapida.
 
 | Metodo | Dove | Requisiti | Note |
 |--------|------|-----------|------|

@@ -27,6 +27,8 @@ visibility: Pubblica
 
 **Non aggiunge danno agli incantesimi** (**deciso da Aruto, 31/10/2026**: legge solo il bersaglio). Il danno magico è fisso: **incantesimo + INT/10**, senza alcuna skill (vedi [Sistema di casting](/wiki/sistema-di-casting)). L'INT decide quanto mana hai, cioè quanti incantesimi puoi lanciare e quanto colpiscono; la skill di lettura non cambia nessun numero del tuo lancio.
 
+Dura e si interrompe come lo [studio di Anatomy](/wiki/skill-anatomy#studiare-qualcuno): 3 secondi a 0.0, entro 12 blocchi, e un colpo che la parata ferma del tutto non lo interrompe (**deciso da Aruto, 27/12/2026**; non ancora nel gioco).
+
 ## 🧱 Nel mondo a voxel
 
 Funziona come le altre skill di osservazione: devi **vedere** il bersaglio (nessun blocco in mezzo, non nascosto nel grigio del campo visivo). In battaglia ti dice quale mago nemico colpire per primo. Si può usare su qualsiasi creatura o giocatore da zero: non serve alcun livello minimo.

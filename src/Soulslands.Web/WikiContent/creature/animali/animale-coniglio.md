@@ -12,7 +12,7 @@ visibility: Pubblica
 
 ## 📜 Descrizione
 
-Il coniglio è la selvaggina più comune di Soulslands: lo si trova quasi ovunque in superficie, tra l'erba alta, ai margini dei boschi e perfino vicino alle mura dei villaggi. È innocuo e scappa appena si sente minacciato, ma con un arco o un pugnale si cattura facilmente. Dà poca pelle e poca carne, però è la fonte di cibo più semplice per chi è appena arrivato nel mondo, e ogni tanto lascia una **zampa portafortuna** molto ricercata.
+Il coniglio è la selvaggina più comune di Soulslands: lo si trova quasi ovunque in superficie, tra l'erba alta, ai margini dei boschi e perfino vicino alle mura dei villaggi. È quasi innocuo e scappa appena viene colpito, non prima: con un arco o un pugnale si cattura facilmente. Dà poca pelle e poca carne, però è la fonte di cibo più semplice per chi è appena arrivato nel mondo, e ogni tanto lascia una **zampa portafortuna** molto ricercata.
 
 ---
 

@@ -28,9 +28,26 @@ visibility: Pubblica
 
 - Le bende possono curare il **veleno** e **riportare in vita** un fantasma (vedi [Morte e fantasmi](/wiki/morte-e-fantasmi)): lo può fare chiunque, da skill 0.0. Le skill non sbloccano nulla, rendono solo più veloce l'azione: con [Healing](/wiki/skill-healing) e [Anatomy](/wiki/skill-anatomy) alte la benda si applica in meno tempo.
 - Le bende funzionano anche quando la magia di cura è bloccata (ad esempio sotto effetti che impediscono le cure magiche).
-- Se vieni colpito mentre bendi, la benda può perdere efficacia: in combattimento conta il tempismo.
+- Se tu o il paziente venite colpiti mentre bendi, la benda cura di meno: in combattimento conta il tempismo.
 
 Le bende si ottengono tagliando stoffa e lavandola in acqua (vedi [Tailoring](/wiki/skill-tailoring)). Le bende sporche si possono lavare di nuovo.
+
+### I numeri di una benda
+
+> 🚧 **Non ancora nel gioco (versione 0.2.0):** le regole sono pronte, le bende arrivano con una versione successiva. I numeri sono valori di partenza.
+
+| Voce | Valore |
+|------|--------|
+| **Tempo su di te** | 10 secondi; 5 con Healing e Anatomy a 100.0 |
+| **Tempo su un altro** | 5 secondi; 2,5 con tutte e due a 100.0 |
+| **Quanto cura** | 30 punti vita, con qualsiasi skill |
+| **Veleno** | Toglie un veleno di livello 1 o 2, al posto di curare |
+| **Distanza** | 2 blocchi, e bisogna vedersi |
+| **Colpi** | Ognuno, su di te o sul paziente, toglie un quarto di quello che resta da curare: 30, poi 22, 16, 12, 9. Un colpo fermato del tutto dalla parata non conta |
+
+- **Non occupa le mani**: intanto cammini, colpisci, tiri, rotoli e pari.
+- Una benda alla volta per chi cura e una per chi è curato; la tua prende il posto di quella di un altro.
+- La benda si consuma quando comincia. Alla fine torna **sporca**: usandola sull'acqua, dolce o di mare, lavi tutta la pila.
 
 ## 🧱 Nel mondo a voxel
 
@@ -53,14 +70,14 @@ Healing sale **usandola**, fino a un massimo di **100.0**. Tutto quello che fini
 
 Il lavoro fatto con Healing allena anche due statistiche, tre parti per **Destrezza (DEX)** e una per **Intelligenza (INT)**: la prima sale di 1 circa ogni 200 secondi di lavoro, la seconda circa ogni 10 minuti, sempre entro i cap della tua razza (vedi [Statistiche](/wiki/statistiche)).
 
-- **DEX**: più stamina (Stamina = DEX), attacchi e bendaggi più rapidi.
+- **DEX**: più stamina (Stamina = DEX), attacchi più rapidi.
 - **INT**: più mana (Mana = INT) e una rigenerazione del mana migliore.
 
 ## 🤝 Skill sinergiche
 
 | Skill | Perché |
 |-------|--------|
-| [Anatomy](/wiki/skill-anatomy) | Indispensabile per curare veleni e resuscitare |
+| [Anatomy](/wiki/skill-anatomy) | Accorcia le bende quanto Healing |
 | [Veterinary](/wiki/skill-veterinary) | La stessa tecnica, ma sugli animali |
 | [Tailoring](/wiki/skill-tailoring) | Produce la stoffa da cui si ricavano le bende |
 | [Chivalry](/wiki/skill-chivalry) | Il chierico unisce cure fisiche e sacre |

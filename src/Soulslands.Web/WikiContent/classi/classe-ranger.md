@@ -65,7 +65,7 @@ Animal Taming è la skill più importante della build. Investi tempo nel domare 
 
 Archery richiede distanza per rendere al meglio. Mentre tendi la corda cammini ma non corri, quindi un nemico vicino ti raggiunge: usa l'animale come barriera fisica e muoviti di continuo per mantenere la distanza ottimale. La stamina alta dell'Elfo ti permette di tirare e poi correre via, più a lungo degli altri.
 
-Veterinary è essenziale per tenere in vita l'animale durante i combattimenti. Le bende veterinarie sono gratuite (sono le stesse bende normali) e con Anatomy + Veterinary a 100 curano parecchio. Alterna tra curare te stesso (Healing) e l'animale (Veterinary) in base alla situazione.
+Veterinary è essenziale per tenere in vita l'animale durante i combattimenti. Le bende veterinarie sono gratuite (sono le stesse bende normali) e con Anatomy e Veterinary a 100 si applicano molto più in fretta. Alterna tra curare te stesso (Healing) e l'animale (Veterinary) in base alla situazione.
 
 ## 🌍 Nel mondo di Soulslands
 

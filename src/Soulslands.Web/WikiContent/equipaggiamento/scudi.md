@@ -86,7 +86,7 @@ Tutto si decide con il tasto di guardia (`F` di partenza) e il tempismo, non con
 ## 🔨 Crafting
 
 - **Scudi in metallo**: [Blacksmithy](/wiki/skill-blacksmithy), da 6 (brocchiere) a 24 lingotti (scudo a torre)
-- **Scudi in legno**: [Carpentry](/wiki/skill-carpentry), da 8 a 12 assi
+- **Scudi in legno**: [Carpentry](/wiki/skill-carpentry), 8 assi lo scudo di legno, 12 quello a goccia (**deciso da Aruto, 26/12/2026**)
 - **Qualità**: non esiste la [qualità eccezionale](/wiki/qualita-eccezionale): lo scudo è lo stesso chiunque lo crei, la differenza la fa il materiale
 
 ---

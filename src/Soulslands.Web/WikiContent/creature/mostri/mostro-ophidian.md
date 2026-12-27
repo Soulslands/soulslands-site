@@ -57,7 +57,7 @@ Si ottengono smembrando il corpo (vedi [Scuoiare e smembrare](/wiki/scuoiare-e-s
 
 | Materiale | Uso | Skill |
 |-----------|-----|-------|
-| Carne di ofidiano | Carne di serpente: arrosto speziato (cucinarla bene, cruda avvelena) | [Cooking](/wiki/skill-cooking) |
+| Carne di ofidiano | Carne di serpente: arrosto speziato | [Cooking](/wiki/skill-cooking) |
 | Veleno di ofidiano | Veleno di livello alto per lame e frecce | [Poisoning](/wiki/skill-poisoning) |
 | Zanne di ofidiano | Pugnali cavi che iniettano veleno; antidoti | [Tinkering](/wiki/skill-tinkering), [Alchemy](/wiki/skill-alchemy) |
 | Scaglie del cappuccio | Rinforzi per armature in cuoio: resistenza al veleno | [Tailoring](/wiki/skill-tailoring) |

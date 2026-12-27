@@ -69,7 +69,7 @@ Si forma dove il clima è più secco delle pianure ma non abbastanza caldo e ari
 | [Ostard](/wiki/animale-ostard) | Alba e tramonto, verso il deserto | No |
 | [Uccelli](/wiki/animale-uccello) | Giorno | No |
 | [Lepre](/wiki/animale-lepre) (Jack Rabbit) | Crepuscolo e notte | No |
-| [Lupo](/wiki/animale-lupo) | Notte | Sì |
+| [Lupo](/wiki/animale-lupo), dal mantello fulvo (non ancora nel gioco) | Notte | Sì |
 | [Puma](/wiki/animale-puma) | Alba e tramonto | Sì |
 | [Serpente](/wiki/animale-serpente) | Giorno, nelle ore calde | Sì |
 | [Brigante](/wiki/mostro-brigante) | Lungo le piste lontane | Sì |
@@ -86,7 +86,7 @@ Dettagli in [Animali](/wiki/animali) e [Mostri](/wiki/mostri); il riepilogo di t
 
 ## ⚠️ Pericoli
 
-- D'estate un fulmine o un fuoco da campo bastano a incendiare la steppa, e il vento spinge le fiamme più veloci di un uomo a piedi.
+- D'estate basta un fulmine per incendiare la steppa, e il vento spinge le fiamme più veloci di un uomo a piedi.
 - Nessun riparo: di notte si è visibili da lontano.
 
 > 💡 Un posto adatto alle cavalcature: cavalli selvatici e ostard si incontrano qui (vedi [Animal Taming](/wiki/skill-animal-taming)).

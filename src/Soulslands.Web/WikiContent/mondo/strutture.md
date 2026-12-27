@@ -72,7 +72,7 @@ L'idea viene da Minecraft, l'anima da Ultima Online: feudi presidiati dalle guar
 
 - I muri rinforzati seguono la regola di [Grotte e sottosuolo](/wiki/grotte-e-sottosuolo#dungeon-generati): molto più resistenti della roccia, ma un minatore paziente può aprirsi un ingresso laterale ed evitare le trappole dell'entrata.
 - Porte e forzieri chiusi si aprono con [Lockpicking](/wiki/skill-lockpicking) o con la chiave che porta il boss; le trappole si trovano con [Detect Hidden](/wiki/skill-detect-hidden) e si disinnescano con [Remove Trap](/wiki/skill-remove-trap).
-- I forzieri delle strutture abitate si riempiono di nuovo qualche ora dopo essere stati svuotati, quando nessun giocatore è vicino. Quelli di relitti, tombe e tesori si svuotano una volta sola.
+- I forzieri delle strutture abitate si riempiono di nuovo qualche ora dopo essere stati svuotati, quando nessun giocatore è vicino. Quelli di relitti, tombe e tesori si svuotano una volta sola, e così la [cassa migliore](#la-cassa-migliore-sta-in-fondo) di una miniera o di un tumulo.
 - Gli accampamenti all'aperto (briganti, predoni nomadi, orchi, selvaggi, lizardman, ciclopi, pirati) hanno un **cuore**: lo stendardo, il totem o il falò del capo. Se il capo è morto e il cuore viene distrutto, l'accampamento è **bonificato** e gli abitanti non tornano più. Dungeon, torri e templi non si bonificano mai.
 - Una [Pietra del Territorio](/wiki/pietra-territorio-gilda) va piazzata ad almeno 2 chunk da feudi, zone di guardia e ingressi dei dungeon.
 
@@ -264,7 +264,7 @@ Prima le strutture che compaiono in molti biomi, poi quelle tipiche di ciascun b
 
 | Struttura e id | Dove | Rarità, dimensione | Abitanti e boss | Bottino | Blocchi |
 |----------------|------|--------------------|-----------------|---------|---------|
-| **Miniera abbandonata** (d'oro) `soulslands:abandoned_mine` | Pareti dei canyon: è la miniera abbandonata che affiora, con gallerie e puntelli di legno in vista | Comune; enorme | [Elementali della terra](/wiki/mostro-elementale-della-terra), scorpioni, ragni giganti nelle gallerie buie; scavando una vena d'oro può svegliarsi un elementale d'oro (Golden Elemental) | Picconi, lanterne, vene d'oro (`gold_vein`) già esposte | ⛏️ |
+| **Miniera abbandonata** (d'oro) `soulslands:abandoned_mine` | Pareti dei canyon: è la miniera abbandonata che affiora, con gallerie e puntelli di legno in vista | Comune; enorme | [Elementali della terra](/wiki/mostro-elementale-della-terra), scorpioni, ragni giganti nelle gallerie buie; scavando una vena d'oro può svegliarsi un elementale d'oro (Golden Elemental) | Picconi, lanterne, vene d'oro (`gold_vein`) già esposte; nell'ultima stanza la [cassa migliore](#la-cassa-migliore-sta-in-fondo) | ⛏️ |
 | **Abitazioni nella roccia** `soulslands:cliff_dwelling` | Scavate nelle pareti di `red_sandstone` | Non comune; media | [Arpie](/wiki/mostro-arpia), scorpioni; sulle mesa più alte [arpie di pietra](/wiki/mostro-arpia-di-pietra) (Stone Harpy); a volte un covo di briganti | Vasi con oro e gemme, frecce | ⛏️ |
 
 ### ⛰️ Montagne
@@ -295,7 +295,7 @@ Prima le strutture che compaiono in molti biomi, poi quelle tipiche di ciascun b
 | Struttura e id | Dove | Rarità, dimensione | Abitanti e boss | Bottino | Blocchi |
 |----------------|------|--------------------|-----------------|---------|---------|
 | **Cerchio di pietre** `soulslands:stone_circle` | Colline nebbiose; più raro nella foresta profonda | Comune; media | Wisp di notte e nella nebbia | Un altare con reagenti | ⛏️ |
-| **Tumulo funerario** `soulslands:barrow` | Colline di brughiera, anche taiga e foresta profonda | Non comune; piccola fuori, media sotto terra | [Wraith](/wiki/mostro-wraith), scheletri, ghoul; cavalieri d'ossa a guardia dei più grandi; boss: il Re del tumulo, un cavaliere d'ossa con nome | Armi antiche, gioielli, gemme | 🧱 |
+| **Tumulo funerario** `soulslands:barrow` | Colline di brughiera, anche taiga e foresta profonda | Non comune; piccola fuori, media sotto terra | [Wraith](/wiki/mostro-wraith), scheletri, ghoul; cavalieri d'ossa a guardia dei più grandi; boss: il Re del tumulo, un cavaliere d'ossa con nome | Armi antiche, gioielli, gemme; nella camera del re la [cassa migliore](#la-cassa-migliore-sta-in-fondo) | 🧱 |
 | **Ometto di pietra** `soulslands:cairn` | Lungo i vecchi sentieri, nella nebbia | Comune; piccola | Nessuno | Indica la direzione del cerchio di pietre o del villaggio più vicino; a volte nasconde qualche moneta | ⛏️ |
 
 ### 🌋 Terre vulcaniche
@@ -349,7 +349,7 @@ I primi dieci dungeon sono quelli di [Grotte e sottosuolo](/wiki/grotte-e-sottos
 | **Nido di draghi** `soulslands:dragon_nest` | Profondo | Montagne, terre vulcaniche | Drake, wyvern | Drago | Caverne di lava, gallerie dalle vette; molto rara, media | Il tesoro del drago |
 | **Tempio demoniaco** `soulslands:demon_temple` | Abisso | Terre vulcaniche, Lande d'Ombra | Imp, demoni | Balron | Scalinata dal tempio in superficie; rara, enorme | Sangue di demone, oggetti magici rari |
 | **Rovine sommerse** `soulslands:sunken_ruins` | Fondale oceanico | [Oceani](/wiki/oceani) | Serpenti, elementali d'acqua | Kraken | Dal fondale (vedi sotto); non comune, media | Perle nere, forzieri di relitti |
-| **Miniera abbandonata** `soulslands:abandoned_mine` | Superficiale – medio | Sotto colline e montagne, affiorante nei canyon rossi | Ragni giganti, ratti giganti, elementali di terra | Nessuno | Gallerie con puntelli di legno, carrelli rovesciati e `cobweb`; comune, enorme | Picconi, lanterne, minerale grezzo |
+| **Miniera abbandonata** `soulslands:abandoned_mine` | Superficiale – medio | Sotto colline e montagne, affiorante nei canyon rossi | Ragni giganti, ratti giganti, elementali di terra | Nessuno | Gallerie con puntelli di legno, carrelli rovesciati e `cobweb`; comune, enorme | Picconi, lanterne, provviste, minerale grezzo; nell'ultima stanza la [cassa migliore](#la-cassa-migliore-sta-in-fondo) |
 | **Tempio ofidiano** `soulslands:ophidian_temple` | Medio | Giungla | Guerrieri, maghi e cavalieri ofidiani | Matriarca ofidiana | Sotto i tempietti della giungla più grandi; rara, grande | Veleni rari, armi magiche, tesoro |
 | **Roccaforte antica** `soulslands:stronghold` | Profondo | Ovunque, ad anelli intorno al centro del mondo | Cavalieri scheletrici, scheletri maghi, gargoyle di pietra | Nessuno | Si trova esplorando; molto rara, grande | Biblioteca di pergamene e libri degli incantesimi, armeria |
 | **Città perduta** `soulslands:lost_city` | Abisso | Ovunque, più spesso sotto le montagne | Gazer anziani, ombre, ragni del terrore, gargoyle di pietra | Demone d'ossa (Bone Demon) | Enorme caverna di `black_basalt`; molto rara, enorme | Oggetti magici rari, lingotti di [Mytheril](/wiki/minerale-mytheril) |
@@ -358,6 +358,22 @@ I primi dieci dungeon sono quelli di [Grotte e sottosuolo](/wiki/grotte-e-sottos
 - Alcuni dungeon grandi (cripte, covi orcheschi, templi) hanno un santuario del crocevia all'ingresso: è lì che tornano in vita i fantasmi del gruppo.
 - **Roccaforte antica.** Come in Minecraft, le roccaforti stanno ad anelli intorno al centro del mondo: tre nel primo anello, tra 1.500 e 3.000 blocchi, e sempre di più negli anelli esterni. Non c'è nessun oggetto che le indichi: si trovano esplorando il sottosuolo (**deciso da Aruto, 02/11/2026**). Il moongate nero che un tempo stava nella sala più profonda è stato tolto: la sala resta senza porta, e la tana di un Wyrm antico si raggiunge solo scavando ([ADR-0033](https://github.com/Soulslands/soulslands-game/blob/main/docs/adr/0033-walled-settlements-gate-roads.md) sezione 6).
 - **Città perduta.** Una città sepolta nel basalto nero, buia e silenziosa. Le campane d'ossa appese nelle sue vie suonano quando qualcuno corre, scava o combatte vicino: al terzo rintocco si sveglia il Demone d'ossa che la custodisce. Chi si muove piano e senza scavare può saccheggiarla senza svegliarlo.
+
+### 🧰 La cassa migliore sta in fondo
+
+**Deciso da Aruto (25/12/2026 e 26/12/2026):** vale la pena arrivare in fondo. L'ultima stanza di una **miniera abbandonata** e la camera del re di un **tumulo funerario** hanno una cassa sola, migliore di tutte le altre del posto.
+
+| Dove | Cosa c'è nella cassa |
+|------|----------------------|
+| **Miniera abbandonata**, ultima stanza | Una pergamena di *Clumsy*, una tunica ad anelli di ferro nuova, un lingotto di [Dull Copper](/wiki/minerale-dull-copper) |
+| **Tumulo funerario**, camera del re | Un lingotto di [Blood Rock](/wiki/minerale-blood-rock), un elmo nordico di ferro di grado *Uncommon*, 2 ametiste |
+
+- In tutte e due c'è anche **quello con cui comincia un necromante o un chierico**, una volta sola per ogni luogo: i due libri vuoti, le loro prime quattro pergamene (*Pain Spike*, *Poison Strike*, *Close Wounds*, *Cleanse by Fire*) e qualche reagente per il necromante.
+- Il contenuto è sempre lo stesso, e una cassa svuotata **non si riempie di nuovo**.
+- Ogni cassa di miniere e tumuli si raggiunge a piedi, senza scavare.
+- Un'ora passata a esplorare vale circa un'ora e mezza di lavoro (misurato da noi su dodici terre).
+
+> 🚧 **Non ancora nel gioco (versione 0.2.0):** queste casse e il loro contenuto arrivano con una versione successiva.
 
 ---
 

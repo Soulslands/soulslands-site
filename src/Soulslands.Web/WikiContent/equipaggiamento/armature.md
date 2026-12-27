@@ -69,7 +69,15 @@ Nelle tabelle seguenti la colonna **AR** indica il contributo di quel pezzo all'
 | **Piastre** | Plate | 45 | 5 | 1 | 2 | 3 | 2 | Nessuna | Impossibile | -33 |
 | **Scaglie di drago** | Dragon Scale | 40 | 3 | 5 | 3 | 3 | 3 | Nessuna | Impossibile | -7 |
 
-Le resistenze indicate sono quelle **di ogni singolo pezzo** prima del materiale. Per le vesti di stoffa (AR 3, resistenze 1) vedi [Vestiti](/wiki/vestiti).
+Contro i **colpi fisici** un set completo, prima del materiale, vale questi punti:
+
+| Cuoio | Cuoio borchiato | Osso | Maglia ad anelli | Cotta di maglia | Piastre |
+|-------|-----------------|------|------------------|-----------------|---------|
+| 3 | **4** | 5 | 5 | 6 | 8 |
+
+Il cuoio borchiato ne ha uno più del cuoio semplice (**deciso da Aruto, 26/12/2026**).
+
+Le resistenze della prima tabella sono quelle **di ogni singolo pezzo** prima del materiale. Per le vesti di stoffa (AR 3, resistenze 1) vedi [Vestiti](/wiki/vestiti).
 
 ---
 
@@ -86,7 +94,7 @@ L'armatura dello scout, del ladro e dell'arciere: leggera, silenziosa, non distu
 | Guanti di cuoio | Leather Gloves | Mani | 1 | 20 | 0 |
 | Gorgiera di cuoio | Leather Gorget | Collo | 1 | 20 | 0 |
 
-Varianti estetiche con le stesse statistiche: **Corsetto di cuoio** (Leather Bustier, busto), **Gonna di cuoio** (Leather Skirt, gambe), **Calzoncini di cuoio** (Leather Shorts, gambe).
+Varianti con le stesse statistiche: **Corsetto di cuoio** (Leather Bustier, busto), **Gonna di cuoio** (Leather Skirt, gambe), **Calzoncini di cuoio** (Leather Shorts, gambe). Corsetto e gonna coprono come tunica e gambali e **costano meno**: con loro il set vuole 25 cuoio invece di 35 (**deciso da Aruto, 26/12/2026**).
 
 - **Resistenze per pezzo**: Phys 2, Fire 4, Cold 3, Poison 3, Energy 3
 - **Materiali**: tutti i tipi di [cuoio](/wiki/cuoio), vedi [Cuoio per armature](/wiki/materiali-armature-cuoio)
@@ -106,7 +114,7 @@ Cuoio rinforzato con borchie di metallo: più protezione, ma la meditazione è d
 | Guanti borchiati | Studded Gloves | Mani | 2 | 25 | 0 |
 | Gorgiera borchiata | Studded Gorget | Collo | 1 | 25 | 0 |
 
-Varianti: **Corsetto borchiato** (Studded Bustier), **Armatura borchiata femminile** (Female Studded Chest).
+Varianti: **Corsetto borchiato** (Studded Bustier), **Armatura borchiata femminile** (Female Studded Chest). Contro i colpi fisici un set borchiato vale 4 punti, uno più del cuoio semplice.
 
 - **Resistenze per pezzo**: Phys 2, Fire 4, Cold 3, Poison 3, Energy 4
 - **Materiali**: tutti i tipi di [cuoio](/wiki/cuoio)
@@ -259,6 +267,8 @@ Con [Stealth](/wiki/skill-stealth) ti muovi nascosto. L'armatura metallica fa ru
 | Osso | [Tailoring](/wiki/skill-tailoring) | Ossa + cuoio | Kit da sarto |
 | Anelli, Maglia, Piastre, Elmi | [Blacksmithy](/wiki/skill-blacksmithy) | Lingotti ([Minerali](/wiki/minerali)) | Martello da fabbro, forgia, incudine |
 | Scaglie di drago | [Blacksmithy](/wiki/skill-blacksmithy) | Scaglie di drago | Martello da fabbro, forgia, incudine |
+
+Quanto cuoio vuole ogni pezzo è in [Cuoio](/wiki/cuoio#quanto-cuoio-serve).
 
 Le armature si consumano con i colpi ricevuti e si riparano con la stessa skill con cui sono state create. Vedi [Attrezzi](/wiki/attrezzi).
 

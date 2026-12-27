@@ -63,7 +63,7 @@ Il veleno va raccolto subito, prima che il corpo si raffreddi.
 |-----------|-----|-------|
 | Pelle di wyrm | [Cuoio Wyrm](/wiki/cuoio-wyrm): armature leggere con alta resistenza al veleno | [Tailoring](/wiki/skill-tailoring) |
 | Veleno di wyvern | Veleno di livello alto per lame e frecce; base per l'antidoto | [Poisoning](/wiki/skill-poisoning), [Alchemy](/wiki/skill-alchemy) |
-| Carne di wyvern | Va cotta bene: cruda avvelena. Cotta dà un piccolo bonus contro il veleno | [Cooking](/wiki/skill-cooking) |
+| Carne di wyvern | Cotta dà un piccolo bonus contro il veleno | [Cooking](/wiki/skill-cooking) |
 | Ossa | Farina d'ossa, frecce in osso | [Bowcraft/Fletching](/wiki/skill-bowcraft-fletching) |
 | Pungiglione | Punte di freccia e dardi che avvelenano da soli, senza bisogno di applicare veleno | [Bowcraft/Fletching](/wiki/skill-bowcraft-fletching) |
 | Membrana d'ala | Mantelli leggeri, vele per piccole barche, aquiloni | [Tailoring](/wiki/skill-tailoring), [Carpentry](/wiki/skill-carpentry) |

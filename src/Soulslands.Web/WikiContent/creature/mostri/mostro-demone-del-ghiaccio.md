@@ -66,7 +66,7 @@ Il corpo resta gelido a lungo: smembrarlo senza guanti infligge un leggero danno
 | Icore gelido | Veleno da freddo per lame e frecce che rallentano il bersaglio | [Poisoning](/wiki/skill-poisoning) |
 | Corno brinato | Elmi e corni che resistono al fuoco; polvere per tinture azzurre | [Blacksmithy](/wiki/skill-blacksmithy), [Tinkering](/wiki/skill-tinkering) |
 | Artiglio di demone | Punte di freccia e pugnali rituali | [Bowcraft/Fletching](/wiki/skill-bowcraft-fletching) |
-| Cuore di ghiaccio | Catalizzatore per proprietà di freddo; nella ghiacciaia conserva il cibo senza che marcisca | [Imbuing](/wiki/skill-imbuing), [Cooking](/wiki/skill-cooking) |
+| Cuore di ghiaccio | Catalizzatore per proprietà di freddo; tiene fredda una ghiacciaia | [Imbuing](/wiki/skill-imbuing), [Cooking](/wiki/skill-cooking) |
 
 ---
 

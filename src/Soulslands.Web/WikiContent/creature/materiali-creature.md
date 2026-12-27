@@ -170,19 +170,19 @@ Gli strumenti sono descritti in [Attrezzi](/wiki/attrezzi#attrezzi-per-le-creatu
 | **Carne di manzo** | `beef_raw` | [Mucca](/wiki/animale-mucca), [Toro](/wiki/animale-toro) | Coltello da scuoiare o mannaia | Cooking: Bistecca, arrosto, stufato |
 | **Carne di mongbat** | `mongbat_meat_raw` | [Mongbat](/wiki/mostro-mongbat) | Coltello da scuoiare | Spiedino stopposo ma commestibile, ottimo per allenarsi (Cooking) |
 | **Carne di montone** | `mutton_raw` | [Pecora](/wiki/animale-pecora) | Coltello da scuoiare o mannaia | Cooking: Arrosto, spezzatino |
-| **Carne di ofidiano** | `ophidian_meat_raw` | [Ofidiano](/wiki/mostro-ophidian) | Coltello da scuoiare | Cooking: Carne di serpente: arrosto speziato (cucinarla bene, cruda avvelena) |
+| **Carne di ofidiano** | `ophidian_meat_raw` | [Ofidiano](/wiki/mostro-ophidian) | Coltello da scuoiare | Cooking: Carne di serpente: arrosto speziato |
 | **Carne di ostard** | `ostard_meat_raw` | [Ostard](/wiki/animale-ostard), [Ostard frenetico](/wiki/animale-ostard-frenetico) | Coltello da scuoiare o mannaia | Cooking: Simile al pollo: arrosto, spiedini |
 | **Carne di ratto cruda** | `rat_meat_raw` | [Ratto](/wiki/animale-ratto), [Ratto gigante](/wiki/animale-ratto-gigante) | Coltello da scuoiare | Cooking: spiedino di ratto, cibo da emergenza |
-| **Carne di rospo cruda** | `toad_meat_raw` | [Rospo gigante](/wiki/animale-rospo-gigante) | Coltello da scuoiare | Cooking: solo ben cotta |
+| **Carne di rospo cruda** | `toad_meat_raw` | [Rospo gigante](/wiki/animale-rospo-gigante) | Coltello da scuoiare | Cooking: sfama solo se arrostita |
 | **Carne di scorpione** | `scorpion_meat_raw` | [Scorpione gigante](/wiki/mostro-scorpione-gigante) | Coltello da scuoiare | Fritta o arrostita: cibo del deserto (Cooking) |
 | **Carne di serpente cruda** | `snake_meat_raw` | [Serpente](/wiki/animale-serpente), [Serpente gigante](/wiki/animale-serpente-gigante), [Serpente del ghiaccio](/wiki/animale-serpente-del-ghiaccio), [Serpente gigante del ghiaccio](/wiki/animale-serpente-gigante-del-ghiaccio) | Coltello da scuoiare | Cooking: spiedini arrosto |
-| **Carne di tentacolo** | `swamp_tentacle_meat_raw` | [Tentacolo di palude](/wiki/mostro-tentacolo-di-palude) | Coltello da scuoiare | Bollita a lungo diventa commestibile, come il polpo; cruda fa ammalare (Cooking) |
+| **Carne di tentacolo** | `swamp_tentacle_meat_raw` | [Tentacolo di palude](/wiki/mostro-tentacolo-di-palude) | Coltello da scuoiare | Bollita a lungo diventa tenera, come il polpo (Cooking) |
 | **Carne di lontra cruda** | `otter_meat_raw` | [Lontra](/wiki/animale-lontra) | Coltello da scuoiare | Cooking: arrosto e zuppa; sa di pesce |
 | **Carne di marmotta cruda** | `marmot_meat_raw` | [Marmotta](/wiki/animale-marmotta) | Coltello da scuoiare | Cooking: arrosto e stufato di montagna |
 | **Carne di saiga cruda** | `saiga_meat_raw` | [Saiga](/wiki/animale-saiga) | Coltello da scuoiare | Cooking: arrosto e carne essiccata |
 | **Carne di tricheco cruda** | `walrus_meat_raw` | [Tricheco](/wiki/animale-tricheco) | Coltello da scuoiare | Cooking: carne grassa contro il gelo |
 | **Carne di uccello cruda** | `bird_meat_raw` | [Uccello](/wiki/animale-uccello) | Coltello da scuoiare | Cooking: spiedino, pasticcio |
-| **Carne di wyvern** | `wyvern_meat_raw` | [Wyvern](/wiki/mostro-wyvern) | Coltello da scuoiare o mannaia | Cooking: Va cotta bene: cruda avvelena. Cotta dà un piccolo bonus contro il veleno |
+| **Carne di wyvern** | `wyvern_meat_raw` | [Wyvern](/wiki/mostro-wyvern) | Coltello da scuoiare o mannaia | Cooking: Cotta dà un piccolo bonus contro il veleno |
 | **Carne marcia** | `rotten_flesh` | [Zombie](/wiki/mostro-zombie), [Ghoul](/wiki/mostro-ghoul) | Coltello da scuoiare | Fishing: Esca per pesci e trappole per animali, concime; mangiarla fa ammalare |
 | **Cosce di rana crude** | `frog_legs_raw` | [Rana toro](/wiki/animale-rana-toro) | Coltello da scuoiare | Cooking: cosce fritte |
 | **Coscia di pollo** | `chicken_leg_raw` | [Gallina](/wiki/animale-gallina) | Coltello da scuoiare | Cooking: Pollo arrosto |
@@ -196,8 +196,8 @@ Gli strumenti sono descritti in [Attrezzi](/wiki/attrezzi#attrezzi-per-le-creatu
 | **Grasso di ogre** | `ogre_fat` | [Ogre](/wiki/mostro-ogre) | Coltello da scuoiare | Tailoring, Tinkering: Candele e lanterne a lunga durata, grasso per ingrassare cuoio e cardini |
 | **Grasso di tricheco** | `walrus_blubber` | [Tricheco](/wiki/animale-tricheco) | Coltello da scuoiare | Tinkering/Alchemy: olio da lampada, candele, unguento contro il freddo |
 | **Lingua di rana** | `frog_tongue` | [Rana toro](/wiki/animale-rana-toro) | Coltello da scuoiare | Fletching/Carpentry: colla forte |
-| **Pancetta** | `bacon_raw` | [Maiale](/wiki/animale-maiale) | Coltello da scuoiare | Cooking: Pancetta fritta, prosciutto stagionato (cibo da viaggio che non si guasta) |
-| **Prosciutto** | `ham_raw` | [Maiale](/wiki/animale-maiale) | Mannaia | Cooking: Pancetta fritta, prosciutto stagionato (cibo da viaggio che non si guasta) |
+| **Pancetta** | `bacon_raw` | [Maiale](/wiki/animale-maiale) | Coltello da scuoiare | Cooking: Pancetta fritta, prosciutto stagionato (cibo da viaggio) |
+| **Prosciutto** | `ham_raw` | [Maiale](/wiki/animale-maiale) | Mannaia | Cooking: Pancetta fritta, prosciutto stagionato (cibo da viaggio) |
 | **Sego** | `tallow` | [Mucca](/wiki/animale-mucca), [Toro](/wiki/animale-toro), [Pecora](/wiki/animale-pecora) | Coltello da scuoiare | Tinkering, Tailoring: Candele e lanterne, sapone, grasso per ingrassare cuoio e cardini |
 | **Strutto** | `lard` | [Maiale](/wiki/animale-maiale) | Coltello da scuoiare | Cooking, Healing: Frittura, pasticceria, unguenti per le bende |
 | **Uovo di pietra** | `stone_harpy_egg` | [Arpia di pietra](/wiki/mostro-arpia-di-pietra) | A mani nude | Magery: Oggetto decorativo; macinato è un reagente raro per incantesimi di protezione |
@@ -335,7 +335,7 @@ Gli strumenti sono descritti in [Attrezzi](/wiki/attrezzi#attrezzi-per-le-creatu
 | **Cuore di brina** | `frost_heart` | [Serpente gigante del ghiaccio](/wiki/animale-serpente-gigante-del-ghiaccio) | Coltello da scuoiare | Imbuing: danno da freddo su armi |
 | **Cuore di demone** | `demon_heart` | [Demone](/wiki/mostro-demone) | Coltello da scuoiare | Imbuing: Catalizzatore per infondere proprietà di fuoco sugli oggetti |
 | **Cuore di drago** | `dragon_heart` | [Drago](/wiki/mostro-drago) | Coltello da scuoiare | Imbuing: Catalizzatore leggendario: infonde le proprietà più alte su armi e armature |
-| **Cuore di ghiaccio** | `ice_fiend_heart` | [Demone del ghiaccio](/wiki/mostro-demone-del-ghiaccio) | Coltello da scuoiare | Imbuing, Cooking: Catalizzatore per proprietà di freddo; nella ghiacciaia conserva il cibo senza che marcisca |
+| **Cuore di ghiaccio** | `ice_fiend_heart` | [Demone del ghiaccio](/wiki/mostro-demone-del-ghiaccio) | Coltello da scuoiare | Imbuing, Cooking: Catalizzatore per proprietà di freddo; tiene fredda una ghiacciaia |
 | **Cuore di grizzly** | `grizzly_heart` | [Orso grizzly](/wiki/animale-orso-grizzly) | Coltello da scuoiare | Alchemy: pozione di forza maggiore |
 | **Cuore di lupo** | `wolf_heart` | [Lupo](/wiki/animale-lupo) | Coltello da scuoiare | Necromancy/Alchemy: rituali, filtri di furia |
 | **Cuore di miasma** | `miasma_heart` | [Elementale del veleno](/wiki/mostro-elementale-del-veleno) | A mani nude | Imbuing: Infondere danno da veleno sulle armi o resistenza al veleno sulle armature |
@@ -421,7 +421,7 @@ Gli strumenti sono descritti in [Attrezzi](/wiki/attrezzi#attrezzi-per-le-creatu
 | **Muco di palude** | `swamp_mucus` | [Tentacolo di palude](/wiki/mostro-tentacolo-di-palude) | Secchio | Impermeabilizza stivali e mantelli; lubrificante per congegni (Tailoring, Tinkering) |
 | **Nucleo di melma** | `slime_core` | [Melma](/wiki/mostro-slime) | Coltello da scuoiare | Pozione di Rigenerazione minore; reagente per divisione e duplicazione (Alchemy, Magery) |
 | **Palla di melma** | `slime_ball` | [Melma](/wiki/mostro-slime) | A mani nude | Trappole appiccicose, guinzagli e pistoni dei congegni (Tinkering) |
-| **Resina d'imbalsamazione** | `embalming_resin` | [Mummia](/wiki/mostro-mummia) | Coltello da scuoiare | Cooking, Bowcraft/Fletching: Conserva cibo e pelli senza che marciscano; impermeabilizza archi e scudi |
+| **Resina d'imbalsamazione** | `embalming_resin` | [Mummia](/wiki/mostro-mummia) | Coltello da scuoiare | Cooking, Bowcraft/Fletching: Conserva le pelli; impermeabilizza archi e scudi |
 | **Saliva paralizzante** | `ghoul_saliva` | [Ghoul](/wiki/mostro-ghoul) | Fiala vuota | Poisoning, Alchemy: Veleno paralizzante da applicare sulle armi; base della pozione di paralisi |
 | **Sangue cristallizzato** | `crystallized_blood` | [Elementale di sangue](/wiki/mostro-elementale-di-sangue) | A mani nude | Tinkering, Alchemy: Gemma rossa per gioielli; polvere per pozioni di cura maggiore |
 | **Sangue di demone** | `demon_blood` | [Demone](/wiki/mostro-demone), [Imp](/wiki/mostro-imp), [Demone del ghiaccio](/wiki/mostro-demone-del-ghiaccio) | Fiala vuota | Necromancy, Alchemy: Reagente per incantesimi oscuri e pozioni di forza infernale |

@@ -12,7 +12,7 @@ visibility: Pubblica
 
 ## 📜 Descrizione
 
-La marmotta è un grosso roditore tozzo, dal pelo bruno-grigio, che scava le sue tane tra i massi dei [prati alpini](/wiki/bioma-prati-alpini). Di giorno bruca l'erba vicino all'ingresso della tana e ogni tanto si rizza sulle zampe posteriori a guardarsi intorno. Quando vede arrivare un predatore lancia un **fischio acuto**: le altre marmotte si tuffano nelle tane e le altre creature del prato fuggono. Non attacca mai. Dà poca carne ma un **grasso** molto apprezzato dagli alchimisti. È una creatura nostra: in Ultima Online non esiste.
+La marmotta è un grosso roditore tozzo, dal pelo bruno-grigio, che scava le sue tane tra i massi dei [prati alpini](/wiki/bioma-prati-alpini). Di giorno bruca l'erba vicino all'ingresso della tana e ogni tanto si rizza sulle zampe posteriori a guardarsi intorno. Quando vede arrivare un predatore lancia un **fischio acuto**: le altre marmotte si tuffano nelle tane e le altre creature del prato fuggono. Non attacca per prima. Dà poca carne ma un **grasso** molto apprezzato dagli alchimisti. È una creatura nostra: in Ultima Online non esiste.
 
 ---
 

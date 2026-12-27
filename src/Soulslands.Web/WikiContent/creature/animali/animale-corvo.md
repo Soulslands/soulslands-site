@@ -12,7 +12,11 @@ visibility: Pubblica
 
 ## 📜 Descrizione
 
-Corvi e cornacchie sono uccelli neri, intelligenti e chiassosi. Seguono gli eserciti e i cacciatori per mangiare gli avanzi, si posano sulle forche e sulle lapidi, e nelle [Terre dei Morti](/wiki/bioma-terre-dei-morti) sono spesso l'unico essere vivo in vista. Le loro piume nere e i loro occhi sono molto ricercati da necromanti e scrivani.
+Corvi e cornacchie sono uccelli neri, intelligenti e chiassosi. Seguono gli eserciti e i cacciatori per mangiare gli avanzi. **Per ora camminano**: voleranno e si poseranno su forche e lapidi quando le creature sapranno volare (**deciso da Aruto, 26/12/2026**). Nelle [Terre dei Morti](/wiki/bioma-terre-dei-morti) sono spesso l'unico essere vivo in vista. Le loro piume nere e i loro occhi sono molto ricercati da necromanti e scrivani.
+
+---
+
+> 🚧 **Non ancora nel gioco:** nella versione 0.2.0 uccelli e corvi non si incontrano. Arrivano con la versione successiva; che scappino da chi si avvicina verrà dopo.
 
 ---
 
@@ -30,9 +34,9 @@ Corvi e cornacchie sono uccelli neri, intelligenti e chiassosi. Seguono gli eser
 
 | Voce | Valore |
 |------|--------|
-| **Biomi** | [Foresta temperata](/wiki/bioma-foresta-temperata), [Terre dei Morti](/wiki/bioma-terre-dei-morti), cimiteri e campi di battaglia |
-| **Quando** | Giorno e crepuscolo; a stormi di 3–8 |
-| **Comportamento** | 🟢 Pacifico: gracchia e vola via |
+| **Biomi** | [Taiga](/wiki/bioma-taiga), [Brughiera](/wiki/bioma-brughiera), [Terre dei Morti](/wiki/bioma-terre-dei-morti), [isole](/wiki/bioma-isole) maledette, cimiteri e campi di battaglia |
+| **Quando** | Giorno e crepuscolo; a stormi di 3–8, di **2–5** nelle Terre dei Morti e sulle isole maledette (**deciso da Aruto, 26/12/2026**) |
+| **Comportamento** | 🟢 Pacifico e schivo: gracchia e scappa da chi si avvicina (vedi [Fuga, angolo e paura](/wiki/animali#fuga-angolo-e-paura)) |
 | **Pericolo** | Nessuno |
 | **HP** | 7 |
 | **Domabile** | Sì, da 0.0 (1 slot); la skill accorcia solo il tempo |
