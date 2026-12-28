@@ -96,7 +96,7 @@ Dettagli in [Animali](/wiki/animali), [Elementali](/wiki/mostri-elementali) e [M
 - La sabbia rossa crolla se scavata da sotto, e le pareti nascondono le gallerie delle vecchie miniere, con pozzi verticali e travi marce.
 - L'oro attira briganti e [player killer](/wiki/player-killer-e-redenzione): non tornare da solo con le borse piene.
 
-> 💡 I canyon rossi sono il posto migliore per l'oro: qui le vene di [Gold](/wiki/minerale-gold) affiorano nelle pareti, ma per estrarle serve comunque [Mining](/wiki/skill-mining) 85. Cambia la profondità, non la difficoltà.
+> 💡 I canyon rossi sono il posto migliore per l'oro: qui le vene di [Gold](/wiki/minerale-gold) affiorano nelle pareti, senza bisogno di scendere in profondità. Come ogni minerale, l'oro si scava da [Mining](/wiki/skill-mining) 0.0.
 
 ---
 

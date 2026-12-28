@@ -435,7 +435,7 @@ Come in Ultima Online, le **mappe del tesoro** arrivano dai bottini: forzieri di
 | 5 | Con malizia (Deviously) | 85 | 90 | Signori dei lich, demoni, gargoyle di pietra | Tempio sommerso, fortezze di ghiaccio, navi fantasma |
 | 6 | Con ingegno (Ingeniously) | 95 | 99 | Demoni, titani, draghi | Città sommersa, templi demoniaci |
 
-1. **Decifra** la mappa con Cartography: se fallisci puoi riprovare. Decifrata, mostra il terreno intorno al punto e una croce.
+1. **Decifra** la mappa con [Cartography](/wiki/skill-cartography): riesce sempre, da skill 0.0, e la skill accorcia il lavoro. Decifrata, mostra il terreno intorno al punto e una croce.
 2. **Raggiungi** il punto e **scava** con una pala o un piccone: il forziere compare solo quando chi ha la mappa decifrata scava nel punto giusto, a qualche blocco di profondità e a volte nella roccia ([Mining](/wiki/skill-mining)). Così nemmeno chi conosce il seme del server può trovarlo prima.
 3. Appena il forziere affiora compaiono i **guardiani**.
 4. Dal livello 2 il forziere ha **trappole**: trovale con [Detect Hidden](/wiki/skill-detect-hidden), disinnescale con [Remove Trap](/wiki/skill-remove-trap), poi aprilo con Lockpicking.

@@ -78,7 +78,6 @@ Vedi [Scuoiare e smembrare](/wiki/scuoiare-e-smembrare). Le quantità sono fisse
 ## 💡 Consigli
 
 - Un uccello domato in gabbia o voliera lascia cadere piume ogni giorno: comodo per gli arcieri che non vogliono cacciare.
-- Le piume colorate escono più spesso dagli uccelli della [giungla](/wiki/bioma-giungla) e delle [isole](/wiki/bioma-isole).
 
 ---
 

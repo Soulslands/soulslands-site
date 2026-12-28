@@ -53,7 +53,7 @@ Un ragno domato si può mungere; le ragnatele dei nidi si raccolgono senza uccid
 
 ## 🔪 Da morto
 
-Vedi [Scuoiare e smembrare](/wiki/scuoiare-e-smembrare): servono 65 di [Tailoring](/wiki/skill-tailoring) per lavorare il cuoio Spined.
+Vedi [Scuoiare e smembrare](/wiki/scuoiare-e-smembrare). Il [cuoio Spined](/wiki/cuoio-spined) si lavora da [Tailoring](/wiki/skill-tailoring) 0.0.
 
 | Materiale | ID oggetto | Quantità | Strumento |
 | ----------- | ------------ | ---------- | ----------- |
