@@ -11,7 +11,7 @@ visibility: Pubblica
 
 ## 📜 Panoramica
 
-L'Esploratore è il cercatore di tesori e segreti: un avventuriero versatile specializzato nel trovare ciò che gli altri non trovano. Questa build combina Cartography per decifrare le mappe del tesoro, Lockpicking per aprire forzieri e porte chiuse, e Detect Hidden per individuare trappole e nemici nascosti. La Magery fornisce mobilità (Recall, Gate Travel) e difesa, Mining ti permette di scavare i tesori una volta trovato il luogo, e Tracking ti guida verso creature e giocatori. Non sei un combattente di prima linea: sei quello che trova il bottino di cui gli altri ignorano persino l'esistenza.
+L'Esploratore è il cercatore di tesori e segreti: un avventuriero versatile specializzato nel trovare ciò che gli altri non trovano. Questa build combina Cartography per decifrare le mappe del tesoro, Lockpicking per aprire forzieri e porte chiuse, e Detect Hidden per individuare trappole e nemici nascosti. La Magery fornisce mobilità (Recall, Gate Travel) e difesa, Mining ti fa scavare più in fretta i tesori una volta trovato il luogo, e Tracking ti guida verso creature e giocatori. Non sei un combattente di prima linea: sei quello che trova il bottino di cui gli altri ignorano persino l'esistenza.
 
 ## 🎯 Skill di classe
 
@@ -61,7 +61,7 @@ Totale:        700
 
 L'Esploratore vive per la caccia al tesoro. Il ciclo di gioco è semplice ma avvincente: ottieni una mappa del tesoro, la decifri con Cartography, raggiungi il luogo con Recall, scavi con Mining fino al forziere, usi Detect Hidden per trovare le trappole, Lockpicking per aprirlo e raccogli il bottino. Ogni mappa è un'avventura.
 
-Cartography è il cuore della build. Senza questa skill non puoi decifrare le mappe del tesoro, che portano ad alcuni dei migliori bottini del gioco. Le mappe di livello alto richiedono Cartography al massimo e conducono a forzieri con oggetti magici, oro e gemme rare.
+Cartography è il cuore della build. Chiunque può decifrare una mappa del tesoro, da skill 0.0, ma tu lo fai in molto meno tempo. Le mappe portano ad alcuni dei migliori bottini del gioco: quelle di livello alto conducono a forzieri con oggetti magici, oro e gemme rare.
 
 Lockpicking apre ciò che gli altri devono lasciare chiuso. Forzieri nei dungeon, porte segrete, contenitori magici: tutto diventa accessibile. Insieme a Detect Hidden per le trappole, sei il miglior scassinatore del gioco.
 
@@ -73,7 +73,7 @@ La Magery fornisce tutto il supporto di cui hai bisogno: Recall per viaggiare al
 
 - **Un mondo che non finisce**: Soulslands si genera man mano che lo si esplora, quindi c'è sempre una regione che nessuno ha ancora visto. L'Esploratore è il primo ad arrivarci (vedi [Mondo](/wiki/mondo) e [Biomi](/wiki/biomi)).
 - **Mappe del tesoro a coordinate**: non esiste una mappa fissa del mondo: ogni mappa del tesoro indica un punto preciso del mondo generato, che può trovarsi in qualsiasi bioma, su un'isola in mezzo all'[oceano](/wiki/oceani) o sotto una montagna.
-- **Scavare davvero**: il forziere è sepolto nel terreno a blocchi. Mining ti serve per scavare fino a raggiungerlo, a volte attraverso pietra e roccia.
+- **Scavare davvero**: il forziere è sepolto nel terreno a blocchi. Con Mining alta ci arrivi con meno colpi, a volte attraverso pietra e roccia.
 - **Grotte e sottosuolo**: Tracking e Detect Hidden sono preziosi nelle [grotte](/wiki/grotte-e-sottosuolo) generate proceduralmente, piene di passaggi nascosti e creature in agguato.
 - **Rune e cartografia per la gilda**: un Esploratore che segna rune verso giacimenti, rovine e territori liberi è una risorsa preziosa per la conquista dei territori (vedi [Gilde](/wiki/gilde)).
 
@@ -97,7 +97,7 @@ La Magery fornisce tutto il supporto di cui hai bisogno: Recall per viaggiare al
 ## ❓ FAQ
 
 **D: Perché Mining invece di un'altra skill?**
-R: Mining serve per scavare i forzieri del tesoro dal terreno. Senza Mining non puoi completare le mappe del tesoro: per questa build è una skill obbligatoria.
+R: Perché ogni tesoro va scavato dal terreno. Chiunque può farlo, da Mining 0.0, ma a 100.0 bastano la metà dei colpi: chi vive di mappe risparmia molto tempo.
 
 **D: Posso combattere con questa build?**
 R: Il combattimento non è il tuo forte. Hai la Magery per difenderti e Magic Resist per proteggerti, ma nessuna skill offensiva dedicata. Evita gli scontri diretti e usa Invisibility per fuggire.

@@ -41,7 +41,7 @@ Un gioiello **semplice** si costruisce con [Tinkering](/wiki/skill-tinkering) us
 | Tormalina | Tourmaline | Grotte nelle montagne |
 | Diamante | Diamond | Rarissimo, le profondità più estreme |
 
-Le gemme si ottengono spaccando con il piccone i blocchi di minerale, che le contengono nelle grotte indicate (la skill [Mining](/wiki/skill-mining) rende più rapido lo scavo), oppure dal bottino fisso di creature rare e boss ([mostri](/wiki/mostri)). Vedi [Grotte e sottosuolo](/wiki/grotte-e-sottosuolo).
+Le gemme arrivano, con una versione successiva alla 0.2.0, nell'elenco fisso dei forzieri di alcune [strutture](/wiki/strutture) e nel bottino fisso di creature rare e boss ([mostri](/wiki/mostri)). Una vena di minerale non ne dà mai: niente si trova per caso (**deciso da Aruto, 27/10/2026**). I luoghi della tabella sono un'idea di partenza: se le gemme si potranno anche scavare, e come, non è ancora deciso.
 
 ---
 

@@ -69,7 +69,7 @@ Mana esaurito           → barriere spente
 | 💙 **Zaffiro** | 10 | Equivalente al rubino |
 | 🟡 **Ambra** | 5 | Gemma base, economica |
 
-Le gemme si trovano scavando nelle profondità del mondo, nei bottini dei mostri o dai mercanti (vedi [Grotte e sottosuolo](/wiki/grotte-e-sottosuolo)).
+Le gemme si trovano nei forzieri, nei bottini dei mostri o dai mercanti (vedi [Gioielli](/wiki/gioielli#gioielli-comuni-e-gemme)).
 
 ### Esempi di capacità
 

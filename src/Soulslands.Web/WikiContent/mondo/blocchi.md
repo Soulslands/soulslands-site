@@ -90,7 +90,7 @@ Si scavano con la **pala** (circa 0,3 secondi) o a mani nude (tre volte più pia
 | `dead_soil` | Terra morta | [Terre dei Morti](/wiki/bioma-terre-dei-morti) | Terra morta | Grigia e sterile: non ci cresce nulla di vivo |
 | `shadow_soil` | Terra d'ombra | [Lande d'Ombra](/wiki/bioma-lande-d-ombra) | Terra d'ombra | Assorbe la luce: le torce illuminano meno |
 | `coarse_dirt` | Terra grossolana | [Savana](/wiki/bioma-savana), cime delle mesa nei [canyon rossi](/wiki/bioma-canyon-rossi), radure della [taiga](/wiki/bioma-taiga) | Terra grossolana | Terra sassosa e povera: l'erba non ci si diffonde. Zappata torna terra |
-| `rooted_dirt` | Terra con radici | Sotto le grandi querce della [foresta profonda](/wiki/bioma-foresta-profonda) e della [giungla](/wiki/bioma-giungla), sopra le [grotte di muschio](/wiki/grotte-e-sottosuolo) | Terra, a volte radici | Dal lato di sotto pendono radici (`hanging_roots`) |
+| `rooted_dirt` | Terra con radici | Sotto le grandi querce della [foresta profonda](/wiki/bioma-foresta-profonda) e della [giungla](/wiki/bioma-giungla), sopra le [grotte di muschio](/wiki/grotte-e-sottosuolo) | Terra | Dal lato di sotto pendono radici (`hanging_roots`) |
 | `frozen_dirt` | Terra gelata | Sotto la neve della [tundra](/wiki/bioma-tundra), delle vette innevate e delle isole ghiacciate | Terra gelata | Permafrost duro come la pietra: si scava con il piccone (1 secondo); senza piccone non lascia nulla. Vicino a un fuoco torna terra |
 | `jungle_soil` | Terriccio rosso | [Giungla](/wiki/bioma-giungla), isole tropicali | Terra | Terra rossa e grassa sotto il sottobosco; ci crescono bene ginseng e bambù |
 | `enchanted_grass` | Erba incantata | [Foresta incantata](/wiki/bioma-foresta-incantata) | Terra | Erba verde-argento che di notte brilla appena (luce 3); si diffonde solo nella foresta incantata o vicino ai cristalli di mana |
@@ -118,7 +118,7 @@ Si scavano con la **pala** (circa 0,3 secondi) o a mani nude (tre volte più pia
 | `glacier_ice` | Ghiaccio di ghiacciaio | Ghiacciai delle vette, mari ghiacciati | Piccone | Ghiaccio di ghiacciaio | Azzurro, durissimo, il più scivoloso. Opaco; senza piccone non lascia nulla |
 | `powder_snow` | Neve farinosa | Conche della tundra, vette innevate, crepacci dei ghiacciai | Pala | Nulla (si raccoglie con il secchio) | Non regge il peso: chi ci cammina sopra affonda e prende danno da freddo. Sembra neve normale |
 | `icicle` | Ghiacciolo | Soffitti delle [grotte di ghiaccio](/wiki/grotte-e-sottosuolo), sotto le sporgenze di tundra e vette | Piccone o mani | Nulla | Come la stalattite, cade su chi passa sotto se si rompe il blocco che lo regge |
-| `ice_crystal` | Cristallo di ghiaccio | Grappoli nelle grotte di ghiaccio e nelle grotte di cristallo sotto la tundra | Piccone, serve Mining 50 | Frammenti di cristallo di ghiaccio | Luce 4; reagente per l'alchimia del freddo |
+| `ice_crystal` | Cristallo di ghiaccio | Grappoli nelle grotte di ghiaccio e nelle grotte di cristallo sotto la tundra | Piccone | Frammenti di cristallo di ghiaccio | Luce 4; reagente per l'alchimia del freddo |
 
 ---
 
@@ -130,8 +130,8 @@ Si scavano con la **pala**. Sabbia e ghiaia **cadono** se manca il blocco sotto.
 |----|------|---------------|-------------|------|
 | `sand` | Sabbia | [Deserto](/wiki/bioma-deserto), [coste](/wiki/bioma-coste), fondali | Sabbia | Si fonde in **vetro** |
 | `red_sand` | Sabbia rossa | Canyon rossi, [savana](/wiki/bioma-savana) arida | Sabbia rossa | Vetro ambrato |
-| `black_sand` | Sabbia nera | Spiagge vulcaniche, isole vulcaniche | Sabbia nera | Vetro scuro; a volte contiene ossidiana |
-| `gravel` | Ghiaia | Fiumi, montagne, fondali | Ghiaia, a volte selce | Setacciata può dare un po' di minerale e qualche gemma |
+| `black_sand` | Sabbia nera | Spiagge vulcaniche, isole vulcaniche | Sabbia nera | Vetro scuro |
+| `gravel` | Ghiaia | Fiumi, montagne, fondali | Ghiaia | Dà sempre ghiaia: la selce si fa con una ricetta, 3 ghiaia per 1 selce (vedi [Attrezzi](/wiki/attrezzi)) |
 | `sandstone` | Arenaria | Sotto la sabbia del deserto | Arenaria | Si scava con il piccone (1 secondo); senza piccone non lascia nulla |
 | `red_sandstone` | Arenaria rossa | Pareti dei canyon rossi | Arenaria rossa | Si scava con il piccone (1 secondo); senza piccone non lascia nulla |
 | `volcanic_ash` | Cenere vulcanica | [Terre vulcaniche](/wiki/bioma-terre-vulcaniche), isole vulcaniche, bordi delle caverne di lava | Cenere vulcanica | Grigio scuro, cade come la sabbia. Con la calce fa una malta che indurisce anche sott'acqua |
@@ -182,7 +182,7 @@ Tra uno strato e l'altro c'è una **fascia di passaggio** di qualche blocco dove
 | `dripstone` | Roccia stillante | [Grotte di stalattiti](/wiki/grotte-e-sottosuolo) | 1,5 s | Decorativa |
 | `stalactite` | Stalattite | Soffitti delle grotte | 0,5 s | Cade su chi passa sotto se si rompe il blocco che la regge |
 | `stalagmite` | Stalagmite | Pavimenti delle grotte | 0,5 s | Fa danno a chi ci cade sopra |
-| `mana_crystal` | Cristallo di mana | [Grotte di cristallo](/wiki/grotte-e-sottosuolo) | 2 s, serve Mining 60 | Emette luce 10; frammenti per incantesimi e Imbuing |
+| `mana_crystal` | Cristallo di mana | [Grotte di cristallo](/wiki/grotte-e-sottosuolo) | 2 s | Emette luce 10; frammenti per incantesimi e Imbuing |
 | `coral_stone` | Pietra corallina | Fondali delle [barriere coralline](/wiki/oceani) | 1,2 s | Blocchi bianchi e porosi |
 | `diorite` | Diorite | Sacche nella pietra sopra Y 0, [montagne](/wiki/bioma-montagne), isole rocciose | 1,5 s | Pietra bianca screziata di nero per pavimenti e decorazioni |
 | `andesite` | Andesite | Sacche nella pietra sopra Y 0, montagne, margini delle terre vulcaniche | 1,5 s | Pietra grigia compatta per strade e muri |
@@ -193,7 +193,7 @@ Tra uno strato e l'altro c'è una **fascia di passaggio** di qualche blocco dove
 | `rock_salt` | Salgemma | Distese di sale del [deserto](/wiki/bioma-deserto), sacche sotto deserto e coste | 1 s | Sale per conservare e cucinare ([Cooking](/wiki/skill-cooking)) |
 | `fulgurite` | Folgorite | Deserto e spiagge, dove è caduto un fulmine | 0,5 s | Vetro naturale: lascia frammenti di vetro |
 | `bone_block` | Blocco d'ossa | Ossa sepolte nelle [Terre dei Morti](/wiki/bioma-terre-dei-morti), fossili nel deserto e nei canyon rossi | 1 s | Lascia ossa e farina d'ossa (fertilizzante) |
-| `shadow_crystal` | Cristallo d'ombra | [Lande d'Ombra](/wiki/bioma-lande-d-ombra), intorno alle voragini e nelle vene di pietra d'ombra | 3 s, serve Mining 80 | Cristallo nero che, come la pietra d'ombra, accorcia la luce intorno a sé; frammenti d'ombra per gli incantesimi oscuri |
+| `shadow_crystal` | Cristallo d'ombra | [Lande d'Ombra](/wiki/bioma-lande-d-ombra), intorno alle voragini e nelle vene di pietra d'ombra | 3 s | Cristallo nero che, come la pietra d'ombra, accorcia la luce intorno a sé; frammenti d'ombra per gli incantesimi oscuri |
 
 ---
 
@@ -224,42 +224,42 @@ Quattro gas sono blocchi che si attraversano come l'aria, ma tolgono il respiro:
 
 ## 💎 Minerali grezzi
 
-Ogni [minerale](/wiki/minerali) di Soulslands si trova nel mondo come blocco **vena** (`<nome>_vein`, per esempio "Vena di ferro" `iron_vein`), incastonato nella roccia in gruppi di più blocchi. La vena e il minerale sono due cose diverse, come in Minecraft: scavando la vena con il **piccone** si ottiene l'oggetto **minerale** (`<nome>_ore`, "Minerale di ferro" `iron_ore`), da fondere in lingotti alla forgia. Oggi scavare dà sempre il minerale e la vena intera si prende solo in modalità creativa; più avanti i **Cunei da cava** (vedi [Attrezzi](/wiki/attrezzi)) permetteranno anche in sopravvivenza di raccogliere la vena intera (**Deciso da Aruto, 11/11/2026**). L'aspetto della vena si adatta alla roccia dello strato in cui si trova, ma l'id resta lo stesso; nell'interfaccia (tavolozza creativa, inventario) la vena si vede come un piccolo blocco, il minerale con la sua icona.
+Ogni [minerale](/wiki/minerali) di Soulslands si trova nel mondo come blocco **vena** (`<nome>_vein`, per esempio "Vena di ferro" `iron_vein`), incastonato nella roccia in gruppi di più blocchi. La vena e il minerale sono due cose diverse, come in Minecraft: scavando la vena con il **piccone** si ottiene l'oggetto **minerale** (`<nome>_ore`, "Minerale di ferro" `iron_ore`), da fondere in lingotti alla forgia. Oggi scavare dà sempre il minerale e la vena intera si prende solo in modalità creativa; più avanti i **Cunei da cava** (vedi [Attrezzi](/wiki/attrezzi)) permetteranno anche in sopravvivenza di raccogliere la vena intera (**Deciso da Aruto, 11/11/2026**). Ogni vena si scava da [Mining](/wiki/skill-mining) 0.0 (**deciso da Aruto, 28/10/2026**): la skill riduce i colpi, non decide cosa puoi scavare. L'aspetto della vena si adatta alla roccia dello strato in cui si trova, ma l'id resta lo stesso; nell'interfaccia (tavolozza creativa, inventario) la vena si vede come un piccolo blocco, il minerale con la sua icona.
 
-| Id della vena | Minerale | Mining | Profondità tipica |
-|----|----------|--------|-------------------|
-| `iron_vein` | [Iron](/wiki/minerale-iron) | 0 | Ovunque |
-| `rusty_vein` | [Rusty](/wiki/minerale-rusty) | 35 | Superficie – Y 20 |
-| `old_copper_vein` | [Old Copper](/wiki/minerale-old-copper) | 45 | Y 40 – 0 |
-| `steel_vein` | [Steel](/wiki/minerale-steel) | 55 | Y 40 – 0 |
-| `dull_copper_vein` | [Dull Copper](/wiki/minerale-dull-copper) | 65 | Y 10 – -16 |
-| `rose_vein` | [Rose](/wiki/minerale-rose) | 65 | Y 10 – -16 |
-| `shadow_iron_vein` | [Shadow Iron](/wiki/minerale-shadow-iron) | 70 | Y 0 – -20 |
-| `copper_vein` | [Copper](/wiki/minerale-copper) | 75 | Y 0 – -20 |
-| `silver_vein` | [Silver](/wiki/minerale-silver) | 75 | Y 0 – -20 |
-| `bronze_vein` | [Bronze](/wiki/minerale-bronze) | 80 | Y -16 – -32 |
-| `orialco_vein` | [Orialco](/wiki/minerale-orialco) | 80 | Y -16 – -32 |
-| `gold_vein` | [Gold](/wiki/minerale-gold) | 85 | Y -16 – -32 |
-| `blood_rock_vein` | [Blood Rock](/wiki/minerale-blood-rock) | 85 | Y -20 – -32, vicino alla lava |
-| `agapite_vein` | [Agapite](/wiki/minerale-agapite) | 90 | Y -24 – -40 |
-| `mytheril_vein` | [Mytheril](/wiki/minerale-mytheril) | 90 | Y -32 – -48 |
-| `verite_vein` | [Verite](/wiki/minerale-verite) | 95 | Y -32 – -48 |
-| `black_rock_vein` | [Black Rock](/wiki/minerale-black-rock) | 95 | Y -32 – -48 |
-| `titanium_vein` | [Titanio](/wiki/minerale-titanio) | 97 | Y -36 – -55 |
-| `valorite_vein` | [Valorite](/wiki/minerale-valorite) | 99 | Y -40 – -55 |
-| `cobalt_vein` | [Cobalto](/wiki/minerale-cobalto) | 99 | Y -48 – -64 |
-| `demonic_vein` | [Demonic](/wiki/minerale-demonic) | 100 | Y -50 – -64 |
+| Id della vena | Minerale | Profondità tipica |
+|----|----------|-------------------|
+| `iron_vein` | [Iron](/wiki/minerale-iron) | Ovunque |
+| `rusty_vein` | [Rusty](/wiki/minerale-rusty) | Superficie – Y 20 |
+| `old_copper_vein` | [Old Copper](/wiki/minerale-old-copper) | Y 40 – 0 |
+| `steel_vein` | [Steel](/wiki/minerale-steel) | Y 40 – 0 |
+| `dull_copper_vein` | [Dull Copper](/wiki/minerale-dull-copper) | Y 10 – -16 |
+| `rose_vein` | [Rose](/wiki/minerale-rose) | Y 10 – -16 |
+| `shadow_iron_vein` | [Shadow Iron](/wiki/minerale-shadow-iron) | Y 0 – -20 |
+| `copper_vein` | [Copper](/wiki/minerale-copper) | Y 0 – -20 |
+| `silver_vein` | [Silver](/wiki/minerale-silver) | Y 0 – -20 |
+| `bronze_vein` | [Bronze](/wiki/minerale-bronze) | Y -16 – -32 |
+| `orialco_vein` | [Orialco](/wiki/minerale-orialco) | Y -16 – -32 |
+| `gold_vein` | [Gold](/wiki/minerale-gold) | Y -16 – -32 |
+| `blood_rock_vein` | [Blood Rock](/wiki/minerale-blood-rock) | Y -20 – -32, vicino alla lava |
+| `agapite_vein` | [Agapite](/wiki/minerale-agapite) | Y -24 – -40 |
+| `mytheril_vein` | [Mytheril](/wiki/minerale-mytheril) | Y -32 – -48 |
+| `verite_vein` | [Verite](/wiki/minerale-verite) | Y -32 – -48 |
+| `black_rock_vein` | [Black Rock](/wiki/minerale-black-rock) | Y -32 – -48 |
+| `titanium_vein` | [Titanio](/wiki/minerale-titanio) | Y -36 – -55 |
+| `valorite_vein` | [Valorite](/wiki/minerale-valorite) | Y -40 – -55 |
+| `cobalt_vein` | [Cobalto](/wiki/minerale-cobalto) | Y -48 – -64 |
+| `demonic_vein` | [Demonic](/wiki/minerale-demonic) | Y -50 – -64 |
 
 Oltre ai metalli ci sono due minerali non metallici, nuovi rispetto a Cursed Souls:
 
-| Id della vena | Nome | Mining | Dove | Uso |
-|----|------|--------|------|-----|
-| `coal_vein` | Carbone | 0 | Y 100 – 0, comunissimo | Combustibile per forge, forni e torce. In alternativa si usa il carbone di legna o la torba |
-| `sulfur_vein` | Zolfo | 40 | Terre vulcaniche e vicino ai laghi di lava | Con il piccone il minerale e **2 ceneri sulfuree**, per Alchemy e Magery; polvere nera |
+| Id della vena | Nome | Dove | Uso |
+|----|------|------|-----|
+| `coal_vein` | Carbone | Y 100 – 0, comunissimo | Combustibile per forge, forni e torce. In alternativa si usa il carbone di legna o la torba |
+| `sulfur_vein` | Zolfo | Terre vulcaniche e vicino ai laghi di lava | Con il piccone il minerale e **2 ceneri sulfuree**, per Alchemy e Magery; polvere nera |
 
 > 💡 Con questi 23 blocchi il catalogo dei minerali è completo: ogni minerale che il gioco conosce ha il suo blocco nel mondo. Cristalli di mana, di ghiaccio e d'ombra e il salgemma non sono minerali da fondere e stanno con le rocce.
 
-> 💎 **Gemme**: come in Ultima Online, scavando qualsiasi vena si può trovare per caso una gemma (ambra, ametista, citrino, tormalina, smeraldo, zaffiro, rubino, zaffiro stellato, diamante). Sono oggetti, non blocchi; le più preziose escono solo negli strati profondi e con Mining alto.
+> 💎 **Gemme** (ambra, ametista, citrino, tormalina, smeraldo, zaffiro, rubino, zaffiro stellato, diamante): sono oggetti, non blocchi. In Soulslands niente si trova per caso (**deciso da Aruto, 27/10/2026**), quindi, a differenza di Ultima Online, scavando una vena non esce mai una gemma. Alcune arrivano, con una versione successiva alla 0.2.0, nell'elenco fisso dei [forzieri](/wiki/strutture). Se si potranno anche scavare, e come, non è ancora deciso.
 
 ---
 

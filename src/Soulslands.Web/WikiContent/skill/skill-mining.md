@@ -24,7 +24,7 @@ visibility: Pubblica
 
 ## 📜 Cosa fa
 
-**Mining** estrae **minerali, pietra e gemme** dalla roccia e fonde i minerali in **lingotti** nella forgia. È la base dell'economia del metallo: senza minatori non esistono armi né armature in metallo.
+**Mining** estrae **minerali e pietra** dalla roccia e fonde i minerali in **lingotti** nella forgia. È la base dell'economia del metallo: senza minatori non esistono armi né armature in metallo.
 
 Nessun minerale richiede un livello minimo di Mining (**Deciso da Aruto, 28/10/2026**): da skill 0.0 scavi e fondi qualsiasi minerale. La skill, insieme al materiale del piccone, decide solo **quanti colpi** servono: colpi = colpi del piccone × (1 − skill/200), mai meno di 1. Il piccone di pietra ne vale 10, uno di Iron 8, uno di un minerale di livello 4 ne vale 4 (vedi [Attrezzi](/wiki/attrezzi) e [Minerali](/wiki/minerali)). Ogni minerale insegna a qualsiasi livello di Mining, e uno più duro insegna di più. I gruppi, dal più comune al più raro:
 
@@ -43,7 +43,7 @@ Le proprietà di ogni minerale sulle armature sono in [Materiali delle armature:
 In Soulslands Mining è letteralmente **scavare**. Il mondo è fatto di blocchi e i minerali sono **blocchi di minerale** incastonati nella roccia:
 - Colpisci un blocco di minerale con il piccone finché non si rompe: ottieni il minerale grezzo e il blocco sparisce dal mondo, lasciando un vuoto che puoi usare come galleria.
 - **Più scendi in profondità, più i minerali sono rari**: il ferro e il ferro arrugginito si trovano vicino alla superficie e nelle pareti delle colline, i minerali medi nelle grotte, quelli alti e top nel sottosuolo profondo e in alcuni biomi particolari (vulcanici, ghiacciati, maledetti). Dettagli in [Minerali](/wiki/minerali) e [Grotte e sottosuolo](/wiki/grotte-e-sottosuolo).
-- Il blocco di minerale rilascia sempre il suo minerale, a qualsiasi skill.
+- Il blocco di minerale rilascia sempre il suo minerale, a qualsiasi skill, e nient'altro per caso: nessuna gemma a sorpresa.
 - La **pietra** comune estratta serve da materiale da costruzione ed è la skill secondaria per le strutture in pietra di [Architecture](/wiki/skill-architecture).
 - Attenzione: scavare apre **grotte**, falde d'acqua e sacche di lava, e nel buio delle profondità vivono creature pericolose.
 

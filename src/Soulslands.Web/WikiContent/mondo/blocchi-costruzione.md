@@ -63,7 +63,7 @@ I **blocchi strutturali** (assi, scale, porte, staccionate di legno) hanno invec
 
 ## 🛠️ Chi li crea
 
-Chiunque può **piazzare** e **rompere** un blocco comune. Per **crearlo** serve la skill giusta, con lo strumento e la stazione indicati in [Attrezzi](/wiki/attrezzi).
+Chiunque può **piazzare** e **rompere** un blocco comune. Per **crearlo** servono i materiali, lo strumento e la stazione indicati in [Attrezzi](/wiki/attrezzi). Nessuna ricetta chiede un livello: la skill della tabella accorcia solo il lavoro.
 
 | Famiglia | Skill | Materia prima | Dove si lavora |
 |----------|-------|---------------|----------------|
@@ -161,7 +161,7 @@ Le assi si ricavano dai tronchi al banco da lavoro con [Carpentry](/wiki/skill-c
 
 - **Trave**: legno squadrato con le venature lungo l'asse, verticale o orizzontale. È lo scheletro delle case a graticcio, con l'intonaco tra una trave e l'altra.
 - I **tronchi** (`oak_log`, `spruce_log`, `palm_log`...) si piazzano anche interi: le capanne di tronchi della taiga sono fatte così.
-- Per lavorare un legno pregiato serve Carpentry allo stesso livello del suo [Lumberjacking](/wiki/legni#tabella-comparativa): Quercia 65.0, Frassino 80.0, Tasso 95.0, i tre rari 100.0.
+- Ogni [legno](/wiki/legni), anche il più pregiato, si taglia e si lavora da skill 0.0 (**deciso da Aruto, 28/10/2026**): Lumberjacking e Carpentry rendono solo più rapido il lavoro.
 - Porte e botole si aprono a mano e si chiudono a chiave con una serratura (vedi [Porte, finestre e passaggi](#porte-finestre-e-passaggi)).
 
 ---
@@ -172,7 +172,7 @@ I tetti si fanno con le **scale** e le **lastre** del materiale scelto. Questi m
 
 | Materiale | Blocco | Scala | Lastra | Skill | Dove si vede |
 |-----------|--------|-------|--------|-------|--------------|
-| Paglia | `thatch` | `thatch_stairs` | `thatch_slab` | Carpentry (livello basso), dalla paglia del grano | Pianure, villaggi, fattorie. Brucia! |
+| Paglia | `thatch` | `thatch_stairs` | `thatch_slab` | Carpentry, dalla paglia del grano | Pianure, villaggi, fattorie. Brucia! |
 | Coppi di argilla | `clay_roof_tiles` | `clay_roof_tile_stairs` | `clay_roof_tile_slab` | Architecture, alla fornace | Città, savana, coste calde |
 | Tegole di ardesia | `slate_roof_tiles` | `slate_roof_tile_stairs` | `slate_roof_tile_slab` | Mining, al banco da scalpellino | Montagna, brughiera, città del nord |
 | Scandole di legno | `wooden_shingles` | `wooden_shingle_stairs` | `wooden_shingle_slab` | Carpentry | Taiga, capanne, campi dei taglialegna |
