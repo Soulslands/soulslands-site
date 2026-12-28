@@ -34,7 +34,7 @@ Preghiere tipiche:
 - **Divine Fury**: più velocità e danno per un breve periodo.
 - **Enemy of One**: più danno contro un tipo di creatura.
 - **Holy Light**: luce sacra che ferisce i nemici vicini.
-- **Noble Sacrifice**: riporta in vita gli alleati vicini sacrificando la propria salute.
+- **Noble Sacrifice**: riporta in vita gli alleati vicini sacrificando la propria salute. Chi accetta mentre sta sopra il suo corpo si rialza con le sue cose addosso (**deciso da Aruto, 27/12/2026**; non ancora nel gioco, vedi [Sopra il tuo corpo](/wiki/morte-e-fantasmi#sopra-il-tuo-corpo)).
 - **Remove Curse**: rimuove le maledizioni.
 - **Sacred Journey**: viaggio sacro verso un luogo segnato.
 

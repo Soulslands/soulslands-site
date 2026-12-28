@@ -69,7 +69,7 @@ Le specie sono descritte in [Alberi](/wiki/alberi), i legni in [Legni](/wiki/leg
 
 ## ⚠️ Pericoli
 
-- Nessun santuario: chi muore qui deve tornare da fantasma per lunghissimi tratti o affidarsi a un [Chierico](/wiki/classe-chierico) del gruppo.
+- Nessun santuario: un fantasma ne raggiunge uno solo fino a circa 400 blocchi dal suo corpo (vedi [Lontano dal tuo corpo](/wiki/morte-e-fantasmi#lontano-dal-tuo-corpo)). Chi muore qui di solito ha lo spawn, o un [Chierico](/wiki/classe-chierico) nel gruppo.
 - È il territorio di caccia preferito dei gruppi di [player killer](/wiki/player-killer-e-redenzione).
 
 > 💡 Qui si trovano le fonti del [cuoio Balron](/wiki/cuoio-balron) e del [cuoio Wyrm](/wiki/cuoio-wyrm), le due pelli migliori del gioco.

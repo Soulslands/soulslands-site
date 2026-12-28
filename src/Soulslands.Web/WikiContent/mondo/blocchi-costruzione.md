@@ -138,10 +138,10 @@ I nomi in `_bricks` perdono la *s* (`marble_bricks` → `marble_brick_stairs`), 
 |----|------|---------|-------|-------|------|
 | `bricks` | Mattoni | `clay` cotta nella fornace | Architecture | `brick_stairs`, `brick_slab`, `brick_wall` | Rossi, il muro classico delle città |
 | `terracotta` | Terracotta | `red_clay` cotta | Architecture | `terracotta_stairs`, `terracotta_slab`, `terracotta_wall` | Arancione; si tinge con le tinture. Villaggi della savana |
-| `mud_bricks` | Mattoni crudi | `mud` seccato al sole | Nessuna | `mud_brick_stairs`, `mud_brick_slab`, `mud_brick_wall` | Villaggi della savana e delle paludi, oasi |
+| `mud_bricks` | Mattoni crudi | `mud` seccato al sole | Mining | `mud_brick_stairs`, `mud_brick_slab`, `mud_brick_wall` | Villaggi della savana e delle paludi, oasi |
 | `plaster` | Intonaco | Calce di `limestone` e sabbia | Architecture | — | Muro bianco liscio, tra le travi delle case a graticcio |
 | `ice_bricks` | Mattoni di ghiaccio | `packed_ice` | Mining | `ice_brick_stairs`, `ice_brick_slab`, `ice_brick_wall` | Non si sciolgono; fortezze di ghiaccio |
-| `snow_bricks` | Mattoni di neve | `snow` | Nessuna | — | Rifugi di neve; si sciolgono vicino al fuoco |
+| `snow_bricks` | Mattoni di neve | 4 palle di neve | Mining | — | Rifugi di neve; si sciolgono vicino al fuoco |
 
 ---
 
@@ -187,7 +187,7 @@ Un tetto di scale e lastre fa ombra ma lascia la stanza in penombra; solo un tet
 
 Il vetro si fonde dalla sabbia alla fornace con [Tinkering](/wiki/skill-tinkering). Il **pannello** è una lastra sottile in verticale che si unisce ai vicini, come in Minecraft. Il vetro chiaro e i suoi pannelli lasciano passare la luce com'è, il vetro colorato la tinge del suo colore (vedi [Luce attraverso i materiali](/wiki/giorno-e-notte#luce-attraverso-i-materiali)).
 
-**Deciso da Aruto (26/10/2026):** il vetro rotto lascia **schegge di vetro** (`glass_shard`) invece di tornare com'era: ogni blocco di vetro e ogni pannello, chiari, ambrati, scuri o colorati. Un blocco ne dà da **1 a 3**, un pannello da **0 a 1** (una scheggia una volta su due; le quantità sono un dettaglio del PM). Le schegge serviranno come risorsa per i mestieri futuri (fase F7).
+**Deciso da Aruto (26/10/2026):** il vetro rotto lascia **schegge di vetro** (`glass_shard`) invece di tornare com'era: ogni blocco di vetro e ogni pannello, chiari, ambrati, scuri o colorati. Un blocco ne dà sempre **3**, un pannello **nessuna** (è il costo meno il 20%, arrotondato per difetto: la regola di Aruto del 28/10/2026). Ripresi con l'azione di raccolta tornano interi. Una scheggia fa il vetro di una lanterna.
 
 | Id | Nome | Da cosa | Note |
 |----|------|---------|------|
@@ -356,7 +356,7 @@ Le stazioni sono i blocchi accanto ai quali si lavora (vedi [Attrezzi](/wiki/att
 | `station_workbench` | Banco da lavoro | [Carpentry](/wiki/skill-carpentry): assi, mobili, blocchi di legno | Carpentry: 8 tronchi |
 | `station_construction_bench` | Banco da costruzione | Architecture: le strutture rinforzate del [Sistema di costruzioni](/wiki/sistema-costruzioni) | Tinkering o Carpentry |
 | `station_stonecutter` | Banco da scalpellino | Mining: pietra lavorata, tegole di ardesia, statue | Tinkering, lingotti e pietra |
-| `station_kiln` | Fornace | Cuocere argilla in mattoni, coppi e terracotta (Architecture); fondere la sabbia in vetro (Tinkering, Alchemy) | Mining, pietra e argilla |
+| `station_kiln` | Fornace | Cuocere argilla in mattoni, coppi e terracotta (Architecture); fondere la sabbia in vetro (Tinkering, Alchemy) | Mining, con un attrezzo da fabbro: 24 pietrisco e 8 argilla |
 | `station_oven` | Forno | [Cooking](/wiki/skill-cooking): pane, torte | Carpentry: 8 assi e 24 ciottoli |
 | `station_spinning_wheel` | Filatoio | Filare cotone, lino e lana | Carpentry: 20 assi |
 | `station_loom` | Telaio | Tessere la stoffa per [Tailoring](/wiki/skill-tailoring) | Carpentry: 24 assi |
@@ -367,6 +367,8 @@ Le stazioni sono i blocchi accanto ai quali si lavora (vedi [Attrezzi](/wiki/att
 | `station_scribe_desk` | Scrittoio dello scriba | [Inscription](/wiki/skill-inscription): pergamene magiche e libri vuoti | Carpentry: 8 assi e 2 cuoi |
 | `station_fletcher_bench` | Banco da arcaio | Banco di [Bowcraft/Fletching](/wiki/skill-bowcraft-fletching) | Carpentry |
 | `station_tanning_rack` | Telaio per pelli | Decorazione di concerie e capanne di cacciatori | Carpentry |
+
+> 🚧 **La fornace non è ancora nel gioco (versione 0.2.0):** è pronta, con tutto ciò che ci si cuoce. Si accende e brucia come il forno. Un blocco di argilla fa un blocco di mattoni, uno di argilla rossa fa coppi o terracotta, una sabbia fa un vetro, e 6 vetri fanno 16 pannelli. Finché non arriva [Architecture](/wiki/skill-architecture), mattoni, coppi, terracotta e intonaco insegnano [Mining](/wiki/skill-mining). Quantità e tempi sono valori di partenza.
 
 > 🧭 **Stazioni con un davanti.** Dalla versione 0.2.0 forgia, incudine, banco da lavoro, forno, filatoio, telaio e vasca da tintore hanno una forma propria e, tranne la vasca, un davanti che si gira verso chi li piazza. Forgia e forno occupano la cella intera. Le stazioni piazzate prima della 0.2.0 guardano a nord finché non si piazzano di nuovo.
 

@@ -52,10 +52,10 @@ L'idea viene da Minecraft, l'anima da Ultima Online: feudi presidiati dalle guar
 
 - **Quello che è sepolto apposta resta sepolto**: le tombe di un campo di battaglia, i tesori dei pirati, le monete sotto un ometto di pietra.
 - **Tre luoghi si raggiungono solo scavando**: la roccaforte antica, la città perduta e la tana del wyrm antico. Dalla loro prima stanza in poi si cammina.
-- **Sui pendii** (in arrivo) una casa avrà la porta dove il terreno è alla sua altezza, un corridoio il suo pavimento fino alla stanza e una torre una scala che si sale.
-- **Restano poche eccezioni** (in arrivo con le case sui pendii: 10 forzieri su 6.337, misurato da noi su tre terre): alcuni forzieri dei nidi di draghi chiusi in una grotta, delle fortezze di ghiaccio attraversate da una caverna, delle abbazie in rovina e di qualche capanna della strega.
+- **Sui pendii** una casa ha la porta dove il terreno è alla sua altezza, un corridoio il suo pavimento fino alla stanza e una torre una scala che si sale.
+- **Restano poche eccezioni** (10 forzieri su 6.337, misurato da noi su tre terre): alcuni forzieri dei nidi di draghi chiusi in una grotta, delle fortezze di ghiaccio attraversate da una caverna, delle abbazie in rovina e di qualche capanna della strega.
 
-> 🚧 **Non ancora nel gioco (versione 0.2.0):** gli ingressi di piramidi, tombe del deserto, fortezze orchesche, tane, relitti e covi dei pirati sono pronti per la versione successiva; i pendii vengono dopo. Cambiano solo i luoghi in terre non ancora esplorate.
+> 🚧 **Non ancora nel gioco (versione 0.2.0):** gli ingressi di piramidi, tombe del deserto, fortezze orchesche, tane, relitti e covi dei pirati e le case sui pendii sono pronti per la versione successiva. Cambiano solo i luoghi in terre non ancora esplorate.
 
 ---
 
@@ -167,7 +167,7 @@ I santuari sono i punti di resurrezione del mondo: un fantasma che raggiunge l'a
 
 | Struttura e id | Dove | Rarità, dimensione | Cosa offre | Blocchi |
 |----------------|------|--------------------|------------|---------|
-| **Santuario delle virtù** `soulslands:virtue_shrine` | Dentro la zona di guardia di ogni feudo | Uno per feudo; media | Resurrezione, altare delle decime per [Chivalry](/wiki/skill-chivalry), rito della Purificazione dell'Anima ([Player killer e redenzione](/wiki/player-killer-e-redenzione)), **Pedana delle Razze** per i fantasmi (vedi [Razze](/wiki/razze)) | 🔒 |
+| **Santuario delle virtù** `soulslands:virtue_shrine` | Dentro la zona di guardia di ogni feudo | Uno per feudo; media | Resurrezione, altare delle decime per [Chivalry](/wiki/skill-chivalry), rito della Purificazione dell'Anima ([Player killer e redenzione](/wiki/player-killer-e-redenzione)) | 🔒 |
 | **Santuario del crocevia** `soulslands:wayside_shrine` | Lungo le strade dei feudi, ingresso di alcuni dungeon grandi | Non comune; piccola | Resurrezione | 🔒 |
 | **Santuario antico** `soulslands:ancient_shrine` | In cima a rovine lontane, su vette e isole remote; mai nelle Lande d'Ombra | Rara; media | Resurrezione nelle terre selvagge; fuori dal cerchio gli spawn sono normali | 🔒 il cerchio, ⛏️ le rovine |
 | **Santuario del caos** `soulslands:chaos_shrine` | Margini delle [Terre dei Morti](/wiki/bioma-terre-dei-morti), isole maledette; mai vicino a un feudo con guardie | Molto rara; media | Resurrezione per tutti, anche per i fantasmi **rossi** | 🔒 |

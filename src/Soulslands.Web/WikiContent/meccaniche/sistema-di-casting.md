@@ -156,7 +156,7 @@ Il muro si alza **di traverso** rispetto a dove guardi. Posto e direzione sono q
 | **Si attraversa** (*Fire Field* e simili) | Nasce anche sotto di lui e agisce su chiunque, **anche su chi l'ha lanciato**: il fuoco brucia pure te |
 | **Blocca il passaggio** (*Wall of Stone*) | Lascia un **varco** dove si trova un corpo |
 
-**Poison Field** (**deciso da Aruto, 27/12/2026**; in arrivo): chi ci passa prende un po' di danno e resta avvelenato. Chi ci ripassa mentre è ancora avvelenato prende di nuovo danno, meno della prima volta, e il tempo del veleno ricomincia da capo.
+**Poison Field** (**deciso da Aruto, 27/12/2026**; la regola è pronta, l'incantesimo arriva con gli altri campi): chi ci passa prende un po' di danno e resta avvelenato. Chi ci ripassa mentre è ancora avvelenato prende di nuovo danno, meno della prima volta, e il tempo del veleno ricomincia da capo.
 
 **Un campo che paralizza prende ognuno una volta sola** (**deciso dal PM per delega di Aruto, 27/12/2026**): chi ci resta dentro non viene bloccato di nuovo quando si libera, e chi ci entra negli 8 secondi in cui [nessuno può paralizzarlo](#chi-e-paralizzato) non viene bloccato nemmeno dopo. Un campo lanciato di nuovo conta come uno nuovo.
 
@@ -224,6 +224,16 @@ Un combattente con spada e scudo che vuole curarsi: una tacca di rotella sul lib
 > 🚧 **Non ancora nel gioco (versione 0.2.0):** il libro in mano arriva con la magia; il libro delle preghiere nella mano sinistra, con le altre preghiere.
 
 ---
+
+## ⏳ Gli effetti che hai addosso
+
+> 🚧 **Non ancora nel gioco (versione 0.2.0):** pronto, arriva con i primi incantesimi.
+
+- **Una riga sopra la barra rapida** mostra un'immagine per ogni effetto, con il tempo che resta. Una freccia verde in su dice che ti aiuta, una arancione in giù che ti fa male. Con il puntatore sopra leggi che cos'è e quanto dura ancora.
+- La riga ha posto per **dieci** effetti. Se sono di più vedi prima quelli che ti fanno male.
+- **Chi è avvelenato** ha la barra della vita giallo-verde, con una goccia accanto: la tua, quella di un altro giocatore e quella di un animale. Degli altri vedi solo il veleno, non le maledizioni né le benedizioni.
+- **Quando un incantesimo ti toglie o ti dà molto mana** in un colpo solo (più di 20), una freccia compare nel globo del mana.
+- **Con *Night Sight*** nella tua visuale niente è più scuro del livello di luce 8 (valore di partenza). Gli altri non vedono nessuna differenza. Una torcia serve ancora: ridà i colori.
 
 ## 📖 Libro e pergamene
 

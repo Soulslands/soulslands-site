@@ -44,6 +44,8 @@ Soulslands è un gioco **full loot**, come il vecchio Ultima Online: quando un p
 
 La regola del mondo viene prima: con "tieni l'inventario" accesa nemmeno la lava distrugge quello che porti.
 
+**Il full loot vale nei due sensi.** Ciò che hai preso da un corpo è tuo. Ciò che c'è ancora dentro torna al morto, se la magia lo rialza [sopra il suo corpo](/wiki/morte-e-fantasmi#sopra-il-tuo-corpo): il corpo sparisce, anche mentre lo stai frugando (**deciso da Aruto, 27/12/2026**; non ancora nel gioco).
+
 ---
 
 ## 🤚 Chi può saccheggiare
@@ -80,7 +82,7 @@ Vedi [Morte e fantasmi](/wiki/morte-e-fantasmi) per i dettagli.
 - **Equipaggiamento "da battaglia"**: usa pezzi che puoi permetterti di perdere, tieni i migliori per le occasioni giuste.
 - **Banca spesso**: deposita oro e risorse appena puoi.
 - **Viaggia in gruppo**: un party può recuperare il tuo corpo prima dei saccheggiatori.
-- **Chierico nel gruppo**: una resurrezione sul corpo ti permette di recuperare tutto in pochi secondi (vedi [Classe Chierico](/wiki/classe-chierico)).
+- **Chierico nel gruppo**: se ti richiama mentre il tuo fantasma sta sopra il corpo, ti rialzi con le tue cose addosso (**deciso da Aruto, 27/12/2026**; non ancora nel gioco, vedi [Sopra il tuo corpo](/wiki/morte-e-fantasmi#sopra-il-tuo-corpo)).
 - **Insurance non esiste**: in Soulslands non si "assicurano" gli oggetti.
 
 ---
@@ -91,7 +93,7 @@ Vedi [Morte e fantasmi](/wiki/morte-e-fantasmi) per i dettagli.
 R: No, se la perdita è avvenuta secondo le regole del gioco (morte, saccheggio, furto). Solo in caso di bug documentati lo staff può valutare un rimborso (vedi [Regolamento](/wiki/regolamento)).
 
 **D: Se un mostro mi uccide, perdo comunque tutto?**
-R: Il tuo equipaggiamento resta nel corpo: se torni in tempo (o un amico lo recupera) non perdi nulla. I mostri non saccheggiano i corpi.
+R: Il tuo equipaggiamento resta nel corpo per 30 minuti di mondo aperto: se torni in tempo da vivo (o un amico lo recupera) non perdi nulla. I mostri non saccheggiano i corpi.
 
 ---
 
