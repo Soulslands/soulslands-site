@@ -12,7 +12,7 @@ visibility: Pubblica
 
 ## 📜 Descrizione
 
-La lontra è un piccolo predatore dal corpo lungo e snello, con una pelliccia fitta che non si bagna e le zampe palmate. Vive sulle rive dei [fiordi e delle gole](/wiki/bioma-fiordi-e-gole), dove **gioca**: scivola sulle rocce bagnate, si tuffa, rotola nell'acqua. **Nuota molto veloce** e porta a riva i pesci che prende per mangiarli. Non attacca per prima: se disturbata si getta in acqua e sparisce. È una creatura nostra: in Ultima Online non esiste.
+La lontra è un piccolo predatore dal corpo lungo e snello, con una pelliccia fitta che non si bagna e le zampe palmate. Vive sulle rive dei [fiordi e delle gole](/wiki/bioma-fiordi-e-gole), dove **gioca**: scivola sulle rocce bagnate, si tuffa, rotola nell'acqua. **Nuota molto veloce** e porta a riva i pesci che prende per mangiarli. Non attacca mai per prima: **scappa da chi si avvicina** (**deciso da Aruto, 28/12/2026**), si getta in acqua e sparisce. È una creatura nostra: in Ultima Online non esiste.
 
 ---
 
@@ -31,10 +31,14 @@ La lontra è un piccolo predatore dal corpo lungo e snello, con una pelliccia fi
 |------|--------|
 | **Biomi** | [Fiordi e gole](/wiki/bioma-fiordi-e-gole) (sulle rive del fiordo e del fiume della gola) |
 | **Quando** | Di giorno, sulle rive; piccoli gruppi di 2–4 |
-| **Comportamento** | 🟢 Pacifica: gioca e pesca; se disturbata si tuffa e nuota via veloce |
+| **Comportamento** | 🟢 Pacifica e schiva: gioca e pesca; se ti avvicini si tuffa e nuota via veloce |
 | **Pericolo** | ⭐ (non attacca) |
 | **HP** | 20 (stima nostra, come la [marmotta](/wiki/animale-marmotta)) |
 | **Domabile** | Sì, da 0.0 (1 slot); la skill accorcia solo il tempo |
+
+---
+
+> 🚧 **Non ancora nel gioco:** marmotta, lontra, saiga e cervo rosso arrivano insieme. All'inizio la lontra nuota solo in superficie.
 
 ---
 
@@ -55,8 +59,8 @@ Si ottengono smembrando il corpo (vedi [Scuoiare e smembrare](/wiki/scuoiare-e-s
 | Materiale | Uso | Skill |
 |-----------|-----|-------|
 | Pelle grezza | Tagliata con le forbici diventa [cuoio Regular](/wiki/cuoio-regular) | [Tailoring](/wiki/skill-tailoring) |
-| Pelliccia di lontra | Cuoio leggero e caldo: cappucci e fodere | [Tailoring](/wiki/skill-tailoring) |
-| Carne di lontra | Sa di pesce: arrosto e zuppa | [Cooking](/wiki/skill-cooking) |
+| Pelliccia di lontra | Cuoio leggero e caldo: cappucci e fodere. Arriva insieme alla ricetta che la chiede (**deciso da Aruto, 28/12/2026**) | [Tailoring](/wiki/skill-tailoring) |
+| Carne di lontra | Sa di pesce: arrosto; più avanti la zuppa | [Cooking](/wiki/skill-cooking) |
 
 ---
 

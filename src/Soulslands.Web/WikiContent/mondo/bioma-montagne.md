@@ -73,6 +73,7 @@ Più si sale, più gli alberi sono bassi e radi; oltre Y 220 non cresce nulla. V
 | Drago | Nidi in vetta, raro | Sì |
 | Elementali di terra e dei minerali | Miniere | Sì |
 | Aquile | Giorno | No |
+| [Lupi](/wiki/animale-lupo) dal mantello bianco, in branchi di 2–4 | Cime innevate, a tutte le ore (non ancora nel gioco) | Sì |
 
 ---
 

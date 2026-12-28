@@ -46,7 +46,7 @@ A libro aperto cammini, corri e miri come sempre, e nessun colpo ricevuto lo chi
 
 **Un clic è un lancio solo**, anche se tieni premuto. Se è presto, perché un altro incantesimo sta finendo o il bersaglio è un passo troppo lontano, tenendo premuto il lancio aspetta il suo momento. Il tasto sinistro non interrompe mai un incantesimo in corso.
 
-> 🚧 **Non ancora nel gioco (versione 0.2.0):** il libro aperto, i tasti di questa pagina e i [primi ventotto incantesimi](/wiki/skill-magery#i-primi-incantesimi), *Teleport* e i primi sei ad area compresi, sono pronti, e così le pergamene. Vengono dopo: le macro, i muri e i campi.
+> 🚧 **Non ancora nel gioco (versione 0.2.0):** il libro aperto, i tasti di questa pagina e i [primi trentaquattro incantesimi](/wiki/skill-magery#i-primi-incantesimi), *Teleport*, i primi sei ad area e i cinque muri e campi compresi, sono pronti, e così le pergamene. Le macro vengono dopo.
 
 Quando lanci, il gioco controlla che:
 - tu sia vivo e in grado di lanciare;
@@ -139,7 +139,7 @@ Un incantesimo **su un punto** cerca il suo posto in questo momento, da dove sei
 
 ## 🧱 Muri, campi e aree
 
-> 🚧 **Non ancora nel gioco (versione 0.2.0):** i sei incantesimi ad area della tabella sono pronti; i muri e i campi arrivano dopo.
+> 🚧 **Non ancora nel gioco (versione 0.2.0):** i sei incantesimi ad area e i cinque muri e campi sono pronti. *Dispel Field* non si può ancora lanciare: fino ad allora un muro lo apre solo il tempo.
 
 ### Muri e campi
 
@@ -156,7 +156,17 @@ Il muro si alza **di traverso** rispetto a dove guardi. Posto e direzione sono q
 | **Si attraversa** (*Fire Field* e simili) | Nasce anche sotto di lui e agisce su chiunque, **anche su chi l'ha lanciato**: il fuoco brucia pure te |
 | **Blocca il passaggio** (*Wall of Stone*) | Lascia un **varco** dove si trova un corpo |
 
-**Poison Field** (**deciso da Aruto, 27/12/2026**; la regola è pronta, l'incantesimo arriva con gli altri campi): chi ci passa prende un po' di danno e resta avvelenato. Chi ci ripassa mentre è ancora avvelenato prende di nuovo danno, meno della prima volta, e il tempo del veleno ricomincia da capo.
+| Incantesimo | Alto | Dura | Che cosa fa a chi passa |
+|-------------|------|------|-------------------------|
+| *Wall of Stone* | 3 blocchi | 10 s | Non si passa e non si rompe |
+| *Fire Field* | 1 | 30 s | Toglie 30 punti vita a chi lo attraversa, 5 al secondo; brucia ancora per 5 secondi dopo. L'acqua lo spegne |
+| *Poison Field* | 1 | 30 s | Toglie 6 punti vita subito, 3 a chi è già avvelenato, e lascia un veleno da 30 in 30 secondi. *Cure* toglie il veleno |
+| *Paralyze Field* | 1 | 30 s | Ferma per 3 secondi, una volta per lancio |
+| *Energy Field* | 3 blocchi | 30 s | Non si passa; frecce, colpi e incantesimi sì |
+
+Tutti sono larghi **5 blocchi** e si lanciano fino a **15 blocchi** di distanza. L'armatura non toglie niente al fuoco e al veleno. I numeri sono valori di partenza. Nelle zone protette *Wall of Stone* ed *Energy Field* non si lanciano: chi restasse chiuso non potrebbe scavare.
+
+**Poison Field** (**deciso da Aruto, 27/12/2026**): chi ci passa prende un po' di danno e resta avvelenato. Chi ci ripassa mentre è ancora avvelenato prende di nuovo danno, meno della prima volta, e il tempo del veleno ricomincia da capo.
 
 **Un campo che paralizza prende ognuno una volta sola** (**deciso dal PM per delega di Aruto, 27/12/2026**): chi ci resta dentro non viene bloccato di nuovo quando si libera, e chi ci entra negli 8 secondi in cui [nessuno può paralizzarlo](#chi-e-paralizzato) non viene bloccato nemmeno dopo. Un campo lanciato di nuovo conta come uno nuovo.
 
@@ -173,10 +183,31 @@ Il muro si alza **di traverso** rispetto a dove guardi. Posto e direzione sono q
 - **Il punto** lo scegli come per i muri: quello che guardi, dove sei tu o dove si trova il tuo bersaglio (**deciso da Aruto, 25/12/2026**). *Earthquake* non chiede un bersaglio; per ora si lancia con `G`, il tasto per lanciare su te stesso.
 - **Un muro o una porta chiusa riparano**, le sbarre no. Un'area prende al massimo 32 corpi, i più vicini al centro.
 - **Il danno non si divide**: ognuno lo prende tutto, quanti che siano. In cambio, contro uno solo questi incantesimi fanno meno di *Flamestrike*.
-- ***Meteor Swarm* cade un secondo dopo**, su chi è lì in quel momento: chi si sposta in tempo si salva.
-- **Il segno a terra lo vede solo chi lancia** (**deciso da Aruto, 27/12/2026**; in arrivo): mostra dove qualcuno verrebbe colpito. Gli altri non lo vedono.
+- ***Meteor Swarm* cade un secondo e mezzo dopo** (**deciso da Aruto, 28/12/2026**), su chi è lì in quel momento. Un cerchio a terra, che vedono tutti, mostra dove: chi lo vede subito fa in tempo a uscire anche dal centro.
+- **Mentre lanci, il segno di dove colpirai lo vedi solo tu** (**deciso da Aruto, 27/12/2026**; in arrivo). Gli altri non lo vedono.
 - **Insegna ogni volta che lo completi**, anche se non colpisce nessuno, come *Teleport* (**deciso da Aruto, 27/12/2026**). Una lezione per lancio, quanti che siano i colpiti.
 - Alcuni incantesimi di altre scuole, come [*Wither*](/wiki/skill-necromancy#nemici-e-animali-in-fuga), prenderanno solo i **nemici**.
+
+---
+
+## 🌀 Rune, Recall e Gate Travel
+
+> 🚧 **Non ancora nel gioco.** Le regole di *Mark* e *Recall* sono pronte, le rune e gli incantesimi vengono dopo; *Gate Travel* arriva quando c'è tutto.
+
+***Mark*** scrive su una runa il posto dove ti trovi, e tu le dai un nome. Chi ha in mano la runa legge il nome; **dove porta non lo legge nessuno**.
+
+***Recall*** ti porta nel posto della runa, **esattamente** lì, anche se nel frattempo è arrivata la lava (**deciso da Aruto, 27/12/2026**).
+- **Legge la runa quando cominci, poi non ne ha più bisogno** (**deciso da Aruto, 28/12/2026**). Un amico può posare la sua runa a terra, tu lanci *Recall* e lui se la riprende: arrivi lo stesso.
+- Funziona anche in mezzo a uno scontro (**deciso da Aruto, 25/12/2026**), ma un colpo mentre ti concentri lo interrompe, come ogni incantesimo.
+- Nessuno viene con te. Chi porta tanto peso da non poter camminare non parte.
+
+**Se il posto segnato è occupato, *Recall* e *Gate Travel* falliscono** (**deciso da Aruto, 27/12/2026**): basta un muro, una cassa o un altro blocco che ferma un corpo. Resti dove sei e leggi perché. Lava, acqua e fuoco non li fermano, e nemmeno qualcuno che sta lì in piedi (questa è una scelta del team). Porta con te più di una runa.
+
+***Gate Travel*** apre un varco attraverso cui si vede l'altro posto e si cammina, per **30 secondi** (**deciso da Aruto, 27/12/2026**).
+- **Dove si apre il tuo lato** (**deciso da Aruto, 28/12/2026**). Con la runa nello zaino, **esattamente su di te**: fai un passo fuori e rientri. Con la runa a terra, **sopra la runa**, se in quel momento sei a **3 blocchi** o meno. Se sei più lontano l'incantesimo è perso, per metà del mana.
+- **Un *Dispel* chiude solo il lato dove lo lanci** (**deciso da Aruto, 27/12/2026**). Dall'altro si vede ancora e si entra ancora, finché i 30 secondi non finiscono.
+- **Chi esce da un lato chiuso spunta da una fessura**, larga quanto basta a lui, che si richiude subito. La vedono e la sentono tutti. Acqua e lava continuano a uscirne: un *Dispel* non ferma un'inondazione.
+- Come sta in piedi un varco, e quanto spazio vuole, è in [ADR-0083](https://github.com/Soulslands/soulslands-game/blob/main/docs/adr/0083-openings-that-one-walks-through.md).
 
 ---
 
@@ -197,6 +228,26 @@ Il muro si alza **di traverso** rispetto a dove guardi. Posto e direzione sono q
 - **Il primo danno lo libera**, da chiunque venga. Lo libera anche il *Dispel* di un amico.
 - Dopo, per **8 secondi** nessuno può paralizzarlo di nuovo.
 - **Si vede**: intorno a chi è paralizzato, giocatore o creatura, girano tre fasce di luce. Lui legge quanti secondi mancano.
+
+---
+
+## 🫥 Chi è invisibile
+
+> 🚧 **Non ancora nel gioco.** Vale per *Invisibility* e per la skill [Hiding](/wiki/skill-hiding): lo stato è lo stesso.
+
+**Deciso da Aruto (28/12/2026):**
+
+| Ti fa scoprire | Non ti fa scoprire |
+|----------------|--------------------|
+| Colpire, tirare, lanciare un incantesimo, parare | Guardarti intorno |
+| Scavare, piazzare, aprire o raccogliere qualcosa | Guardare nelle tue borse |
+| Correre, saltare, rotolare, nuotare; con *Invisibility* anche un solo passo | Spostare e indossare le tue cose |
+| Mangiare, bere, usare una benda, una lampada o una skill | Dare un nome a una runa |
+| Fabbricare o smontare | Dare un ordine alle tue creature |
+| Parlare, subire un danno, un *Dispel* | |
+
+- **Quello che avevi cominciato prima non ti tradisce**: una benda che finisce, un incantesimo che parte, un blocco scavato a metà.
+- **Nemmeno un campo di fuoco o un'area che avevi già lasciato**, quando brucia qualcuno. Chi ne viene colpito non legge nessun nome.
 
 ---
 

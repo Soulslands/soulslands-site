@@ -68,7 +68,17 @@ Per smembrare un animale serve un coltello: vedi [Scuoiare e smembrare](/wiki/sc
 
 ### Animali schivi
 
-**Deciso da Aruto (27/12/2026):** uccelli, corvi e lepri scappano da chi si avvicina, prima ancora di un colpo. Cerve, grandi cervi e conigli no: aspettano di essere colpiti.
+**Deciso da Aruto (27/12/2026 e 28/12/2026):** uccelli, corvi, lepri, [marmotte](/wiki/animale-marmotta) e [lontre](/wiki/animale-lontra) scappano da chi si avvicina, prima ancora di un colpo. Cerve, grandi cervi, conigli e [saiga](/wiki/animale-saiga) no: aspettano di essere colpiti. Se colpisci una saiga scappa **tutto il branco**.
+
+### Le porte
+
+**Deciso da Aruto (27/12/2026):** chi passa da una porta è come in natura.
+
+| Passa da una porta di un blocco | Vuole un cancello di due |
+|---------------------------------|--------------------------|
+| Lupo, puma, capra, pecora, maiale e gli altri di taglia media | Mucca, toro, cavallo, orso, grande cervo |
+
+Anche il **demone** e l'**elementale della terra** che un mago evoca sono troppo larghi per una porta: se il padrone entra in casa li perde. Per i posti stretti ne chiama altri (**deciso da Aruto, 27/12/2026**).
 
 ### Il fuoco
 
@@ -81,7 +91,11 @@ Per smembrare un animale serve un coltello: vedi [Scuoiare e smembrare](/wiki/sc
 - **Il tuo lupo obbedisce**: un lupo domato o evocato, mandato contro qualcuno che ha una torcia, lo morde lo stesso. Senza un ordine sta lontano dal fuoco come gli altri lupi. La torcia del suo padrone non lo spaventa mai, e nessuno di loro cammina nelle fiamme.
 - Chi resta chiuso tra il fuoco e un nemico combatte.
 
-> 🚧 **Non ancora nel gioco:** nella versione 0.2.0 un animale all'angolo si lascia uccidere. L'angolo, i dieci secondi, gli animali schivi e la paura del fuoco sono pronti per la versione successiva; gli animali domati ed evocati verranno dopo.
+### In salita e in discesa
+
+Un animale che corre non rallenta più a ogni gradino del terreno né dietro un compagno: un lupo fa i suoi 5,5 blocchi al secondo anche in discesa. Chi cammina (4,3) non lo semina, chi corre (5,6) appena (misurato da noi).
+
+> 🚧 **Non ancora nel gioco:** nella versione 0.2.0 un animale all'angolo si lascia uccidere. L'angolo, i dieci secondi, gli animali schivi, la paura del fuoco e la corsa sui pendii sono pronti per la versione successiva; le porte, marmotte, lontre, saiga e gli animali domati ed evocati verranno dopo.
 
 ---
 

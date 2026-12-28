@@ -46,6 +46,47 @@ In un mondo a voxel tutto ciò che crei esiste davvero nel mondo: le armi stanno
 
 ---
 
+## 📖 Il libro delle ricette
+
+> 🚧 **Non ancora nel gioco (versione 0.2.0):** oggi la finestra mostra tutte le ricette. Il libro è pronto e arriva con la versione successiva.
+
+**Deciso da Aruto (26/12/2026 e 27/12/2026):** le ricette si scoprono, come in Minecraft. Una ricetta compare quando hai avuto **almeno una volta tutto ciò che chiede**: ogni materiale, l'attrezzo e la stazione. Non serve averli insieme, né in quantità.
+
+- **Di un gruppo ne basta uno**: un tronco qualsiasi vale per tutti i tronchi.
+- **Conta ciò che è stato tuo**, nello zaino, in una borsa, in mano o addosso, anche se te l'ha prestato un amico. Quello che vedi in una cassa, in banca o a terra non conta.
+- **Una stazione conta da quando l'hai usata**: la forgia di un villaggio vale quanto la tua, e le sue ricette restano tue quando te ne vai.
+- **La ricetta di una pergamena** compare quando il suo incantesimo è stato in un tuo libro.
+- **Resta per sempre**, qualunque cosa tu perda e attraverso ogni morte. Ognuno ha il suo libro.
+- **Nessuno ti dice da dove cominciare**: lo scopri raccogliendo le cose. In alto leggi solo quante ne conosci, per esempio "4 of 92 recipes".
+- **Non vieta niente**: chi ha tutto ciò che serve ha già la ricetta. Nessuna skill sblocca o nasconde qualcosa.
+
+### Come si apre
+
+È sempre la stessa finestra, con una parte diversa delle tue ricette:
+
+| Come la apri | Che cosa mostra |
+|--------------|-----------------|
+| Il **martello** in alto a destra, o `L` | Ciò che si fa a mano, senza stazione |
+| Una **stazione**, accesa o spenta | Ciò che si fa lì |
+| Un doppio clic su un **attrezzo** | Ciò che si fa con quello |
+| Il **libro**, tra il martello e lo zaino | Tutte. Il suo tasto lo scegli tu nelle opzioni |
+
+### Griglia, colori e filtri
+
+- **Si vedono come una griglia o come un elenco**: la griglia è la prima, un pulsante accanto alla ricerca cambia, e la scelta resta.
+- **Verde con una spunta**: puoi farla adesso. **Rosso con una croce**: manca qualcosa. Fermandoti sopra leggi che cosa: un materiale, l'attrezzo, la stazione vicina, il suo fuoco.
+- **Due filtri**: "I can make now" lascia solo quelle verdi; "Never had" solo le cose che non hai mai né fatto né trovato, con il loro numero.
+- Le schede sono quelle del catalogo creativo.
+
+### Le ricette nuove
+
+- **Un numero sull'icona del libro** dice quante ricette nuove non hai ancora guardato, e ognuna ha un **punto d'oro**.
+- Il punto se ne va quando ti fermi sopra la ricetta o la scegli. "Mark all as seen" li toglie tutti.
+- Sono nuove anche quelle che porta un **aggiornamento** o una **mod**, se hai già avuto tutto ciò che chiedono.
+- Punti e numero restano **sul computer da cui giochi**: su un altro computer sono altri. Le ricette invece sono del personaggio.
+
+---
+
 ## ⏱️ La skill rende il lavoro più rapido
 
 Ogni ricetta ha un tempo base. Il tempo di lavoro è **tempo base × (1 − skill/200)**, con la skill reale e arrotondato per eccesso: a 50.0 dura tre quarti del tempo base, a 100.0 la metà. Non ci sono altri effetti:
@@ -58,7 +99,7 @@ Ogni ricetta ha un tempo base. Il tempo di lavoro è **tempo base × (1 − skil
 
 - **Nessun fallimento**: se hai materiali, attrezzo e postazione il lavoro finisce, sempre. Non si spreca materiale e non esistono più i "lavori falliti".
 - **Costa pochissima stamina** (**deciso da Aruto, 24/12/2026**; non ancora nel gioco): 1 punto per ogni oggetto finito, come un blocco scavato. Se la stamina non basta il lavoro si fa lo stesso e il punto resta un debito. Un lavoro rifiutato o interrotto e smontare un oggetto non costano nulla.
-- **Nessuna ricetta bloccata**: puoi preparare qualsiasi ricetta da 0.0; sarà solo lenta. Ogni ricetta insegna a qualsiasi livello, e una lunga insegna più di una breve (vedi [Skill](/wiki/skill)).
+- **Nessuna ricetta bloccata dalla skill**: puoi preparare qualsiasi ricetta da 0.0; sarà solo lenta. Quali vedi nella finestra dipende da ciò che hai avuto, non dalla skill (vedi [Il libro delle ricette](#il-libro-delle-ricette)). Ogni ricetta insegna a qualsiasi livello, e una lunga insegna più di una breve (vedi [Skill](/wiki/skill)).
 - **Nessuna qualità eccezionale**: un oggetto è identico chiunque lo fabbrichi (vedi [Qualità eccezionale](/wiki/qualita-eccezionale)).
 - Il bonus del Grand Master (+20.0) vale solo nelle sfide tra giocatori, non nel crafting.
 

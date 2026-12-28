@@ -41,9 +41,11 @@ Gli Orchi sono la razza fisicamente più forte di Soulslands. Con il cap STR pi�
 | **Condizione** | STR ≥ 170 |
 | **Effetto** | Immune a Paralyze |
 
+> 🚧 **Pianificato.** Oggi niente nel gioco dà questa immunità: anche un Orco con 170 di STR resta paralizzato come gli altri (vedi [Chi è paralizzato](/wiki/sistema-di-casting#chi-e-paralizzato)). Le razze diverse dall'Umano non ci sono ancora.
+
 ### Come funziona
 
-Quando la tua STR totale (base + equipaggiamento + buff) raggiunge **170 o più**, diventi completamente **immune alla spell Paralyze e a Paralyze Field**. Nessun mago o trappola può fermarti.
+Quando la tua STR totale (base + equipaggiamento + buff) raggiungerà **170 o più**, diventerai completamente **immune alla spell Paralyze e a Paralyze Field**. Nessun mago o trappola potrà fermarti.
 
 Con un cap STR base di 160 servono almeno **+10 STR da equipaggiamento** per attivare la passiva. Questo significa che:
 

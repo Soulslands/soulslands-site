@@ -31,10 +31,14 @@ La marmotta è un grosso roditore tozzo, dal pelo bruno-grigio, che scava le sue
 |------|--------|
 | **Biomi** | [Prati alpini](/wiki/bioma-prati-alpini) |
 | **Quando** | Di giorno, vicino alle tane tra i massi; piccoli gruppi di 2–5 |
-| **Comportamento** | 🟢 Pacifica: non attacca; al pericolo fischia e si rintana |
+| **Comportamento** | 🟢 Pacifica e schiva: scappa da chi si avvicina, come la lepre (**deciso da Aruto, 28/12/2026**); al pericolo fischia e si rintana |
 | **Pericolo** | ⭐ (non attacca; il fischio fa fuggire le altre creature del prato) |
 | **HP** | 20 (stima nostra, un po' più della [lepre](/wiki/animale-lepre) e meno della [capra di montagna](/wiki/animale-capra-di-montagna)) |
 | **Domabile** | Sì, da 0.0 (1 slot); la skill accorcia solo il tempo |
+
+---
+
+> 🚧 **Non ancora nel gioco:** marmotta, lontra, saiga e cervo rosso arrivano insieme.
 
 ---
 
@@ -55,7 +59,7 @@ Si ottengono smembrando il corpo (vedi [Scuoiare e smembrare](/wiki/scuoiare-e-s
 | Materiale | Uso | Skill |
 |-----------|-----|-------|
 | Pelle grezza | Tagliata con le forbici diventa [cuoio Regular](/wiki/cuoio-regular) | [Tailoring](/wiki/skill-tailoring) |
-| Carne di marmotta | Arrosto e stufato di montagna | [Cooking](/wiki/skill-cooking) |
+| Carne di marmotta | Arrosto; più avanti lo stufato di montagna | [Cooking](/wiki/skill-cooking) |
 | Grasso di marmotta | Balsamo per le pozioni di cura | [Alchemy](/wiki/skill-alchemy) |
 
 ---

@@ -262,14 +262,14 @@ Quando sorge il sole, i non-morti e le creature d'ombra che stanno **sotto il ci
 
 | Pianta | Quando cresce |
 |--------|---------------|
-| Coltivazioni su `farmland`: `wheat`, `cotton_plant`, `flax_plant` (ognuna con i blocchi `_sprout`, `_growing`, `_ripe`), `garlic_plant`, `ginseng_plant` | Solo con luce 9 o più: di giorno all'aperto, oppure di notte e sotto terra vicino a torce e lanterne |
+| Coltivazioni su `farmland`: `wheat`, `cotton_plant`, `flax_plant` (ognuna con i blocchi `_sprout`, `_growing`, `_ripe`), `garlic_plant`, `ginseng_plant`, `mandrake_plant` | Solo con luce 9 o più. All'aperto crescono **di giorno e di notte** (**deciso da Aruto, 28/12/2026**); sotto un tetto e sotto terra solo vicino a torce e lanterne |
 | Germogli d'albero (`<specie>_sapling`, vedi [Alberi](/wiki/alberi)) | Di solito con luce 9 o più. Tasso, quercia antica e cuoredilegno sono alberi d'ombra e si accontentano di 4; albero sanguigno, albero morto e albero carbonizzato crescono anche al buio |
 | Funghi: `brown_mushroom`, `red_mushroom`, `glow_mushroom` | Si diffondono solo in penombra o al buio, con luce 12 o meno; su `mycelium` anche al sole |
-| `nightshade_plant` | Cresce anche al buio: è l'unica pianta di reagenti che si può coltivare in una cantina |
+| `nightshade_plant` | In un orto cresce **solo al buio**, con luce 7 o meno: si coltiva in cantina o in una grotta (**deciso da Aruto, 28/12/2026**). Quella selvatica ricresce dov'è, anche alla luce |
 
-Il concime (letame, farina d'ossa, guano di [mongbat](/wiki/mostro-mongbat)) accelera la crescita ma non sostituisce la luce: un campo al buio non cresce, neanche concimato.
+Le regole dell'orto sono in [Blocchi](/wiki/blocchi#lorto). Il concime (letame, farina d'ossa, guano di [mongbat](/wiki/mostro-mongbat)) accelera la crescita ma non sostituisce la luce: un campo al buio non cresce, neanche concimato.
 
-La radice di mandragora (`mandrake_plant`) cresce a ogni ora, ma si riconosce solo di notte: chi la cerca gira per paludi e Terre dei Morti con il buio (vedi [Blocchi](/wiki/blocchi#reagenti-nel-mondo)).
+La radice di mandragora (`mandrake_plant`) si riconosce solo di notte: chi la cerca gira per paludi e Terre dei Morti con il buio (vedi [Blocchi](/wiki/blocchi#reagenti-nel-mondo)).
 
 ### 🏰 I feudi di notte
 
@@ -314,6 +314,7 @@ In Soulslands ciò che il personaggio non vede è mostrato in grigio. Di notte l
 I raggi sono indicativi e possono cambiare con il bilanciamento.
 
 - **Luci portatili**: una torcia o una lanterna in mano illumina intorno a te mentre cammini, con il colore della sua luce, ma ti fa notare da lontano. Chi vede al buio ti scorge molto prima che tu possa vedere lui. È luce per vedere e basta: non conta per nessuna regola, e gli spawn e le piante contano solo la luce dei blocchi piazzati. Chi tiene in mano il libro degli incantesimi non può tenere anche la torcia: se la prendi, il libro torna nello zaino *(in arrivo)*.
+- **La lanterna in mano brucia grasso** (**deciso da Aruto, 27/12/2026**; pronta per la versione successiva): un pezzo di sego o di strutto dura **un'ora** e ne tiene **due**. Il grasso lo trascini tu sulla lanterna, o gli fai doppio clic; un doppio clic sulla lanterna la spegne e la riaccende. Nello zaino, in una cassa o a terra è spenta e non consuma. **Piazzata o appesa non consuma mai niente**, e quando la riprendi ha il grasso che aveva. Una nuova ha un'ora di grasso. La torcia non ha bisogno di nulla.
 - **Magia e pozioni**: l'incantesimo Night Sight di [Magery](/wiki/skill-magery) e la pozione di Visione notturna di [Alchemy](/wiki/skill-alchemy) danno a chiunque, per un po' di tempo, la vista notturna. La pozione si prepara con ingredienti come l'occhio di [gazer](/wiki/mostro-gazer), l'ala di [mongbat](/wiki/mostro-mongbat), i baffi di [gatto](/wiki/animale-gatto) o l'occhio di [ragno gigante](/wiki/mostro-ragno-gigante); con l'occhio di [gatto infernale](/wiki/mostro-gatto-infernale) dura il doppio.
 - **Vedere non è illuminare**: per gli spawn conta la luce dei blocchi, non i tuoi occhi. Anche chi vede al buio deve piazzare torce per tenere lontani i mostri (vedi [Razze](/wiki/razze)).
 
@@ -377,7 +378,7 @@ Oltre al giorno e alla notte il mondo ha **quattro stagioni** di 7 giorni reali 
 - Porta sempre qualche torcia, anche per un viaggio breve: una caduta in un burrone o un temporale possono lasciarti al buio.
 - Scegli la luna giusta: la luna piena per cacciare lupi e melme, la luna nuova per i lich e i loro tesori, se te la senti.
 - Caccia i non-morti all'alba, quando sono deboli.
-- Metti qualche lanterna accanto ai campi: i raccolti crescono anche di notte.
+- Metti qualche lanterna in un orto al coperto: all'aperto i raccolti crescono già di giorno e di notte.
 - Prima di uscire dal gioco lontano da casa cerca una locanda o prepara un accampamento sicuro.
 
 ---

@@ -76,7 +76,7 @@ Si forma dove il clima è più secco delle pianure ma non abbastanza caldo e ari
 | [Scheletro](/wiki/mostro-scheletro), [zombie](/wiki/mostro-zombie) | Notte | Sì |
 | [Saiga](/wiki/animale-saiga) | Giorno, in branchi | No |
 
-> 🦌 **La creatura del bioma.** Per la steppa è la [saiga](/wiki/animale-saiga): ⭐, un'antilope dal muso rigonfio che vive in branchi numerosi e al primo pericolo scappa tutta insieme, sollevando polvere. Bottino: pelle grezza, carne di saiga e corno di saiga (reagente per l'[Alchemy](/wiki/skill-alchemy)). Tutte le altre creature della pagina sono quelle dei biomi vicini (**deciso da Aruto, 02/11/2026**).
+> 🦌 **La creatura del bioma.** Per la steppa è la [saiga](/wiki/animale-saiga): ⭐, un'antilope dal muso rigonfio che vive in branchi numerosi: se ne colpisci una scappa tutto il branco, sollevando polvere. Bottino: pelle grezza, carne di saiga e corno di saiga (reagente per l'[Alchemy](/wiki/skill-alchemy)). Tutte le altre creature della pagina sono quelle dei biomi vicini (**deciso da Aruto, 02/11/2026**).
 
 > 🦌 **Le creature nuove arrivano dopo.** La saiga qui sopra e le altre creature dei biomi nuovi non esistono ancora nel gioco: il compito che le aggiunge è ancora da fare. Per ora nella steppa vivono solo le creature dei biomi vicini.
 

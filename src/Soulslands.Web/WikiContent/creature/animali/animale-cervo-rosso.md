@@ -12,7 +12,7 @@ visibility: Pubblica
 
 ## 📜 Descrizione
 
-Il cervo rosso è un cervo grande e robusto, dal manto fulvo come le foglie della [foresta autunnale](/wiki/bioma-foresta-autunnale), con palchi ramificati più imponenti di quelli del [grande cervo](/wiki/animale-cervo). Di solito è un animale tranquillo che bruca nelle radure. In **autunno**, nella stagione degli amori, i maschi bramiscono e **caricano chi si avvicina troppo**: attaccano solo i giocatori che arrivano vicino, e non inseguono chi sta lontano. È una creatura nostra: in Ultima Online non esiste.
+Il cervo rosso è un cervo grande e robusto, dal manto fulvo come le foglie della [foresta autunnale](/wiki/bioma-foresta-autunnale), con palchi ramificati più imponenti di quelli del [grande cervo](/wiki/animale-cervo). Di solito è un animale tranquillo che bruca nelle radure e lascia in pace chi passa. **Se lo colpisci si volta e carica**, più forte del grande cervo (**deciso da Aruto, 28/12/2026**). In **autunno**, nella stagione degli amori, i maschi bramiscono e **caricano chi si avvicina troppo**: attaccano solo i giocatori che arrivano vicino, e non inseguono chi sta lontano. È una creatura nostra: in Ultima Online non esiste.
 
 ---
 
@@ -31,10 +31,14 @@ Il cervo rosso è un cervo grande e robusto, dal manto fulvo come le foglie dell
 |------|--------|
 | **Biomi** | [Foresta autunnale](/wiki/bioma-foresta-autunnale) |
 | **Quando** | Di giorno nelle radure; maschi spesso solitari, femmine in piccoli branchi |
-| **Comportamento** | 🟡 Difensivo; in autunno, nella stagione degli amori, il maschio carica solo i giocatori che si avvicinano |
+| **Comportamento** | 🟡 Difensivo: colpito, si volta e carica. In autunno, nella stagione degli amori, il maschio carica solo i giocatori che si avvicinano |
 | **Pericolo** | ⭐⭐ |
 | **HP** | 60 (stima nostra, tra il [grande cervo](/wiki/animale-cervo) e il [toro](/wiki/animale-toro)) |
 | **Domabile** | Sì, da 0.0 (1 slot); la skill accorcia solo il tempo |
+
+---
+
+> 🚧 **Non ancora nel gioco:** marmotta, lontra, saiga e cervo rosso arrivano insieme. La carica dei maschi in autunno aspetta le stagioni.
 
 ---
 
@@ -56,7 +60,7 @@ Si ottengono smembrando il corpo (vedi [Scuoiare e smembrare](/wiki/scuoiare-e-s
 | Materiale | Uso | Skill |
 |-----------|-----|-------|
 | Pelle grezza | Tagliata con le forbici diventa [cuoio Regular](/wiki/cuoio-regular) | [Tailoring](/wiki/skill-tailoring) |
-| Carne di cervo | Arrosto, stufato e carne essiccata da viaggio | [Cooking](/wiki/skill-cooking) |
+| Carne di cervo | Arrosto; più avanti stufato e carne essiccata da viaggio | [Cooking](/wiki/skill-cooking) |
 | Corna e palchi | Manici, impugnature, trofei da appendere in casa | [Tinkering](/wiki/skill-tinkering), [Carpentry](/wiki/skill-carpentry) |
 | Ossa | Punte di freccia, farina d'ossa | [Bowcraft/Fletching](/wiki/skill-bowcraft-fletching) |
 
@@ -65,7 +69,7 @@ Si ottengono smembrando il corpo (vedi [Scuoiare e smembrare](/wiki/scuoiare-e-s
 ## 💡 Consigli
 
 - In autunno resta a distanza dai maschi solitari: la carica parte solo se ti avvicini.
-- Fuori dalla stagione degli amori è un bersaglio tranquillo e abbondante di carne.
+- Fuori dalla stagione degli amori non ti cerca, ma dopo il primo colpo carica: tieni lo scudo pronto o un albero tra te e lui.
 
 ---
 
