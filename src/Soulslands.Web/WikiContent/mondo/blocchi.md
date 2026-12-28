@@ -76,7 +76,7 @@ Si scavano con la **pala** (circa 0,3 secondi) o a mani nude (tre volte più pia
 | Id | Nome | Dove si trova | Cosa lascia | Note |
 |----|------|---------------|-------------|------|
 | `dirt` | Terra | Sotto l'erba in quasi tutti i [biomi](/wiki/biomi) | Terra | Lo strato tra la superficie e la pietra, di solito 3-5 blocchi |
-| `grass` | Erba | Superficie di pianure, foreste, colline | Terra | Si diffonde da sola sulla terra vicina se c'è luce; il colore cambia con il bioma e la stagione |
+| `grass` | Erba | Superficie di pianure, foreste, colline | Terra | Si diffonde da sola sulla terra vicina dove c'è luce 9 o più e niente sopra, circa un blocco ogni 18 minuti, mai a meno di 3 blocchi dal fuoco o dalla lava: un prato bruciato torna verde (non ancora nel gioco). Il colore cambia con il bioma e la stagione |
 | `forest_soil` | Terriccio di bosco | Foresta profonda, taiga, foresta incantata | Terra | Aghi e foglie secche; ci crescono funghi e felci |
 | `mud` | Fango | [Palude](/wiki/bioma-palude), [mangrovie](/wiki/bioma-mangrovie), rive | Fango | Rallenta chi ci cammina. Seccato al sole diventa mattone crudo |
 | `clay` | Argilla | Rive di [laghi e fiumi](/wiki/laghi-e-fiumi), fondali bassi | Argilla | Per vasi, mattoni e tegole |
@@ -84,7 +84,7 @@ Si scavano con la **pala** (circa 0,3 secondi) o a mani nude (tre volte più pia
 | `peat` | Torba | [Brughiera](/wiki/bioma-brughiera), paludi | Torba | Combustibile per forni e fuochi; brucia a lungo |
 | `moss_block` | Muschio | Foresta profonda, [grotte di muschio](/wiki/grotte-e-sottosuolo) | Muschio | Si stende sulla pietra umida |
 | `mycelium` | Micelio | Isole dei funghi, [caverne dei funghi giganti](/wiki/grotte-e-sottosuolo) | Terra | Ci crescono i funghi giganti |
-| `farmland` | Terra arata | Creata con la zappa | Terra | Per grano, cotone, lino e ortaggi; secca senza acqua vicina |
+| `farmland` | Terra arata | Creata con la zappa | Terra | Per grano, cotone, lino, ortaggi e le piante dei reagenti; secca senza acqua vicina (vedi [L'orto](#lorto)) |
 | `dirt_path` | Sentiero | Strade dei feudi e dei villaggi | Terra | I blocchi dentro le mura dei feudi sono protetti, quelli delle strade no |
 | `ash_soil` | Terra di cenere | [Terre vulcaniche](/wiki/bioma-terre-vulcaniche) | Terra di cenere | Setacciata dà **cenere sulfurea** (reagente). Non cade, a differenza della cenere vulcanica e di quella di tomba |
 | `dead_soil` | Terra morta | [Terre dei Morti](/wiki/bioma-terre-dei-morti) | Terra morta | Grigia e sterile: non ci cresce nulla di vivo |
@@ -255,7 +255,7 @@ Oltre ai metalli ci sono due minerali non metallici, nuovi rispetto a Cursed Sou
 | Id della vena | Nome | Mining | Dove | Uso |
 |----|------|--------|------|-----|
 | `coal_vein` | Carbone | 0 | Y 100 – 0, comunissimo | Combustibile per forge, forni e torce. In alternativa si usa il carbone di legna o la torba |
-| `sulfur_vein` | Zolfo | 40 | Terre vulcaniche e vicino ai laghi di lava | Cenere sulfurea per Alchemy e Magery, polvere nera |
+| `sulfur_vein` | Zolfo | 40 | Terre vulcaniche e vicino ai laghi di lava | Con il piccone il minerale e **2 ceneri sulfuree**, per Alchemy e Magery; polvere nera |
 
 > 💡 Con questi 23 blocchi il catalogo dei minerali è completo: ogni minerale che il gioco conosce ha il suo blocco nel mondo. Cristalli di mana, di ghiaccio e d'ombra e il salgemma non sono minerali da fondere e stanno con le rocce.
 
@@ -301,7 +301,7 @@ Quasi tutte si raccolgono a mani nude, all'istante; erbe e fiori alti si taglian
 | `tall_grass` | Erba alta | Pianure, savana, foreste | 1 seme di grano, sempre |
 | `fern` | Felce | Foreste, taiga, giungla | Felce |
 | `bush` | Cespuglio | Ovunque ci sia erba | Bastoncini |
-| `berry_bush` | Cespuglio di bacche | Foreste, taiga | Bacche (cibo, tinture) |
+| `berry_bush` | Cespuglio di bacche | Foreste, taiga | Bacche (cibo, tinture): **colte a mano** il cespuglio resta e ne rifà |
 | `heather` | Erica | Brughiera | Fiori di erica (tinture, miele) |
 | `lavender` | Lavanda | Pianure, colline | Lavanda (profumi, tinture) |
 | `red_poppy` | Papavero | Pianure, prati | Papavero (tinture) |
@@ -318,8 +318,8 @@ Quasi tutte si raccolgono a mani nude, all'istante; erbe e fiori alti si taglian
 | `glow_mushroom` | Fungo luminoso | Grotte, caverne dei funghi | Luce 7; ingrediente alchemico |
 | `giant_mushroom_stem`, `giant_mushroom_cap` | Fungo gigante | Caverne dei funghi, isole dei funghi | Funghi in quantità |
 | `wheat_sprout`, `wheat_growing`, `wheat_ripe` | Grano (tre stadi) | Campi coltivati, villaggi | Maturo: 1 grano e 2 semi |
-| `cotton_plant_sprout`, `cotton_plant_growing`, `cotton_plant_ripe` | Cotone (tre stadi) | Pianure, savana, campi | Cotone per [Tailoring](/wiki/skill-tailoring) |
-| `flax_plant_sprout`, `flax_plant_growing`, `flax_plant_ripe` | Lino (tre stadi) | Pianure, rive | Lino per stoffa e corde |
+| `cotton_plant_sprout`, `cotton_plant_growing`, `cotton_plant_ripe` | Cotone (tre stadi) | Pianure, savana, campi | Maturo, colto a mano: 1 cotone, e ricresce. Scavato: 1 cotone e 2 semi. Per [Tailoring](/wiki/skill-tailoring) |
+| `flax_plant_sprout`, `flax_plant_growing`, `flax_plant_ripe` | Lino (tre stadi) | Pianure, rive | Come il cotone: 1 lino, e ricresce. Per stoffa e corde |
 
 ### 🌾 Erbe, muschi e radici
 
@@ -410,10 +410,35 @@ Gli otto reagenti classici di Ultima Online, usati da [Magery](/wiki/skill-mager
 | Belladonna (Nightshade) | Pianta | `nightshade_plant` | Paludi, foreste ombrose |
 | Muschio sanguigno (Blood Moss) | Blocco sulla roccia umida | `blood_moss` | Paludi, grotte di muschio |
 | Perla nera (Black Pearl) | Ostrica | `pearl_oyster` | Fondali marini, più grandi in acque profonde |
-| Cenere sulfurea (Sulfurous Ash) | Setaccio o piccone | `ash_soil`, `sulfur_vein` | Terre vulcaniche |
+| Cenere sulfurea (Sulfurous Ash) | Piccone sulla vena di zolfo: 2 ceneri. Il setaccio non è ancora nel gioco | `sulfur_vein`, `ash_soil` | Terre vulcaniche |
 | Seta di ragno (Spider's Silk) | Ragnatela o ragni uccisi | `cobweb` | Grotte, giungla, covi dei ragni |
 
 Una pianta selvatica **colta a mano** dà 1 reagente e ricresce in circa 18 minuti; **scavata** dà 1 reagente e 2 semi, e da quel punto sparisce (**deciso da Aruto, 23/12/2026**).
+
+- **Si coglie con il tasto d'uso** (tasto destro) sulla pianta matura. Resta la pianta giovane. Una ogni mezzo secondo, colta o strappata.
+- Lo stesso vale per **bacche, cotone e lino**. Un cespuglio già colto non dà niente a chi lo scava.
+- Dal seme alla pianta matura: circa 18 minuti per i reagenti, circa 36 per cotone e lino.
+
+> 🚧 **Non ancora nel gioco (versione 0.2.0):** cogliere le piante, i semi e la cenere delle vene sono pronti e arrivano con la versione successiva. Le 2 ceneri, le bacche e i 18 minuti del cotone sono valori di partenza.
+
+### L'orto
+
+> 🚧 **Non ancora nel gioco.** Viene prima dell'alfa chiusa. I numeri della luce sono valori di partenza.
+
+**Deciso da Aruto (27/12/2026 e 28/12/2026).** Ogni pianta dell'orto cresce **ovunque alla stessa velocità**: la fatica è trovarla la prima volta.
+
+| Che cosa serve | Regola |
+|----------------|--------|
+| **Terra arata** | I semi si piantano solo lì, con la [zappa](/wiki/attrezzi) |
+| **Acqua dolce vicina** | Entro 4 blocchi. Senza, la pianta cresce lo stesso ma **alla metà della velocità**: 36 minuti invece di 18 |
+| **Luce** | 9 o più, del sole o di una lampada piazzata: un orto in cantina cresce se è illuminato |
+| **Belladonna** | Il contrario: cresce **solo al buio**, con luce 7 o meno. Si coltiva sotto terra, sulla terra arata come le altre |
+
+- **All'aperto l'orto cresce di giorno e di notte**: 18 minuti sono sempre 18.
+- **Al buio della belladonna compaiono anche i mostri.** Un soffitto alto un blocco li tiene fuori: non hanno posto per stare in piedi.
+- **Una pianta a cui togli la terra si rompe e cade**, e lascia ciò che darebbe a mani nude.
+- **Fiori, funghi e alberelli** piantati a mano vogliono la loro terra naturale, senza zappa: niente fiori su un pavimento di assi.
+- **Le piante selvatiche non chiedono niente**: ricrescono dove stanno, anche una belladonna alla luce.
 
 ---
 

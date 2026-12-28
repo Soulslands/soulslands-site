@@ -62,7 +62,7 @@ Ogni razza ha **cap individuali per statistica**: non puoi superare il cap della
 | 🧝 **Elfo** | *Elven Meditation* | Mana < 30% | Mana Regeneration +3 |
 | 🗿 **Gargoyle** | *Stone Skin* | HP < 40% | Resistenza fisica +4 punti |
 | 🌙 **Elfo Oscuro** | *Arcane Mastery* | INT ≥ 170 | Faster Casting +2 |
-| 💪 **Orco** | *Brute Force* | STR ≥ 170 | Immune a Paralyze |
+| 💪 **Orco** | *Brute Force* | STR ≥ 170 | Immune a Paralyze (pianificato) |
 | 💪 **Orco** | *Blood Rage* | HP < 30% | Danno +3 |
 | 🧛 **Vampiro** | *Blood Feast* | Smembrare un cadavere umanoide | HP Regen +10 per 5 secondi |
 | ⛏️ **Nano** | *Stoneform* | Stai fermo | +3 punti a ogni resistenza |

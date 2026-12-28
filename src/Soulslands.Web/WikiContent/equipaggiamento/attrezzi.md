@@ -40,7 +40,7 @@ Questi attrezzi agiscono direttamente sui blocchi del mondo.
 | **Coltello da scuoiare** | Skinning Knife | — | Scuoia e smembra i cadaveri per ricavarne cuoio, carne, piume e scaglie. Vedi [Scuoiare e smembrare](/wiki/scuoiare-e-smembrare) e [Attrezzi per le creature](#attrezzi-per-le-creature) | 50 | 1 | Tinkering |
 | **Mannaia / Coltello da macellaio** | Cleaver / Butcher Knife | — | Come il coltello da scuoiare, con più carne e meno cuoio | 50 | 2 | Tinkering |
 | **Forbici** | Scissors | [Tailoring](/wiki/skill-tailoring) | Tagliano il cuoio grezzo in pezzi lavorabili, tosano le pecore e recuperano stoffa dai vestiti vecchi | 50 | 1 | Tinkering |
-| **Zappa** *(nuovo)* | — | — | Ara i blocchi di terra per coltivare cotone, lino, grano e ortaggi. Zappa, grano e pane arrivano prima dell'alfa chiusa (**deciso da Aruto, 26/12/2026**) | 50 | — | Tinkering |
+| **Zappa** *(nuovo)* | — | — | Ara i blocchi di terra per un [orto](/wiki/blocchi#lorto): cotone, lino, grano, ortaggi e piante dei reagenti. Zappa, grano e pane arrivano prima dell'alfa chiusa (**deciso da Aruto, 26/12/2026**) | 50 | — | Tinkering |
 | **Secchio** *(nuovo)* | — | — | Raccoglie un blocco d'acqua, lo porta e lo versa dove vuoi (vedi [Il secchio](#il-secchio)); serve anche per mungere | 100 | 2 | Tinkering |
 
 ### Il secchio
@@ -144,7 +144,7 @@ Ogni creatura dà materiali diversi a seconda dello **strumento** che usi: con i
 
 ## 🔨 Attrezzi da artigiano
 
-Questi strumenti aprono il **menu di crafting** della loro skill. Molti richiedono anche un **blocco stazione** vicino (forgia, incudine, telaio...).
+Con un doppio clic questi strumenti aprono la **finestra delle ricette** con ciò che si fa con loro. Molti richiedono anche un **blocco stazione** vicino (forgia, incudine, telaio...). Dalla versione successiva alla 0.2.0 la finestra mostra solo le ricette che conosci: una ricetta compare quando hai avuto almeno una volta tutto ciò che chiede, e la forgia di un villaggio conta da quando l'hai usata (vedi [Il libro delle ricette](/wiki/skill-crafting#il-libro-delle-ricette)).
 
 | Attrezzo | Nome UO | Skill | Cosa crea | Stazione necessaria | Usi | Peso | Chi lo crea |
 |----------|---------|-------|-----------|--------------------|-----|------|-------------|

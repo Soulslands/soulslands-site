@@ -247,7 +247,7 @@ Porte, botole, staccionate e cancelletti di legno sono nella tabella del [legno]
 |----|------|------|-------|------|
 | `torch` | Torcia | 14 | Nessuna (bastoncino e carbone) | Si pianta a terra |
 | `wall_torch` | Torcia a muro | 14 | Nessuna | La stessa torcia piazzata su una parete |
-| `lantern` | Lanterna | 15 | Tinkering | A terra o appesa a una catena; non si spegne con la pioggia |
+| `lantern` | Lanterna | 15 | Tinkering | A terra o appesa a una catena; non si spegne con la pioggia. Piazzata non consuma niente, in mano brucia grasso (vedi [Giorno e notte](/wiki/giorno-e-notte)) |
 | `street_lamp` | Lampione | 15 | Tinkering | Palo con lanterna; strade e piazze delle città |
 | `candle` | Candela | 4 | Tinkering: 1 pezzo di grasso (sego o strutto) e 1 filo danno 4 candele (**deciso da Aruto, 26/12/2026**; non ancora nel gioco) | Fino a 4 candele nella stessa cella, ognuna aggiunge luce: la luce vale 4, 8, 12 e 15 con 1, 2, 3 e 4 candele (**Deciso da Aruto (26/10/2026)**). Si aggiunge una candela piazzandola sulla cella della candela |
 | `candelabrum` | Candelabro | 12 | Tinkering | Da tavolo o da terra; d'argento nelle abbazie |

@@ -23,7 +23,7 @@ visibility: Pubblica
 
 ## 📜 Cosa fa
 
-**Hiding** ti rende **invisibile** restando fermo. Fuori dal combattimento ti nascondi sempre, e resti nascosto finché non ti muovi (a meno che tu non abbia [Stealth](/wiki/skill-stealth)), attacchi, lanci un incantesimo o vieni scoperto con [Detect Hidden](/wiki/skill-detect-hidden): chi cerca vince la sfida solo se il suo Detect Hidden è strettamente più alto del tuo Hiding (a parità resti nascosto). Non puoi nasconderti se un nemico ti sta guardando da molto vicino.
+**Hiding** ti rende **invisibile** restando fermo. Fuori dal combattimento ti nascondi sempre, e resti nascosto finché non ti muovi (a meno che tu non abbia [Stealth](/wiki/skill-stealth)), attacchi, lanci un incantesimo o vieni scoperto con [Detect Hidden](/wiki/skill-detect-hidden): chi cerca vince la sfida solo se il suo Detect Hidden è strettamente più alto del tuo Hiding (a parità resti nascosto). Non puoi nasconderti se un nemico ti sta guardando da molto vicino. L'elenco di ciò che ti fa scoprire, e di ciò che puoi fare restando nascosto, è in [Chi è invisibile](/wiki/sistema-di-casting#chi-e-invisibile).
 
 ## 🧱 Nel mondo a voxel
 

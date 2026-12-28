@@ -148,6 +148,7 @@ Quando qualcuno ti richiama leggi il suo nome e se ti rialzerai nel tuo corpo, e
 | A un santuario, da un guaritore o allo spawn | **Nudo**, anche se il tuo corpo è lì accanto |
 
 - Hai comunque **10 punti vita, 10 di stamina e 10 di mana**.
+- Se dove ti hanno richiamato non c'è posto, o c'è acqua, fuoco o lava, ti rialzi nel posto buono più vicino, **mai dietro un muro** (scelta del team).
 - **Ciò che gli altri hanno già preso è loro.** Quello che è ancora nel corpo torna a te, anche se qualcuno lo sta frugando in quel momento.
 - Il corpo sparisce. Ciò che non trova posto nello zaino cade ai tuoi piedi.
 - Vale anche quando del corpo restano le ossa, e solo per il corpo della tua ultima morte.

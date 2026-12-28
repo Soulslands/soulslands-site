@@ -12,7 +12,7 @@ visibility: Pubblica
 
 ## 📜 Descrizione
 
-La saiga è un'antilope della steppa, di taglia media, con il manto sabbia e un **muso rigonfio e pendulo** che filtra la polvere e scalda l'aria fredda. Vive in **branchi numerosi** e al primo pericolo scappa tutta insieme, sollevando una nuvola di polvere. Non attacca per prima: se ferita corre via. Il maschio porta un paio di **corna** chiare e scanalate, che gli alchimisti usano come reagente. È una creatura nostra: in Ultima Online non esiste.
+La saiga è un'antilope della steppa, di taglia media, con il manto sabbia e un **muso rigonfio e pendulo** che filtra la polvere e scalda l'aria fredda. Vive in **branchi numerosi**. Non attacca e non scappa da chi si avvicina: aspetta. Ma se ne colpisci una **corre via tutto il branco**, sollevando una nuvola di polvere (**deciso da Aruto, 28/12/2026**). Il maschio porta un paio di **corna** chiare e scanalate, che gli alchimisti usano come reagente. È una creatura nostra: in Ultima Online non esiste.
 
 ---
 
@@ -31,10 +31,14 @@ La saiga è un'antilope della steppa, di taglia media, con il manto sabbia e un 
 |------|--------|
 | **Biomi** | [Steppa](/wiki/bioma-steppa) |
 | **Quando** | Di giorno, in branchi di 6–12 che pascolano insieme |
-| **Comportamento** | 🟢 Pacifica: al pericolo l'intero branco scappa nella stessa direzione |
+| **Comportamento** | 🟢 Pacifica: resta dov'è finché una non viene colpita, poi l'intero branco scappa nella stessa direzione |
 | **Pericolo** | ⭐ (non attacca) |
 | **HP** | 30 (stima nostra, come la cerva di [Cervo](/wiki/animale-cervo)) |
 | **Domabile** | Sì, da 0.0 (1 slot); la skill accorcia solo il tempo |
+
+---
+
+> 🚧 **Non ancora nel gioco:** marmotta, lontra, saiga e cervo rosso arrivano insieme.
 
 ---
 
@@ -55,14 +59,14 @@ Si ottengono smembrando il corpo (vedi [Scuoiare e smembrare](/wiki/scuoiare-e-s
 | Materiale | Uso | Skill |
 |-----------|-----|-------|
 | Pelle grezza | Tagliata con le forbici diventa [cuoio Regular](/wiki/cuoio-regular) | [Tailoring](/wiki/skill-tailoring) |
-| Carne di saiga | Arrosto e carne essiccata da viaggio | [Cooking](/wiki/skill-cooking) |
-| Corno di saiga | Reagente per le pozioni | [Alchemy](/wiki/skill-alchemy) |
+| Carne di saiga | Arrosto; più avanti la carne essiccata da viaggio | [Cooking](/wiki/skill-cooking) |
+| Corno di saiga | Reagente per le pozioni. Arriva insieme alla ricetta che lo chiede (**deciso da Aruto, 28/12/2026**) | [Alchemy](/wiki/skill-alchemy) |
 
 ---
 
 ## 💡 Consigli
 
-- Quando il branco scappa non inseguirlo a piedi: aspetta che si fermi o usa l'arco da lontano.
+- Hai un colpo solo da vicino: sceglilo bene. Quando il branco scappa non inseguirlo a piedi: aspetta che si fermi o usa l'arco da lontano.
 - Il corno si ottiene solo dai maschi: colpisci quelli con le corna chiare.
 
 ---

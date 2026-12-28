@@ -18,6 +18,8 @@ Quando la tossicità supera certe soglie, il personaggio subisce **effetti colla
 
 > Le pozioni **da lancio** (Esplosiva, Conflagrazione, Confusione) mantengono il loro tempo di ricarica (30 o 60 secondi): non si bevono e non contribuiscono alla tossicità.
 
+**Chi beve si vede** (**deciso da Aruto, 28/12/2026**): sopra di lui compare un segno per tutti quelli vicini, come con una benda. In un duello sai quindi che l'altro si è curato. Bere non interrompe niente: né un incantesimo, né uno scavo, né uno scontro.
+
 Le pozioni si preparano con [Alchemy](/wiki/skill-alchemy).
 
 ---
