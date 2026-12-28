@@ -52,10 +52,10 @@ L'idea viene da Minecraft, l'anima da Ultima Online: feudi presidiati dalle guar
 
 - **Quello che è sepolto apposta resta sepolto**: le tombe di un campo di battaglia, i tesori dei pirati, le monete sotto un ometto di pietra.
 - **Tre luoghi si raggiungono solo scavando**: la roccaforte antica, la città perduta e la tana del wyrm antico. Dalla loro prima stanza in poi si cammina.
-- **Sui pendii** (in arrivo) una casa avrà la porta dove il terreno è alla sua altezza, un corridoio il suo pavimento fino alla stanza e una torre una scala che si sale.
-- **Restano poche eccezioni** (in arrivo con le case sui pendii: 10 forzieri su 6.337, misurato da noi su tre terre): alcuni forzieri dei nidi di draghi chiusi in una grotta, delle fortezze di ghiaccio attraversate da una caverna, delle abbazie in rovina e di qualche capanna della strega.
+- **Sui pendii** una casa ha la porta dove il terreno è alla sua altezza, un corridoio il suo pavimento fino alla stanza e una torre una scala che si sale.
+- **Restano poche eccezioni** (10 forzieri su 6.337, misurato da noi su tre terre): alcuni forzieri dei nidi di draghi chiusi in una grotta, delle fortezze di ghiaccio attraversate da una caverna, delle abbazie in rovina e di qualche capanna della strega.
 
-> 🚧 **Non ancora nel gioco (versione 0.2.0):** gli ingressi di piramidi, tombe del deserto, fortezze orchesche, tane, relitti e covi dei pirati sono pronti per la versione successiva; i pendii vengono dopo. Cambiano solo i luoghi in terre non ancora esplorate.
+> 🚧 **Non ancora nel gioco (versione 0.2.0):** gli ingressi di piramidi, tombe del deserto, fortezze orchesche, tane, relitti e covi dei pirati e le case sui pendii sono pronti per la versione successiva. Cambiano solo i luoghi in terre non ancora esplorate.
 
 ---
 
