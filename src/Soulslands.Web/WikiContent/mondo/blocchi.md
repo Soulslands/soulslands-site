@@ -259,7 +259,7 @@ Oltre ai metalli ci sono due minerali non metallici, nuovi rispetto a Cursed Sou
 
 > 💡 Con questi 23 blocchi il catalogo dei minerali è completo: ogni minerale che il gioco conosce ha il suo blocco nel mondo. Cristalli di mana, di ghiaccio e d'ombra e il salgemma non sono minerali da fondere e stanno con le rocce.
 
-> 💎 **Gemme** (ambra, ametista, citrino, tormalina, smeraldo, zaffiro, rubino, zaffiro stellato, diamante): sono oggetti, non blocchi. In Soulslands niente si trova per caso (**deciso da Aruto, 27/10/2026**), quindi, a differenza di Ultima Online, scavando una vena non esce mai una gemma. Alcune arrivano, con una versione successiva alla 0.2.0, nell'elenco fisso dei [forzieri](/wiki/strutture). Se si potranno anche scavare, e come, non è ancora deciso.
+> 💎 **Gemme** (ambra, ametista, citrino, tormalina, smeraldo, zaffiro, rubino, zaffiro stellato, diamante): oggi sono solo oggetti. In Soulslands niente si trova per caso (**deciso da Aruto, 27/10/2026**), quindi, a differenza di Ultima Online, scavando una vena di minerale non esce mai una gemma. Alcune arrivano, con una versione successiva alla 0.2.0, nell'elenco fisso dei [forzieri](/wiki/strutture). Insieme ai [gioielli](/wiki/gioielli) arriveranno anche vene di gemme, piccole, rare e profonde, ognuna con il suo blocco (**deciso da Aruto, 28/12/2026**).
 
 ---
 

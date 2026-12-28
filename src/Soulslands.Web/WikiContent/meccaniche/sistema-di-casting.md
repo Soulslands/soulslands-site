@@ -206,7 +206,7 @@ Tutti sono larghi **5 blocchi** e si lanciano fino a **15 blocchi** di distanza.
 **Se il posto segnato è occupato, *Recall* e *Gate Travel* falliscono** (**deciso da Aruto, 27/12/2026**): basta un muro, una cassa o un altro blocco che ferma un corpo. Resti dove sei e leggi perché. Lava, acqua e fuoco non li fermano, e nemmeno qualcuno che sta lì in piedi (questa è una scelta del team). Porta con te più di una runa.
 
 ***Gate Travel*** apre un varco attraverso cui si vede l'altro posto e si cammina, per **30 secondi** (**deciso da Aruto, 27/12/2026**).
-- **Dove si apre il tuo lato** (**deciso da Aruto, 28/12/2026**). Con la runa nello zaino, **esattamente su di te**: fai un passo fuori e rientri. Con la runa a terra, **sopra la runa**, se in quel momento sei a **3 blocchi** o meno. Se sei più lontano l'incantesimo è perso, per metà del mana.
+- **Dove si apre il tuo lato** (**deciso da Aruto, 28/12/2026**). Con la runa nello zaino, **esattamente su di te**: con un passo avanti o indietro ci sei passato. Con la runa a terra, **sopra la runa**, se in quel momento sei a **3 blocchi** o meno. Se sei più lontano l'incantesimo è perso, per metà del mana.
 - **Un *Dispel* chiude solo il lato dove lo lanci** (**deciso da Aruto, 27/12/2026**). Dall'altro si vede ancora e si entra ancora, finché i 30 secondi non finiscono.
 - **Chi esce da un lato chiuso spunta da una fessura**, larga quanto basta a lui, che si richiude subito. La vedono e la sentono tutti. Acqua e lava continuano a uscirne: un *Dispel* non ferma un'inondazione.
 - Come sta in piedi un varco, e quanto spazio vuole, è in [ADR-0083](https://github.com/Soulslands/soulslands-game/blob/main/docs/adr/0083-openings-that-one-walks-through.md).

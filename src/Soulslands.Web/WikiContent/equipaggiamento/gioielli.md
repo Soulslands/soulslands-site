@@ -41,7 +41,7 @@ Un gioiello **semplice** si costruisce con [Tinkering](/wiki/skill-tinkering) us
 | Tormalina | Tourmaline | Grotte nelle montagne |
 | Diamante | Diamond | Rarissimo, le profondità più estreme |
 
-Le gemme arrivano, con una versione successiva alla 0.2.0, nell'elenco fisso dei forzieri di alcune [strutture](/wiki/strutture) e nel bottino fisso di creature rare e boss ([mostri](/wiki/mostri)). Una vena di minerale non ne dà mai: niente si trova per caso (**deciso da Aruto, 27/10/2026**). I luoghi della tabella sono un'idea di partenza: se le gemme si potranno anche scavare, e come, non è ancora deciso.
+Le gemme arrivano, con una versione successiva alla 0.2.0, nell'elenco fisso dei forzieri di alcune [strutture](/wiki/strutture) e nel bottino fisso di creature rare e boss ([mostri](/wiki/mostri)). Una vena di minerale non ne dà mai: niente si trova per caso (**deciso da Aruto, 27/10/2026**). Più avanti, insieme ai gioielli, si potranno anche **scavare** (**deciso da Aruto, 28/12/2026**): ogni gemma ha una vena tutta sua, di uno o due blocchi, rara e profonda, nei luoghi della tabella. Un blocco di roccia con rubino dà sempre un rubino.
 
 ---
 
