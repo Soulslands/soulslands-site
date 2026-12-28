@@ -87,6 +87,8 @@ Prima del clic vedi su chi va: un **contorno** segna chi verrebbe colpito, con u
 
 Un incantesimo **su un punto** non ha bisogno di nessuno nel mirino: senza bersaglio va dove guardi. Con `G` va dove sei tu, con `J` dove si trova l'ultimo che hai colpito.
 
+Un incantesimo **su una cosa** (*Mark*, *Recall*, *Gate Travel*, *Telekinesis*, una serratura, una trappola) **te la chiede dopo che lo lanci**, come in Ultima Online (**deciso da Aruto, 28/12/2026**; non ancora nel gioco). Fai un clic sinistro sulla cosa: a terra nel mondo, oppure nel tuo zaino, se è aperto e il puntatore si vede. Lo zaino non si apre da solo. Finché non clicchi non comincia niente e non spendi mana; puoi camminare, e `Esc` annulla (scelta del team).
+
 Una pergamena si prepara con un **doppio clic**, a mani vuote, e si lancia con `Y` o con `J`, non con il tasto sinistro. Un secondo doppio clic la mette via. Chi vuole un tasto solo per lanciare su di sé lo può scegliere nelle opzioni: di partenza quell'azione non ne ha.
 
 **Su chi lanciare lo decidi tu** (**deciso da Aruto, 24/12/2026**): un amico, un nemico, un mostro, un animale o te stesso. Vale anche per *Protection* e *Reactive Armor*, che in Ultima Online sono solo per chi li lancia. Il bersaglio resta lo stesso fino alla fine del lancio. Se lì non c'è nessuno, un incantesimo a bersaglio non parte e **non costa nulla**, anche se è una cura: nessun incantesimo sceglie il bersaglio da solo.

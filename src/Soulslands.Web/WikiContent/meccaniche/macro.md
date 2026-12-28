@@ -26,7 +26,7 @@ Una macro ha da **1 a 10 passi**. Le crei nelle opzioni, scegliendo ogni passo d
 
 | Passo | Cosa fa |
 |-------|---------|
-| **Lancia** un incantesimo | Dal libro che hai in mano, o da una pergamena che porti con te se hai le mani vuote; al massimo **due** per macro, pergamene comprese |
+| **Lancia** un incantesimo | Dal libro che hai in mano, o da una pergamena che porti con te se hai le mani vuote; al massimo **due** per macro, pergamene comprese. Un incantesimo su una cosa, come una runa, te la [chiede con un clic](/wiki/sistema-di-casting#fase-2-scelta-del-bersaglio) anche qui |
 | **Usa** un oggetto | Mangia, beve o lancia una pozione; ogni tipo di oggetto **una volta sola** per macro |
 | **Attacca** | Al massimo **un** colpo, o un tiro, per macro |
 | **Guerra o pace** | Passa a guerra, a pace, o dall'una all'altra |
