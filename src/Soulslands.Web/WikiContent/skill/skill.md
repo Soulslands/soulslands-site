@@ -29,7 +29,7 @@ Ogni skill parte da 0.0 e può arrivare al massimo a **100.0** (**Grand Master**
 
 **Di base la somma delle tue skill non ha un cap** (**deciso da Aruto, 25/12/2026**): puoi portarle tutte a 100.0, e nessuna scende per fare posto a un'altra. Restano il cap di 100.0 per ogni skill e i cap di STR, DEX e INT (vedi [Statistiche](/wiki/statistiche)).
 
-> 🚧 **Non ancora nel gioco:** nella versione 0.2.0 il cap totale descritto qui sotto è sempre acceso.
+> 📌 **È così dalla versione 0.3.0.** Nella 0.2.0 il cap totale era sempre acceso.
 
 ### Il cap totale, se il server lo accende
 

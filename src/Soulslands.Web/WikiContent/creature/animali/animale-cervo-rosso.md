@@ -38,7 +38,7 @@ Il cervo rosso è un cervo grande e robusto, dal manto fulvo come le foglie dell
 
 ---
 
-> 🚧 **Non ancora nel gioco:** marmotta, lontra, saiga e cervo rosso arrivano insieme. La carica dei maschi in autunno aspetta le stagioni.
+> 📌 **Nel gioco dalla versione 0.3.0.** La carica dei maschi in autunno aspetta le stagioni.
 
 ---
 

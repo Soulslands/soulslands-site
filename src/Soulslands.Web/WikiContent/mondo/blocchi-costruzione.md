@@ -221,7 +221,7 @@ Porte, botole, staccionate e cancelletti di legno sono nella tabella del [legno]
 | `iron_bars` | Sbarre di ferro | Blacksmithy | Si uniscono ai vicini; finestre di prigioni e celle |
 | `iron_grate` | Grata a pavimento | Blacksmithy | Fogne delle città, ingressi delle tane dei ratman; ci si cammina sopra |
 | `iron_gate` | Cancello di ferro | Blacksmithy | Due ante, 2 × 2 celle; mura e cimiteri |
-| `portcullis` | Saracinesca | Blacksmithy (la grata: 4 lingotti di ferro a blocco, **deciso da Aruto, 26/12/2026**; non ancora nel gioco) e Tinkering (l'argano) | Si alza e si abbassa con una leva; ingressi di castelli e fortezze |
+| `portcullis` | Saracinesca | Blacksmithy (la grata: 4 lingotti di ferro a blocco, **deciso da Aruto, 26/12/2026**) e Tinkering (l'argano) | Si alza e si abbassa con una leva; ingressi di castelli e fortezze |
 | `chain` | Catena | Blacksmithy | Si appende al soffitto; regge lanterne e lampadari |
 | `secret_stone_door` | Porta segreta di pietra | Tinkering e Mining | Sembra un muro di `stone_bricks`; si scopre con [Detect Hidden](/wiki/skill-detect-hidden) |
 | `window_shutters` | Imposte | Carpentry | Ante di legno che chiudono una finestra |
@@ -249,7 +249,7 @@ Porte, botole, staccionate e cancelletti di legno sono nella tabella del [legno]
 | `wall_torch` | Torcia a muro | 14 | Nessuna | La stessa torcia piazzata su una parete |
 | `lantern` | Lanterna | 15 | Tinkering | A terra o appesa a una catena; non si spegne con la pioggia. Piazzata non consuma niente, in mano brucia grasso (vedi [Giorno e notte](/wiki/giorno-e-notte)) |
 | `street_lamp` | Lampione | 15 | Tinkering | Palo con lanterna; strade e piazze delle città |
-| `candle` | Candela | 4 | Tinkering: 1 pezzo di grasso (sego o strutto) e 1 filo danno 4 candele (**deciso da Aruto, 26/12/2026**; non ancora nel gioco) | Fino a 4 candele nella stessa cella, ognuna aggiunge luce: la luce vale 4, 8, 12 e 15 con 1, 2, 3 e 4 candele (**Deciso da Aruto (26/10/2026)**). Si aggiunge una candela piazzandola sulla cella della candela |
+| `candle` | Candela | 4 | Tinkering: 1 pezzo di grasso (sego o strutto) e 1 filo danno 4 candele (**deciso da Aruto, 26/12/2026**) | Fino a 4 candele nella stessa cella, ognuna aggiunge luce: la luce vale 4, 8, 12 e 15 con 1, 2, 3 e 4 candele (**Deciso da Aruto (26/10/2026)**). Si aggiunge una candela piazzandola sulla cella della candela |
 | `candelabrum` | Candelabro | 12 | Tinkering | Da tavolo o da terra; d'argento nelle abbazie |
 | `chandelier` | Lampadario | 15 | Tinkering | Appeso al soffitto; sale delle taverne e dei castelli |
 | `brazier` | Braciere | 15 | Blacksmithy | Brucia carbone o legna; templi e ingressi |
@@ -368,7 +368,7 @@ Le stazioni sono i blocchi accanto ai quali si lavora (vedi [Attrezzi](/wiki/att
 | `station_fletcher_bench` | Banco da arcaio | Banco di [Bowcraft/Fletching](/wiki/skill-bowcraft-fletching) | Carpentry |
 | `station_tanning_rack` | Telaio per pelli | Decorazione di concerie e capanne di cacciatori | Carpentry |
 
-> 🚧 **La fornace non è ancora nel gioco (versione 0.2.0):** è pronta, con tutto ciò che ci si cuoce. Si accende e brucia come il forno. Un blocco di argilla fa un blocco di mattoni, uno di argilla rossa fa coppi o terracotta, una sabbia fa un vetro, e 6 vetri fanno 16 pannelli. Finché non arriva [Architecture](/wiki/skill-architecture), mattoni, coppi, terracotta e intonaco insegnano [Mining](/wiki/skill-mining). Quantità e tempi sono valori di partenza.
+> 📌 **La fornace è nel gioco dalla versione 0.3.0.** Si accende e brucia come il forno. Un blocco di argilla fa un blocco di mattoni, uno di argilla rossa fa coppi o terracotta, una sabbia fa un vetro, e 6 vetri fanno 16 pannelli. Finché non arriva [Architecture](/wiki/skill-architecture), mattoni, coppi, terracotta e intonaco insegnano [Mining](/wiki/skill-mining). Quantità e tempi sono valori di partenza.
 
 > 🧭 **Stazioni con un davanti.** Dalla versione 0.2.0 forgia, incudine, banco da lavoro, forno, filatoio, telaio e vasca da tintore hanno una forma propria e, tranne la vasca, un davanti che si gira verso chi li piazza. Forgia e forno occupano la cella intera. Le stazioni piazzate prima della 0.2.0 guardano a nord finché non si piazzano di nuovo.
 

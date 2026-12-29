@@ -35,7 +35,7 @@ Classi che usano archi e balestre: [Arciere](/wiki/classe-arciere), [Ranger](/wi
 
 La colonna **Corda** è il tempo per tendere la corda del tutto, o per caricare la balestra (valori di partenza). Come si tende, si mira e si tira è in [Archery](/wiki/skill-archery#tendere-mirare-scoccare).
 
-> 🚧 **Non ancora nel gioco (versione 0.2.0):** archi e balestre arrivano con una versione successiva.
+> 📌 **Nel gioco dalla versione 0.3.0.** Le mosse speciali non ci sono ancora.
 
 ---
 

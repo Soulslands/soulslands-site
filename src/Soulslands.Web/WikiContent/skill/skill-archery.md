@@ -36,7 +36,7 @@ Vantaggi del combattimento a distanza:
 
 ## 🎯 Tendere, mirare, scoccare
 
-> 🚧 **Non ancora nel gioco (versione 0.2.0):** archi e balestre arrivano con una versione successiva. I numeri di questa sezione sono valori di partenza, da bilanciare.
+> 📌 I numeri sono valori di partenza, da bilanciare.
 
 **Deciso da Aruto (25/12/2026):** l'arco **si tende**, la balestra **si carica una volta e resta carica**, e una freccia **vola finché non cade**.
 

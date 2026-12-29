@@ -61,8 +61,6 @@ Una pelle dà **1 cuoio**, tagliata con le forbici dove vuoi. Si cuce senza ness
 
 Con 3 cuoio si cuce una **borraccia** (vuota), con altri 3 un **sacchetto per reagenti**. Smontando un'armatura tornano quattro quinti del cuoio e del ferro.
 
-> 🚧 **Non ancora nel gioco (versione 0.2.0):** pelli, cuoio e ciò che si cuce arrivano con una versione successiva.
-
 > 💡 Le pelli grezze pesano: un drago ne dà 16. Porta con te un animale da soma o una sacca capiente quando vai a caccia grossa.
 
 ---

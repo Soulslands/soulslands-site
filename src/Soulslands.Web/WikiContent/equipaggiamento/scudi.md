@@ -12,7 +12,7 @@ visibility: Pubblica
 
 ## 📜 Panoramica
 
-Lo scudo si porta nella mano libera insieme a un'arma **a una mano**. Lo prendi con uno dei tre **slot della mano sinistra** (`Maiusc` + rotella), oppure dalla barra rapida, da uno slot rapido, dal paperdoll o, dalla versione successiva, con un doppio clic nello zaino. Un'arma a due mani o il libro degli incantesimi (in arrivo) lo rimandano nello zaino, e prendere lo scudo rimanda nello zaino loro. Quando torni alla spada lo scudo **non** torna da solo: lo riprendi tu (**deciso da Aruto, 23/12/2026**).
+Lo scudo si porta nella mano libera insieme a un'arma **a una mano**. Lo prendi con uno dei tre **slot della mano sinistra** (`Maiusc` + rotella), oppure dalla barra rapida, da uno slot rapido, dal paperdoll o con un doppio clic nello zaino. Un'arma a due mani o il libro degli incantesimi lo rimandano nello zaino, e prendere lo scudo rimanda nello zaino loro. Quando torni alla spada lo scudo **non** torna da solo: lo riprendi tu (**deciso da Aruto, 23/12/2026**).
 
 Ha due funzioni:
 

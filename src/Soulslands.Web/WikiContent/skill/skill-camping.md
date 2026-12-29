@@ -28,7 +28,7 @@ visibility: Pubblica
 
 ## 🧱 Nel mondo a voxel
 
-In Soulslands il personaggio **resta nel mondo** anche quando esci (vedi [Persistenza del mondo](/wiki/persistenza-del-mondo)): un buon accampamento è la differenza tra ritrovarsi vivi e ritrovarsi senza zaino. Il fuoco da campo è un blocco luminoso che permette di cucinare e tiene lontani gli animali, lupi compresi, a circa 6 blocchi (**deciso da Aruto, 27/12/2026**; pronto per la versione successiva, vedi [Animali](/wiki/animali#il-fuoco)); più è alta la skill, più rapidamente l'accampamento diventa sicuro.
+In Soulslands il personaggio **resta nel mondo** anche quando esci (vedi [Persistenza del mondo](/wiki/persistenza-del-mondo)): un buon accampamento è la differenza tra ritrovarsi vivi e ritrovarsi senza zaino. Il fuoco da campo è un blocco luminoso che permette di cucinare e tiene lontani gli animali, lupi compresi, a circa 6 blocchi (**deciso da Aruto, 27/12/2026**; dalla versione 0.3.0, vedi [Animali](/wiki/animali#il-fuoco)); più è alta la skill, più rapidamente l'accampamento diventa sicuro.
 
 **Deciso da Aruto (28/11/2026):** per cucinare il fuoco da campo ha bisogno di combustibile (legna o carbone), e può incendiare solo il legno e le foglie che lo toccano, mai l'erba (**deciso da Aruto, 25/12/2026**; vedi [Cooking](/wiki/skill-cooking)).
 

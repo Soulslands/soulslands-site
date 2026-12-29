@@ -48,7 +48,7 @@ Le bende si tagliano dalla stoffa con le forbici, **2 per ogni stoffa** (vedi [T
 
 ### I numeri di una benda
 
-> 🚧 **Non ancora nel gioco (versione 0.2.0):** le bende sono pronte e arrivano con la versione successiva. I numeri sono valori di partenza; le 2 bende per stoffa e il lavaggio a metà li ha decisi Aruto.
+> 📌 **Nel gioco dalla versione 0.3.0.** I numeri sono valori di partenza; le 2 bende per stoffa e il lavaggio a metà li ha decisi Aruto.
 
 | Voce | Valore |
 |------|--------|

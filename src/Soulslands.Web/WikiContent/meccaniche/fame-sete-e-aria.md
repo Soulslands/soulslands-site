@@ -132,8 +132,6 @@ La **carne** non toglie la sete. Arrostita sfama molto di più:
 - **Il cibo non va mai a male** (**deciso da Aruto, 26/12/2026**).
 - I numeri sono valori di partenza. Come si cuoce: [Cooking](/wiki/skill-cooking).
 
-> 🚧 **Non ancora nel gioco (versione 0.2.0):** la carne e i cibi cotti arrivano con una versione successiva. Nella 0.2.0 si mangiano solo i primi sei cibi della tabella.
-
 - **Come si mangia.** Metti il cibo su una casella della barra rapida o degli slot rapidi (resta nello zaino, la casella è solo una scorciatoia) e premi il tasto d'uso (tasto destro) o il tasto dello slot rapido. Puoi anche fare doppio clic sul cibo nello zaino.
 - Se fame e sete che quel cibo dà sono già a 20, il gioco rifiuta: "You are too full to eat that.".
 
@@ -145,7 +143,7 @@ La **carne** non toglie la sete. Arrostita sfama molto di più:
 - **L'acqua di mare non si beve.** Il mare, le spiagge e le mangrovie hanno un blocco a parte, l'acqua di mare (`sea_water`), salata: provando a berla il gioco risponde "You cannot drink that." (vedi [Oceani](/wiki/oceani) e [Laghi e fiumi](/wiki/laghi-e-fiumi)).
 - **La borraccia** (`waterskin`) tiene **4 sorsi**, e ogni sorso dà la sete dell'acqua dolce (4 punti). Con la borraccia sulla barra rapida, il tasto d'uso mirando l'acqua dolce la **riempie**; senza mirare l'acqua **bevi** un sorso. Da piena a vuota resta nello zaino: si svuota, non si consuma.
 - **Quanti sorsi restano.** Sull'icona della borraccia una **barra blu** mostra quanto è piena; una borraccia vuota ha la barra senza parte blu, una piena non ha barra. Fermando il puntatore sulla borraccia, la sua descrizione dice i sorsi esatti, per esempio `Drinks: 3 / 4`. Sulla barra rapida e sugli slot rapidi la casella della borraccia mostra la barra e i sorsi della borraccia che il tasto userebbe per bere (vedi [Descrizione degli oggetti](/wiki/descrizione-oggetti)).
-- **Un personaggio nuovo non ha niente**, nemmeno la borraccia (**deciso da Aruto, 23/12/2026**): beve dall'acqua dolce con le mani. La borraccia si cuce con 3 [cuoio](/wiki/cuoio#quanto-cuoio-serve) e il kit da sarto, dalla versione successiva: nella 0.2.0 la dà solo il catalogo creativo o il comando `give`.
+- **Un personaggio nuovo non ha niente**, nemmeno la borraccia (**deciso da Aruto, 23/12/2026**): beve dall'acqua dolce con le mani. La borraccia si cuce con 3 [cuoio](/wiki/cuoio#quanto-cuoio-serve) e il kit da sarto, dalla versione 0.3.0: nella 0.2.0 la dava solo il catalogo creativo o il comando `give`.
 - **Dal secchio.** Un secchio pieno d'acqua dolce riempie **tutta** la sete, e resta vuoto (**deciso da Aruto, 26/12/2026**; non ancora nel gioco, vedi [Il secchio](/wiki/attrezzi#il-secchio)).
 - Se la sete è già a 20 il gioco rifiuta: "You are not thirsty.". Una borraccia vuota risponde "There is nothing left to drink in it.".
 

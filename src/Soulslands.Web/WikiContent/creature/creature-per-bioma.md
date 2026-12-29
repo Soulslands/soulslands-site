@@ -38,7 +38,7 @@ Questa pagina riunisce in un solo posto le creature di ogni [bioma](/wiki/biomi)
 
 **Lo stesso animale può avere mantelli diversi.** Il lupo è bruno nelle foreste temperata e autunnale, nero in quella profonda, fulvo nelle terre aride, bianco tra le nevi e grigio altrove, ma è sempre lo stesso [lupo](/wiki/animale-lupo): il colore viene dalla terra in cui nasce (vedi [Una specie, molti aspetti](/wiki/animali#una-specie-molti-aspetti)).
 
-> 🚧 **Non ancora nel gioco:** le abitudini degli animali secondo l'ora; gli animali di steppa, foresta autunnale, prati alpini, fiordi e gole, che per ora sono vuoti; i lupi dell'oceano e dei fiumi ghiacciati, che verranno quando gli animali staranno sul ghiaccio e non nell'acqua sotto.
+> 🚧 **Non ancora nel gioco:** i mostri; le abitudini degli animali secondo l'ora; i lupi dell'oceano e dei fiumi ghiacciati, che verranno quando gli animali staranno sul ghiaccio e non nell'acqua sotto. Steppa, foresta autunnale, prati alpini, fiordi e gole hanno i loro animali dalla versione 0.3.0, nelle terre non ancora esplorate.
 
 | Colonna | Significato |
 |---------|-------------|

@@ -26,7 +26,7 @@ visibility: Pubblica
 
 **Inscription** scrive **pergamene magiche** (incantesimi pronti da lanciare una volta), **libri degli incantesimi** vuoti, rune per il viaggio e libri. Si scrive con penna e calamaio su una pergamena vuota, a uno **scrittoio**, una postazione nuova che Ultima Online non aveva (**deciso da Aruto, 23/12/2026**).
 
-> 🚧 **Non ancora nel gioco (versione 0.2.0):** scrittoio, penna, carta, libri vuoti e pergamene sono pronti e arrivano con la versione successiva. Le rune e il libro delle rune vengono dopo. I tempi e una parte degli ingredienti sono valori di partenza.
+> 📌 **Nel gioco dalla versione 0.3.0**, rune comprese. Il libro delle rune viene dopo. I tempi e una parte degli ingredienti sono valori di partenza.
 
 ### Chi può scrivere una pergamena
 
@@ -66,7 +66,7 @@ Inscription non aggiunge danno magico né durata agli incantesimi: il danno di u
 
 ## 🧱 Nel mondo a voxel
 
-Le **rune** in Soulslands memorizzano un punto del mondo (coordinate di un blocco) per gli incantesimi di viaggio. Un **libro delle rune** permette di tenere molti luoghi: la tua casa, la miniera preferita, l'ingresso di una grotta. Rune e libro delle rune non sono ancora nel gioco.
+Le **rune** in Soulslands memorizzano un punto del mondo (coordinate di un blocco) per gli incantesimi di viaggio. Un **libro delle rune** permette di tenere molti luoghi: la tua casa, la miniera preferita, l'ingresso di una grotta. Una runa vuota si fa al banco da lavoro, con un pietrisco e una mandragora. Il libro delle rune non è ancora nel gioco.
 
 ## 📈 Come sale
 

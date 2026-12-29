@@ -38,7 +38,7 @@ La lontra è un piccolo predatore dal corpo lungo e snello, con una pelliccia fi
 
 ---
 
-> 🚧 **Non ancora nel gioco:** marmotta, lontra, saiga e cervo rosso arrivano insieme. All'inizio la lontra nuota solo in superficie.
+> 📌 **Nel gioco dalla versione 0.3.0.** Per ora la lontra nuota solo in superficie.
 
 ---
 

@@ -71,7 +71,7 @@ Nessuna foresta: solo **palme** nelle oasi (legno [Regular](/wiki/legno-regular)
 
 ## ⚠️ Pericoli
 
-- Le tombe sono sepolte, ma l'ingresso si vede: un basso blocco di arenaria che spunta dalla sabbia, con una porta e una scala (pronto per la versione successiva).
+- Le tombe sono sepolte, ma l'ingresso si vede: un basso blocco di arenaria che spunta dalla sabbia, con una porta e una scala (dalla versione 0.3.0).
 - Le tempeste di sabbia azzerano il campo visivo.
 
 > 💡 Gli scorpioni sono, con i ragni giganti, l'unica fonte del [cuoio Spined](/wiki/cuoio-spined).

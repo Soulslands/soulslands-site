@@ -76,7 +76,7 @@ Si scavano con la **pala** (circa 0,3 secondi) o a mani nude (tre volte più pia
 | Id | Nome | Dove si trova | Cosa lascia | Note |
 |----|------|---------------|-------------|------|
 | `dirt` | Terra | Sotto l'erba in quasi tutti i [biomi](/wiki/biomi) | Terra | Lo strato tra la superficie e la pietra, di solito 3-5 blocchi |
-| `grass` | Erba | Superficie di pianure, foreste, colline | Terra | Si diffonde da sola sulla terra vicina dove c'è luce 9 o più e niente sopra, circa un blocco ogni 18 minuti, mai a meno di 3 blocchi dal fuoco o dalla lava: un prato bruciato torna verde (non ancora nel gioco). Il colore cambia con il bioma e la stagione |
+| `grass` | Erba | Superficie di pianure, foreste, colline | Terra | Si diffonde da sola sulla terra vicina dove c'è luce 9 o più e niente sopra, circa un blocco ogni 18 minuti, mai a meno di 3 blocchi dal fuoco o dalla lava: un prato bruciato torna verde. Il colore cambia con il bioma e la stagione |
 | `forest_soil` | Terriccio di bosco | Foresta profonda, taiga, foresta incantata | Terra | Aghi e foglie secche; ci crescono funghi e felci |
 | `mud` | Fango | [Palude](/wiki/bioma-palude), [mangrovie](/wiki/bioma-mangrovie), rive | Fango | Rallenta chi ci cammina. Seccato al sole diventa mattone crudo |
 | `clay` | Argilla | Rive di [laghi e fiumi](/wiki/laghi-e-fiumi), fondali bassi | Argilla | Per vasi, mattoni e tegole |
@@ -259,7 +259,7 @@ Oltre ai metalli ci sono due minerali non metallici, nuovi rispetto a Cursed Sou
 
 > 💡 Con questi 23 blocchi il catalogo dei minerali è completo: ogni minerale che il gioco conosce ha il suo blocco nel mondo. Cristalli di mana, di ghiaccio e d'ombra e il salgemma non sono minerali da fondere e stanno con le rocce.
 
-> 💎 **Gemme** (ambra, ametista, citrino, tormalina, smeraldo, zaffiro, rubino, zaffiro stellato, diamante): oggi sono solo oggetti. In Soulslands niente si trova per caso (**deciso da Aruto, 27/10/2026**), quindi, a differenza di Ultima Online, scavando una vena di minerale non esce mai una gemma. Alcune arrivano, con una versione successiva alla 0.2.0, nell'elenco fisso dei [forzieri](/wiki/strutture). Insieme ai [gioielli](/wiki/gioielli) arriveranno anche vene di gemme, piccole, rare e profonde, ognuna con il suo blocco (**deciso da Aruto, 28/12/2026**).
+> 💎 **Gemme** (ambra, ametista, citrino, tormalina, smeraldo, zaffiro, rubino, zaffiro stellato, diamante): oggi sono solo oggetti. In Soulslands niente si trova per caso (**deciso da Aruto, 27/10/2026**), quindi, a differenza di Ultima Online, scavando una vena di minerale non esce mai una gemma. Alcune stanno, dalla versione 0.3.0, nell'elenco fisso dei [forzieri](/wiki/strutture). Insieme ai [gioielli](/wiki/gioielli) arriveranno anche vene di gemme, piccole, rare e profonde, ognuna con il suo blocco (**deciso da Aruto, 28/12/2026**).
 
 ---
 
@@ -419,7 +419,7 @@ Una pianta selvatica **colta a mano** dà 1 reagente e ricresce in circa 18 minu
 - Lo stesso vale per **bacche, cotone e lino**. Un cespuglio già colto non dà niente a chi lo scava.
 - Dal seme alla pianta matura: circa 18 minuti per i reagenti, circa 36 per cotone e lino.
 
-> 🚧 **Non ancora nel gioco (versione 0.2.0):** cogliere le piante, i semi e la cenere delle vene sono pronti e arrivano con la versione successiva. Le 2 ceneri, le bacche e i 18 minuti del cotone sono valori di partenza.
+> 📌 **Nel gioco dalla versione 0.3.0.** Le 2 ceneri, le bacche e i 18 minuti del cotone sono valori di partenza.
 
 ### L'orto
 

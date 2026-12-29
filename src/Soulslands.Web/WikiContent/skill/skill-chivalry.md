@@ -40,7 +40,7 @@ Preghiere tipiche:
 
 ### Le prime due preghiere
 
-> 🚧 **Non ancora nel gioco (versione 0.2.0):** sono pronte e arrivano con la magia. I numeri sono valori di partenza.
+> 📌 I numeri sono valori di partenza, da bilanciare.
 
 | Preghiera | Cerchio | Mana | Effetto |
 |-----------|---------|------|---------|

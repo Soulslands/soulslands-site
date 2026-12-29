@@ -46,7 +46,7 @@ A libro aperto cammini, corri e miri come sempre, e nessun colpo ricevuto lo chi
 
 **Un clic è un lancio solo**, anche se tieni premuto. Se è presto, perché un altro incantesimo sta finendo o il bersaglio è un passo troppo lontano, tenendo premuto il lancio aspetta il suo momento. Il tasto sinistro non interrompe mai un incantesimo in corso.
 
-> 🚧 **Non ancora nel gioco (versione 0.2.0):** il libro aperto, i tasti di questa pagina e i [primi trentaquattro incantesimi](/wiki/skill-magery#i-primi-incantesimi), *Teleport*, i primi sei ad area e i cinque muri e campi compresi, sono pronti, e così le pergamene. Le macro vengono dopo.
+> 📌 **Nel gioco dalla versione 0.3.0:** il libro, i tasti di questa pagina, le pergamene e [cinquantadue incantesimi](/wiki/skill-magery#i-primi-incantesimi). Le macro vengono dopo.
 
 Quando lanci, il gioco controlla che:
 - tu sia vivo e in grado di lanciare;
@@ -75,7 +75,7 @@ Vale per [Magery](/wiki/skill-magery), per gli incantesimi di [Necromancy](/wiki
 **Deciso da Aruto (23/12/2026):** chi indossa un'armatura non lancia nessun incantesimo di Magery né di Necromancy, **né dal libro né da una pergamena**. Basta un pezzo, di qualsiasi tipo, dal cuoio alle piastre: il gioco ti dice quale togliere. Vestiti, vesti, cappelli e gioielli non sono armatura e vanno bene. Se indossi un pezzo mentre ti concentri, l'incantesimo si annulla e perdi metà del mana. Le preghiere del Chierico non hanno questo divieto.
 
 ### Fase 2 — Scelta del bersaglio
-Il bersaglio lo scegli con il tasto che premi (**deciso da Aruto, 23/12/2026 e 24/12/2026**; i tasti arrivano con la magia e si cambiano nelle opzioni):
+Il bersaglio lo scegli con il tasto che premi (**deciso da Aruto, 23/12/2026 e 24/12/2026**; i tasti si cambiano nelle opzioni):
 
 | Tasto | Bersaglio |
 |-------|-----------|
@@ -87,7 +87,7 @@ Prima del clic vedi su chi va: un **contorno** segna chi verrebbe colpito, con u
 
 Un incantesimo **su un punto** non ha bisogno di nessuno nel mirino: senza bersaglio va dove guardi. Con `G` va dove sei tu, con `J` dove si trova l'ultimo che hai colpito.
 
-Un incantesimo **su una cosa** (*Mark*, *Recall*, *Gate Travel*, *Telekinesis*, una serratura, una trappola) **te la chiede dopo che lo lanci**, come in Ultima Online (**deciso da Aruto, 28/12/2026**; non ancora nel gioco). Fai un clic sinistro sulla cosa: a terra nel mondo, oppure nel tuo zaino, se è aperto e il puntatore si vede. Lo zaino non si apre da solo. Finché non clicchi non comincia niente e non spendi mana; puoi camminare, e `Esc` annulla (scelta del team).
+Un incantesimo **su una cosa** (*Mark*, *Recall*, *Gate Travel*, *Telekinesis*, una serratura, una trappola) **te la chiede dopo che lo lanci**, come in Ultima Online (**deciso da Aruto, 28/12/2026**). Fai un clic sinistro sulla cosa: a terra nel mondo, oppure nel tuo zaino, se è aperto e il puntatore si vede. Lo zaino non si apre da solo. Finché non clicchi non comincia niente e non spendi mana; puoi camminare, e `Esc` annulla (scelta del team).
 
 Una pergamena si prepara con un **doppio clic**, a mani vuote, e si lancia con `Y` o con `J`, non con il tasto sinistro. Un secondo doppio clic la mette via. Chi vuole un tasto solo per lanciare su di sé lo può scegliere nelle opzioni: di partenza quell'azione non ne ha.
 
@@ -141,8 +141,6 @@ Un incantesimo **su un punto** cerca il suo posto in questo momento, da dove sei
 
 ## 🧱 Muri, campi e aree
 
-> 🚧 **Non ancora nel gioco (versione 0.2.0):** i sei incantesimi ad area e i cinque muri e campi sono pronti. *Dispel Field* non si può ancora lanciare: fino ad allora un muro lo apre solo il tempo.
-
 ### Muri e campi
 
 **Deciso da Aruto (24/12/2026).** Un incantesimo che crea un **muro** o un **campo** (*Wall of Stone*, *Fire Field* e gli altri) si lancia su un punto, e scegli tu quale:
@@ -186,7 +184,7 @@ Tutti sono larghi **5 blocchi** e si lanciano fino a **15 blocchi** di distanza.
 - **Un muro o una porta chiusa riparano**, le sbarre no. Un'area prende al massimo 32 corpi, i più vicini al centro.
 - **Il danno non si divide**: ognuno lo prende tutto, quanti che siano. In cambio, contro uno solo questi incantesimi fanno meno di *Flamestrike*.
 - ***Meteor Swarm* cade un secondo e mezzo dopo** (**deciso da Aruto, 28/12/2026**), su chi è lì in quel momento. Un cerchio a terra, che vedono tutti, mostra dove: chi lo vede subito fa in tempo a uscire anche dal centro.
-- **Mentre lanci, il segno di dove colpirai lo vedi solo tu** (**deciso da Aruto, 27/12/2026**; in arrivo). Gli altri non lo vedono.
+- **Mentre lanci, il segno di dove colpirai lo vedi solo tu** (**deciso da Aruto, 27/12/2026**). Gli altri non lo vedono.
 - **Insegna ogni volta che lo completi**, anche se non colpisce nessuno, come *Teleport* (**deciso da Aruto, 27/12/2026**). Una lezione per lancio, quanti che siano i colpiti.
 - Alcuni incantesimi di altre scuole, come [*Wither*](/wiki/skill-necromancy#nemici-e-animali-in-fuga), prenderanno solo i **nemici**.
 
@@ -194,7 +192,7 @@ Tutti sono larghi **5 blocchi** e si lanciano fino a **15 blocchi** di distanza.
 
 ## 🌀 Rune, Recall e Gate Travel
 
-> 🚧 **Non ancora nel gioco.** Le regole di *Mark* e *Recall* sono pronte, le rune e gli incantesimi vengono dopo; *Gate Travel* arriva quando c'è tutto.
+> 📌 *Mark*, *Recall* e le rune sono nel gioco dalla versione 0.3.0. 🚧 **Non ancora:** *Gate Travel*.
 
 ***Mark*** scrive su una runa il posto dove ti trovi, e tu le dai un nome. Chi ha in mano la runa legge il nome; **dove porta non lo legge nessuno**.
 
@@ -207,6 +205,7 @@ Tutti sono larghi **5 blocchi** e si lanciano fino a **15 blocchi** di distanza.
 
 ***Gate Travel*** apre un varco attraverso cui si vede l'altro posto e si cammina, per **30 secondi** (**deciso da Aruto, 27/12/2026**).
 - **Dove si apre il tuo lato** (**deciso da Aruto, 28/12/2026**). Con la runa nello zaino, **esattamente su di te**: con un passo avanti o indietro ci sei passato. Con la runa a terra, **sopra la runa**, se in quel momento sei a **3 blocchi** o meno. Se sei più lontano l'incantesimo è perso, per metà del mana.
+- **Intorno non c'è nessun blocco**, da nessuno dei due lati: il bordo è **luce viola**, forte sull'orlo e sempre più chiara verso il centro (**deciso da Aruto, 28/12/2026**).
 - **Un *Dispel* chiude solo il lato dove lo lanci** (**deciso da Aruto, 27/12/2026**). Dall'altro si vede ancora e si entra ancora, finché i 30 secondi non finiscono.
 - **Chi esce da un lato chiuso spunta da una fessura**, larga quanto basta a lui, che si richiude subito. La vedono e la sentono tutti. Acqua e lava continuano a uscirne: un *Dispel* non ferma un'inondazione.
 - Come sta in piedi un varco, e quanto spazio vuole, è in [ADR-0083](https://github.com/Soulslands/soulslands-game/blob/main/docs/adr/0083-openings-that-one-walks-through.md).
@@ -215,7 +214,7 @@ Tutti sono larghi **5 blocchi** e si lanciano fino a **15 blocchi** di distanza.
 
 ## ⛓️ Chi è paralizzato
 
-> 🚧 **Non ancora nel gioco:** le regole sono pronte, arriva con *Paralyze*.
+> 📌 **Nel gioco dalla versione 0.3.0.** Le pozioni, gli ordini alle creature e lo studio di qualcuno non ci sono ancora.
 
 **Deciso da Aruto (27/12/2026):** chi è paralizzato non può fare **niente con il corpo né con le mani**.
 
@@ -274,13 +273,11 @@ Un combattente con spada e scudo che vuole curarsi: una tacca di rotella sul lib
 
 **Deciso da Aruto (26/12/2026):** il [Chierico](/wiki/classe-chierico) tiene il suo libro in una mano e **un'arma nell'altra**. Il libro delle preghiere sta nella mano sinistra, come uno scudo o una torcia: chi prega non ha quindi un posto per lo scudo, e un'arma a due mani mette via il libro.
 
-> 🚧 **Non ancora nel gioco (versione 0.2.0):** il libro in mano arriva con la magia; il libro delle preghiere nella mano sinistra, con le altre preghiere.
+> 📌 **Nel gioco dalla versione 0.3.0.**
 
 ---
 
 ## ⏳ Gli effetti che hai addosso
-
-> 🚧 **Non ancora nel gioco (versione 0.2.0):** pronto, arriva con i primi incantesimi.
 
 - **Una riga sopra la barra rapida** mostra un'immagine per ogni effetto, con il tempo che resta. Una freccia verde in su dice che ti aiuta, una arancione in giù che ti fa male. Con il puntatore sopra leggi che cos'è e quanto dura ancora.
 - La riga ha posto per **dieci** effetti. Se sono di più vedi prima quelli che ti fanno male.

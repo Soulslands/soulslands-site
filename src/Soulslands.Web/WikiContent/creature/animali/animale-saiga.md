@@ -38,7 +38,7 @@ La saiga è un'antilope della steppa, di taglia media, con il manto sabbia e un 
 
 ---
 
-> 🚧 **Non ancora nel gioco:** marmotta, lontra, saiga e cervo rosso arrivano insieme.
+> 📌 **Nel gioco dalla versione 0.3.0.**
 
 ---
 

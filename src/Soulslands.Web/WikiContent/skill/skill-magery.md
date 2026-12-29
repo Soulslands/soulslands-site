@@ -54,9 +54,9 @@ Il lancio degli incantesimi segue il [Sistema di casting](/wiki/sistema-di-casti
 
 ## 📖 I primi incantesimi
 
-> 🚧 **Non ancora nel gioco (versione 0.2.0):** i trentaquattro incantesimi della tabella sono pronti, ventiquattro dei primi quattro cerchi e dieci dal quinto all'ottavo; gli altri verranno dopo. *Dispel Field* è scritto ma non si può ancora lanciare. I numeri sono valori di partenza, da bilanciare.
+> 📌 **Nel gioco dalla versione 0.3.0:** i cinquantadue incantesimi della tabella, su 64. **Non ancora:** *Gate Travel*, *Invisibility*, *Reveal*, *Incognito*, *Polymorph*, *Resurrection*, *Telekinesis*, *Magic Lock*, *Unlock*, *Create Food*, *Magic Trap* e *Magic Untrap*. I numeri sono valori di partenza, da bilanciare.
 
-Sono gli incantesimi di Ultima Online come li aveva Cursed Souls (**deciso da Aruto, 24/12/2026**). Ognuno si può lanciare su un amico, un nemico, una creatura o te stesso, fino a 10 blocchi, e consuma uno di ogni reagente. Il mana della tabella è quello a Magery 0.0: a 100.0 ne spendi il 70%. Al danno va tolta l'armatura del bersaglio. *Teleport* ha regole sue (vedi [sotto](#teleport)), i sei segnati **ad area** prendono tutti quelli che sono lì: chi, e quanto lontano, è in [Incantesimi ad area](/wiki/sistema-di-casting#incantesimi-ad-area). I **muri** e i **campi** si lanciano su un punto, fino a 15 blocchi: quanto sono alti e quanto durano è in [Muri e campi](/wiki/sistema-di-casting#muri-e-campi).
+Sono gli incantesimi di Ultima Online come li aveva Cursed Souls (**deciso da Aruto, 24/12/2026**). Quelli che agiscono su qualcuno si possono lanciare su un amico, un nemico, una creatura o te stesso, fino a 10 blocchi. Ogni lancio dal libro consuma uno di ogni reagente. Il mana della tabella è quello a Magery 0.0: a 100.0 ne spendi il 70%. Al danno va tolta l'armatura del bersaglio. *Teleport* ha regole sue (vedi [sotto](#teleport)), i sei segnati **ad area** prendono tutti quelli che sono lì: chi, e quanto lontano, è in [Incantesimi ad area](/wiki/sistema-di-casting#incantesimi-ad-area). I **muri** e i **campi** si lanciano su un punto, fino a 15 blocchi: quanto sono alti e quanto durano è in [Muri e campi](/wiki/sistema-di-casting#muri-e-campi).
 
 | Incantesimo | Cerchio | Mana | Reagenti | Effetto |
 |-------------|---------|------|----------|---------|
@@ -84,22 +84,57 @@ Sono gli incantesimi di Ultima Online come li aveva Cursed Souls (**deciso da Ar
 | **Fire Field** (campo) | 4 | 11 | Perla nera, seta di ragno, cenere sulfurea | Fuoco per 30 secondi: 30 danni a chi lo attraversa, anche a te |
 | **Greater Heal** | 4 | 11 | Aglio, ginseng, mandragora, seta di ragno | Cura 38 + INT/10 |
 | **Lightning** | 4 | 11 | Mandragora, cenere sulfurea | 25 + INT/10 danni da energia, subito |
+| **Mana Drain** | 4 | 11 | Perla nera, mandragora, seta di ragno | Toglie 20 di mana |
+| **Recall** (su una runa) | 4 | 11 | Perla nera, muschio sanguigno, mandragora | Ti porta nel posto della [runa](/wiki/sistema-di-casting#rune-recall-e-gate-travel) |
+| **Blade Spirits** (evocazione) | 5 | 14 | Perla nera, mandragora, belladonna | Un turbine di lame, vedi [Creature evocate](#creature-evocate) |
 | **Dispel Field** | 5 | 14 | Perla nera, aglio, seta di ragno, cenere sulfurea | Toglie un muro o un campo intero, di chiunque sia, fino a 12 blocchi |
+| **Magic Reflection** | 5 | 14 | Aglio, mandragora, seta di ragno | Per 5 minuti il prossimo incantesimo dannoso torna intero a chi l'ha lanciato, una volta |
+| **Mind Blast** | 5 | 14 | Perla nera, mandragora, belladonna, cenere sulfurea | 34 + INT/10 danni da freddo, un secondo dopo |
+| **Paralyze** | 5 | 14 | Aglio, mandragora, seta di ragno | Ferma per 4 secondi; il primo danno libera |
 | **Poison Field** (campo) | 5 | 14 | Perla nera, belladonna, seta di ragno | Per 30 secondi 6 danni a chi passa, 3 a chi è già avvelenato, e un veleno da 30 in 30 secondi |
+| **Summon Creature** (evocazione) | 5 | 14 | Muschio sanguigno, mandragora, seta di ragno | Un animale della terra dove lo lanci, vedi [Creature evocate](#creature-evocate) |
+| **Dispel** | 6 | 20 | Aglio, mandragora, cenere sulfurea | Toglie gli incantesimi da un corpo, vedi [sotto](#dispel-mana-drain-e-paralyze) |
 | **Energy Bolt** | 6 | 20 | Perla nera, belladonna | 43 + INT/10 danni da energia, con un proiettile che insegue |
+| **Explosion** | 6 | 20 | Muschio sanguigno, mandragora | 43 + INT/10 danni da fuoco, tre secondi dopo |
+| **Mark** (su una runa) | 6 | 20 | Perla nera, muschio sanguigno, mandragora | Scrive sulla runa il posto dove sei |
 | **Mass Curse** (ad area) | 6 | 20 | Aglio, mandragora, belladonna, cenere sulfurea | -10 STR, DEX e INT per 2 minuti |
 | **Paralyze Field** (campo) | 6 | 20 | Perla nera, ginseng, seta di ragno | Per 30 secondi ferma chi passa per 3 secondi, una volta per lancio |
 | **Chain Lightning** (ad area) | 7 | 40 | Perla nera, muschio sanguigno, mandragora, cenere sulfurea | 35 + INT/10 danni da energia a ognuno, subito |
 | **Energy Field** (muro) | 7 | 40 | Perla nera, mandragora, seta di ragno, cenere sulfurea | Un muro di energia per 30 secondi: non si passa, ma frecce, colpi e incantesimi sì |
 | **Flamestrike** | 7 | 40 | Seta di ragno, cenere sulfurea | 51 + INT/10 danni da fuoco, subito |
+| **Mana Vampire** | 7 | 40 | Perla nera, muschio sanguigno, mandragora, seta di ragno | Toglie 25 di mana e li dà a te |
+| **Mass Dispel** (ad area) | 7 | 40 | Perla nera, aglio, mandragora, cenere sulfurea | *Dispel* su tutti entro 8 blocchi dal punto, tranne te |
 | **Meteor Swarm** (ad area) | 7 | 40 | Muschio sanguigno, mandragora, seta di ragno, cenere sulfurea | 40 + INT/10 danni da fuoco a ognuno, un secondo e mezzo dopo |
 | **Earthquake** (ad area) | 8 | 50 | Muschio sanguigno, ginseng, mandragora, cenere sulfurea | 45 + INT/10 danni fisici a ognuno intorno a te. Non rompe blocchi |
+| **Energy Vortex** (evocazione) | 8 | 50 | Perla nera, muschio sanguigno, mandragora, belladonna | Una colonna di energia, vedi [Creature evocate](#creature-evocate) |
+| **Summon Air Elemental**, **Earth Elemental**, **Water Elemental** (evocazione) | 8 | 50 | Muschio sanguigno, mandragora, seta di ragno | Un elementale, vedi [Creature evocate](#creature-evocate) |
+| **Summon Fire Elemental**, **Summon Daemon** (evocazione) | 8 | 50 | Muschio sanguigno, mandragora, seta di ragno, cenere sulfurea | Un elementale o un demone, vedi [Creature evocate](#creature-evocate) |
 
 Dove si trovano i reagenti: [Reagenti nel mondo](/wiki/blocchi#reagenti-nel-mondo). Come si lanciano, tasto per tasto: [Sistema di casting](/wiki/sistema-di-casting#come-funziona).
 
+### Creature evocate
+
+Le lanci su un punto. Hai **3 posti** in tutto per le creature evocate, e ognuna ne occupa da 1 a 3.
+
+| Incantesimo | Vita | Posti | Resta | Ti obbedisce |
+|-------------|------|-------|-------|--------------|
+| **Blade Spirits** | 80 | 1 | 2 minuti | No: colpisce chi è più vicino, anche te |
+| **Summon Creature** | Quella dell'animale | 1 | 6 minuti | Sì |
+| **Energy Vortex** | 90 | 2 | 90 secondi | No: colpisce chi è più vicino, anche te |
+| **Air Elemental** | 150 | 2 | 6 minuti | Sì |
+| **Fire Elemental** | 160 | 2 | 6 minuti | Sì |
+| **Water Elemental** | 165 | 2 | 6 minuti | Sì |
+| **Earth Elemental** | 180 | 2 | 6 minuti | Sì |
+| **Daemon** | 200 | 3 | 6 minuti | Sì |
+
+- **Chi ti obbedisce** ti segue e combatte chi combatti tu. 🚧 **Non ancora nel gioco:** gli ordini.
+- ***Summon Creature*** chiama un cinghiale nelle pianure, un puma in montagna, nella giungla e nelle terre aride, un ratto gigante sottoterra, un lupo altrove.
+- *Blade Spirits* si lancia in 6 secondi, *Summon Creature* in 10.
+- I numeri sono valori di partenza.
+
 ### Dove trovi le prime pergamene
 
-Nessun mercante vende ancora pergamene, e per scriverne una devi già avere l'incantesimo nel tuo libro: le prime si trovano nelle **casse delle strutture** (vedi [Strutture](/wiki/strutture)). Una cassa si riempie una volta sola, quando qualcuno la apre per la prima volta, e ogni tipo di cassa ha sempre la stessa lista. Come gli incantesimi, anche questo non è ancora nella versione 0.2.0.
+Nessun mercante vende ancora pergamene, e per scriverne una devi già avere l'incantesimo nel tuo libro: le prime si trovano nelle **casse delle strutture** (vedi [Strutture](/wiki/strutture)). Una cassa si riempie una volta sola, quando qualcuno la apre per la prima volta, e ogni tipo di cassa ha sempre la stessa lista. È così dalla versione 0.3.0.
 
 | Dove | Pergamene | Libro vuoto |
 |------|-----------|-------------|
@@ -109,19 +144,19 @@ Nessun mercante vende ancora pergamene, e per scriverne una devi già avere l'in
 | **Accampamento di briganti** | Night Sight, Agility, Cure, Harm | — |
 | **Tana dei troll** | Clumsy, Reactive Armor, Agility, Protection, Strength | — |
 | **Tumulo funerario** | Feeblemind, Heal, Reactive Armor, Cunning, Harm, Protection | — |
-| **Abbazia in rovina** | Bless, Greater Heal | Sì |
+| **Abbazia in rovina** | Bless, Greater Heal, Recall | Sì |
 | **Covo dei ragni** | Fireball, Poison | — |
 | **Cripta** | Bless, Poison, Teleport, Wall of Stone, Arch Cure, Arch Protection, Curse, Fire Field | — |
-| **Cerchio di pietre** | Teleport, Arch Cure, Arch Protection, Greater Heal, Lightning | — |
-| **Campo di battaglia antico** | Fireball, Wall of Stone, Curse, Lightning, Fire Field | — |
-| **Torre del mago** | Dispel Field, Poison Field, Energy Bolt, Mass Curse, Paralyze Field | — |
-| **Roccaforte antica**, nelle biblioteche | Dispel Field, Poison Field, Energy Bolt, Mass Curse, Paralyze Field, Chain Lightning, Energy Field, Flamestrike, Meteor Swarm | — |
-| **Torre del lich** | Chain Lightning, Energy Field, Flamestrike, Meteor Swarm, Earthquake | — |
+| **Cerchio di pietre** | Teleport, Arch Cure, Arch Protection, Greater Heal, Lightning, Recall, Blade Spirits, Summon Creature | — |
+| **Campo di battaglia antico** | Fireball, Wall of Stone, Curse, Lightning, Fire Field, Mana Drain, Magic Reflection, Mind Blast, Paralyze | — |
+| **Torre del mago** | Mana Drain, Magic Reflection, Mind Blast, Paralyze, Blade Spirits, Summon Creature, Dispel Field, Poison Field, Energy Bolt, Explosion, Mass Curse, Paralyze Field, Mark, Dispel, e 3 rune vuote | — |
+| **Roccaforte antica**, nelle biblioteche | Dispel Field, Poison Field, Energy Bolt, Explosion, Mass Curse, Paralyze Field, Mark, Dispel, Flamestrike, Mana Vampire, Chain Lightning, Meteor Swarm, Energy Field, Mass Dispel | — |
+| **Torre del lich** | Flamestrike, Mana Vampire, Chain Lightning, Meteor Swarm, Energy Field, Mass Dispel, Earthquake, Energy Vortex, i quattro elementali, Summon Daemon | — |
 | **Rocca dei nani in rovina** | Earthquake | — |
+| **Fortezza di ghiaccio** | Energy Vortex, i quattro elementali | — |
+| **Tempio dei demoni**, nell'ultima stanza | Summon Daemon | — |
 
 ### Teleport
-
-> 🚧 **Non ancora nel gioco (versione 0.2.0):** è pronto come gli altri della tabella. I numeri sono valori di partenza.
 
 È la risposta del mago all'arciere (**deciso da Aruto, 25/12/2026**): per fuggire, o per arrivargli davanti. Costa 9 mana (7 a Magery 40.0, 6 a 100.0) e si lancia in un secondo e mezzo, anche camminando o correndo.
 
@@ -140,8 +175,6 @@ Nessun mercante vende ancora pergamene, e per scriverne una devi già avere l'in
 - **Una freccia già in volo ti manca, un incantesimo già partito no**: ti trova anche nel posto nuovo.
 
 ### Dispel, Mana Drain e Paralyze
-
-> 🚧 **Non ancora nel gioco:** le regole sono pronte, varco nei muri compreso; gli incantesimi arrivano dopo i primi trentaquattro.
 
 **Dispel toglie da un corpo tutto quello che ci hanno messo gli incantesimi, buono e cattivo** (**deciso da Aruto, 26/12/2026**): benedizioni e maledizioni, protezioni, una paralisi, anche un veleno lanciato con un incantesimo.
 
@@ -163,10 +196,10 @@ Riporta in vita un giocatore morto, dopo il suo minuto da fantasma: lui legge ch
 ## 🧱 Nel mondo a voxel
 
 Nel mondo a voxel la magia rispetta il terreno: ogni incantesimo mirato richiede **linea di vista** sul bersaglio, e i blocchi solidi la interrompono. Alcuni incantesimi interagiscono con il mondo:
-- **Teleport** ti porta dove guardi, mai dentro un blocco (non ancora nel gioco, vedi [Teleport](#teleport)).
-- **Recall** ti porterà **esattamente** nel posto che hai segnato sulla runa, e **Gate Travel** aprirà un varco attraverso cui si vede l'altro posto e si cammina (non ancora nel gioco). Se quel posto è occupato falliscono tutti e due. Le regole sono in [Rune, Recall e Gate Travel](/wiki/sistema-di-casting#rune-recall-e-gate-travel).
-- I **campi** (Wall of Stone, Fire Field, Poison Field, Energy Field) si appoggiano al terreno e sono perfetti per chiudere un corridoio scavato. Li lanci sul punto che guardi, su di te o sul bersaglio (pronti per la versione successiva, vedi [Muri, campi e aree](/wiki/sistema-di-casting#muri-campi-e-aree)).
-- **Earthquake** scuote l'area attorno al mago e colpisce tutti tranne lui, amici compresi, ma **non rompe nessun blocco** (pronto per la versione successiva).
+- **Teleport** ti porta dove guardi, mai dentro un blocco (vedi [Teleport](#teleport)).
+- **Recall** ti porta **esattamente** nel posto che hai segnato sulla runa, e **Gate Travel** aprirà un varco attraverso cui si vede l'altro posto e si cammina (non ancora nel gioco). Se quel posto è occupato falliscono tutti e due. Le regole sono in [Rune, Recall e Gate Travel](/wiki/sistema-di-casting#rune-recall-e-gate-travel).
+- I **campi** (Wall of Stone, Fire Field, Poison Field, Energy Field) si appoggiano al terreno e sono perfetti per chiudere un corridoio scavato. Li lanci sul punto che guardi, su di te o sul bersaglio (vedi [Muri, campi e aree](/wiki/sistema-di-casting#muri-campi-e-aree)).
+- **Earthquake** scuote l'area attorno al mago e colpisce tutti tranne lui, amici compresi, ma **non rompe nessun blocco**.
 - **Night Sight** è preziosissimo nelle [grotte e nel sottosuolo](/wiki/grotte-e-sottosuolo), dove la luce del sole non arriva.
 
 I reagenti si raccolgono nei biomi (vedi [Biomi](/wiki/biomi)) o si comprano dai mercanti.

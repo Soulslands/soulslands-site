@@ -88,15 +88,15 @@ Al primo avvio il launcher propone una **cartella dati**, dove mette le versioni
 - La cartella `soulslands` (Linux) o `Soulslands` (macOS) senza la parola "launcher" appartiene al gioco avviato da solo, senza launcher: se contiene solo i file del gioco, il launcher non la propone come cartella dati. Su Windows il gioco avviato da solo usa `%APPDATA%\Soulslands` (in `AppData\Roaming`), una cartella diversa da quella dati del launcher (in `AppData\Local`), anche se hanno lo stesso nome.
 - Se usavi già il launcher in una delle cartelle precedenti, `~/.local/share/soulslands` su Linux o `~/Library/Application Support/Soulslands` su macOS, il launcher la ritrova da solo e continua a usarla: non sposta e non copia niente.
 
-## 🔄 Passare alla versione 0.2.0
+## 🔄 Passare alla versione 0.3.0
 
-La versione del gioco uscita il 25/12/2026 è la **0.2.0**, e richiede il launcher **0.2.1**.
+La versione del gioco uscita il 29/12/2026 è la **0.3.0**, e richiede il launcher **0.2.2**.
 
 1. **Scarica il launcher nuovo** dalla [pagina Download](https://account.mahoroba.studio/download/soulslands): il launcher non si aggiorna da solo. Quello vecchio ti avvisa che ce n'è uno più recente.
-2. **Cambia la versione dell'istanza**: scegli l'istanza, premi **Edit**, in **Game version** scegli **Newest release (0.2.0)** e premi **Save**. Senza questo passo l'istanza continua ad avviare la versione di prima. Impostazioni, tasti ed elenco dei server restano.
-3. **Comincia un mondo nuovo.** Un mondo della 0.1.4 si apre solo se accetti di convertirlo: il gioco ne fa prima una copia, e dopo la 0.1.4 non lo apre più. Il terreno generato dalla 0.2.0 è un altro, quindi dove finisce quello vecchio trovi scogliere e coste tagliate dritte.
+2. **Cambia la versione dell'istanza**: scegli l'istanza, premi **Edit**, in **Game version** scegli **Newest release (0.3.0)** e premi **Save**. Senza questo passo l'istanza continua ad avviare la versione di prima. Impostazioni, tasti ed elenco dei server restano.
+3. **Comincia un mondo nuovo.** Niente converte quello che c'è in un mondo di una versione più vecchia. Il gioco lo apre solo se dici di sì, e prima ne fa una copia: la terra già esplorata resta com'era, e qualcosa dentro può non funzionare.
 
-Per giocare insieme serve la stessa versione: con la 0.1.4 non si entra in un server della 0.2.0, e viceversa. Le novità sono nel [post del devlog](/devlog/soulslands-0-2-0).
+Per giocare insieme serve la stessa versione: con la 0.2.0 non si entra in un server della 0.3.0, e viceversa. Le novità sono nel [post del devlog](/devlog/soulslands-0-3-0).
 
 ## 🧩 Pacchetti di risorse e mod
 

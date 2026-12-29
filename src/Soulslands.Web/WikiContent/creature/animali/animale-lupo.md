@@ -16,7 +16,7 @@ Il lupo vive quasi ovunque, dalle foreste alla savana fino alle nevi della tundr
 
 Di lupo ce n'è **uno solo**: cambia soltanto il [mantello](#il-mantello), che viene dalla terra in cui nasce.
 
-> 🚧 **Non ancora nel gioco:** nella versione 0.2.0 si incontrano ancora due lupi con nomi diversi (*Timber Wolf* e *Grey Wolf*), e i mantelli non ci sono: il lupo unico con i suoi cinque mantelli arriva con una versione successiva. Steppa, foresta autunnale, cime innevate e rive ghiacciate non hanno ancora lupi: verranno dopo.
+> 📌 **Dalla versione 0.3.0** c'è un lupo solo, con i suoi cinque mantelli. **Non ancora:** i lupi sul ghiaccio dei mari e dei fiumi.
 
 ---
 
@@ -100,7 +100,7 @@ Più avanti, con [Imbuing](/wiki/skill-imbuing), il lupo bianco lascerà **zanne
 ## 💡 Consigli
 
 - Combatti con le spalle a un albero o a una roccia: il branco non riesce a circondarti.
-- **Un fuoco da campo acceso tiene lontano il branco** di notte, una torcia in mano lo tiene a 3 blocchi. Il lupo che colpisci ti viene addosso lo stesso, gli altri no (**deciso da Aruto, 27/12/2026**; pronto per la versione successiva, vedi [Animali](/wiki/animali#il-fuoco)).
+- **Un fuoco da campo acceso tiene lontano il branco** di notte, una torcia in mano lo tiene a 3 blocchi. Il lupo che colpisci ti viene addosso lo stesso, gli altri no (**deciso da Aruto, 27/12/2026**; dalla versione 0.3.0, vedi [Animali](/wiki/animali#il-fuoco)).
 - Uccidi prima il lupo più ferito: gli altri a volte fuggono quando il branco si riduce.
 - Nella neve, e ancora di più in una bufera, un lupo bianco ti vede prima di quanto tu veda lui.
 - Un lupo domato è veloce e segue bene: ideale per un tamer alle prime armi.

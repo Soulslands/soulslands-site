@@ -16,7 +16,7 @@ Corvi e cornacchie sono uccelli neri, intelligenti e chiassosi. Seguono gli eser
 
 ---
 
-> 🚧 **Non ancora nel gioco:** nella versione 0.2.0 uccelli e corvi non si incontrano. Arrivano con la versione successiva, e scappano già da chi si avvicina.
+> 📌 **Nel gioco dalla versione 0.3.0.** Per ora cammina soltanto, e scappa da chi si avvicina.
 
 ---
 

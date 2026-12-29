@@ -38,7 +38,7 @@ L'elenco completo di **tutti i materiali di ogni creatura**, compresi quelli che
 4. **Lavora le pelli**: le **hides** grezze si tagliano con le **forbici** per ottenere il cuoio, pronto per il [Tailoring](/wiki/skill-tailoring).
 5. **Cucina** la carne, **conserva** ossa, piume e reagenti.
 
-> 🚧 **Non ancora nel gioco:** nella versione 0.2.0 gli animali morti non lasciano né carne né pelli.
+> 📌 **Nel gioco dalla versione 0.3.0**, per gli animali. I mostri non ci sono ancora.
 
 > 💡 Un corpo si può smembrare **una volta per tipo di strumento**: una volta con un coltello, una con una mannaia, e così per ogni altro strumento della tabella e per le mani nude. Chi prova con uno strumento da cui non verrebbe nulla non lo consuma. Le righe che qualunque strumento, o le mani nude, possono prendere (come il feticcio dello sciamano orco) arrivano con il **primo** smembramento, qualunque cosa tu abbia in mano, e non ricompaiono più. Se cacci in gruppo, mettetevi d'accordo prima su chi scuoia (decisione del PM per delega di Aruto, 18/10/2026).
 

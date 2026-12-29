@@ -16,7 +16,7 @@ L'orso è di casa nei boschi, nella taiga e nelle valli di montagna. Si arrampic
 
 Nei boschi è nero, altrove è bruno, ma è **lo stesso animale** (vedi [Il mantello](#il-mantello)).
 
-> 🚧 **Non ancora nel gioco:** nella versione 0.2.0 ci sono ancora due orsi con nomi diversi (*Black Bear* e *Brown Bear*). L'orso unico è pronto e arriva con la versione successiva.
+> 📌 **Dalla versione 0.3.0** c'è un orso solo, nero nelle foreste e bruno altrove.
 
 ---
 

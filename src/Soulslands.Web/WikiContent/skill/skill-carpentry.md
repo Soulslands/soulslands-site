@@ -53,8 +53,6 @@ Un tronco dà **4 assi** del suo legno. Si lavora al **banco da lavoro** con la 
 
 Smontando o rompendo una di queste cose tornano quattro quinti delle assi, arrotondati per difetto (16 da un forziere, 1 da una porta); i blocchi di assi tornano interi. Un forziere rotto dà quindi assi: per riaverlo intero si **raccoglie**.
 
-> 🚧 **Non ancora nel gioco (versione 0.2.0):** le ricette di questa tabella arrivano con una versione successiva.
-
 ## 📈 Come sale
 
 Carpentry sale **usandola**, fino a un massimo di **100.0**. Tutto quello che finisci insegna, e insegna quanto il lavoro che ti è costato; solo ciò che ha piazzato un giocatore non insegna nulla (**deciso da Aruto, 23/12/2026**). Non ci sono attese tra un guadagno e l'altro né limiti per chi si allena sempre nello stesso posto: da 0.0 a 100.0 servono circa **40 ore** di lavoro, pause escluse. La skill deve essere impostata su **Su** (freccia in alto). Di base la somma delle skill non ha un cap; sui server che lo accendono, una volta al cap una skill sale solo se ne scende un'altra impostata su **Giù**. Regole generali nella [panoramica delle skill](/wiki/skill).

@@ -41,7 +41,7 @@ Resisting Spells sale **usandola**, fino a un massimo di **100.0**. Tutto quello
 | **50-80** | Affronta creature che lanciano incantesimi. |
 | **80-100** | Incantesimi di cerchio alto, di creature potenti o di avversari esperti. |
 
-Un incantesimo dannoso che lanci **su te stesso** non allena Resisting Spells: insegna solo la skill con cui lo lanci (scelta del team, 24/12/2026; arriva con la magia).
+Un incantesimo dannoso che lanci **su te stesso** non allena Resisting Spells: insegna solo la skill con cui lo lanci (scelta del team, 24/12/2026).
 
 ## 💪 Statistiche collegate
 

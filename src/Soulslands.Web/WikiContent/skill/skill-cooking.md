@@ -32,7 +32,7 @@ Un personaggio affamato o assetato rigenera male vita e stamina: il cuoco è pre
 
 In Soulslands cucini su **fuochi da campo**, **forni** e **focolari** piazzati come blocchi. Gli ingredienti vengono dal mondo: carne da [scuoiare e smembrare](/wiki/scuoiare-e-smembrare) gli animali, pesce dalla [pesca](/wiki/skill-fishing), grano, verdure e frutta coltivati nei campi (blocchi di terra arata) o raccolti nei [biomi](/wiki/biomi), acqua da fiumi e pozzi.
 
-**Deciso da Aruto (28/11/2026):** la cucina arriva con i sistemi di Ultima Online. Il fuoco da campo e il forno cuociono come si fonde un minerale e **hanno bisogno di combustibile** (legna o carbone). Il fuoco da campo sta in un cerchio di pietre: può incendiare solo il **legno e le foglie che lo toccano**, mai l'erba (**deciso da Aruto, 25/12/2026**).
+**Deciso da Aruto (28/11/2026):** la cucina segue i sistemi di Ultima Online. Il fuoco da campo e il forno cuociono come si fonde un minerale e **hanno bisogno di combustibile** (legna o carbone). Il fuoco da campo sta in un cerchio di pietre: può incendiare solo il **legno e le foglie che lo toccano**, mai l'erba (**deciso da Aruto, 25/12/2026**).
 
 **La carne cruda non fa male**, sfama solo meno; e **il cibo non va mai a male** (**deciso da Aruto, 26/12/2026**).
 
@@ -41,7 +41,7 @@ In Soulslands cucini su **fuochi da campo**, **forni** e **focolari** piazzati c
 - Con il fuoco acceso la cottura riesce sempre. Se il fuoco si spegne prima della fine non ottieni nulla e non perdi nulla.
 - Quanto sfama ogni cibo è in [Fame, sete e aria](/wiki/fame-sete-e-aria#mangiare).
 
-> 🚧 **Non ancora nel gioco (versione 0.2.0):** la cucina arriva con una versione successiva. Grano e pane verranno dopo, prima dell'alfa chiusa (**deciso da Aruto, 26/12/2026**).
+> 🚧 **Non ancora nel gioco:** grano e pane, che verranno prima dell'alfa chiusa (**deciso da Aruto, 26/12/2026**).
 
 ## 📈 Come sale
 

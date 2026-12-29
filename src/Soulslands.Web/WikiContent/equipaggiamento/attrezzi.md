@@ -53,7 +53,7 @@ Questi attrezzi agiscono direttamente sui blocchi del mondo.
 - **Bagna un campo**: un blocco d'acqua versato e fermo basta per un campo di 9 × 9.
 - L'acqua versata per ora **sta ferma**: quella che scorre arriva dopo l'alfa.
 
-> 🚧 **Non ancora nel gioco (versione 0.2.0):** riempire e versare il secchio, la zappa e i campi.
+> 🚧 **Non ancora nel gioco:** riempire e versare il secchio, la zappa e i campi.
 
 ### Quanto durano
 
@@ -80,7 +80,7 @@ Le asce partono da usi diversi, e gli stessi quattro metalli aggiungono gli stes
 - **In combattimento** un colpo o una parata con un'ascia, un'accetta o un piccone consuma **8 usi**. Così reggono gli stessi colpi di prima: l'ascia doppia di ferro ha 560 usi, cioè 70 colpi, il piccone e l'accetta 50. In Steel ne reggono 80 in più.
 - Esempio: con un piccone di ferro scavi 400 blocchi di pietra, con uno di Steel 1.040.
 
-> 📌 **Nel gioco oggi (versione 0.2.0):** scavare, abbattere alberi e combattere consumano l'attrezzo. A mani nude si fanno il piccone, l'accetta, la pala, il coltello da scuoiare, il martello da fabbro e il mortaio **di pietra**; alla forgia i primi attrezzi da inventore, e con quelli gli attrezzi di metallo, le tenaglie e la sega. Gli altri attrezzi di questa pagina non vi si possono ancora fabbricare. Sono pronti per la versione successiva: forbici, kit da sarto, attrezzi da arcaio, mannaia, mazza da forgia, pialla, martello da carpentiere, secchio, sacchetto per reagenti, penna e calamaio, e lo scrittoio. Gli usi delle asce e quelli aggiunti dai metalli sono valori di partenza, da bilanciare.
+> 📌 **Nel gioco oggi (versione 0.3.0):** scavare, abbattere alberi e combattere consumano l'attrezzo. A mani nude si fanno il piccone, l'accetta, la pala, il coltello da scuoiare, il martello da fabbro e il mortaio **di pietra**; alla forgia i primi attrezzi da inventore, e con quelli gli attrezzi di metallo, le tenaglie e la sega. Dalla versione 0.3.0 si fanno anche forbici, kit da sarto, attrezzi da arcaio, mannaia, mazza da forgia, pialla, martello da carpentiere, secchio, sacchetto per reagenti, penna e calamaio, e lo scrittoio. Gli altri attrezzi di questa pagina non si possono ancora fabbricare. Gli usi delle asce e quelli aggiunti dai metalli sono valori di partenza, da bilanciare.
 
 ### Velocità di scavo
 
@@ -144,7 +144,7 @@ Ogni creatura dà materiali diversi a seconda dello **strumento** che usi: con i
 
 ## 🔨 Attrezzi da artigiano
 
-Con un doppio clic questi strumenti aprono la **finestra delle ricette** con ciò che si fa con loro. Molti richiedono anche un **blocco stazione** vicino (forgia, incudine, telaio...). Dalla versione successiva alla 0.2.0 la finestra mostra solo le ricette che conosci: una ricetta compare quando hai avuto almeno una volta tutto ciò che chiede, e la forgia di un villaggio conta da quando l'hai usata (vedi [Il libro delle ricette](/wiki/skill-crafting#il-libro-delle-ricette)).
+Con un doppio clic questi strumenti aprono la **finestra delle ricette** con ciò che si fa con loro. Molti richiedono anche un **blocco stazione** vicino (forgia, incudine, telaio...). Dalla versione 0.3.0 la finestra mostra solo le ricette che conosci: una ricetta compare quando hai avuto almeno una volta tutto ciò che chiede, e la forgia di un villaggio conta da quando l'hai usata (vedi [Il libro delle ricette](/wiki/skill-crafting#il-libro-delle-ricette)).
 
 | Attrezzo | Nome UO | Skill | Cosa crea | Stazione necessaria | Usi | Peso | Chi lo crea |
 |----------|---------|-------|-----------|--------------------|-----|------|-------------|
@@ -190,7 +190,7 @@ Nel mondo a voxel le stazioni di lavoro sono **blocchi** che si piazzano nella p
 | **Filatoio** | Filare cotone, lino, lana | Carpentry: 20 assi |
 | **Telaio** | Tessere la stoffa | Carpentry: 24 assi |
 | **Forno** | Cooking (pane, torte) | Carpentry: 8 assi e 24 ciottoli |
-| **Fornace** *(nuova)* | Mattoni, coppi, terracotta, intonaco, vetro e fiale | [Mining](/wiki/skill-mining), con un attrezzo da fabbro: 24 pietrisco e 8 argilla (non ancora nella versione 0.2.0) |
+| **Fornace** *(nuova)* | Mattoni, coppi, terracotta, intonaco, vetro e fiale | [Mining](/wiki/skill-mining), con un attrezzo da fabbro: 24 pietrisco e 8 argilla |
 | **Vasca da tintore** | Tingere vestiti e cuoio | Carpentry: 10 assi |
 | **Scrittoio** *(nuovo)* | [Inscription](/wiki/skill-inscription): pergamene magiche e libri vuoti | Carpentry, al banco da lavoro: 8 assi e 2 cuoi |
 
