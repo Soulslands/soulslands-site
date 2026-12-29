@@ -123,7 +123,7 @@ Per continuare a giocare quel mondo con la versione nuova, a server fermo copia 
 
 ### ⬆️ Aggiornare un mondo di una versione più vecchia
 
-> ⚠️ **Fino all'alpha chiusa conviene cominciare un mondo nuovo a ogni versione.** Il gioco cambia ancora troppo: nessuna versione converte quello che ha salvato una più vecchia (**deciso da Aruto, 25/12/2026**), e una versione futura può rifiutare un mondo vecchio. Con la 0.3.0 comincia con una cartella del mondo nuova. [OLD WORLD]
+> ⚠️ **Fino all'alpha chiusa conviene cominciare un mondo nuovo a ogni versione.** Il gioco cambia ancora troppo: nessuna versione converte quello che ha salvato una più vecchia (**deciso da Aruto, 25/12/2026**), e una versione futura può rifiutare un mondo vecchio. Con la 0.3.0 comincia con una cartella del mondo nuova. Un mondo della 0.2.0 si apre solo nel modo scritto qui sotto: la terra già esplorata resta com'era, e qualcosa dentro può non funzionare.
 
 Dalla versione 0.2.0 del gioco il server guarda con quale versione è stato giocato il mondo l'ultima volta, prima di scriverci qualsiasi cosa. Se la versione nuova salva i mondi in un formato più nuovo, il primo avvio con il mondo copiato si ferma senza cambiare niente, con un messaggio in inglese che comincia con `cannot start the world <cartella>: it was last played with game version` e chiede di avviare il server **una volta** con l'opzione `--upgrade-world`. Succede anche con ogni mondo giocato fino alla 0.1.4, che non porta ancora la sua versione. Con il doppio clic la finestra mostra il messaggio nel log.
 

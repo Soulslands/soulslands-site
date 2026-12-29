@@ -94,7 +94,7 @@ La versione del gioco uscita il 29/12/2026 è la **0.3.0**, e richiede il launch
 
 1. **Scarica il launcher nuovo** dalla [pagina Download](https://account.mahoroba.studio/download/soulslands): il launcher non si aggiorna da solo. Quello vecchio ti avvisa che ce n'è uno più recente.
 2. **Cambia la versione dell'istanza**: scegli l'istanza, premi **Edit**, in **Game version** scegli **Newest release (0.3.0)** e premi **Save**. Senza questo passo l'istanza continua ad avviare la versione di prima. Impostazioni, tasti ed elenco dei server restano.
-3. **Comincia un mondo nuovo.** Niente converte quello che c'è in un mondo di una versione più vecchia. [OLD WORLD]
+3. **Comincia un mondo nuovo.** Niente converte quello che c'è in un mondo di una versione più vecchia. Il gioco lo apre solo se dici di sì, e prima ne fa una copia: la terra già esplorata resta com'era, e qualcosa dentro può non funzionare.
 
 Per giocare insieme serve la stessa versione: con la 0.2.0 non si entra in un server della 0.3.0, e viceversa. Le novità sono nel [post del devlog](/devlog/soulslands-0-3-0).
 

@@ -37,7 +37,7 @@ Nella 0.2.0 il tuo personaggio partiva a mani nude e arrivava al ferro. Con la 0
 
 1. Scarica il launcher nuovo, lo 0.2.2, dalla [pagina Download](https://account.mahoroba.studio/download/soulslands): il launcher non si aggiorna da solo.
 2. Nel launcher scegli la tua istanza, premi **Edit**, in **Game version** scegli **Newest release (0.3.0)** e premi **Save**. Senza questo passo l'istanza continua ad avviare la 0.2.0. Impostazioni, tasti ed elenco dei server restano.
-3. Comincia un mondo nuovo: niente converte quello che c'è in un mondo vecchio. [OLD WORLD]
+3. Comincia un mondo nuovo: niente converte quello che c'è in un mondo vecchio. Il gioco apre un mondo della 0.2.0 solo se dici di sì, e prima ne fa una copia: la terra già esplorata resta com'era, e qualcosa dentro può non funzionare.
 
 La versione deve essere la stessa per tutti: con la 0.2.0 non si entra in un server della 0.3.0, e viceversa.
 
