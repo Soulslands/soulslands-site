@@ -34,7 +34,7 @@ Lancia gli incantesimi secondo il [Sistema di casting](/wiki/sistema-di-casting)
 
 ### I primi due incantesimi
 
-> 🚧 **Non ancora nel gioco (versione 0.2.0):** sono pronti e arrivano con la magia. I numeri sono valori di partenza.
+> 📌 I numeri sono valori di partenza, da bilanciare.
 
 | Incantesimo | Cerchio | Mana | Reagenti | Effetto |
 |-------------|---------|------|----------|---------|

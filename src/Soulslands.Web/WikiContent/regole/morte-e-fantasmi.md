@@ -7,7 +7,7 @@ visibility: Pubblica
 # 👻 Morte e fantasmi
 *La morte non è la fine, ma ti costa tutto ciò che avevi addosso*
 
-> ⚠️ **Stato del lavoro.** Questa pagina descrive le regole complete della morte. Nei mondi sopravvivenza ci sono già: le cause di morte, combattimento compreso (vedi [Come si muore](#come-si-muore)); il corpo con tutto ciò che portavi, che diventa ossa dopo 20 minuti e sparisce dopo 30 lasciando a terra quello che resta; la morte nella lava che distrugge tutto; il fantasma che i vivi non vedono, che non può agire e i cui messaggi arrivano ai vivi solo come lamenti; la vista grigia del fantasma con il conto alla rovescia e il pulsante per tornare in vita allo spawn (vedi [Come tornare in vita](#come-tornare-in-vita)); lo spettatore dei mondi hardcore; la regola del mondo che fa tenere l'inventario alla morte. Sono pronti, ma non ancora nella versione 0.2.0: il ritorno in vita a un **santuario** o da un **guaritore**, e il fantasma che dopo il minuto continua a camminare. Sono decise, ma non ancora nel gioco: la nebbia e il tempo che corre quando un fantasma è [lontano dal suo corpo](#lontano-dal-tuo-corpo); chi [esce dal gioco da morto](#faq) e rientra vivo; la magia che ti rialza [sopra il tuo corpo](#sopra-il-tuo-corpo) con le tue cose addosso; la regola del mondo che permette alle bende di riportare in vita. Chierici, Spirit Speak, il fantasma che si manifesta, la veste grigia, gli oggetti benedetti, mostri e penalità arrivano più avanti.
+> ⚠️ **Stato del lavoro.** Questa pagina descrive le regole complete della morte. Nei mondi sopravvivenza ci sono già: le cause di morte, combattimento compreso (vedi [Come si muore](#come-si-muore)); il corpo con tutto ciò che portavi, che diventa ossa dopo 20 minuti e sparisce dopo 30 lasciando a terra quello che resta; la morte nella lava che distrugge tutto; il fantasma che i vivi non vedono, che non può agire e i cui messaggi arrivano ai vivi solo come lamenti; la vista grigia del fantasma con il conto alla rovescia e il pulsante per tornare in vita allo spawn (vedi [Come tornare in vita](#come-tornare-in-vita)); lo spettatore dei mondi hardcore; la regola del mondo che fa tenere l'inventario alla morte. Dalla versione 0.3.0 ci sono anche: il ritorno in vita a un **santuario**; il fantasma che dopo il minuto continua a camminare; la nebbia e il tempo che corre quando un fantasma è [lontano dal suo corpo](#lontano-dal-tuo-corpo); chi [esce dal gioco da morto](#faq) e rientra vivo. Non ci sono ancora i guaritori; la magia che ti rialza [sopra il tuo corpo](#sopra-il-tuo-corpo) con le tue cose addosso; la regola del mondo che permette alle bende di riportare in vita. Chierici, Spirit Speak, il fantasma che si manifesta, la veste grigia, gli oggetti benedetti, mostri e penalità arrivano più avanti.
 
 ---
 
@@ -84,7 +84,7 @@ I valori di fame, sete e aria sono in [Fame, sete e aria](/wiki/fame-sete-e-aria
 
 ### Lontano dal tuo corpo
 
-> 🚧 **Non ancora nel gioco.** I 64 blocchi li ha decisi Aruto; gli altri numeri sono valori di partenza, da tarare.
+> 📌 **Nel gioco dalla versione 0.3.0.** I 64 blocchi li ha decisi Aruto; gli altri numeri sono valori di partenza, da tarare. Chi crea il mondo può spegnere la nebbia e il limite di tempo.
 
 **Deciso da Aruto (27/12/2026):** un fantasma lontano dal suo corpo vede sempre meno, e alla fine viene rimandato indietro. Così nessuno esplora il mondo da morto, dove niente può fargli del male.
 
@@ -113,11 +113,9 @@ I valori di fame, sete e aria sono in [Fame, sete e aria](/wiki/fame-sete-e-aria
 
 Passato il minuto minimo puoi **tornare in vita da solo** (**deciso da Aruto, 17/11/2026**): un pannello in alto conta i secondi, poi mostra il pulsante **"Return to life"**. Lo premi con un tasto suo, `Home` di partenza, che si cambia nelle opzioni; oppure con un clic, quando il puntatore è visibile. `Invio` serve per la chat e `Spazio` per saltare: nessuno dei due ti riporta in vita. Ti rialzi al punto di spawn del mondo con **10 punti vita**, la stamina e l'aria piene e fame e sete ad almeno 10. Torni senza niente addosso: quello che portavi è rimasto nel corpo (a meno che il mondo abbia la regola "tieni l'inventario"). In un mondo hardcore non si torna in vita.
 
-> 🚧 **Non ancora nel gioco (versione 0.2.0):** il pannello con il suo tasto. Nella 0.2.0, passato il minuto, la schermata di morte prende il puntatore e il fantasma non cammina più.
-
 - Il minuto conta solo mentre sei collegato e il mondo non è in pausa: da solo, con il menu di pausa aperto, il conto si ferma.
 
-Ci sono altri tre modi, senza passare dallo spawn: santuario e guaritore ti rialzano dove sei, la magia di un altro giocatore dove ti ha chiamato. Santuario e guaritore sono pronti e arrivano con una versione dopo la 0.2.0, il chierico verrà più avanti. **Il ritorno allo spawn resta sempre** (**deciso da Aruto, 28/11/2026**): passato il minuto puoi sempre tornare allo spawn, così non resti mai bloccato, e santuari, guaritori e chierici sono un'alternativa più rapida.
+Ci sono altri tre modi, senza passare dallo spawn: santuario e guaritore ti rialzano dove sei, la magia di un altro giocatore dove ti ha chiamato. Il santuario c'è dalla versione 0.3.0; il guaritore e la magia verranno più avanti. **Il ritorno allo spawn resta sempre** (**deciso da Aruto, 28/11/2026**): passato il minuto puoi sempre tornare allo spawn, così non resti mai bloccato, e santuari, guaritori e chierici sono un'alternativa più rapida.
 
 | Metodo | Dove | Requisiti | Note |
 |--------|------|-----------|------|

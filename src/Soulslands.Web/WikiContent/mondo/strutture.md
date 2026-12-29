@@ -57,7 +57,7 @@ L'idea viene da Minecraft, l'anima da Ultima Online: feudi presidiati dalle guar
 - **Al nido di draghi profondo si scende dalla montagna**: da una a tre gallerie partono da bocche alte sui versanti e arrivano al nido, larghe abbastanza per un drago.
 - **Le piante seguono la loro terra**: nessuna resta sospesa in aria o sopra un tetto dove una casa ha tagliato la collina.
 
-> 🚧 **Non ancora nel gioco (versione 0.2.0):** gli ingressi di piramidi, tombe del deserto, fortezze orchesche, tane, relitti e covi dei pirati le case sui pendii e le gallerie dei draghi sono pronti per la versione successiva. Cambiano solo i luoghi in terre non ancora esplorate.
+> 📌 **Dalla versione 0.3.0**, e solo nelle terre non ancora esplorate: gli ingressi di piramidi, tombe del deserto, fortezze orchesche, tane, relitti e covi dei pirati, le case sui pendii e le gallerie dei draghi.
 
 ---
 
@@ -387,8 +387,6 @@ I primi dieci dungeon sono quelli di [Grotte e sottosuolo](/wiki/grotte-e-sottos
 - Il contenuto è sempre lo stesso, e una cassa svuotata **non si riempie di nuovo**.
 - Ogni cassa di miniere e tumuli si raggiunge a piedi, senza scavare.
 - Un'ora passata a esplorare vale circa un'ora e mezza di lavoro (misurato da noi su dodici terre).
-
-> 🚧 **Non ancora nel gioco (versione 0.2.0):** queste casse e il loro contenuto arrivano con una versione successiva.
 
 ---
 

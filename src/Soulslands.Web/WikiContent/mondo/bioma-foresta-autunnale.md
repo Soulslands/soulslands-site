@@ -75,7 +75,7 @@ Le creature sono quelle della foresta temperata.
 | Creatura | Quando | Ostile |
 |----------|--------|--------|
 | [Cervo](/wiki/animale-cervo), [coniglio](/wiki/animale-coniglio), [uccelli](/wiki/animale-uccello) | Giorno | No |
-| [Lupo](/wiki/animale-lupo), dal mantello bruno (non ancora nel gioco) | Sempre, più di notte | Sì |
+| [Lupo](/wiki/animale-lupo), dal mantello bruno | Sempre, più di notte | Sì |
 | [Orso](/wiki/animale-orso) | Giorno | Se provocato |
 | [Cinghiale](/wiki/animale-cinghiale) | Notte e crepuscolo | No |
 | [Mongbat](/wiki/mostro-mongbat) | Notte | Sì |

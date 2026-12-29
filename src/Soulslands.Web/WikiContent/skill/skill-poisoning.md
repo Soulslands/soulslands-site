@@ -26,7 +26,7 @@ visibility: Pubblica
 
 **Poisoning** applica il **veleno** su armi da taglio e da punta, su cibo e bevande. Applichi qualsiasi livello di veleno, da Lesser a Deadly, da skill 0.0: il livello dipende dal veleno che usi, e la skill rende solo più rapida l'applicazione.
 
-**Chi è avvelenato non recupera vita da solo** finché il veleno agisce, che sia un personaggio o una creatura (**deciso da Aruto, 27/12/2026**; arriva con la magia). Cure, pozioni e incantesimi funzionano lo stesso (vedi [Statistiche](/wiki/statistiche#rigenerazione)).
+**Chi è avvelenato non recupera vita da solo** finché il veleno agisce, che sia un personaggio o una creatura (**deciso da Aruto, 27/12/2026**). Cure, pozioni e incantesimi funzionano lo stesso (vedi [Statistiche](/wiki/statistiche#rigenerazione)).
 
 ## 🧱 Nel mondo a voxel
 

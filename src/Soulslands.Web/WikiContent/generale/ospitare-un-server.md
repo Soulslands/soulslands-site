@@ -12,7 +12,7 @@ visibility: Pubblica
 
 Ogni versione del gioco installata dal [launcher](/wiki/installare-il-launcher) contiene, accanto al gioco, il **server dedicato** (`dedicated-server`): il programma che tiene acceso un mondo online. Non esiste un server ufficiale: i mondi online li ospitano i giocatori. Questa pagina spiega come avviarlo con un doppio clic dal computer su cui giochi.
 
-> 📌 **Versioni.** Questa pagina descrive il server della versione **0.2.0** del gioco. La finestra del server c'è dalla 0.1.3: nelle versioni 0.1.0 e 0.1.1 un doppio clic avvia il server senza niente sullo schermo, quindi avviale da un terminale. Il server per Windows, con la sua finestra, c'è dalla 0.1.4.
+> 📌 **Versioni.** Questa pagina descrive il server della versione **0.3.0** del gioco. La finestra del server c'è dalla 0.1.3: nelle versioni 0.1.0 e 0.1.1 un doppio clic avvia il server senza niente sullo schermo, quindi avviale da un terminale. Il server per Windows, con la sua finestra, c'è dalla 0.1.4.
 
 **Deciso da Aruto (08/12/2026):** il server avviato senza terminale (con un doppio clic) apre una finestra con il log, l'indirizzo per entrare, i giocatori online e un pulsante **Stop** che salva ed esce; avviato da un terminale si comporta come sempre. Il server della finestra è aperto agli amici: il suo primo `server.toml` ascolta su tutte le reti IPv4 del computer (`0.0.0.0`), in modalità online, e la finestra mostra sempre chi può raggiungerlo.
 
@@ -108,7 +108,13 @@ Per continuare a giocare quel mondo con la versione nuova, a server fermo copia 
 - la cartella del mondo (`world/`)
 - e `mods/` e `packs/`, se li usi.
 
-**Se il `server.toml` viene dalla 0.1.4**, prima di avviare la 0.2.0 aprilo con un editor di testo:
+**Se il `server.toml` viene dalla 0.2.0** può restare com'è: le impostazioni che non ha prendono il valore di partenza. Nella sezione `[rules]` sono nuove:
+
+- `skill_cap_total`, spenta: con `true` torna il [limite sulla somma delle skill](/wiki/skill#il-cap-totale-se-il-server-lo-accende), che nella 0.2.0 era sempre acceso;
+- `fire_spread`, accesa: con `false` niente prende fuoco;
+- `ghost_mist`, `ghost_countdown`, `ghost_wait` e `ghost_respawn`, accese: la nebbia, il limite di tempo, l'attesa e il ritorno in vita dei [fantasmi](/wiki/morte-e-fantasmi).
+
+**Se il `server.toml` viene dalla 0.1.4**, prima di avviare il server aprilo con un editor di testo:
 
 - **cancella la sezione `[admin]`**, anche se non ci hai mai scritto niente: con quella il server non parte. Gli operatori si nominano dalla console (vedi [Gli operatori](#gli-operatori));
 - **guarda `drops_need_tool`** nella sezione `[items]`: lì vale `false`, e così pietra e minerali si raccolgono anche a mani nude. Scrivi `true` per la regola della 0.2.0, in cui serve il [piccone](/wiki/attrezzi).
@@ -117,7 +123,7 @@ Per continuare a giocare quel mondo con la versione nuova, a server fermo copia 
 
 ### ⬆️ Aggiornare un mondo di una versione più vecchia
 
-> ⚠️ **Fino all'alpha chiusa conviene cominciare un mondo nuovo a ogni versione.** Il gioco cambia ancora troppo: nessuna versione converte quello che ha salvato una più vecchia (**deciso da Aruto, 25/12/2026**), e una versione futura può rifiutare un mondo vecchio. Quello che segue vale per la 0.2.0.
+> ⚠️ **Fino all'alpha chiusa conviene cominciare un mondo nuovo a ogni versione.** Il gioco cambia ancora troppo: nessuna versione converte quello che ha salvato una più vecchia (**deciso da Aruto, 25/12/2026**), e una versione futura può rifiutare un mondo vecchio. Con la 0.3.0 comincia con una cartella del mondo nuova. [OLD WORLD]
 
 Dalla versione 0.2.0 del gioco il server guarda con quale versione è stato giocato il mondo l'ultima volta, prima di scriverci qualsiasi cosa. Se la versione nuova salva i mondi in un formato più nuovo, il primo avvio con il mondo copiato si ferma senza cambiare niente, con un messaggio in inglese che comincia con `cannot start the world <cartella>: it was last played with game version` e chiede di avviare il server **una volta** con l'opzione `--upgrade-world`. Succede anche con ogni mondo giocato fino alla 0.1.4, che non porta ancora la sua versione. Con il doppio clic la finestra mostra il messaggio nel log.
 
@@ -151,7 +157,7 @@ Dopo aver installato il launcher nuovo (0.2.0 o successivo), cancella ogni copia
 - **Sulla stessa rete** (casa tua): il server compare da solo nella schermata **Multiplayer** del loro gioco. Se non compare, danno l'indirizzo che la finestra mostra in **On this network**, per esempio `192.168.1.20:24800`.
 - **Da internet**: nel router devi inoltrare la **porta UDP 24800** (quella di `port` in `server.toml`) verso l'indirizzo di questo computer sulla rete di casa. Poi dai agli amici il tuo **indirizzo pubblico** con la porta. La finestra non lo chiede a nessun servizio esterno e non apre porte nel router: l'indirizzo pubblico lo trovi nella pagina del router.
 - **Modalità online**: ogni amico entra con il suo account dello studio Mahoroba, e l'account deve **possedere il gioco**. Il server lo controlla con lo studio a ogni accesso.
-- **Stessa versione**: chi entra deve avere la stessa versione del server. Con la 0.1.4 non si entra in un server della 0.2.0, e viceversa.
+- **Stessa versione**: chi entra deve avere la stessa versione del server. Con la 0.2.0 non si entra in un server della 0.3.0, e viceversa.
 - **Il firewall chiede il permesso** la prima volta: su Windows il Windows Defender Firewall (rete privata o pubblica), su macOS solo se il firewall è acceso. Consenti l'accesso, altrimenti nessuno da fuori raggiunge il server.
 - **macOS e la Rete locale** (macOS 15 e successivi): se la finestra mostra la riga `macOS may be blocking the local network for this server`, apri **Impostazioni di Sistema > Privacy e sicurezza > Rete locale** e consenti l'accesso al server.
 

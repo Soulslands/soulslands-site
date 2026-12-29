@@ -95,7 +95,7 @@ Anche il **demone** e l'**elementale della terra** che un mago evoca sono troppo
 
 Un animale che corre non rallenta più a ogni gradino del terreno né dietro un compagno: un lupo fa i suoi 5,5 blocchi al secondo anche in discesa. Chi cammina (4,3) non lo semina, chi corre (5,6) appena (misurato da noi).
 
-> 🚧 **Non ancora nel gioco:** nella versione 0.2.0 un animale all'angolo si lascia uccidere. L'angolo, i dieci secondi, gli animali schivi, la paura del fuoco e la corsa sui pendii sono pronti per la versione successiva; le porte, marmotte, lontre, saiga e gli animali domati ed evocati verranno dopo.
+> 🚧 **Non ancora nel gioco:** gli animali domati.
 
 ---
 
@@ -113,7 +113,7 @@ Animali che **si comportano** in modo diverso restano creature diverse: l'orso p
 
 La stessa regola varrà per i mostri e per le persone, che avranno il colore della pelle della terra in cui nascono: la grande maggioranza quello del posto, pochi un altro.
 
-> 🚧 **Non ancora nel gioco:** nella versione 0.2.0 i mantelli non ci sono.
+> 🚧 **Non ancora nel gioco:** l'ostard.
 
 ---
 

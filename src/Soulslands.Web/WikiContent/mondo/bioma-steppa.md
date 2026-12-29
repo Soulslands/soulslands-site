@@ -69,7 +69,7 @@ Si forma dove il clima è più secco delle pianure ma non abbastanza caldo e ari
 | [Ostard](/wiki/animale-ostard) | Alba e tramonto, verso il deserto | No |
 | [Uccelli](/wiki/animale-uccello) | Giorno | No |
 | [Lepre](/wiki/animale-lepre) (Jack Rabbit) | Crepuscolo e notte | No |
-| [Lupo](/wiki/animale-lupo), dal mantello fulvo (non ancora nel gioco) | Notte | Sì |
+| [Lupo](/wiki/animale-lupo), dal mantello fulvo | Notte | Sì |
 | [Puma](/wiki/animale-puma) | Alba e tramonto | Sì |
 | [Serpente](/wiki/animale-serpente) | Giorno, nelle ore calde | Sì |
 | [Brigante](/wiki/mostro-brigante) | Lungo le piste lontane | Sì |

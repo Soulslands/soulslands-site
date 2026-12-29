@@ -35,9 +35,9 @@ Le stat **crescono con l'uso delle skill**, fino ai cap della tua [razza](/wiki/
 
 I bonus da equipaggiamento, incantesimi e pozioni si **sommano** oltre il cap della razza e aumentano anche i valori derivati: un Orco con STR 160 e +15 STR da equipaggiamento arriva a 175 STR, cioè 157 HP.
 
-> 📌 **Nel gioco oggi (versione 0.2.0).** Statistiche e formule valgono già nei mondi sopravvivenza. Un personaggio nuovo è Umano e parte con **60 in ogni stat** (valore di partenza): 100 punti vita, 60 di stamina, 60 di mana e 250 pietre di peso. Le vedi nella finestra **Status** (tasto `O`), le abilità nella finestra **Skills** (tasto `K`). Le altre razze e la magia arrivano più avanti. Fame, sete, aria e come si rigenerano vita e stamina sono in [Fame, sete e aria](/wiki/fame-sete-e-aria).
+> 📌 **Nel gioco oggi (versione 0.3.0).** Statistiche e formule valgono già nei mondi sopravvivenza. Un personaggio nuovo è Umano e parte con **60 in ogni stat** (valore di partenza): 100 punti vita, 60 di stamina, 60 di mana e 250 pietre di peso. Le vedi nella finestra **Status** (tasto `O`), le abilità nella finestra **Skills** (tasto `K`). Le altre razze arrivano più avanti. Fame, sete, aria e come si rigenerano vita e stamina sono in [Fame, sete e aria](/wiki/fame-sete-e-aria).
 
-💠 **Scudo di energia.** Oltre a vita, stamina e mana il personaggio può avere uno [scudo di energia](/wiki/energy-shield): una riserva di punti che si consuma prima della vita e si ricarica da sola (**deciso da Aruto, 27/10/2026**). Non viene dalle stat: lo danno equipaggiamento e magia, con punti fissi. Valori e regole sono **decisi da Aruto (30/11/2026)**; nel gioco non c'è ancora niente che dia lo scudo, quindi l'anello dell'HUD resta vuoto.
+💠 **Scudo di energia.** Oltre a vita, stamina e mana il personaggio può avere uno [scudo di energia](/wiki/energy-shield): una riserva di punti che si consuma prima della vita e si ricarica da sola (**deciso da Aruto, 27/10/2026**). Non viene dalle stat: lo danno equipaggiamento e magia, con punti fissi. Valori e regole sono **decisi da Aruto (30/11/2026)**; oggi nel gioco lo dà solo *Reactive Armor*.
 
 ---
 
@@ -77,7 +77,7 @@ I bonus da equipaggiamento, incantesimi e pozioni si **sommano** oltre il cap de
 
 **Rigenerazione dall'equipaggiamento** (**deciso da Aruto, 20/12/2026**): il numero scritto su un oggetto ("Rigenerazione HP +1", "Rigenerazione stamina +2") sono i punti che l'oggetto aggiunge **ogni 10 secondi**, con un tempo tutto suo, oltre alla rigenerazione di base. Vale allo stesso modo per vita, mana e stamina: +2 stamina sono 2 punti in più ogni 10 secondi. I bonus di più pezzi si sommano: sei pezzi con Rigenerazione HP +1 danno 6 punti ogni 10 secondi. Il bonus alla vita si ferma finché fame e sete fermano la rigenerazione di base della vita (vedi [Fame, sete e aria](/wiki/fame-sete-e-aria#la-vita-torna-se-sei-sazio)).
 
-**Il veleno ferma la vita che torna da sola** (**deciso da Aruto, 27/12/2026**; arriva con la magia): finché un veleno agisce, la vita non si rigenera, nemmeno con il bonus dell'equipaggiamento. Vale per una creatura come per un personaggio. Cure, pozioni e incantesimi funzionano lo stesso, e stamina e mana continuano a tornare.
+**Il veleno ferma la vita che torna da sola** (**deciso da Aruto, 27/12/2026**): finché un veleno agisce, la vita non si rigenera, nemmeno con il bonus dell'equipaggiamento. Vale per una creatura come per un personaggio. Cure, pozioni e incantesimi funzionano lo stesso, e stamina e mana continuano a tornare.
 
 > 💡 Un personaggio affamato o assetato rigenera male: porta sempre del cibo (vedi [Cooking](/wiki/skill-cooking)). Le pozioni sono istantanee ma accumulano [tossicità](/wiki/tossicita-pozioni).
 

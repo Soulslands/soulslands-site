@@ -41,7 +41,7 @@ Un gioiello **semplice** si costruisce con [Tinkering](/wiki/skill-tinkering) us
 | Tormalina | Tourmaline | Grotte nelle montagne |
 | Diamante | Diamond | Rarissimo, le profondità più estreme |
 
-Le gemme arrivano, con una versione successiva alla 0.2.0, nell'elenco fisso dei forzieri di alcune [strutture](/wiki/strutture) e nel bottino fisso di creature rare e boss ([mostri](/wiki/mostri)). Una vena di minerale non ne dà mai: niente si trova per caso (**deciso da Aruto, 27/10/2026**). Più avanti, insieme ai gioielli, si potranno anche **scavare** (**deciso da Aruto, 28/12/2026**): ogni gemma ha una vena tutta sua, di uno o due blocchi, rara e profonda, nei luoghi della tabella. Un blocco di roccia con rubino dà sempre un rubino.
+Le gemme stanno, dalla versione 0.3.0, nell'elenco fisso dei forzieri di alcune [strutture](/wiki/strutture); più avanti saranno anche nel bottino fisso di creature rare e boss ([mostri](/wiki/mostri)). Una vena di minerale non ne dà mai: niente si trova per caso (**deciso da Aruto, 27/10/2026**). Più avanti, insieme ai gioielli, si potranno anche **scavare** (**deciso da Aruto, 28/12/2026**): ogni gemma ha una vena tutta sua, di uno o due blocchi, rara e profonda, nei luoghi della tabella. Un blocco di roccia con rubino dà sempre un rubino.
 
 ---
 
@@ -60,7 +60,6 @@ I gioielli magici si trovano **nel bottino** dei mostri, nei forzieri delle dung
 | **Costo mana ridotto** (Lower Mana Cost) | Ogni incantesimo costa meno mana | -2 mana (deciso da Aruto, 31/10/2026) |
 | **Danno degli incantesimi** (Spell Damage Increase) | Aumenta il danno magico | +2 |
 | **Danno aumentato** (Damage Increase) | Aumenta il danno delle armi | +5 |
-| **Potenziamento pozioni** (Enhance Potions) | Le pozioni sono più efficaci | +5 (deciso da Aruto, 31/10/2026) |
 | **Resistenza** (una delle 5) | Aumenta una resistenza | +4 punti |
 | **Rigenerazione** (vita, stamina o mana) | Aggiunge punti ogni 10 secondi, uguale per vita, stamina e mana (vedi [Statistiche](/wiki/statistiche#rigenerazione)) | +2 (2 punti ogni 10 s) |
 | **Visione notturna** (Night Sight) | Vedi al buio nelle grotte | sì / no |

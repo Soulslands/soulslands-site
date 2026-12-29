@@ -16,7 +16,7 @@ Il crafting in Soulslands parte dal sistema classico di Ultima Online, ma è det
 
 In un mondo a voxel tutto ciò che crei esiste davvero nel mondo: le armi stanno nello zaino di chi le impugna, i mobili e i blocchi lavorati restano dove li piazzi, le case e le fortezze sono fatte dei blocchi che hai prodotto. Le materie prime si raccolgono scavando, abbattendo alberi, pescando, coltivando e [scuoiando e smembrando](/wiki/scuoiare-e-smembrare) le creature.
 
-> 📌 **Nel gioco oggi (versione 0.2.0).** La finestra della fabbricazione si apre con il tasto `L` di partenza, o usando un attrezzo o una stazione, e dice cosa puoi fare adesso, cosa ti manca e quanto tempo ci vuole. Ci sono 113 ricette: attrezzi di pietra e di metallo, clava, torce, fuoco da campo, banco da lavoro, forgia, incudine, i lingotti dei 21 metalli e armi, armature e scudi di metallo. Cuoio, legno lavorato, archi, pozioni, cucina e le altre skill di questa pagina non vi hanno ancora ricette. Per la versione successiva sono pronti [cuoio](/wiki/cuoio#dalla-creatura-allarmatura), [legno lavorato e stoffa](/wiki/skill-carpentry#cosa-si-fa-con-le-assi), [archi e frecce](/wiki/armi-archi#crafting), [cucina](/wiki/skill-cooking) e [pergamene e libri](/wiki/skill-inscription#lo-scrittoio-e-gli-strumenti).
+> 📌 **Nel gioco oggi (versione 0.3.0).** La finestra della fabbricazione si apre con il tasto `L` di partenza, o usando un attrezzo o una stazione, e dice cosa puoi fare adesso, cosa ti manca e quanto tempo ci vuole. Ci sono 323 ricette: attrezzi di pietra e di metallo, clava, torce, fuoco da campo, banco da lavoro, forgia, incudine, i lingotti dei 21 metalli e armi, armature e scudi di metallo, e dalla versione 0.3.0 [cuoio](/wiki/cuoio#dalla-creatura-allarmatura), [legno lavorato e stoffa](/wiki/skill-carpentry#cosa-si-fa-con-le-assi), [archi e frecce](/wiki/armi-archi#crafting), [cucina](/wiki/skill-cooking) e [pergamene e libri](/wiki/skill-inscription#lo-scrittoio-e-gli-strumenti). Pozioni e le altre skill di questa pagina non hanno ancora ricette.
 
 ---
 
@@ -47,8 +47,6 @@ In un mondo a voxel tutto ciò che crei esiste davvero nel mondo: le armi stanno
 ---
 
 ## 📖 Il libro delle ricette
-
-> 🚧 **Non ancora nel gioco (versione 0.2.0):** oggi la finestra mostra tutte le ricette. Il libro è pronto e arriva con la versione successiva.
 
 **Deciso da Aruto (26/12/2026 e 27/12/2026):** le ricette si scoprono, come in Minecraft. Una ricetta compare quando hai avuto **almeno una volta tutto ciò che chiede**: ogni materiale, l'attrezzo e la stazione. Non serve averli insieme, né in quantità.
 

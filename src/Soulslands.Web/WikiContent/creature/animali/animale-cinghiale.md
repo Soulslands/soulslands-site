@@ -50,7 +50,7 @@ Il cinghiale è il maiale selvatico dei boschi: setole scure e ispide, muso lung
 
 Lo stesso faranno il [toro](/wiki/animale-toro) e il [grande cervo](/wiki/animale-cervo).
 
-> 🚧 **Non ancora nel gioco:** oggi il cinghiale morde soltanto.
+> 📌 **Nel gioco dalla versione 0.3.0**, per il cinghiale, il toro, il grande cervo e il [cervo rosso](/wiki/animale-cervo-rosso).
 
 ---
 

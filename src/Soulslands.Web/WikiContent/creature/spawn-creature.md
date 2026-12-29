@@ -31,7 +31,7 @@ In Ultima Online i mostri comparivano da "spawner" piazzati a mano su una mappa 
 
 **Gli animali seguono una regola diversa dai mostri** (**deciso da Aruto, 24/12/2026**): **l'ora non fa mai comparire né sparire un animale**. Un animale che esiste resta, di giorno e di notte; l'ora cambia solo **quello che fa**, per esempio se riposa o caccia. Animali nuovi arrivano soltanto al posto di quelli morti.
 
-> 🚧 **Nel gioco oggi (versione 0.2.0)** ci sono i primi **19 animali**, che nascono insieme al terreno: orso nero, orso bruno, cinghiale, toro, mucca, gallina, puma, ratto gigante, capra, cervo, cerva, lupo grigio, lupo dei boschi, cavallo, lepre, coniglio, lama, maiale e pecora. Per ora sono scatole colorate, e quando muoiono non lasciano né carne né pelli. Pronti per la versione successiva: uccelli e corvi, un lupo solo con cinque mantelli al posto di due, carne, pelli, corna e piume dagli animali morti, gli animali che si difendono se non possono fuggire, quelli schivi e la paura del fuoco. **Non ancora:** i mostri, gli altri animali, le abitudini degli animali secondo l'ora e gli animali nuovi al posto di quelli morti.
+> 🚧 **Nel gioco oggi (versione 0.3.0)** ci sono **23 animali**, che nascono insieme al terreno: orso, cinghiale, toro, mucca, gallina, puma, ratto gigante, capra, grande cervo, cerva, cervo rosso, lupo, cavallo, lepre, coniglio, lama, maiale, pecora, uccello, corvo, marmotta, lontra e saiga. Per ora sono scatole colorate. Quando muoiono lasciano un corpo da [smembrare](/wiki/scuoiare-e-smembrare). **Non ancora:** i mostri, gli altri animali, le abitudini degli animali secondo l'ora e gli animali nuovi al posto di quelli morti.
 
 > 📌 I numeri di spawn di questa pagina sono nostre stime e possono cambiare con il bilanciamento. Il caso decide solo quando e dove compare una creatura, mai cosa porta con sé: il bottino è fisso per creatura ([Regole deterministiche](/wiki/regole-deterministiche)).
 
@@ -46,7 +46,7 @@ In Ultima Online i mostri comparivano da "spawner" piazzati a mano su una mappa 
 | **Animali nuovi** | Prendono solo il posto di quelli **morti**, poco alla volta e mai sotto gli occhi di un giocatore, a qualsiasi ora. Più avanti ci penserà la riproduzione. |
 | **Scomparsa** | Le creature ostili comuni scompaiono, per lasciare spazio a nuovi spawn, quando per alcuni minuti tutti i giocatori sono lontani (oltre 128 blocchi), e anche vicino a un giocatore quando per 5 minuti nessuno si avvicina a meno di 24 blocchi; mai sotto gli occhi di qualcuno, né mentre combattono o appena ferite. Gli animali, selvatici o domati, le creature con nome, i boss e gli abitanti delle strutture non scompaiono mai. |
 
-**Il mantello viene da dove nasce** la creatura e non cambia più: il lupo della tundra è bianco, quello della foresta profonda è nero (non ancora nella versione 0.2.0, vedi [Animali](/wiki/animali#una-specie-molti-aspetti)).
+**Il mantello viene da dove nasce** la creatura e non cambia più: il lupo della tundra è bianco, quello della foresta profonda è nero (vedi [Animali](/wiki/animali#una-specie-molti-aspetti)).
 
 ---
 

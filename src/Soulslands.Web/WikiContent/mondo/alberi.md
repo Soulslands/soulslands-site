@@ -102,7 +102,7 @@ Un blocco di foglie rotto da solo **non lascia nulla**: i germogli vengono solo 
 | Germoglio | `<specie>_sapling` | Albero abbattuto: sempre 2 | Si pianta per far nascere un nuovo albero |
 | Bastoncini | `stick` | Albero abbattuto: 2 (proposta); molti di più dagli alberi morti | Torce, manici di attrezzi, combustibile |
 | Ghiande | `acorn` | Albero abbattuto, quercia e quercia antica: 1 (proposta) | Cibo per [maiali](/wiki/animale-maiale) e [cinghiali](/wiki/animale-cinghiale) domati |
-| Mela | `apple` | Melo: si coglie a mano dalle foglie in estate e in autunno e ricresce in 2 giorni di gioco | Cibo; anche i [cavalli](/wiki/animale-cavallo) la adorano |
+| Mela | `apple` | Melo: ogni albero ne porta **da 2 a 6** insieme, un numero suo deciso dal seme del mondo. Si colgono a mano dalle foglie e tornano dopo 2 giorni di gioco (4 ore reali); finché non ci sono le stagioni, tutto l'anno (**deciso da Aruto, 28/12/2026**; non ancora nel gioco: oggi il frutto viene dall'albero abbattuto) | Cibo; anche i [cavalli](/wiki/animale-cavallo) la adorano |
 | Bacche di tasso | `yew_berries` | Albero abbattuto, tasso: 1 (proposta) | Velenose, da non mangiare: ingrediente per i veleni ([Alchemy](/wiki/skill-alchemy)) |
 | Resina | `resin` | Pino abbattuto: 1 (proposta) | Pece per calafatare le navi, torce più durature |
 | Bacche di ginepro | `juniper_berries` | Ginepro: si colgono a mano tutto l'anno | Spezia per la carne ([Cooking](/wiki/skill-cooking)) |

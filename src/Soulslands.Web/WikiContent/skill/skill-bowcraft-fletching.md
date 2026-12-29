@@ -34,8 +34,6 @@ visibility: Pubblica
 
 Quantità **decise da Aruto (26/12/2026)**. Non serve nessuna postazione, e come sempre nessun livello di skill. Cosa vuole ogni arma è in [Archi e balestre](/wiki/armi-archi#crafting).
 
-> 🚧 **Non ancora nel gioco (versione 0.2.0):** frecce, dardi, archi e balestre arrivano con una versione successiva.
-
 ## 🧱 Nel mondo a voxel
 
 Il legno si ricava abbattendo gli alberi voxel con [Lumberjacking](/wiki/skill-lumberjacking): ogni specie di albero dà un legno diverso. Le **piume** si ottengono da uccelli, corvi e galline (vedi [Animali](/wiki/animali#uccelli)): un uccello ne dà 25, un corvo 15.

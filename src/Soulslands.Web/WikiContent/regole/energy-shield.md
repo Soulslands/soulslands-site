@@ -17,7 +17,7 @@ visibility: Pubblica
 
 **Deciso da Aruto (30/11/2026):** le regole e i valori di questa pagina: cosa assorbe lo scudo, come si ricarica, chi lo dà, il tetto di 50 punti, nessuna skill, e un colpo fisico preso tutto dallo scudo interrompe comunque un incantesimo.
 
-> ⚠️ **Stato del lavoro.** Nel gioco non c'è ancora niente che dia lo scudo: vesti, gioielli e *Reactive Armor* arrivano più avanti. Fino ad allora l'anello dell'HUD resta vuoto, senza numero.
+> ⚠️ **Stato del lavoro.** Dalla versione 0.3.0 lo scudo lo dà *[Reactive Armor](/wiki/skill-magery#i-primi-incantesimi)*. Vesti e gioielli arrivano più avanti. Senza scudo l'anello dell'HUD resta vuoto, senza numero.
 
 Lo scudo segue le [Regole deterministiche](/wiki/regole-deterministiche):
 

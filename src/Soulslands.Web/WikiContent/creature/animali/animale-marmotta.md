@@ -38,7 +38,7 @@ La marmotta è un grosso roditore tozzo, dal pelo bruno-grigio, che scava le sue
 
 ---
 
-> 🚧 **Non ancora nel gioco:** marmotta, lontra, saiga e cervo rosso arrivano insieme.
+> 📌 **Nel gioco dalla versione 0.3.0.**
 
 ---
 
